@@ -87,6 +87,9 @@ def show_stats(character: Character) -> None:
     disasters = engine.disasters_text(character)
     if disasters:
         print(red(f"  {'disasters':<13}{disasters}"))
+    investments = engine.investments_text()
+    if investments:
+        print(f"  {'invested':<13}{investments}")
     for line in engine.cast_text().splitlines():
         print(f"  {'cast':<13}{line}")
     experiences = engine.experiences_text()

@@ -466,6 +466,13 @@ def result_embed(report):
             name=f"{EMOJI.PLACE_NEWS} Away", value="\n".join(report["place_news"]), inline=False
         )
 
+    if report["money_news"]:
+        embed.add_field(
+            name=f"{EMOJI.MONEY_NEWS} Investments",
+            value="\n".join(report["money_news"]),
+            inline=False,
+        )
+
     if report["mark_news"]:
         embed.add_field(
             name=f"{EMOJI.MARK} Marks", value="\n".join(report["mark_news"]), inline=False

@@ -359,7 +359,7 @@ TRAITS: dict[str, Trait] = {
         "description": "Always has a lift to offer; petrol isn't free",
         "checks": {"social": 1},
         "daily": {"money": -2},
-        "categories": {"travel_mishaps": 0.5, "dating_disasters": 0.25},
+        "categories": {"travel_mishaps": 0.5, "dating_disasters": 0.25, "car": 3.0},
     },
     "item_hot_tub": {
         "name": "Garden hot tub",
@@ -467,7 +467,8 @@ TRAITS: dict[str, Trait] = {
     },
     "home_owner": {
         "name": "Homeowner",
-        "description": "No rent, only a small mortgage and a suspicious damp patch",
+        "description": "No rent, only a small mortgage and things that go wrong",
+        "categories": {"house": 4.0},
     },
     "paying_board": {
         "name": "Paying board",
@@ -777,6 +778,21 @@ TRAITS: dict[str, Trait] = {
         "name": "A rumour going round",
         "description": "Everyone's whispering. Somebody should do something",
         "categories": {"disasters": 3.0},
+    },
+    "disaster_car": {
+        "name": "Car trouble",
+        "description": "It's getting worse. The garage is in /activity",
+        "categories": {"car": 3.0},
+    },
+    "disaster_damp": {
+        "name": "A damp patch",
+        "description": "It's growing. A builder is in /activity",
+        "categories": {"house": 3.0},
+    },
+    "disaster_roof": {
+        "name": "A leaking roof",
+        "description": "It's getting worse. A builder is in /activity",
+        "categories": {"house": 3.0},
     },
     "ruled_by_snails": {
         "name": "Ruled by snails",

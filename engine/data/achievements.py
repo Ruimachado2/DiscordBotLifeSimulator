@@ -474,6 +474,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: "had_two_disasters" in life["character"]["flags"],
     },
     {
+        "id": "sold_at_the_top",
+        "name": "Sold at the Top",
+        "description": "Take out a risky investment worth twice what you put in",
+        "check": lambda life: "sold_at_the_top" in life["character"]["flags"],
+    },
+    {
         "id": "snail_kingdom",
         "name": "Snail Kingdom",
         "description": "Let the snails take over",
@@ -725,6 +731,7 @@ PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
 # until they're earned. Nudges for players, not spoilers.
 HINTS: dict[str, str] = {
     "back_from_the_eighties": "Not every door by the loos at the Dog and Duck is a loo",
+    "sold_at_the_top": "Put money somewhere lively, and know when to leave",
     "time_served": "Return your deckchairs. Or don't, and be a model prisoner",
     "handrail_and_all": "The gate's open, but where's the dignity in it?",
     "keeper_of_the_bread": "Be very, very good to the geese, and wait for a boat",

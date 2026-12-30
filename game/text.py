@@ -102,6 +102,11 @@ def status_text(character):
     if disasters:
         lines.append(disasters)
 
+    investments = engine.investments_text()
+
+    if investments:
+        lines.append(investments)
+
     ambition = engine.ambition_text(character)
 
     if ambition:

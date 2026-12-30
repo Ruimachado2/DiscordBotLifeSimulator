@@ -605,6 +605,7 @@ class MenuReport(TypedDict):
     """Standing changes with the factions, as (faction, before, after)."""
     experience_changes: list[str]
     """Life experiences gained or lost ("driving", "-driving")."""
+    money_news: list[str]
     mark_news: list[str]
     """Stats whose resting point moved (marks.py)."""
     scheduled: list[tuple[str, int]]
@@ -798,6 +799,22 @@ class Disaster(TypedDict):
     finale_changes: Changes
     finale_sets: NotRequired[dict[str, Any]]
     finale_flags: NotRequired[list[str]]
+    needs: NotRequired[str]
+    """A flag it can't happen without: losing it ends the trouble."""
+
+
+class Pot(TypedDict):
+    """Somewhere to put money (data/investments.py)."""
+
+    name: str
+    emoji: str
+    stake: int
+    """What it costs to put money in, and what it starts out worth."""
+    low: float
+    high: float
+    """The least and most its value changes by in a night (0.01 is 1%)."""
+    crash_chance: float
+    """The chance a night that it loses CRASH_LOSS of its value."""
 
 
 class Suspect(TypedDict):

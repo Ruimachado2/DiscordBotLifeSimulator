@@ -33,6 +33,7 @@ from .effects import apply_flag_changes, money_cost
 from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .henchperson import sync_henchperson
+from .investments import sync_investments
 from .marks import note_marks
 from .moodlets import sync_moodlets
 from .names import name_best_friend, name_partner, personalise_event
@@ -281,6 +282,7 @@ def take_choice(
         "combos": [],
         "rep_changes": [],
         "mark_news": [],
+        "money_news": [],
         "experience_changes": [],
         "scheduled": [],
         "votes": votes,
@@ -327,6 +329,7 @@ def take_choice(
         report["rep_changes"] = apply_rep_changes(rep_changes(card, result))
 
     sync_henchperson(database.get_character())  # a henchperson just hired gets a name
+    report["money_news"] = sync_investments()  # money put into a pot, or taken out
     report["combos"] = sync_moodlets(result["flag_changes"], starts=character_before["day"])
 
     if result["followup"]:

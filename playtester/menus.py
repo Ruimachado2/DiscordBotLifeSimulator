@@ -133,6 +133,9 @@ def show_choice(report: MenuReport, votes_text: str | None = None) -> None:
     for line in report.get("place_news", []):
         print(green(f"  {line}"))
 
+    for line in report["money_news"]:
+        print(green(f"  {line}"))
+
     for line in report["mark_news"]:
         print(green(f"  {line.replace('**', '')}"))
 

@@ -536,6 +536,12 @@ of him with one of his own events earns **Exorcist**.
 Jobs come from events and from the "Look for a job" activity. A job pays
 a daily wage, and events can bring raises, promotions or the sack.
 
+**Work trouble.** Once a life, rumours of a **restructure** start, and two
+days later you have to apply for your own job: promotion, a pay cut,
+redundancy money or the sack. There are also new managers (one is a
+swan), pay freezes, a strike vote with a picket line, and an office that
+moves into a lift.
+
 - **Intelligence**: from 15 points away from 50, wages go up (or down)
   by 1% per point. Intelligence 80 earns 30% more; 20 earns 30% less.
 - **Academics** (qualifications): the same, at 0.5% per point. Academics
@@ -587,11 +593,36 @@ goes half as fast.
 
 Moving out resets their patience.
 
+#### When things go wrong
+
+Owning a **car** or a **house** brings trouble of its own. Cars have odd
+noises, MOTs, flat batteries and dents; owners of a house get damp,
+leaking roofs, a lean and wasps who charge rent. Anyone who has moved
+out can be burgled. The noise, a failed MOT, the damp and the roof can
+turn into trouble that [gets worse every night](#spreading-disasters-).
+
 ### Savings
 
 Money over 100 slowly goes on treats: 2% of the amount over 100 each
 day. Big spenders spend more and enjoy it (+happiness); thrifty
 characters spend less.
+
+### Investing 📈
+
+`/activity` "Money Matters" puts money into a pot, or takes it out again.
+Each costs **40 money** to put in, and you can hold one of each at a time.
+
+| Pot | Every night |
+|---|---|
+| 🏦 Savings account | Grows by 0.5%. Never falls |
+| 🥖 Shares in the bakery | Anything from −5% to +7%, with a 1% chance of losing half |
+| 🐹 The hamster fund | Anything from −16% to +21%, with a 3.5% chance of losing half |
+
+You only get the money back when you vote to take it out, and you get
+whatever the pot is worth then. `/status` shows the value. No pot grows
+past **200** (five times what you put in). Investments are lost when the
+character dies. Shareholders and fund backers get the odd event of their
+own.
 
 ### Debt
 
@@ -1759,6 +1790,28 @@ fire goes kitchen, living room, stairs, bedrooms, roof).
 - Disasters are at home: while you're away they wait, and don't spread
   or cost anything.
 
+**Car and house trouble** 🚗🍄🏚️ works the same way, but with four stages
+and the same 45% chance a night of getting worse.
+
+| Trouble | Every night, per stage | If it reaches the end |
+|---|---|---|
+| 🚗 The car | +1 stress | The car is gone for good (−20 money) |
+| 🍄 The damp patch | −1 happiness | −40 money, −8 health |
+| 🏚️ The roof | +1 stress | −60 money |
+
+A mechanic or builder calls two days after it starts, and you can also
+send for one yourself with `/activity`. Events about it are more likely
+while it lasts. Sometimes a car **can't be fixed**: a natural 1 on a
+repair can write it off, and you can always sell it for scrap. If you no
+longer have the car or the house, the trouble ends.
+
+### Everyday hardships
+
+Ordinary bad luck turns up for adults too: a lost wallet (and replacing
+your cards), an insurance claim refused, the internet going down, a
+waiting list for an operation, a child who won't sleep, a teenager who
+borrows the car and a rough patch that can end a relationship.
+
 ### The goose lodger
 
 If the census goose comes in for tea and the roll fails, it **moves in**.
@@ -1821,7 +1874,8 @@ day**.
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
   injured, seeing to an injury (see [Injuries](#injuries)), or, while
   haunted, an exorcism (a professional for money, table salt,
-  out-haunting the ghost or asking it to leave).
+  out-haunting the ghost or asking it to leave), [investing](#investing-),
+  or, with car or house trouble, the garage or a builder.
 
 Rules:
 
@@ -2787,6 +2841,7 @@ need finding.
 | Not Today | Cheat death with the Phoenix Amulet |
 | Took a Bullet for You | Have your henchperson die in your place |
 | Everything Is Fine | Have two spreading disasters at once |
+| Sold at the Top | Take bakery shares or the hamster fund out at twice what you put in |
 | Snail Kingdom | Let the snails take over |
 | Master Thief | Pull off the heist |
 | Councillor | Win a seat on the council |

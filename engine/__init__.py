@@ -21,7 +21,9 @@ Where things are:
     items.py       taking the least valuable item away ("-item_any")
     phoenix_amulet.py
                    the Phoenix Amulet: cheating death once, and coming back wrong
-    disasters.py   fires, floods, snails and rumours that spread every night
+    disasters.py   fires, floods, snails, rumours and car or house trouble
+                   that get worse every night
+    investments.py money put into pots that change value every night
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
@@ -109,6 +111,7 @@ from .data.experiences import EXPERIENCES
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.home import *
+from .data.investments import POTS
 from .data.moodlets import COMBOS, MOODLETS
 from .data.mutations import MUTATIONS
 from .data.mystery import CASES, FACTS, MYSTERY_CARDS, SUSPECTS
@@ -151,6 +154,7 @@ from .hexes import *
 from .home import *
 from .impostor import *
 from .injuries import *
+from .investments import *
 from .items import *
 from .lives import *
 from .marks import *

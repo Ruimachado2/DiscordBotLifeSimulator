@@ -142,6 +142,7 @@ class EMOJI:
     SHOP: Final = "🛒"
     HOME_MENU: Final = "🏡"
     PLACE_NEWS: Final = "🧳"
+    MONEY_NEWS: Final = "📈"
     BOUGHT: Final = "🛍️"
     ACTIVITY: Final = "🏃"
     MENU_LEAVE: Final = "🚪"  # the "do nothing" choice
