@@ -272,6 +272,12 @@ def show_poll(event: Event, character: Character) -> list[Option]:
         if breakdown:
             say(dim(f"     {breakdown}"))
 
+    door = engine.shut_door(event, character)
+
+    if door:
+        option, needs = door
+        say(dim(f"\n  {EMOJI.SHUT_DOOR} {option['label']}: {engine.shut_door_text(needs)}"))
+
     if event.get("no_vote"):
         say(cyan(f"\n  {EMOJI.FULL_MOON} No vote tonight: the full moon decides."))
     elif event.get("no_tokens") and character["tokens"]:
