@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wed_incoming_bouquet [weddings/incoming_bouquet.py]: stand_very_still on a loss (in 2 to 8 days)
+# May book:
+#   then_wed_incoming_bouquet [weddings/then_wed_incoming_bouquet.py]: ask_them_to_cut_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows wed_incoming_bouquet, when "stand_very_still" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_wed_incoming_bouquet",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "wed_incoming_bouquet",
         "option": "stand_very_still",

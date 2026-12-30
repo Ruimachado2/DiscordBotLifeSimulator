@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_friend_spare_ticket [friends/after_friend_spare_ticket.py]: draw_straws on a win (in 2 to 8 days)
+#   after_friend_spare_ticket_badly [friends/after_friend_spare_ticket_badly.py]: draw_straws on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Spare Ticket

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_reaction_face [internet_fame/reaction_face.py]: hide_indoors_until_it_blows_over on a win (in 2 to 8 days)
+# May book:
+#   then_net_reaction_face [internet_fame/then_net_reaction_face.py]: give_them_your_wisdom on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_reaction_face, when "hide_indoors_until_it_blows_over" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_reaction_face",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_reaction_face",
         "option": "hide_indoors_until_it_blows_over",

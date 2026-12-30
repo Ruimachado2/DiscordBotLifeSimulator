@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_electoral_roll_reminders [bureaucracy/electoral_roll_reminders.py]: frame_the_please_letter on a win (in 2 to 8 days)
+# May book:
+#   then_admin_electoral_roll_reminders [bureaucracy/then_admin_electoral_roll_reminders.py]: lend_it_gladly on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows admin_electoral_roll_reminders, when "frame_the_please_letter" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_admin_electoral_roll_reminders",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "admin_electoral_roll_reminders",
         "option": "frame_the_please_letter",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   job_bin_whisperer [weird_jobs/bin_whisperer.py]: just_empty_them on a loss (in 2 to 8 days)
+# May book:
+#   then_job_bin_whisperer [weird_jobs/then_job_bin_whisperer.py]: give_them_a_good_wash on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows job_bin_whisperer, when "just_empty_them" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_job_bin_whisperer",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "job_bin_whisperer",
         "option": "just_empty_them",

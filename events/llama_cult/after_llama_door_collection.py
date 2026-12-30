@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_door_collection [llama_cult/door_collection.py]: pretend_nobody_s_in on a loss (in 2 to 8 days)
+# May book:
+#   then_llama_door_collection [llama_cult/then_llama_door_collection.py]: call_on_them_first on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_door_collection, when "pretend_nobody_s_in" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_door_collection",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_door_collection",
         "option": "pretend_nobody_s_in",

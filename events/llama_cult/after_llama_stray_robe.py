@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_stray_robe [llama_cult/stray_robe.py]: hang_it_on_the_lamp_post on a loss (in 2 to 8 days)
+# May book:
+#   then_llama_stray_robe [llama_cult/then_llama_stray_robe.py]: make_it_a_porch_cushion on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_stray_robe, when "hang_it_on_the_lamp_post" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_stray_robe",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_stray_robe",
         "option": "hang_it_on_the_lamp_post",

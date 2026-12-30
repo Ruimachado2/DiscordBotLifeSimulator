@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_street_party_bunting [neighbours/street_party_bunting.py]: suggest_a_compromise on a win (in 2 to 8 days)
+# May book:
+#   then_neighbour_street_party_bunting [neighbours/then_neighbour_street_party_bunting.py]: judge_them_honestly on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_street_party_bunting, when "suggest_a_compromise" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_street_party_bunting",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_street_party_bunting",
         "option": "suggest_a_compromise",

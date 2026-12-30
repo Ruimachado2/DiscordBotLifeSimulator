@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_shared_playlist [friends/shared_playlist.py]: delete_the_sea_shanty on a loss (in 2 to 8 days)
+# May book:
+#   then_friend_shared_playlist [friends/then_friend_shared_playlist.py]: turn_up_as_the_nan on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_shared_playlist, when "delete_the_sea_shanty" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_shared_playlist",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_shared_playlist",
         "option": "delete_the_sea_shanty",

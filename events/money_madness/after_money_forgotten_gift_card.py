@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_forgotten_gift_card [money_madness/forgotten_gift_card.py]: give_it_to_a_friend on a loss (in 2 to 8 days)
+# May book:
+#   then_money_forgotten_gift_card [money_madness/then_money_forgotten_gift_card.py]: give_them_space on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_forgotten_gift_card, when "give_it_to_a_friend" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_forgotten_gift_card",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_forgotten_gift_card",
         "option": "give_it_to_a_friend",

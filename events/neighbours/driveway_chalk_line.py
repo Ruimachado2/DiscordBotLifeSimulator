@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_driveway_chalk_line [neighbours/after_neighbour_driveway_chalk_line.py]: draw_your_own_line_slightly_wider on a loss (in 2 to 8 days)
+#   after_neighbour_driveway_chalk_line_well [neighbours/after_neighbour_driveway_chalk_line_well.py]: draw_your_own_line_slightly_wider on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Driveway Chalk Line

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_standing_desk_rise [fitness/after_fitness_standing_desk_rise.py]: try_to_make_it_stop_rising on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Standing Desk
 
 EVENT = {

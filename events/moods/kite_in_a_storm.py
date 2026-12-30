@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_moods_kite_in_a_storm [moods/after_moods_kite_in_a_storm.py]: run_home on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A Kite in a Thunderstorm: a source of soggy and electrified moods
 # (both at once fuse into short-circuited).
 

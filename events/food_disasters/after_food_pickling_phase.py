@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_pickling_phase [food_disasters/pickling_phase.py]: sell_them_at_a_market_stall on a win (in 2 to 8 days)
+# May book:
+#   then_food_pickling_phase [food_disasters/then_food_pickling_phase.py]: teach_him_to_pickle on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_pickling_phase, when "sell_them_at_a_market_stall" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_pickling_phase",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_pickling_phase",
         "option": "sell_them_at_a_market_stall",

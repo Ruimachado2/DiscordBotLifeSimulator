@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_bowling_shoes [dating_disasters/after_date_bowling_shoes.py]: ask_to_swap_for_a_smaller_pair on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Bowling Shoes
 
 EVENT = {

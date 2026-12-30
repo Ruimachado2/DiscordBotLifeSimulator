@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   after_election_the_nomination [election/after_election_the_nomination.py]: ignore_it on a loss (in 2 to 8 days)
 #   election_campaign_launch [election/campaign_launch.py]: stand_for_election (next day)
 # --- End of story links ---
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_relationship_gift_receipt [relationships/after_relationship_gift_receipt.py]: say_nothing_wear_the_jumper on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Gift Receipt
 
 EVENT = {

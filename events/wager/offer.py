@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_wager_offer [wager/after_wager_offer.py]: tell_him_to_mind_his_own_business on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The wager: {neighbour} bets the character can't keep a promise. The stake,
 # the days and how it's lost are engine/wager.py's.
 

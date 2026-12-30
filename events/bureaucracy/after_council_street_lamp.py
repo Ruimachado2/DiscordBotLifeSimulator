@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_street_lamp [bureaucracy/council_street_lamp.py]: throw_a_disco_under_it on a loss (in 2 to 8 days)
+# May book:
+#   then_council_street_lamp [bureaucracy/then_council_street_lamp.py]: take_the_lamp_s_side on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_street_lamp, when "throw_a_disco_under_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_street_lamp",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_street_lamp",
         "option": "throw_a_disco_under_it",

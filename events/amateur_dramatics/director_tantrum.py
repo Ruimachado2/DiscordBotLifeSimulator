@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_play_director_tantrum [amateur_dramatics/after_play_director_tantrum.py]: seize_the_director_s_chair on a win (in 2 to 8 days)
+#   after_play_director_tantrum_badly [amateur_dramatics/after_play_director_tantrum_badly.py]: seize_the_director_s_chair on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Director Has Resigned

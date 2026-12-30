@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_tech_on_mute [gadgets/after_tech_on_mute.py]: turn_your_camera_off on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # You're on Mute
 
 EVENT = {

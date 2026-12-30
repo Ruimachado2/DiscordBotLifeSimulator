@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_phoenix_museum_curator [phoenix_amulet/after_phoenix_museum_curator.py]: say_you_ve_never_heard_of_any_amulet on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # For owners of the Phoenix Amulet (engine/phoenix_amulet.py): a museum wants it back.
 
 EVENT = {

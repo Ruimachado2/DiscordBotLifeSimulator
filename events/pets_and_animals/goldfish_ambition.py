@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_pet_goldfish_ambition [pets_and_animals/after_pet_goldfish_ambition.py]: take_it_to_the_seaside on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Goldfish Wants to See the Sea
 
 EVENT = {

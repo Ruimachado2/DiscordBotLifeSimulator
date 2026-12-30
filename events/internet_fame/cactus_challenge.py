@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_net_cactus_challenge [internet_fame/after_net_cactus_challenge.py]: make_a_video_telling_people_to_stop on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cactus Challenge
 
 EVENT = {

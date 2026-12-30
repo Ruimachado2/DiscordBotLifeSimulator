@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_armchair_racing [daredevils/armchair_racing.py]: work_in_the_pit_crew on a loss (in 2 to 8 days)
+# May book:
+#   then_dare_armchair_racing [daredevils/then_dare_armchair_racing.py]: sew_her_a_new_cover on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_armchair_racing, when "work_in_the_pit_crew" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_armchair_racing",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_armchair_racing",
         "option": "work_in_the_pit_crew",

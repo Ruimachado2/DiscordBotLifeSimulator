@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_food_microwave_ping [food_disasters/after_food_microwave_ping.py]: order_a_takeaway on a loss (in 2 to 8 days)
+#   after_food_microwave_ping_well [food_disasters/after_food_microwave_ping_well.py]: order_a_takeaway on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Microwave Ping

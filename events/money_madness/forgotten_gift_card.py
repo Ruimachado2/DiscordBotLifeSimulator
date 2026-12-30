@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_money_forgotten_gift_card [money_madness/after_money_forgotten_gift_card.py]: give_it_to_a_friend on a loss (in 2 to 8 days)
+#   after_money_forgotten_gift_card_well [money_madness/after_money_forgotten_gift_card_well.py]: give_it_to_a_friend on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Forgotten Gift Card

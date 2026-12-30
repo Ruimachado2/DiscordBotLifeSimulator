@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_time_spoiler_stranger [time_travel/after_time_spoiler_stranger.py]: hear_him_out on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Spoiler
 
 EVENT = {

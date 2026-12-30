@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_council_mobile_library [bureaucracy/after_council_mobile_library.py]: borrow_as_much_as_you_can on a loss (in 2 to 8 days)
+#   after_council_mobile_library_well [bureaucracy/after_council_mobile_library_well.py]: borrow_as_much_as_you_can on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The mobile library

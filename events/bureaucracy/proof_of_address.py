@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_admin_proof_of_address [bureaucracy/after_admin_proof_of_address.py]: pay_a_man_outside_to_fix_it on a loss (in 2 to 8 days)
+#   after_admin_proof_of_address_well [bureaucracy/after_admin_proof_of_address_well.py]: pay_a_man_outside_to_fix_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Proof of Address

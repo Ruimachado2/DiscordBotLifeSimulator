@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_pet_four_am_alarm [pets_and_animals/after_pet_four_am_alarm.py]: shut_the_bedroom_door on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Four A.M. Alarm
 
 EVENT = {

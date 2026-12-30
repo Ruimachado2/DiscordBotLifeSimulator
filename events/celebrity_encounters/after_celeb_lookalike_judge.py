@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_lookalike_judge [celebrity_encounters/lookalike_judge.py]: declare_a_fourteen_way_tie on a loss (in 2 to 8 days)
+# May book:
+#   then_celeb_lookalike_judge [celebrity_encounters/then_celeb_lookalike_judge.py]: settle_it_with_a_sing_off on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_lookalike_judge, when "declare_a_fourteen_way_tie" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_lookalike_judge",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_lookalike_judge",
         "option": "declare_a_fourteen_way_tie",

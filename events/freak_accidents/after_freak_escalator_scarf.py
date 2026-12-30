@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_escalator_scarf [freak_accidents/escalator_scarf.py]: shout_for_help on a win (in 2 to 8 days)
+# May book:
+#   then_freak_escalator_scarf [freak_accidents/then_freak_escalator_scarf.py]: pose_for_the_poster on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_escalator_scarf, when "shout_for_help" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_escalator_scarf",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_escalator_scarf",
         "option": "shout_for_help",

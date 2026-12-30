@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_cricket_ball_soup [freak_accidents/after_freak_cricket_ball_soup.py]: hold_out_your_hand_and_shout_howzat on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cricket Ball Soup
 
 EVENT = {

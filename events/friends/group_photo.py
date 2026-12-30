@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_friend_group_photo [friends/after_friend_group_photo.py]: do_a_silly_faces_one on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Group Photo
 
 EVENT = {

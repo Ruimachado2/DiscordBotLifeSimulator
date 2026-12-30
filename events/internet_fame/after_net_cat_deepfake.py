@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_cat_deepfake [internet_fame/cat_deepfake.py]: report_it_and_move_on on a loss (in 2 to 8 days)
+# May book:
+#   then_net_cat_deepfake [internet_fame/then_net_cat_deepfake.py]: sign_as_the_cat on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_cat_deepfake, when "report_it_and_move_on" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_cat_deepfake",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_cat_deepfake",
         "option": "report_it_and_move_on",

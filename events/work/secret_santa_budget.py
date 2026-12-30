@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_secret_santa_budget [work/after_work_secret_santa_budget.py]: make_something_yourself on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Secret Santa Budget
 
 EVENT = {

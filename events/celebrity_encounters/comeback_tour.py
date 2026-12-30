@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_celeb_comeback_tour [celebrity_encounters/after_celeb_comeback_tour.py]: do_it_sitting_down on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # An old rock star's comeback.
 
 EVENT = {

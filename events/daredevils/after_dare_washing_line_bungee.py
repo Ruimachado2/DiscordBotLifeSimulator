@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_washing_line_bungee [daredevils/washing_line_bungee.py]: take_the_socks_back_to_their_owners on a win (in 2 to 8 days)
+# May book:
+#   then_dare_washing_line_bungee [daredevils/then_dare_washing_line_bungee.py]: put_up_a_no_socks_sign on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_washing_line_bungee, when "take_the_socks_back_to_their_owners" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_washing_line_bungee",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_washing_line_bungee",
         "option": "take_the_socks_back_to_their_owners",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   family_suspicious_inheritance [family_chaos/suspicious_inheritance.py]: just_make_him_a_cup_of_tea on a win (in 2 to 8 days)
+# May book:
+#   then_family_suspicious_inheritance [family_chaos/then_family_suspicious_inheritance.py]: put_the_kettle_on_for_all on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows family_suspicious_inheritance, when "just_make_him_a_cup_of_tea" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_family_suspicious_inheritance",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "family_suspicious_inheritance",
         "option": "just_make_him_a_cup_of_tea",

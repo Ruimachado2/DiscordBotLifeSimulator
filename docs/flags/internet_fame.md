@@ -7,4 +7,4 @@ Flags used by the cards in the internet fame category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `cult_following` | Online cult following: Thousands hang on your every post | `net_post_cult` |  | `net_sandwich_convention` |  |
+| `cult_following` | Online cult following: Thousands hang on your every post | `net_post_cult` |  | `after_net_sandwich_convention`, `net_sandwich_convention` |  |

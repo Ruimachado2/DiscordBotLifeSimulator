@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_friend_wedding_rings [friends/after_friend_wedding_rings.py]: confess_to_friend on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Best Friend, Worst Ring-Bearer
 
 EVENT = {

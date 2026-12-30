@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_out_of_office_reply [work/after_work_out_of_office_reply.py]: blame_the_it_department on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Out of Office Reply
 
 EVENT = {

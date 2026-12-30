@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_barbecue_ambition [food_disasters/barbecue_ambition.py]: enrol_it_in_astronaut_school on a win (in 2 to 8 days)
+# May book:
+#   then_food_barbecue_ambition [food_disasters/then_food_barbecue_ambition.py]: send_it_a_care_parcel on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_barbecue_ambition, when "enrol_it_in_astronaut_school" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_barbecue_ambition",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_barbecue_ambition",
         "option": "enrol_it_in_astronaut_school",

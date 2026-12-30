@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_slow_procession [llama_cult/slow_procession.py]: squeeze_past on a loss (in 2 to 8 days)
+# May book:
+#   then_llama_slow_procession [llama_cult/then_llama_slow_procession.py]: go_out_and_apologise on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_slow_procession, when "squeeze_past" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_slow_procession",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_slow_procession",
         "option": "squeeze_past",

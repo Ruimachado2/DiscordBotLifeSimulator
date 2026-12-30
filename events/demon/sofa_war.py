@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_demon_sofa_war [demon/after_demon_sofa_war.py]: sit_in_the_middle on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Pib and the partner fight over the sofa.
 
 EVENT = {

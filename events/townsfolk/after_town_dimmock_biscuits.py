@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   town_dimmock_biscuits [townsfolk/dimmock_biscuits.py]: put_the_kettle_on on a win (in 2 to 8 days)
+# May book:
+#   then_town_dimmock_biscuits [townsfolk/then_town_dimmock_biscuits.py]: accept_the_jam_lid on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows town_dimmock_biscuits, when "put_the_kettle_on" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_town_dimmock_biscuits",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "town_dimmock_biscuits",
         "option": "put_the_kettle_on",

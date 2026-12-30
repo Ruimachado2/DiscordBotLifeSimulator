@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_thrift_street_jigsaw [charity_shop/after_thrift_street_jigsaw.py]: put_it_at_the_bottom_of_the_pile on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Jigsaw of Your Street
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_home_duvet_cover [home_life/after_home_duvet_cover.py]: sleep_under_a_blanket_instead on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Duvet Cover
 
 EVENT = {

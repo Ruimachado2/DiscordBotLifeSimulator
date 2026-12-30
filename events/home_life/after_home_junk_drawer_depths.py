@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_junk_drawer_depths [home_life/junk_drawer_depths.py]: shut_it_firmly_and_walk_away on a loss (in 2 to 8 days)
+# May book:
+#   then_home_junk_drawer_depths [home_life/then_home_junk_drawer_depths.py]: manage_without_the_key on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows home_junk_drawer_depths, when "shut_it_firmly_and_walk_away" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_home_junk_drawer_depths",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "home_junk_drawer_depths",
         "option": "shut_it_firmly_and_walk_away",

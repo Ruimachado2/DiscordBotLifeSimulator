@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fitness_lycra_club_ride [fitness/lycra_club_ride.py]: join_the_main_group on a loss (in 2 to 8 days)
+# May book:
+#   then_fitness_lycra_club_ride [fitness/then_fitness_lycra_club_ride.py]: train_in_secret_first on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fitness_lycra_club_ride, when "join_the_main_group" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fitness_lycra_club_ride",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fitness_lycra_club_ride",
         "option": "join_the_main_group",

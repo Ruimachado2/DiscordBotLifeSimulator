@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_duvet_day [depression/after_duvet_day.py]: stay_in_bed on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Duvet Wins
 
 EVENT = {

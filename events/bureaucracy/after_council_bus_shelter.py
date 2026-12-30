@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_bus_shelter [bureaucracy/council_bus_shelter.py]: ring_the_town_hall on a win (in 2 to 8 days)
+# May book:
+#   then_council_bus_shelter [bureaucracy/then_council_bus_shelter.py]: ask_for_it_outside_your_door on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_bus_shelter, when "ring_the_town_hall" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_bus_shelter",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_bus_shelter",
         "option": "ring_the_town_hall",

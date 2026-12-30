@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_poet_laureate_card [celebrity_encounters/poet_laureate_birthday_card.py]: buy_her_the_card_with_the_dog_on_it on a loss (in 2 to 8 days)
+# May book:
+#   then_celeb_poet_laureate_card [celebrity_encounters/then_celeb_poet_laureate_card.py]: read_all_twelve_pages on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_poet_laureate_card, when "buy_her_the_card_with_the_dog_on_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_poet_laureate_card",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_poet_laureate_card",
         "option": "buy_her_the_card_with_the_dog_on_it",

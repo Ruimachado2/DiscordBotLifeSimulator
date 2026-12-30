@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_lottery_ticket [money_madness/lottery_ticket.py]: hand_the_found_ticket_to_the_stranger on a win (in 2 to 8 days)
+# May book:
+#   then_money_lottery_ticket [money_madness/then_money_lottery_ticket.py]: ask_them_about_their_lucky_numbers on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_lottery_ticket, when "hand_the_found_ticket_to_the_stranger" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_lottery_ticket",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_lottery_ticket",
         "option": "hand_the_found_ticket_to_the_stranger",

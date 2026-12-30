@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   family_dad_barbecue_apron [family_chaos/dad_barbecue_apron.py]: salute_the_grill_sergeant on a win (in 2 to 8 days)
+# May book:
+#   then_family_dad_barbecue_apron [family_chaos/then_family_dad_barbecue_apron.py]: ask_for_a_shot_at_the_grill on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows family_dad_barbecue_apron, when "salute_the_grill_sergeant" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_family_dad_barbecue_apron",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "family_dad_barbecue_apron",
         "option": "salute_the_grill_sergeant",

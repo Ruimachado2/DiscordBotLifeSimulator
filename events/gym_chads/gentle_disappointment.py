@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_gym_chads_gentle_disappointment [gym_chads/after_gym_chads_gentle_disappointment.py]: say_you_ve_been_busy on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Trouble: the gym chads dislike the character (standing -4 or less). They are still nice about it.
 
 EVENT = {

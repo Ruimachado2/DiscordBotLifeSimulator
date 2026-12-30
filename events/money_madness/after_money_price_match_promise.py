@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_price_match_promise [money_madness/price_match_promise.py]: make_a_scene on a win (in 2 to 8 days)
+# May book:
+#   then_money_price_match_promise [money_madness/then_money_price_match_promise.py]: shout_on_his_behalf on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_price_match_promise, when "make_a_scene" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_price_match_promise",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_price_match_promise",
         "option": "make_a_scene",

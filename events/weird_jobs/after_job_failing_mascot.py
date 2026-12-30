@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   job_failing_mascot [weird_jobs/failing_team_mascot.py]: secretly_coach_the_team on a win (in 2 to 8 days)
+# May book:
+#   then_job_failing_mascot [weird_jobs/then_job_failing_mascot.py]: coach_them_again on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows job_failing_mascot, when "secretly_coach_the_team" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_job_failing_mascot",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "job_failing_mascot",
         "option": "secretly_coach_the_team",

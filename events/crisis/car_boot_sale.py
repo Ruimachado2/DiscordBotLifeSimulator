@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_crisis_car_boot_sale [crisis/after_crisis_car_boot_sale.py]: sell_some_old_bits_and_bobs on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Car Boot Sale: a way out of the running costs that keep a broke
 # character sinking. Shop items cost money every day (the car, the hot
 # tub, the gym, the season ticket), and nothing else lets you get rid of

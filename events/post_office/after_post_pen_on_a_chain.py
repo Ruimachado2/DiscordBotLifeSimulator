@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   post_pen_on_a_chain [post_office/pen_on_a_chain.py]: make_it_work on a loss (in 2 to 8 days)
+# May book:
+#   then_post_pen_on_a_chain [post_office/then_post_pen_on_a_chain.py]: take_her_some_biscuits on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows post_pen_on_a_chain, when "make_it_work" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_post_pen_on_a_chain",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "post_pen_on_a_chain",
         "option": "make_it_work",

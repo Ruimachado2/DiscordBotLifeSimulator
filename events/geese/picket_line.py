@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_picket_line [geese/after_geese_picket_line.py]: join_them_for_ten_minutes on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Work: the geese have a picket line outside.
 
 EVENT = {

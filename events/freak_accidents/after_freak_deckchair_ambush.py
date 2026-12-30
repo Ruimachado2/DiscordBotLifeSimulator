@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_deckchair_ambush [freak_accidents/deckchair_ambush.py]: return_it_and_demand_a_refund on a loss (in 2 to 8 days)
+# May book:
+#   then_freak_deckchair_ambush [freak_accidents/then_freak_deckchair_ambush.py]: write_back_sternly on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_deckchair_ambush, when "return_it_and_demand_a_refund" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_deckchair_ambush",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_deckchair_ambush",
         "option": "return_it_and_demand_a_refund",

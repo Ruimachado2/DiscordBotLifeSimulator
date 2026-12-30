@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_ail_toothache [ailments/after_ail_toothache.py]: tie_it_to_a_door on a loss (in 2 to 8 days)
+#   after_ail_toothache_well [ailments/after_ail_toothache_well.py]: tie_it_to_a_door on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The tooth that won't be ignored

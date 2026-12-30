@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_conduct_kind_yes [conduct/after_conduct_kind_yes.py]: say_no_to_somebody on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # People know what they're like (known_kind, engine/conduct.py).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_job_puddle_inspector [weird_jobs/after_job_puddle_inspector.py]: rate_every_puddle_in_town on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Puddle Inspector
 
 EVENT = {

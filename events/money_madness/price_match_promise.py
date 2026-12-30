@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_money_price_match_promise [money_madness/after_money_price_match_promise.py]: make_a_scene on a win (in 2 to 8 days)
+#   after_money_price_match_promise_badly [money_madness/after_money_price_match_promise_badly.py]: make_a_scene on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Price Match Promise

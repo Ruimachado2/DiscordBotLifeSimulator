@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_twilight_the_fall [twilight/after_twilight_the_fall.py]: crawl_to_the_phone on a loss (in 2 to 8 days)
+#   after_twilight_the_fall_well [twilight/after_twilight_the_fall_well.py]: crawl_to_the_phone on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Fall

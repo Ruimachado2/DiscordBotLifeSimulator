@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_form_for_forms [bureaucracy/form_for_forms.py]: forge_form_9_on_a_napkin on a loss (in 2 to 8 days)
+# May book:
+#   then_admin_form_for_forms [bureaucracy/then_admin_form_for_forms.py]: plead_for_napkins on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows admin_form_for_forms, when "forge_form_9_on_a_napkin" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_admin_form_for_forms",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "admin_form_for_forms",
         "option": "forge_form_9_on_a_napkin",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_rain_shelter [llama_cult/rain_shelter.py]: borrow_their_umbrella on a win (in 2 to 8 days)
+# May book:
+#   then_llama_rain_shelter [llama_cult/then_llama_rain_shelter.py]: look_after_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_rain_shelter, when "borrow_their_umbrella" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_rain_shelter",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_rain_shelter",
         "option": "borrow_their_umbrella",

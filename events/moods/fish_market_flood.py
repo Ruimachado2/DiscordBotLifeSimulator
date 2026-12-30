@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_moods_fish_market_flood [moods/after_moods_fish_market_flood.py]: run on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Fish Market Flood: a source of the smells-of-fish mood.
 
 EVENT = {

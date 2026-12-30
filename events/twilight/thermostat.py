@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_twilight_thermostat [twilight/after_twilight_thermostat.py]: put_your_foot_down on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Grown-up children fuss over a frail parent.
 
 EVENT = {

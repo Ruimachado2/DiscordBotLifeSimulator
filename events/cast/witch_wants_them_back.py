@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_witch_wants_them_back [cast/after_cast_witch_wants_them_back.py]: threaten_her_with_a_lily_pad on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Life after the theft.
 
 EVENT = {

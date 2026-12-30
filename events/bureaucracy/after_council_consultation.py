@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_consultation [bureaucracy/council_consultation.py]: tick_gravel on a loss (in 2 to 8 days)
+# May book:
+#   then_council_consultation [bureaucracy/then_council_consultation.py]: switch_to_the_leek on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_consultation, when "tick_gravel" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_consultation",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_consultation",
         "option": "tick_gravel",

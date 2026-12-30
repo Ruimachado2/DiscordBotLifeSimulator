@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_freak_hammock_flip [freak_accidents/after_freak_hammock_flip.py]: turn_it_into_a_stretch on a loss (in 2 to 8 days)
+#   after_freak_hammock_flip_well [freak_accidents/after_freak_hammock_flip_well.py]: turn_it_into_a_stretch on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # A relaxing hammock afternoon goes wrong in slow motion.

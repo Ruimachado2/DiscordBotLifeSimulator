@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_celeb_cliff_top_influencer [celebrity_encounters/after_celeb_cliff_top_influencer.py]: tell_her_to_come_away_from_the_edge on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Content on the Cliff
 
 EVENT = {

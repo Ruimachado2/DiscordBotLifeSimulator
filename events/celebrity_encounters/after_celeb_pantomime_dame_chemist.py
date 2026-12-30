@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_pantomime_dame_chemist [celebrity_encounters/pantomime_dame_chemist.py]: let_her_go_ahead_of_you on a win (in 2 to 8 days)
+# May book:
+#   then_celeb_pantomime_dame_chemist [celebrity_encounters/then_celeb_pantomime_dame_chemist.py]: be_the_back_of_the_cow on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_pantomime_dame_chemist, when "let_her_go_ahead_of_you" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_pantomime_dame_chemist",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_pantomime_dame_chemist",
         "option": "let_her_go_ahead_of_you",

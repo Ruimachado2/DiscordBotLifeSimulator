@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sea_penny_falls [seaside/penny_falls.py]: feed_it_your_change on a win (in 2 to 8 days)
+# May book:
+#   then_sea_penny_falls [seaside/then_sea_penny_falls.py]: teach_a_child_your_technique on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sea_penny_falls, when "feed_it_your_change" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sea_penny_falls",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sea_penny_falls",
         "option": "feed_it_your_change",

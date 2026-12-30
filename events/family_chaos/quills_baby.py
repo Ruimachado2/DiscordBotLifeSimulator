@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_family_quills_baby [family_chaos/after_family_quills_baby.py]: knit_armour_for_the_whole_family on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The baby takes after a quilled parent.
 
 EVENT = {

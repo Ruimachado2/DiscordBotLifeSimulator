@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_conduct_shifty_true_story [conduct/after_conduct_shifty_true_story.py]: put_a_cone_next_to_it on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # People know what they're like (known_shifty, engine/conduct.py).
 
 EVENT = {

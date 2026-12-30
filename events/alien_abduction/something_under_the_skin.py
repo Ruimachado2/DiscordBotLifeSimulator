@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_alien_implant [alien_abduction/after_alien_implant.py]: leave_it_alone on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Something Under the Skin
 # Follow-up to Lights in the Sky.
 

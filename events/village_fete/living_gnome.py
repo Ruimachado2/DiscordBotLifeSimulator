@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fete_living_gnome [village_fete/after_fete_living_gnome.py]: give_it_some_personality on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A way in to being a garden gnome: standing in for a missing exhibit.
 
 EVENT = {

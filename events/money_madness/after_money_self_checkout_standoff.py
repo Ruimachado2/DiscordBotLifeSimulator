@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_self_checkout_standoff [money_madness/self_checkout_standoff.py]: walk_away_leaving_the_basket on a loss (in 2 to 8 days)
+# May book:
+#   then_money_self_checkout_standoff [money_madness/then_money_self_checkout_standoff.py]: make_peace_with_the_machine on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_self_checkout_standoff, when "walk_away_leaving_the_basket" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_self_checkout_standoff",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_self_checkout_standoff",
         "option": "walk_away_leaving_the_basket",

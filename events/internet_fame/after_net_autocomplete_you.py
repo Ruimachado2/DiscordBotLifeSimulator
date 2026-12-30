@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_autocomplete_you [internet_fame/autocomplete_you.py]: never_search_your_name_again on a win (in 2 to 8 days)
+# May book:
+#   then_net_autocomplete_you [internet_fame/then_net_autocomplete_you.py]: invite_them_for_a_walk on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_autocomplete_you, when "never_search_your_name_again" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_autocomplete_you",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_autocomplete_you",
         "option": "never_search_your_name_again",

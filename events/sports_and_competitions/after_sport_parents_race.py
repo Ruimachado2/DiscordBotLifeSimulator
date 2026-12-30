@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sport_parents_race [sports_and_competitions/parents_race.py]: run_it_properly on a win (in 2 to 8 days)
+# May book:
+#   then_sport_parents_race [sports_and_competitions/then_sport_parents_race.py]: run_the_last_leg on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sport_parents_race, when "run_it_properly" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sport_parents_race",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sport_parents_race",
         "option": "run_it_properly",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_grandad_cheque [money_madness/grandad_cheque.py]: ring_grandad_and_ask_for_the_money_by_bank_transfer on a win (in 2 to 8 days)
+# May book:
+#   then_money_grandad_cheque [money_madness/then_money_grandad_cheque.py]: send_him_a_penny_back on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_grandad_cheque, when "ring_grandad_and_ask_for_the_money_by_bank_transfer" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_grandad_cheque",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_grandad_cheque",
         "option": "ring_grandad_and_ask_for_the_money_by_bank_transfer",

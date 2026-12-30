@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rel_suitcase_tetris [relationships/after_rel_suitcase_tetris.py]: sit_on_the_lid_together on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Suitcase
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_briefcase [geese/after_geese_briefcase.py]: leave_it_exactly_where_it_is on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The park: somebody important has left a briefcase behind.
 
 EVENT = {

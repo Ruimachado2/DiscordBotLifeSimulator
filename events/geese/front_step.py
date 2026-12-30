@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_geese_front_step [geese/after_geese_front_step.py]: raise_a_point_of_order on a loss (in 2 to 8 days)
+#   after_geese_front_step_well [geese/after_geese_front_step_well.py]: raise_a_point_of_order on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Home: the geese are holding a meeting on the doorstep.

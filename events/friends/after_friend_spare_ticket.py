@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_spare_ticket [friends/spare_ticket.py]: draw_straws on a win (in 2 to 8 days)
+# May book:
+#   then_friend_spare_ticket [friends/then_friend_spare_ticket.py]: judge_it_on_merit on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_spare_ticket, when "draw_straws" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_spare_ticket",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_spare_ticket",
         "option": "draw_straws",

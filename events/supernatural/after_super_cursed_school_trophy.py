@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_cursed_school_trophy [supernatural/cursed_school_trophy.py]: tell_a_teacher on a loss (in 2 to 8 days)
+# May book:
+#   then_super_cursed_school_trophy [supernatural/then_super_cursed_school_trophy.py]: put_the_key_back_quietly on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_cursed_school_trophy, when "tell_a_teacher" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_cursed_school_trophy",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_cursed_school_trophy",
         "option": "tell_a_teacher",

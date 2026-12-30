@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_travel_hire_car_dent [travel_mishaps/after_travel_hire_car_dent.py]: walk_away_briskly on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Hire Car Dent
 
 EVENT = {

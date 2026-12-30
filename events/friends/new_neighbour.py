@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_friend_new_neighbour [friends/after_friend_new_neighbour.py]: keep_yourself_to_yourself on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The New Neighbour
 
 EVENT = {

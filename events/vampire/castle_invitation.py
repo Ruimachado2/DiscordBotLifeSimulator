@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_vamp_castle_invitation [vampire/after_vamp_castle_invitation.py]: decline_politely on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # An Invitation to the Castle
 
 EVENT = {

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   school_pencil_case_inspection [school/pencil_case_inspection.py]: claim_it_is_an_art_project on a win (in 2 to 8 days)
+# May book:
+#   then_school_pencil_case_inspection [school/then_school_pencil_case_inspection.py]: admit_it_was_just_a_mess on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows school_pencil_case_inspection, when "claim_it_is_an_art_project" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_school_pencil_case_inspection",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "school_pencil_case_inspection",
         "option": "claim_it_is_an_art_project",

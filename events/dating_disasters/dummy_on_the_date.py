@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_dummy_on_the_date [dating_disasters/after_date_dummy_on_the_date.py]: order_a_pudding_for_mr_biscuit on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Dummy on the Date
 
 EVENT = {

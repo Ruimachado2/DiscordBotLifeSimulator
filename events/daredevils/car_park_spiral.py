@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_dare_car_park_spiral [daredevils/after_dare_car_park_spiral.py]: film_someone_else_doing_it on a win (in 2 to 8 days)
+#   after_dare_car_park_spiral_badly [daredevils/after_dare_car_park_spiral_badly.py]: film_someone_else_doing_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Car Park Spiral

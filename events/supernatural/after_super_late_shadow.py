@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_late_shadow [supernatural/late_shadow.py]: ask_it_politely_to_be_on_time on a loss (in 2 to 8 days)
+# May book:
+#   then_super_late_shadow [supernatural/then_super_late_shadow.py]: race_it_to_the_shops on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_late_shadow, when "ask_it_politely_to_be_on_time" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_late_shadow",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_late_shadow",
         "option": "ask_it_politely_to_be_on_time",

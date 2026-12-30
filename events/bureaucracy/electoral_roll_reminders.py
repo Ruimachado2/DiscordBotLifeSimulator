@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_admin_electoral_roll_reminders [bureaucracy/after_admin_electoral_roll_reminders.py]: frame_the_please_letter on a win (in 2 to 8 days)
+#   after_admin_electoral_roll_reminders_badly [bureaucracy/after_admin_electoral_roll_reminders_badly.py]: frame_the_please_letter on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Electoral Roll Reminders

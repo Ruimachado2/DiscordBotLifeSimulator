@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   job_fortune_cookie_writer [weird_jobs/fortune_cookie_writer.py]: make_the_fortunes_oddly_specific on a win (in 2 to 8 days)
+# May book:
+#   then_job_fortune_cookie_writer [weird_jobs/then_job_fortune_cookie_writer.py]: explain_it_s_just_biscuits on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows job_fortune_cookie_writer, when "make_the_fortunes_oddly_specific" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_job_fortune_cookie_writer",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "job_fortune_cookie_writer",
         "option": "make_the_fortunes_oddly_specific",

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_wait_eye_chart [waiting_rooms/after_wait_eye_chart.py]: read_what_you_see on a loss (in 2 to 8 days)
+#   after_wait_eye_chart_well [waiting_rooms/after_wait_eye_chart_well.py]: read_what_you_see on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Read the Bottom Line

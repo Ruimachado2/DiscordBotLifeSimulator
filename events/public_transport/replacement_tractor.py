@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_bus_replacement_tractor [public_transport/after_bus_replacement_tractor.py]: lead_the_passengers_in_song on a win (in 2 to 8 days)
+#   after_bus_replacement_tractor_badly [public_transport/after_bus_replacement_tractor_badly.py]: lead_the_passengers_in_song on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Replacement Tractor Service

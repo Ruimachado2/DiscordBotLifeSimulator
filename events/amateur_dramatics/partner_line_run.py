@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_play_partner_line_run [amateur_dramatics/after_play_partner_line_run.py]: mumble_it_through on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Running Lines at Home
 
 EVENT = {

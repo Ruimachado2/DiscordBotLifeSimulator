@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_ouija_group_chat [supernatural/ouija_group_chat.py]: burn_the_ouija_board on a loss (in 2 to 8 days)
+# May book:
+#   then_super_ouija_group_chat [supernatural/then_super_ouija_group_chat.py]: vote_in_the_poll on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_ouija_group_chat, when "burn_the_ouija_board" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_ouija_group_chat",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_ouija_group_chat",
         "option": "burn_the_ouija_board",

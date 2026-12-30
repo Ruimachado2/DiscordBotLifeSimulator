@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_mayor_bench [bureaucracy/council_mayor_bench.py]: raise_the_matter_of_the_drains on a win (in 2 to 8 days)
+# May book:
+#   then_council_mayor_bench [bureaucracy/then_council_mayor_bench.py]: hand_the_job_on on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_mayor_bench, when "raise_the_matter_of_the_drains" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_mayor_bench",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_mayor_bench",
         "option": "raise_the_matter_of_the_drains",

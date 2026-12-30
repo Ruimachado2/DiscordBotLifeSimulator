@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_open_day [bureaucracy/council_open_day.py]: try_the_tombola on a win (in 2 to 8 days)
+# May book:
+#   then_council_open_day [bureaucracy/then_council_open_day.py]: draw_it_fair_and_square on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_open_day, when "try_the_tombola" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_open_day",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_open_day",
         "option": "try_the_tombola",

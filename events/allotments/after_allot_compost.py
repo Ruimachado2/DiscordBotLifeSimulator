@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   allot_compost [allotments/compost.py]: write_it_a_strong_letter on a win (in 2 to 8 days)
+# May book:
+#   then_allot_compost [allotments/then_allot_compost.py]: write_to_the_marrow on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows allot_compost, when "write_it_a_strong_letter" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_allot_compost",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "allot_compost",
         "option": "write_it_a_strong_letter",

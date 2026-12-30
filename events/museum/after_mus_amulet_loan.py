@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   mus_amulet_loan [museum/amulet_loan.py]: wear_it_all_day on a loss (in 2 to 8 days)
+# May book:
+#   then_mus_amulet_loan [museum/then_mus_amulet_loan.py]: make_your_own_counter_charm on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows mus_amulet_loan, when "wear_it_all_day" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_mus_amulet_loan",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "mus_amulet_loan",
         "option": "wear_it_all_day",

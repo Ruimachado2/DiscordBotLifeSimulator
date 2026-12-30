@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_cold_spot_sofa [supernatural/cold_spot_sofa.py]: offer_it_a_cushion on a win (in 2 to 8 days)
+# May book:
+#   then_super_cold_spot_sofa [supernatural/then_super_cold_spot_sofa.py]: knit_it_a_blanket on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_cold_spot_sofa, when "offer_it_a_cushion" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_cold_spot_sofa",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_cold_spot_sofa",
         "option": "offer_it_a_cushion",

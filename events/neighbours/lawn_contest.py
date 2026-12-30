@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_lawn_contest [neighbours/after_neighbour_lawn_contest.py]: recruit_the_snails on a win (in 2 to 8 days)
+#   after_neighbour_lawn_contest_badly [neighbours/after_neighbour_lawn_contest_badly.py]: recruit_the_snails on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Lawn in Bloom

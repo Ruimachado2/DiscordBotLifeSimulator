@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_cult_curse [factions/after_faction_cult_curse.py]: embrace_the_curse on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Trouble: the cult hates the character.
 
 EVENT = {

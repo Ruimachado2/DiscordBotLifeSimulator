@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_food_pancake_ceiling [food_disasters/after_food_pancake_ceiling.py]: leave_it_up_as_a_trophy on a win (in 2 to 8 days)
+#   after_food_pancake_ceiling_badly [food_disasters/after_food_pancake_ceiling_badly.py]: leave_it_up_as_a_trophy on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Pancake on the Ceiling

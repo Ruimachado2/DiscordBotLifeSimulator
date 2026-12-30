@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_wrong_bus_home [dating_disasters/after_date_wrong_bus_home.py]: pretend_you_live_in_the_next_village on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Wrong Bus Home
 
 EVENT = {

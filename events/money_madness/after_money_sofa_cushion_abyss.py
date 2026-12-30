@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_sofa_cushion_abyss [money_madness/sofa_cushion_abyss.py]: grab_a_handful_and_pull_out on a loss (in 2 to 8 days)
+# May book:
+#   then_money_sofa_cushion_abyss [money_madness/then_money_sofa_cushion_abyss.py]: leave_it_a_peace_offering on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_sofa_cushion_abyss, when "grab_a_handful_and_pull_out" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_sofa_cushion_abyss",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_sofa_cushion_abyss",
         "option": "grab_a_handful_and_pull_out",

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_chase_bingo_jackpot [chases/after_chase_bingo_jackpot.py]: become_the_caller on a loss (in 2 to 8 days)
+#   after_chase_bingo_jackpot_well [chases/after_chase_bingo_jackpot_well.py]: become_the_caller on a win (in 2 to 8 days)
 #   chase_bingo_scooters_1 [chases/bingo_scooters_1.py]: grab_the_jar_and_leg_it (next day)
 # --- End of story links ---
 

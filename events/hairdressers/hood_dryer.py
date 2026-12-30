@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_hair_hood_dryer [hairdressers/after_hair_hood_dryer.py]: duck_out_early on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Under the Big Dryer
 
 EVENT = {

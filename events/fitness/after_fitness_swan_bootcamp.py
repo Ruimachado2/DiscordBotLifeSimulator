@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fitness_swan_bootcamp [fitness/swan_bootcamp.py]: bribe_it_with_bread on a loss (in 2 to 8 days)
+# May book:
+#   then_fitness_swan_bootcamp [fitness/then_fitness_swan_bootcamp.py]: plead_your_case on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fitness_swan_bootcamp, when "bribe_it_with_bread" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fitness_swan_bootcamp",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fitness_swan_bootcamp",
         "option": "bribe_it_with_bread",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_treasure_sofa [treasure_map/after_treasure_sofa.py]: sit_down_and_forget_about_it on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The treasure map: the north quarter. It can come back until the piece is found.
 # The line on it, and the dig, are engine/treasure_map.py's.
 

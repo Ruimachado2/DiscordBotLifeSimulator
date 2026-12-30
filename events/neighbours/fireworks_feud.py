@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_fireworks_feud [neighbours/after_neighbour_fireworks_feud.py]: join_the_party on a win (in 2 to 8 days)
+#   after_neighbour_fireworks_feud_badly [neighbours/after_neighbour_fireworks_feud_badly.py]: join_the_party on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Fireworks Feud

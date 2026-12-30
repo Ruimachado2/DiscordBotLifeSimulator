@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_scientist_science_fair [cast/after_cast_scientist_science_fair.py]: stick_with_your_own_potato on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The crazy scientist 'helps' with a school science fair.
 
 EVENT = {

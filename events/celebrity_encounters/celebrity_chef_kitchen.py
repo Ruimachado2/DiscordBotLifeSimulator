@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_celeb_chef_kitchen [celebrity_encounters/after_celeb_chef_kitchen.py]: free_the_lobster on a win (in 2 to 8 days)
+#   after_celeb_chef_kitchen_badly [celebrity_encounters/after_celeb_chef_kitchen_badly.py]: free_the_lobster on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Chef Florian Scorch Needs You

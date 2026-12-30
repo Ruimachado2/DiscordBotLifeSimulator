@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_holiday_spreadsheet [friends/holiday_spreadsheet.py]: fill_it_in_properly on a win (in 2 to 8 days)
+# May book:
+#   then_friend_holiday_spreadsheet [friends/then_friend_holiday_spreadsheet.py]: define_the_vibes on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_holiday_spreadsheet, when "fill_it_in_properly" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_holiday_spreadsheet",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_holiday_spreadsheet",
         "option": "fill_it_in_properly",

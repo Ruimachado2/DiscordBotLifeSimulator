@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_alien_galactic_lift_share [alien_abduction/after_alien_galactic_lift_share.py]: offer_to_navigate on a loss (in 2 to 8 days)
+#   after_alien_galactic_lift_share_well [alien_abduction/after_alien_galactic_lift_share_well.py]: offer_to_navigate on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # A lift share that may end at Galactic Services

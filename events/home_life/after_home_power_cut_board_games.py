@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_power_cut_board_games [home_life/power_cut_board_games.py]: tell_ghost_stories on a win (in 2 to 8 days)
+# May book:
+#   then_home_power_cut_board_games [home_life/then_home_power_cut_board_games.py]: tell_a_brand_new_one on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows home_power_cut_board_games, when "tell_ghost_stories" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_home_power_cut_board_games",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "home_power_cut_board_games",
         "option": "tell_ghost_stories",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_stubborn_jar_lid [food_disasters/stubborn_jar_lid.py]: ask_a_stronger_person_to_help on a win (in 2 to 8 days)
+# May book:
+#   then_food_stubborn_jar_lid [food_disasters/then_food_stubborn_jar_lid.py]: put_up_the_deckchair on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_stubborn_jar_lid, when "ask_a_stronger_person_to_help" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_stubborn_jar_lid",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_stubborn_jar_lid",
         "option": "ask_a_stronger_person_to_help",

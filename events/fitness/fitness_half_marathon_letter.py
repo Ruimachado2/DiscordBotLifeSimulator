@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_half_marathon [fitness/after_fitness_half_marathon.py]: run_the_half on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Half Marathon
 # For anyone who has run the charity 10K.
 

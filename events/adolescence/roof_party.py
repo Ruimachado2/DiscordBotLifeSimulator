@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_rebel_roof_party [adolescence/after_rebel_roof_party.py]: get_everyone_off_the_roof on a loss (in 2 to 8 days)
+#   after_rebel_roof_party_well [adolescence/after_rebel_roof_party_well.py]: get_everyone_off_the_roof on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Party on the Roof

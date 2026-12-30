@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_friend_shared_playlist [friends/after_friend_shared_playlist.py]: delete_the_sea_shanty on a loss (in 2 to 8 days)
+#   after_friend_shared_playlist_well [friends/after_friend_shared_playlist_well.py]: delete_the_sea_shanty on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Shared Playlist

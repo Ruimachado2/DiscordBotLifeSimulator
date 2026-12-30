@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_geese_founding_day [geese/after_geese_founding_day.py]: cheer_very_loudly_to_make_up_for_it on a win (in 2 to 8 days)
+#   after_geese_founding_day_badly [geese/after_geese_founding_day_badly.py]: cheer_very_loudly_to_make_up_for_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # A goose public holiday, observed by everyone.

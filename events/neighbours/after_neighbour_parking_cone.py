@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_parking_cone [neighbours/parking_cone.py]: put_out_your_own_cone on a loss (in 2 to 8 days)
+# May book:
+#   then_neighbour_parking_cone [neighbours/then_neighbour_parking_cone.py]: sit_beside_him_with_your_own_chair on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_parking_cone, when "put_out_your_own_cone" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_parking_cone",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_parking_cone",
         "option": "put_out_your_own_cone",

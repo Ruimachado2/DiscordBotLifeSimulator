@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_job_lost_property_officer [weird_jobs/after_job_lost_property_officer.py]: keep_the_nicest_lost_things_for_yourself on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Lost Property Officer
 
 EVENT = {

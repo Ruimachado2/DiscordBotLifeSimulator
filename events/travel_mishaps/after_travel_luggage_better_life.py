@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_luggage_better_life [travel_mishaps/luggage_better_life.py]: send_it_a_heartfelt_message on a win (in 2 to 8 days)
+# May book:
+#   then_travel_luggage_better_life [travel_mishaps/then_travel_luggage_better_life.py]: promise_it_more_holidays on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_luggage_better_life, when "send_it_a_heartfelt_message" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_luggage_better_life",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_luggage_better_life",
         "option": "send_it_a_heartfelt_message",

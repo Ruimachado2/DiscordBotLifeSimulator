@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_altar_ball_and_chain [altar/after_altar_ball_and_chain.py]: learn_to_love_it on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Getting rid of Grizelda's ball and chain (altar_offering.py, the second smash).
 
 EVENT = {

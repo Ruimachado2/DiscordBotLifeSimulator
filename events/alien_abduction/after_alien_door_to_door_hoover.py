@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   alien_door_to_door_hoover [alien_abduction/door_to_door_hoover.py]: say_you_re_not_interested on a win (in 2 to 8 days)
+# May book:
+#   then_alien_door_to_door_hoover [alien_abduction/then_alien_door_to_door_hoover.py]: invite_it_in_for_tea on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows alien_door_to_door_hoover, when "say_you_re_not_interested" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_alien_door_to_door_hoover",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "alien_door_to_door_hoover",
         "option": "say_you_re_not_interested",

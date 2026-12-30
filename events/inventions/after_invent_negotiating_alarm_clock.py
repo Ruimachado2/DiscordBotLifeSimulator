@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   invent_negotiating_alarm_clock [inventions/negotiating_alarm_clock.py]: offer_it_a_better_deal_in_writing on a win (in 2 to 8 days)
+# May book:
+#   then_invent_negotiating_alarm_clock [inventions/then_invent_negotiating_alarm_clock.py]: negotiate_with_the_kettle on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows invent_negotiating_alarm_clock, when "offer_it_a_better_deal_in_writing" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_invent_negotiating_alarm_clock",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "invent_negotiating_alarm_clock",
         "option": "offer_it_a_better_deal_in_writing",

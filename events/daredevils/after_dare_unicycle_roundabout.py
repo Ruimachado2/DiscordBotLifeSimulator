@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_unicycle_roundabout [daredevils/unicycle_roundabout.py]: practise_in_the_car_park_first on a win (in 2 to 8 days)
+# May book:
+#   then_dare_unicycle_roundabout [daredevils/then_dare_unicycle_roundabout.py]: teach_someone_else_to_ride on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_unicycle_roundabout, when "practise_in_the_car_park_first" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_unicycle_roundabout",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_unicycle_roundabout",
         "option": "practise_in_the_car_park_first",

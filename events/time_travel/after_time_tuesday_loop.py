@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   time_tuesday_loop [time_travel/tuesday_loop.py]: save_the_pie on a loss (in 2 to 8 days)
+# May book:
+#   then_time_tuesday_loop [time_travel/then_time_tuesday_loop.py]: ask_him_what_he_remembers on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows time_tuesday_loop, when "save_the_pie" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_time_tuesday_loop",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "time_tuesday_loop",
         "option": "save_the_pie",

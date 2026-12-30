@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_tech_one_percent [gadgets/after_tech_one_percent.py]: beg_for_a_charger on a win (in 2 to 8 days)
+#   after_tech_one_percent_badly [gadgets/after_tech_one_percent_badly.py]: beg_for_a_charger on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # One Per Cent

@@ -287,6 +287,7 @@ class Event(TypedDict):
     echo: NotRequired[Literal["triumph", "disaster"]]
     """It brings up a real day of this life by name (echoes.py)."""
     followup_only: NotRequired[bool]
+    can_wait: NotRequired[bool]  # steps aside for other booked events
     meltdown: NotRequired[bool]
     """Only happens as a stress meltdown (meltdowns.py), never drawn as usual."""
     reaction: NotRequired[str]

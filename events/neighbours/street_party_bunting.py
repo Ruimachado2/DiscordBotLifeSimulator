@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_street_party_bunting [neighbours/after_neighbour_street_party_bunting.py]: suggest_a_compromise on a win (in 2 to 8 days)
+#   after_neighbour_street_party_bunting_badly [neighbours/after_neighbour_street_party_bunting_badly.py]: suggest_a_compromise on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Bunting Disagreement

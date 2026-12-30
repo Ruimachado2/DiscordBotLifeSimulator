@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_busking_licence [bureaucracy/council_busking_licence.py]: argue_for_the_freedom_of_humming on a win (in 2 to 8 days)
+# May book:
+#   then_council_busking_licence [bureaucracy/then_council_busking_licence.py]: lead_a_whistle_in on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_busking_licence, when "argue_for_the_freedom_of_humming" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_busking_licence",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_busking_licence",
         "option": "argue_for_the_freedom_of_humming",

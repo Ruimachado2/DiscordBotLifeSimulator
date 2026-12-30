@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sport_goose_refereed_rugby [sports_and_competitions/goose_refereed_rugby.py]: play_on_the_wing_and_stay_out_of_it on a loss (in 2 to 8 days)
+# May book:
+#   then_sport_goose_refereed_rugby [sports_and_competitions/then_sport_goose_refereed_rugby.py]: resign_from_rugby_on_the_spot on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sport_goose_refereed_rugby, when "play_on_the_wing_and_stay_out_of_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sport_goose_refereed_rugby",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sport_goose_refereed_rugby",
         "option": "play_on_the_wing_and_stay_out_of_it",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_radio_request_show [local_radio/after_radio_request_show.py]: dance_to_it_in_the_kitchen on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Dedication
 
 EVENT = {

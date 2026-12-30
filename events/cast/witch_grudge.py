@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_witch_grudge [cast/after_cast_witch_grudge.py]: hide_behind_a_mirror on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A witch who has had enough.
 
 EVENT = {

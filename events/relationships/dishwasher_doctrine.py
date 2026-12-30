@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rel_dishwasher_doctrine [relationships/after_rel_dishwasher_doctrine.py]: buy_a_second_tiny_dishwasher on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Dishwasher Doctrine
 
 EVENT = {

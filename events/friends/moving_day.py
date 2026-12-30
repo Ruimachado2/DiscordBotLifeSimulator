@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_friend_moving_day [friends/after_friend_moving_day.py]: pivot on a loss (in 2 to 8 days)
+#   after_friend_moving_day_well [friends/after_friend_moving_day_well.py]: pivot on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Sofa That Would Not Move

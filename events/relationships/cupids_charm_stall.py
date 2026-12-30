@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rel_cupids_charm_stall [relationships/after_rel_cupids_charm_stall.py]: buy_some_jam_and_move_on on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A rare way to get Cupid's Charm (CUPIDS_CHARM_FLAG in data/constants.py). It is never sold in the shop.
 
 EVENT = {

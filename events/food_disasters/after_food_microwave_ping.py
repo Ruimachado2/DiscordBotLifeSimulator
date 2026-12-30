@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_microwave_ping [food_disasters/microwave_ping.py]: order_a_takeaway on a loss (in 2 to 8 days)
+# May book:
+#   then_food_microwave_ping [food_disasters/then_food_microwave_ping.py]: learn_to_cook_it_yourself on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_microwave_ping, when "order_a_takeaway" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_microwave_ping",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_microwave_ping",
         "option": "order_a_takeaway",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_demon_crumbles_kitchen [demon/after_demon_crumbles_kitchen.py]: negotiate_a_rota on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Crumbles won't have Pib in the kitchen.
 
 EVENT = {

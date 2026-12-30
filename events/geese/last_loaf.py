@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_last_loaf [geese/after_geese_last_loaf.py]: offer_to_halve_it on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Shops: a goose wants the last loaf too.
 
 EVENT = {

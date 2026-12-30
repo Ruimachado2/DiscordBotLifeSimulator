@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_hot_desk_squatter [work/after_work_hot_desk_squatter.py]: leave_a_polite_note on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Hot Desk Squatter
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_mutation_quills_wedding_hugs [mutations/after_mutation_quills_wedding_hugs.py]: offer_high_fives_only on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Only for a character with quills. The one card here that can take a mutation away.
 
 EVENT = {

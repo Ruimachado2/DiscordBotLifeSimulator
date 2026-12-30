@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_llama_autocorrect [llama_cult/after_llama_autocorrect.py]: apologise_to_the_man_in_the_robe on a win (in 2 to 8 days)
+#   after_llama_autocorrect_badly [llama_cult/after_llama_autocorrect_badly.py]: apologise_to_the_man_in_the_robe on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # A small curse of the telephone kind.

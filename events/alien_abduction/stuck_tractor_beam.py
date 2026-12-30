@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_alien_stuck_tractor_beam [alien_abduction/after_alien_stuck_tractor_beam.py]: shout_up_some_troubleshooting_tips on a loss (in 2 to 8 days)
+#   after_alien_stuck_tractor_beam_well [alien_abduction/after_alien_stuck_tractor_beam_well.py]: shout_up_some_troubleshooting_tips on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # A tractor beam gets stuck on over the garden

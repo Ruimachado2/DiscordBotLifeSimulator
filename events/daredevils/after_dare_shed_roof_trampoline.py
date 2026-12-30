@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_shed_roof_trampoline [daredevils/shed_roof_trampoline.py]: tell_next_door on a loss (in 2 to 8 days)
+# May book:
+#   then_dare_shed_roof_trampoline [daredevils/then_dare_shed_roof_trampoline.py]: give_a_heartfelt_speech on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_shed_roof_trampoline, when "tell_next_door" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_shed_roof_trampoline",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_shed_roof_trampoline",
         "option": "tell_next_door",

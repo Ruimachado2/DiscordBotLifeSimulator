@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_electric_fence [daredevils/after_dare_electric_fence.py]: pick_truth_instead on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Truth or dare at a farm party: the electric fence.
 
 EVENT = {

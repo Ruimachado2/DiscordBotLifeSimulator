@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_face_down [gadgets/face_down.py]: leave_it_where_it_is on a win (in 2 to 8 days)
+# May book:
+#   then_tech_face_down [gadgets/then_tech_face_down.py]: open_it_at_once on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows tech_face_down, when "leave_it_where_it_is" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_tech_face_down",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "tech_face_down",
         "option": "leave_it_where_it_is",

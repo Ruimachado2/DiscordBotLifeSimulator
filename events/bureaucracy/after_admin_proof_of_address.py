@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_proof_of_address [bureaucracy/proof_of_address.py]: pay_a_man_outside_to_fix_it on a loss (in 2 to 8 days)
+# May book:
+#   then_admin_proof_of_address [bureaucracy/then_admin_proof_of_address.py]: warn_his_next_customer on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows admin_proof_of_address, when "pay_a_man_outside_to_fix_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_admin_proof_of_address",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "admin_proof_of_address",
         "option": "pay_a_man_outside_to_fix_it",

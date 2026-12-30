@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_admin_form_for_forms [bureaucracy/after_admin_form_for_forms.py]: forge_form_9_on_a_napkin on a loss (in 2 to 8 days)
+#   after_admin_form_for_forms_well [bureaucracy/after_admin_form_for_forms_well.py]: forge_form_9_on_a_napkin on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Form for the Form

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_wx_first_nice_day [weather/after_wx_first_nice_day.py]: light_it_with_confidence on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The First Nice Day in Ages
 
 EVENT = {

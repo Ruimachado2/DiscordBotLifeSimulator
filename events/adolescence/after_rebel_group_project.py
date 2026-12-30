@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   rebel_group_project [adolescence/group_project.py]: make_the_group_do_their_bits on a win (in 2 to 8 days)
+# May book:
+#   then_rebel_group_project [adolescence/then_rebel_group_project.py]: teach_them_your_methods on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows rebel_group_project, when "make_the_group_do_their_bits" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_rebel_group_project",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "rebel_group_project",
         "option": "make_the_group_do_their_bits",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_affair_playing_the_field [affairs/after_affair_playing_the_field.py]: delete_the_apps on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Playing the Field: a single character with too many matches
 
 EVENT = {

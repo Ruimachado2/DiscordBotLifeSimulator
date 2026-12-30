@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_geese_market_stall [geese/after_geese_market_stall.py]: haggle_for_the_lucky_dip on a win (in 2 to 8 days)
+#   after_geese_market_stall_badly [geese/after_geese_market_stall_badly.py]: haggle_for_the_lucky_dip on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Shops: the geese have a market stall.

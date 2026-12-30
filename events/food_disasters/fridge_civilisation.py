@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_food_fridge_civilisation [food_disasters/after_food_fridge_civilisation.py]: buy_your_own_mini_fridge on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Shared Fridge Civilisation
 
 EVENT = {

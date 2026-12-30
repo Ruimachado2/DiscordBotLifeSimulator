@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_freak_wobbly_manhole [freak_accidents/after_freak_wobbly_manhole.py]: keep_spinning_and_make_it_a_dance on a loss (in 2 to 8 days)
+#   after_freak_wobbly_manhole_well [freak_accidents/after_freak_wobbly_manhole_well.py]: keep_spinning_and_make_it_a_dance on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # A manhole cover that has started to spin when stepped on.

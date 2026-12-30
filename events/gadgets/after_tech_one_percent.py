@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_one_percent [gadgets/one_percent.py]: beg_for_a_charger on a win (in 2 to 8 days)
+# May book:
+#   then_tech_one_percent [gadgets/then_tech_one_percent.py]: lend_your_charger on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows tech_one_percent, when "beg_for_a_charger" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_tech_one_percent",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "tech_one_percent",
         "option": "beg_for_a_charger",

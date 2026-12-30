@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_sea_beach_beep [seaside/after_sea_beach_beep.py]: make_friends_with_the_rival on a loss (in 2 to 8 days)
+#   after_sea_beach_beep_well [seaside/after_sea_beach_beep_well.py]: make_friends_with_the_rival on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Beep on the Beach

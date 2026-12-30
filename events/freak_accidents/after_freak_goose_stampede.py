@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_goose_stampede [freak_accidents/goose_stampede.py]: become_the_goose on a win (in 2 to 8 days)
+# May book:
+#   then_freak_goose_stampede [freak_accidents/then_freak_goose_stampede.py]: offer_them_tea_and_bread on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_goose_stampede, when "become_the_goose" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_goose_stampede",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_goose_stampede",
         "option": "become_the_goose",

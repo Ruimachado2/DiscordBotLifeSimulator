@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_sport_darts_double_top [sports_and_competitions/after_sport_darts_double_top.py]: let_gary_have_it on a win (in 2 to 8 days)
+#   after_sport_darts_double_top_badly [sports_and_competitions/after_sport_darts_double_top_badly.py]: let_gary_have_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Double Top

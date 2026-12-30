@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_quiz_host_checkout [celebrity_encounters/quiz_host_checkout.py]: pretend_you_haven_t_heard on a loss (in 2 to 8 days)
+# May book:
+#   then_celeb_quiz_host_checkout [celebrity_encounters/then_celeb_quiz_host_checkout.py]: hide_it_in_a_neighbour_s_hedge on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_quiz_host_checkout, when "pretend_you_haven_t_heard" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_quiz_host_checkout",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_quiz_host_checkout",
         "option": "pretend_you_haven_t_heard",

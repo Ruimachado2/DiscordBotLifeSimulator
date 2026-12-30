@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_food_gravy_flood [food_disasters/after_food_gravy_flood.py]: serve_it_as_soup on a win (in 2 to 8 days)
+#   after_food_gravy_flood_badly [food_disasters/after_food_gravy_flood_badly.py]: serve_it_as_soup on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Great Gravy Flood

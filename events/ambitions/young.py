@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ambition_young [ambitions/after_ambition_young.py]: weird on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # What the life is for: booked the day after the 18th birthday's big
 # decision (engine/ambitions.py), and drawn for anyone still without a goal.
 

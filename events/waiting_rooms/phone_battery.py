@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_wait_phone_battery [waiting_rooms/after_wait_phone_battery.py]: start_a_conversation on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Three Per Cent
 
 EVENT = {

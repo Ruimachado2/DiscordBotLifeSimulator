@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_bouncy_castle_launch [freak_accidents/bouncy_castle_launch.py]: throw_a_rope_to_the_vicar on a win (in 2 to 8 days)
+# May book:
+#   then_freak_bouncy_castle_launch [freak_accidents/then_freak_bouncy_castle_launch.py]: make_your_excuses on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_bouncy_castle_launch, when "throw_a_rope_to_the_vicar" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_bouncy_castle_launch",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_bouncy_castle_launch",
         "option": "throw_a_rope_to_the_vicar",

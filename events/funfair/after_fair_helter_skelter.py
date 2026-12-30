@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fair_helter_skelter [funfair/helter_skelter.py]: down_head_first on a win (in 2 to 8 days)
+# May book:
+#   then_fair_helter_skelter [funfair/then_fair_helter_skelter.py]: coach_the_others on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fair_helter_skelter, when "down_head_first" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fair_helter_skelter",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fair_helter_skelter",
         "option": "down_head_first",

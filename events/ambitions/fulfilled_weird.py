@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ambition_weird_made [ambitions/after_ambition_weird_made.py]: make_something_up on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The bottom of the town reached: now they ask you (fulfilled_weird).
 
 EVENT = {

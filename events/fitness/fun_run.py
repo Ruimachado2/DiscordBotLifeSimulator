@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_fun_run [fitness/after_fitness_fun_run.py]: walk_it_in_fancy_dress on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Charity Fun Run
 # For fit characters. Gym regulars get it more often.
 

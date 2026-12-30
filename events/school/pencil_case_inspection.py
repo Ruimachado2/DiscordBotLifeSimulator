@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_school_pencil_case_inspection [school/after_school_pencil_case_inspection.py]: claim_it_is_an_art_project on a win (in 2 to 8 days)
+#   after_school_pencil_case_inspection_badly [school/after_school_pencil_case_inspection_badly.py]: claim_it_is_an_art_project on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Pencil Case Inspection

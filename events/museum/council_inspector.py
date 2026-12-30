@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_mus_council_inspector [museum/after_mus_council_inspector.py]: stall_with_tea on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Exhibit Audit
 
 EVENT = {

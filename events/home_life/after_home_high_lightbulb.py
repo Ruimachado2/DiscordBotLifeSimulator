@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_high_lightbulb [home_life/high_lightbulb.py]: borrow_a_ladder_from_a_neighbour on a loss (in 2 to 8 days)
+# May book:
+#   then_home_high_lightbulb [home_life/then_home_high_lightbulb.py]: lend_it_with_good_grace on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows home_high_lightbulb, when "borrow_a_ladder_from_a_neighbour" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_home_high_lightbulb",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "home_high_lightbulb",
         "option": "borrow_a_ladder_from_a_neighbour",

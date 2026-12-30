@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_mutation_third_arm_handshake [mutations/after_mutation_third_arm_handshake.py]: make_a_joke_about_it_first on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Only for a character with a third arm.
 
 EVENT = {

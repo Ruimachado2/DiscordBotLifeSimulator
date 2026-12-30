@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_theme_tune [internet_fame/theme_tune.py]: play_along on a loss (in 2 to 8 days)
+# May book:
+#   then_net_theme_tune [internet_fame/then_net_theme_tune.py]: do_your_own_stunts on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_theme_tune, when "play_along" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_theme_tune",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_theme_tune",
         "option": "play_along",

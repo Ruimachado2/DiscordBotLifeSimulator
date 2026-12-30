@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   after_rel_proposal [relationships/after_rel_proposal.py]: not_yet on a win (in 2 to 8 days), if its conditions hold
 #   rel_wedding_day [relationships/wedding_day.py]: any option except not_yet on a win (in 5 days), if its conditions hold
 # --- End of story links ---
 

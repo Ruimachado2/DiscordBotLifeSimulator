@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_gym_chads_protein_ritual [gym_chads/after_gym_chads_protein_ritual.py]: make_your_own_to_look_professional on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Gym membership event: the chads' post-workout shake ritual.
 
 EVENT = {

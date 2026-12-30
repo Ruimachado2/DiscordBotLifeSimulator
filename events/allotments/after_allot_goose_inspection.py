@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   allot_goose_inspection [allotments/goose_inspection.py]: hide_in_the_shed on a loss (in 2 to 8 days)
+# May book:
+#   then_allot_goose_inspection [allotments/then_allot_goose_inspection.py]: attend_with_your_finest_veg on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows allot_goose_inspection, when "hide_in_the_shed" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_allot_goose_inspection",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "allot_goose_inspection",
         "option": "hide_in_the_shed",

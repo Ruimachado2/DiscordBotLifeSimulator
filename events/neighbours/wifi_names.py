@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_wifi_names [neighbours/after_neighbour_wifi_names.py]: knock_and_say_hello on a loss (in 2 to 8 days)
+#   after_neighbour_wifi_names_well [neighbours/after_neighbour_wifi_names_well.py]: knock_and_say_hello on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Wi-Fi Name War

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_admin_planning_permission_hat [bureaucracy/after_admin_planning_permission_hat.py]: wear_a_normal_hat on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Planning Permission for a Hat
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fair_waltzers [funfair/after_fair_waltzers.py]: hold_everyone_s_coats on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Scream If You Want to Go Faster
 
 EVENT = {

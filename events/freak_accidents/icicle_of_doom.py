@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_icicle_of_doom [freak_accidents/after_freak_icicle_of_doom.py]: go_out_the_back_door on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # An enormous icicle has formed above the front door overnight.
 
 EVENT = {

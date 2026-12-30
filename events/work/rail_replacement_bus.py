@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_rail_replacement_bus [work/after_work_rail_replacement_bus.py]: walk_it on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Replacement Bus
 
 EVENT = {

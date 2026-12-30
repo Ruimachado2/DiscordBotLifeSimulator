@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_home_fitted_sheet [home_life/after_home_fitted_sheet.py]: roll_it_up_and_shove_it_away on a loss (in 2 to 8 days)
+#   after_home_fitted_sheet_well [home_life/after_home_fitted_sheet_well.py]: roll_it_up_and_shove_it_away on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Fitted Sheet

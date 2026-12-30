@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   society_invitation [society/invitation.py]: eat_your_cereal_with_it on a loss (in 2 to 8 days)
+# May book:
+#   then_society_invitation [society/then_society_invitation.py]: wash_it_and_put_it_on_the_step on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows society_invitation, when "eat_your_cereal_with_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_society_invitation",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "society_invitation",
         "option": "eat_your_cereal_with_it",

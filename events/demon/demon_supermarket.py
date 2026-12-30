@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_demon_supermarket [demon/after_demon_supermarket.py]: enter_him_in_the_free_tasting on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Pib, the mischievous demon (data/demon.py), comes along to the big shop.
 
 EVENT = {

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_haunted_toastie [food_disasters/haunted_toastie.py]: put_it_back_in_the_car_boot on a loss (in 2 to 8 days)
+# May book:
+#   then_food_haunted_toastie [food_disasters/then_food_haunted_toastie.py]: meet_its_demands on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_haunted_toastie, when "put_it_back_in_the_car_boot" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_haunted_toastie",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_haunted_toastie",
         "option": "put_it_back_in_the_car_boot",

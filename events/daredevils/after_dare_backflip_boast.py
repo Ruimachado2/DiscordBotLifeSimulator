@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_backflip_boast [daredevils/backflip_boast.py]: do_a_forward_roll_and_call_it_a_backflip on a loss (in 2 to 8 days)
+# May book:
+#   then_dare_backflip_boast [daredevils/then_dare_backflip_boast.py]: post_your_own_remix on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_backflip_boast, when "do_a_forward_roll_and_call_it_a_backflip" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_backflip_boast",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_backflip_boast",
         "option": "do_a_forward_roll_and_call_it_a_backflip",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_ghost_loyalty_card [supernatural/ghost_loyalty_card.py]: buy_it_a_biscuit on a loss (in 2 to 8 days)
+# May book:
+#   then_super_ghost_loyalty_card [supernatural/then_super_ghost_loyalty_card.py]: apologise_with_proper_shortbread on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_ghost_loyalty_card, when "buy_it_a_biscuit" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_ghost_loyalty_card",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_ghost_loyalty_card",
         "option": "buy_it_a_biscuit",

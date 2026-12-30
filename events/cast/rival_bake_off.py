@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_rival_bake_off [cast/after_cast_rival_bake_off.py]: judge_it_instead on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The rival enters the same competition as you.
 
 EVENT = {

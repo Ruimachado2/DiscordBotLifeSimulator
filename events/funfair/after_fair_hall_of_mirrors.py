@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fair_hall_of_mirrors [funfair/hall_of_mirrors.py]: find_the_trick on a loss (in 2 to 8 days)
+# May book:
+#   then_fair_hall_of_mirrors [funfair/then_fair_hall_of_mirrors.py]: look_only_at_the_pavement on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fair_hall_of_mirrors, when "find_the_trick" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fair_hall_of_mirrors",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fair_hall_of_mirrors",
         "option": "find_the_trick",

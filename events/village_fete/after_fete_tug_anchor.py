@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fete_tug_anchor [village_fete/tug_anchor.py]: dig_your_heels_in on a win (in 2 to 8 days)
+# May book:
+#   then_fete_tug_anchor [village_fete/then_fete_tug_anchor.py]: sit_down_to_pies_with_them on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fete_tug_anchor, when "dig_your_heels_in" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fete_tug_anchor",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fete_tug_anchor",
         "option": "dig_your_heels_in",

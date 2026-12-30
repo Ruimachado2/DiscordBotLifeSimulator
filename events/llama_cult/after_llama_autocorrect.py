@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_autocorrect [llama_cult/autocorrect.py]: apologise_to_the_man_in_the_robe on a win (in 2 to 8 days)
+# May book:
+#   then_llama_autocorrect [llama_cult/then_llama_autocorrect.py]: write_it_with_him on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_autocorrect, when "apologise_to_the_man_in_the_robe" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_autocorrect",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_autocorrect",
         "option": "apologise_to_the_man_in_the_robe",

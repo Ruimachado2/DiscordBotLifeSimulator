@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_leaving_do_card [work/after_work_leaving_do_card.py]: write_something_heartfelt on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Leaving Card
 
 EVENT = {

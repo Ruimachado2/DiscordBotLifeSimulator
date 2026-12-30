@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_jumble_sale [llama_cult/jumble_sale.py]: donate_something_humble on a win (in 2 to 8 days)
+# May book:
+#   then_llama_jumble_sale [llama_cult/then_llama_jumble_sale.py]: judge_it_fairly on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_jumble_sale, when "donate_something_humble" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_jumble_sale",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_jumble_sale",
         "option": "donate_something_humble",

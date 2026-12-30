@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_food_kebab_oracle [food_disasters/after_food_kebab_oracle.py]: ask_for_no_sauce on a loss (in 2 to 8 days)
+#   after_food_kebab_oracle_well [food_disasters/after_food_kebab_oracle_well.py]: ask_for_no_sauce on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Kebab Van Oracle

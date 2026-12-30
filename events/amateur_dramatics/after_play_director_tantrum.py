@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   play_director_tantrum [amateur_dramatics/director_tantrum.py]: seize_the_director_s_chair on a win (in 2 to 8 days)
+# May book:
+#   then_play_director_tantrum [amateur_dramatics/then_play_director_tantrum.py]: credit_the_whole_cast on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows play_director_tantrum, when "seize_the_director_s_chair" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_play_director_tantrum",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "play_director_tantrum",
         "option": "seize_the_director_s_chair",

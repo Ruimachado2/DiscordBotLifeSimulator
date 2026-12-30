@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_net_reaction_face [internet_fame/after_net_reaction_face.py]: hide_indoors_until_it_blows_over on a win (in 2 to 8 days)
+#   after_net_reaction_face_badly [internet_fame/after_net_reaction_face_badly.py]: hide_indoors_until_it_blows_over on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Reaction Face

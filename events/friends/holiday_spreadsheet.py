@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_friend_holiday_spreadsheet [friends/after_friend_holiday_spreadsheet.py]: fill_it_in_properly on a win (in 2 to 8 days)
+#   after_friend_holiday_spreadsheet_badly [friends/after_friend_holiday_spreadsheet_badly.py]: fill_it_in_properly on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Holiday Spreadsheet

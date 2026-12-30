@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_museum_sit_for_portrait [museum/after_museum_sit_for_portrait.py]: ask_for_a_small_one on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A way in to being a portrait: a painter who puts a lot of the sitter in.
 
 EVENT = {

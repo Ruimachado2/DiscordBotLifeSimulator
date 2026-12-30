@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_haunted_biscuit_tin [supernatural/haunted_biscuit_tin.py]: do_what_the_tin_says on a win (in 2 to 8 days)
+# May book:
+#   then_super_haunted_biscuit_tin [supernatural/then_super_haunted_biscuit_tin.py]: look_under_the_stairs on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_haunted_biscuit_tin, when "do_what_the_tin_says" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_haunted_biscuit_tin",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_haunted_biscuit_tin",
         "option": "do_what_the_tin_says",

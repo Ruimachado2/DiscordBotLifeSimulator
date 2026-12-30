@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_ex_neighbour_party [cast/after_cast_ex_neighbour_party.py]: put_a_pillow_over_your_head on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Living next door to the ex: the party with your song on.
 
 EVENT = {

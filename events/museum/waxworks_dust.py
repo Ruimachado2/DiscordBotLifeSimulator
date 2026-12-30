@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_mus_waxworks_dust [museum/after_mus_waxworks_dust.py]: use_the_leaf_blower on a win (in 2 to 8 days)
+#   after_mus_waxworks_dust_badly [museum/after_mus_waxworks_dust_badly.py]: use_the_leaf_blower on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Dusting the Waxworks

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   geese_petition [geese/petition.py]: read_all_forty_pages_first on a win (in 2 to 8 days)
+# May book:
+#   then_geese_petition [geese/then_geese_petition.py]: proofread_it_properly on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows geese_petition, when "read_all_forty_pages_first" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_geese_petition",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "geese_petition",
         "option": "read_all_forty_pages_first",

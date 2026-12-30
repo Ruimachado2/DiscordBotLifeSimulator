@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_food_stubborn_eggs [food_disasters/after_food_stubborn_eggs.py]: make_egg_mayonnaise on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Eggs That Will Not Peel
 
 EVENT = {

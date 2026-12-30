@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sport_cheese_chase [sports_and_competitions/cheese_chase.py]: roll_down_like_a_log on a loss (in 2 to 8 days)
+# May book:
+#   then_sport_cheese_chase [sports_and_competitions/then_sport_cheese_chase.py]: go_as_a_commentator on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sport_cheese_chase, when "roll_down_like_a_log" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sport_cheese_chase",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sport_cheese_chase",
         "option": "roll_down_like_a_log",

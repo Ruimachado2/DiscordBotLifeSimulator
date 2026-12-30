@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_mystery_smell [home_life/mystery_smell.py]: learn_to_live_with_it on a win (in 2 to 8 days)
+# May book:
+#   then_home_mystery_smell [home_life/then_home_mystery_smell.py]: recreate_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows home_mystery_smell, when "learn_to_live_with_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_home_mystery_smell",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "home_mystery_smell",
         "option": "learn_to_live_with_it",

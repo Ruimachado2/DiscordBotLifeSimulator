@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_affair_open_invitation [affairs/after_affair_open_invitation.py]: go_home_with_partner on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Hall Pass: in an open relationship, someone new comes along
 
 EVENT = {

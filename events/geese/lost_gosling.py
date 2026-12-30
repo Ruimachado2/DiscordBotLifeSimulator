@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_lost_gosling [geese/after_geese_lost_gosling.py]: entertain_it_until_someone_comes on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A gosling has wandered off and latched on.
 
 EVENT = {

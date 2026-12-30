@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_demon_hench_dispute [demon/after_demon_hench_dispute.py]: hold_a_mischief_contest on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Pib and the henchperson disagree about whose job the mischief is.
 
 EVENT = {

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_christmas_lights [neighbours/after_neighbour_christmas_lights.py]: join_in_with_your_own_display on a loss (in 2 to 8 days)
+#   after_neighbour_christmas_lights_well [neighbours/after_neighbour_christmas_lights_well.py]: join_in_with_your_own_display on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Lights Next Door

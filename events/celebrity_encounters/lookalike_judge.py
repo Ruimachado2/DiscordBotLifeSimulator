@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_celeb_lookalike_judge [celebrity_encounters/after_celeb_lookalike_judge.py]: declare_a_fourteen_way_tie on a loss (in 2 to 8 days)
+#   after_celeb_lookalike_judge_well [celebrity_encounters/after_celeb_lookalike_judge_well.py]: declare_a_fourteen_way_tie on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Judging the Lookalike Contest

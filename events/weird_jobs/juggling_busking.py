@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_weird_juggling_busking [weird_jobs/after_weird_juggling_busking.py]: do_the_classic_three_eggs on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A pitch for a unicycle juggler. Only drawn once the character has learned
 # to juggle (the mentor's lesson, events/cast/mentor_training.py).
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_plank_contest [fitness/after_fitness_plank_contest.py]: referee_the_contest on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A plank-holding contest in the office kitchen on a Friday.
 
 EVENT = {

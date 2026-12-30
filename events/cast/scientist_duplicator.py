@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_scientist_duplicator [cast/after_cast_scientist_duplicator.py]: share_the_chores on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The crazy scientist's duplicator makes a second one of the character.
 
 EVENT = {

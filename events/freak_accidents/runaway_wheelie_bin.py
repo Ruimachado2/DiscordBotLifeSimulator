@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_freak_runaway_wheelie_bin [freak_accidents/after_freak_runaway_wheelie_bin.py]: step_calmly_aside on a win (in 2 to 8 days)
+#   after_freak_runaway_wheelie_bin_badly [freak_accidents/after_freak_runaway_wheelie_bin_badly.py]: step_calmly_aside on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # A wheelie bin breaks loose at the top of the hill on bin day.

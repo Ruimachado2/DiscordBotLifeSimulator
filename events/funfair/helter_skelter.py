@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_fair_helter_skelter [funfair/after_fair_helter_skelter.py]: down_head_first on a win (in 2 to 8 days)
+#   after_fair_helter_skelter_badly [funfair/after_fair_helter_skelter_badly.py]: down_head_first on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Mat Number Seven

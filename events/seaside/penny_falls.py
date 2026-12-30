@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_sea_penny_falls [seaside/after_sea_penny_falls.py]: feed_it_your_change on a win (in 2 to 8 days)
+#   after_sea_penny_falls_badly [seaside/after_sea_penny_falls_badly.py]: feed_it_your_change on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Penny Falls

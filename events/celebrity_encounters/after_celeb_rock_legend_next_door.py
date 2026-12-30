@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_rock_legend_next_door [celebrity_encounters/rock_legend_next_door.py]: join_the_jam_session on a win (in 2 to 8 days)
+# May book:
+#   then_celeb_rock_legend_next_door [celebrity_encounters/then_celeb_rock_legend_next_door.py]: calm_his_nerves on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_rock_legend_next_door, when "join_the_jam_session" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_rock_legend_next_door",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_rock_legend_next_door",
         "option": "join_the_jam_session",

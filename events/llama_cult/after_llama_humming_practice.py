@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   llama_humming_practice [llama_cult/humming_practice.py]: drown_it_out on a loss (in 2 to 8 days)
+# May book:
+#   then_llama_humming_practice [llama_cult/then_llama_humming_practice.py]: challenge_them_to_a_lid_off on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows llama_humming_practice, when "drown_it_out" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_llama_humming_practice",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "llama_humming_practice",
         "option": "drown_it_out",

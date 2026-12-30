@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_parcel_hostage [neighbours/parcel_hostage.py]: write_a_ransom_note_back on a win (in 2 to 8 days)
+# May book:
+#   then_neighbour_parcel_hostage [neighbours/then_neighbour_parcel_hostage.py]: just_go_and_ask_politely on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_parcel_hostage, when "write_a_ransom_note_back" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_parcel_hostage",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_parcel_hostage",
         "option": "write_a_ransom_note_back",

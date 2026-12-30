@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ambition_adventure_made [ambitions/after_ambition_adventure_made.py]: add_a_shark on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The great adventure had: telling it (fulfilled_adventure).
 
 EVENT = {

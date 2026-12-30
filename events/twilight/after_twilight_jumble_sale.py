@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   twilight_jumble_sale [twilight/jumble_sale_own_things.py]: buy_it_all_back on a loss (in 2 to 8 days)
+# May book:
+#   then_twilight_jumble_sale [twilight/then_twilight_jumble_sale.py]: visit_the_buyers on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows twilight_jumble_sale, when "buy_it_all_back" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_twilight_jumble_sale",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "twilight_jumble_sale",
         "option": "buy_it_all_back",

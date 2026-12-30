@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ambition_town_made [ambitions/after_ambition_town_made.py]: ask_for_a_zebra_crossing_instead on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The pride of the town: the price of it (fulfilled_town).
 
 EVENT = {

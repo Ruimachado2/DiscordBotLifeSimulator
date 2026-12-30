@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   twilight_the_fall [twilight/the_fall.py]: crawl_to_the_phone on a loss (in 2 to 8 days)
+# May book:
+#   then_twilight_the_fall [twilight/then_twilight_the_fall.py]: join_a_balance_class on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows twilight_the_fall, when "crawl_to_the_phone" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_twilight_the_fall",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "twilight_the_fall",
         "option": "crawl_to_the_phone",

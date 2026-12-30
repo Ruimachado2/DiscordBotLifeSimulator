@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_family_dad_barbecue_apron [family_chaos/after_family_dad_barbecue_apron.py]: salute_the_grill_sergeant on a win (in 2 to 8 days)
+#   after_family_dad_barbecue_apron_badly [family_chaos/after_family_dad_barbecue_apron_badly.py]: salute_the_grill_sergeant on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Barbecue Apron

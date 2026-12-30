@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_appliances_helping [factions/after_faction_appliances_helping.py]: let_them_run_the_house on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Friendly visit: the appliances like the character.
 
 EVENT = {

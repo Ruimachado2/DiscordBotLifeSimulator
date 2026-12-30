@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_cereal_mountain [daredevils/after_dare_cereal_mountain.py]: go_for_all_fourteen on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The great cereal challenge: fourteen bowls in fourteen minutes.
 
 EVENT = {

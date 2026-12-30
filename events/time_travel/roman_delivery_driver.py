@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_time_roman_delivery_driver [time_travel/after_time_roman_delivery_driver.py]: offer_him_tea_and_directions on a win (in 2 to 8 days)
+#   after_time_roman_delivery_driver_badly [time_travel/after_time_roman_delivery_driver_badly.py]: offer_him_tea_and_directions on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Roman Delivery Driver

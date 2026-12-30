@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_name_the_gritter [bureaucracy/council_name_the_gritter.py]: campaign_for_gritty_mcgritface on a loss (in 2 to 8 days)
+# May book:
+#   then_council_name_the_gritter [bureaucracy/then_council_name_the_gritter.py]: disband_with_honour on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_name_the_gritter, when "campaign_for_gritty_mcgritface" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_name_the_gritter",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_name_the_gritter",
         "option": "campaign_for_gritty_mcgritface",
