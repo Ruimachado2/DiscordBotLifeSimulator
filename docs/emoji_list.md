@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-425 uses of 222 different emojis, 113 of them used in more than one place.
+426 uses of 222 different emojis, 114 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -74,6 +74,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | ❤️ | 2 | CROSSOVERS › depressed_partner › name "❤️ {partner} is in your corner" (engine/data/crossovers.py)<br>EMOJI › HEALTH (engine/data/emojis.py) |
 | 🚗 | 2 | DISASTERS › car "The car trouble" (engine/data/disasters.py)<br>EXPERIENCES › driving "Can drive" (engine/data/experiences.py) |
 | 🎟️ | 2 | EMOJI › VETO (engine/data/emojis.py)<br>EMOJI › COMMUNITY_TOKEN (engine/data/emojis.py) |
+| 🏘️ | 2 | EMOJI › TOWN_NEWS (engine/data/emojis.py)<br>FEARS › neighbours "Afraid of the neighbours" (engine/data/wishes.py) |
 | 💭 | 2 | EMOJI › VOICE (engine/data/emojis.py)<br>EMOJI › WISHES (engine/data/emojis.py) |
 | ☠️ | 2 | EMOJI › DEADLY (engine/data/emojis.py)<br>EMOJI › BLAMED (engine/data/emojis.py) |
 | 🚨 | 2 | EMOJI › AMBUSH (engine/data/emojis.py)<br>EMOJI › WANTED (engine/data/emojis.py) |
@@ -265,6 +266,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎲 | EMOJI › ROLL |  |  | ×4 |
 | 🎟️ | EMOJI › VETO |  |  | ×2 |
 | 💸 | EMOJI › COST |  |  | ×5 |
+| 🏘️ | EMOJI › TOWN_NEWS |  |  | ×2 |
 | 🤔 | EMOJI › THOUGHT |  |  |  |
 | 💭 | EMOJI › VOICE |  |  | ×2 |
 | 🔒 | EMOJI › SHUT_DOOR |  |  |  |
@@ -656,7 +658,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛫 | FEARS › flying | Afraid of flying |  |  |
 | 👽 | FEARS › aliens | Convinced the aliens are coming | 🛸 | ×2 |
 | 👔 | FEARS › the_boss | Afraid of the boss |  | ×2 |
-| 🏘️ | FEARS › neighbours | Afraid of the neighbours |  |  |
+| 🏘️ | FEARS › neighbours | Afraid of the neighbours |  | ×2 |
 | 🌶️ | FEARS › food | Afraid of trying new food |  |  |
 | 💸 | FEARS › poverty | Afraid of going broke |  | ×5 |
 | 💔 | FEARS › heartbreak | Afraid of being dumped |  | ×3 |

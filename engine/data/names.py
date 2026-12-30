@@ -74,6 +74,13 @@ NAME_FALLBACKS: dict[str, str] = {
     "child": "your kid",
     "pet": "your pet",
     "friend": "your best friend",
+    # Townsfolk with something going on (engine/town_ties.py).
+    "pal_a": "Mrs Bale",
+    "pal_b": "Mr Pemberton",
+    "feud_a": "Mr Pemberton",
+    "feud_b": "Sensei Kevin",
+    "couple_a": "Sensei Kevin",
+    "couple_b": "Mrs Bale",
     # Town jobs ({mayor}...): always filled in (data/posts.py).
     "mayor": "Odell",
     "vicar": "Tansley",

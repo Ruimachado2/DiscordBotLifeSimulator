@@ -1408,6 +1408,14 @@ Volunteer and you're shrunk for certain; pull the plug or run for it and
 a failed roll shrinks you anyway (see
 [Forms](#21-forms-werewolves-vampires-ghosts-gnomes-and-more)).
 
+### The town gets on without you 🏘️
+
+The recurring townsfolk have lives of their own. Overnight, two of them
+may become pals, fall out, start courting, make it up or split up, and
+the day's results tell you. While something is going on, cards about it
+can turn up: you might be asked to make peace, plan a romantic evening
+or sit between a couple at the pictures.
+
 ### Pictures and the gallery 🖼️
 
 Your server's admins can give the game's characters a picture: Pib,

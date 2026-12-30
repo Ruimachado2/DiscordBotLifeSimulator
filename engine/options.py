@@ -18,6 +18,7 @@ from .mutations import mutation_option, mutations_of
 from .past import past_problems
 from .personality import personality_of
 from .places import days_away
+from .town_ties import town_problems
 from .types import Character, Conditions, Event, Option
 from .witch import frog_option
 
@@ -79,6 +80,11 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
 
         if field in ("happened", "not_happened"):
             # Read once below, with the other one, so skip it here.
+            continue
+
+        if field == "town":
+            # {"town": {"feud": {"min": 1}}}: goings-on (town_ties.py).
+            reasons += town_problems(rule)
             continue
 
         if field == "experiences":

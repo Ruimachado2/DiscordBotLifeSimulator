@@ -469,6 +469,19 @@ def initialize():
         # Life experiences (engine/experiences.py): things that happened
         # and stay true for the life, and the day each happened. A new
         # table needs no new schema version.
+        # A town that moves without you (engine/town_ties.py): pals, feuds
+        # and couples among the cast. A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS town_ties (
+                game_id INTEGER,
+                first TEXT,
+                second TEXT,
+                tie TEXT,
+                day INTEGER,
+                PRIMARY KEY (game_id, first, second)
+            )
+        """)
+
         # Something on their mind (engine/thoughts.py): how long each
         # thought is dwelt on. A new table needs no new schema version.
         db.execute("""

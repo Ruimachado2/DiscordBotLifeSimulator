@@ -70,6 +70,7 @@ CONDITION_FIELDS = Character.__annotations__.keys() | {
     "days_away",
     "experiences",
     "happened",
+    "town",
     "injuries",
     "mutations",
     "not_happened",

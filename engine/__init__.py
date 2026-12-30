@@ -75,6 +75,7 @@ Where things are:
     voices.py      voices in their head, butting in under a poll
     storyteller.py who tells the life: how often trouble turns up
     thoughts.py    something on their mind: dwelling on a big day leaves a quirk
+    town_ties.py   the townsfolk making friends, feuding and courting
     tokens.py      players' personal tokens, favour, blessings and curses
     town_stories.py  what the longer stories share: a hidden answer per life
     impostor.py    who's been swapped for an alien: odd moments in the results
@@ -138,6 +139,7 @@ from .data.tokens import (
     SPONSOR_BONUS,
 )
 from .data.town_stories import *
+from .data.town_ties import TOWN_FOLK
 from .data.traits import TRAITS
 from .data.voices import VOICES
 from .data.wanted import HUNTERS
@@ -192,6 +194,7 @@ from .storyteller import *
 from .thoughts import *
 from .tokens import *
 from .town_stories import *
+from .town_ties import *
 from .treasure_map import *
 from .twilight import *
 from .types import *

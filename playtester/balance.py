@@ -240,6 +240,16 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Told by a gentle storyteller", lambda f: "teller_gentle" in f["flags"], None),
             ("Told by the chaos storyteller", lambda f: "teller_chaos" in f["flags"], None),
             ("Gained a quirk from dwelling", has_flag("quirk_"), (20, 80)),
+            (
+                "Got caught up in the town's goings-on",
+                lambda f: any(
+                    e.startswith("town_feud")
+                    or e.startswith("town_pals")
+                    or e.startswith("town_couple")
+                    for e in f["events"]
+                ),
+                (30, 95),
+            ),
             ("Had car trouble", lambda f: "car_verdict" in f["events"], None),
             ("Had house trouble", lambda f: any(e.startswith("house_") for e in f["events"]), None),
             ("Invested money", has_flag("invest_"), None),
