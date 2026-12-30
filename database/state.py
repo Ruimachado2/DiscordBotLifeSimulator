@@ -92,6 +92,7 @@ def reset_game():
         db.execute("DELETE FROM demon WHERE game_id = ?", (game,))
         db.execute("DELETE FROM henchperson WHERE game_id = ?", (game,))
         db.execute("DELETE FROM thoughts WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM town_ties WHERE game_id = ?", (game,))
         db.execute("DELETE FROM disasters WHERE game_id = ?", (game,))
         db.execute("DELETE FROM investments WHERE game_id = ?", (game,))
         db.execute("DELETE FROM predictions WHERE game_id = ?", (game,))

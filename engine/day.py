@@ -96,6 +96,7 @@ from .society import update_society
 from .stages import days_per_year, form_of
 from .thoughts import update_thoughts
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
+from .town_ties import update_town
 from .treasure_map import update_treasure_map
 from .twilight import old_age_factor
 from .types import (
@@ -113,7 +114,14 @@ from .wager import update_wager
 from .wishes import check_wishes, refresh_wishes
 
 # The town's longer stories, brought up to date on every new day (town_stories.py).
-TOWN_STORIES = (update_mystery, update_impostor, update_treasure_map, update_society, update_wager)
+TOWN_STORIES = (
+    update_mystery,
+    update_impostor,
+    update_treasure_map,
+    update_society,
+    update_wager,
+    update_town,
+)
 
 
 def play_day(

@@ -20,6 +20,7 @@ from .echoes import echo_values
 from .mystery import case_values
 from .song_contest import jury_values
 from .town_stories import con_signs
+from .town_ties import town_values
 from .types import Character, Event, Option
 
 # The names in a life: {"self", "partner", "friend": name,
@@ -161,6 +162,9 @@ def name_values(character: Character) -> dict[str, str]:
     # The henchperson (henchperson.py), once hired.
     hench = database.get_henchperson() if "has_henchperson" in character["flags"] else None
     values["hench"] = hench["name"] if hench else None
+
+    # Who is pals, feuding or courting in town (town_ties.py).
+    values.update(town_values())
 
     return {key: value or name_lists.NAME_FALLBACKS[key] for key, value in values.items()}
 

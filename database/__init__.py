@@ -39,6 +39,7 @@ one. Calling a function before choosing a game fails loudly.
     portraits.py   characters' pictures, and who appeared in this life
     wishes.py      the character's wants and fears
     thoughts.py    how long each thought is dwelt on
+    town_ties.py   how the townsfolk stand with each other
     witch.py       who the witch's stolen powers were aimed at
 """
 
@@ -70,6 +71,7 @@ from .reputation import *
 from .schema import *
 from .state import *
 from .thoughts import *
+from .town_ties import *
 from .votes import *
 from .wishes import *
 from .witch import *

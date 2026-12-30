@@ -1,0 +1,37 @@
+EVENT = {
+    "id": "town_feud_fence",
+    "title": "Caught in the Middle",
+    "description": (
+        "{feud_a} and {feud_b} are glaring at each other from opposite pavements, and both have just noticed you."
+    ),
+    "conditions": {"town": {"feud": {"min": 1}}},
+    "options": [
+        {
+            "label": "Make peace",
+            "description": "Stand in the middle. Speak gently.",
+            "critical_success": "They end up hugging and naming a bench after you.",
+            "success": "They agree to nod at each other from now on.",
+            "mild_success": "They agree to disagree, quietly.",
+            "mild_failure": "They stop arguing with each other and start on you.",
+            "failure": "Both of them now think you're on the other side.",
+            "critical_failure": "You're carried bodily out of the argument, which continues.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "standing": {"success": {"neighbours": "+1"}, "failure": {"neighbours": "-1"}},
+        },
+        {
+            "label": "Cross the road",
+            "description": "You've seen nothing.",
+            "critical_success": "You slip away so smoothly that you find a fiver.",
+            "success": "You get clean away.",
+            "mild_success": "You get away with only a wave.",
+            "mild_failure": "They see you hiding behind a very thin lamp post.",
+            "failure": "They each come round later to tell you their side.",
+            "critical_failure": "You cross straight into a bollard, and they pause their row to laugh together.",
+            "checks": {},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
+    ],
+}

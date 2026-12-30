@@ -477,3 +477,9 @@ Places and faces from the everyday cards:
 Aunt Marjorie, the Town Clerk, a Man With a Kazoo and the Lighthouse Keeper
 turn up only on the first day of a life, to tell it. Never explain who they
 answer to, and don't bring them into other cards.
+
+## Goings-on in town
+
+Pals, feuds and courting among the townsfolk are daft and small: hedges,
+casserole dishes, flasks. Never involve family or a goose, and write the
+lines so that either of the two could be either name.
