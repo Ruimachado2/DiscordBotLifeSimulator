@@ -8,7 +8,7 @@
 EVENT = {
     "id": "wolf_bitten",
     "conditions": {"form": "human"},
-    "weight": 0.6,
+    "weight": 1.6,
     "once": True,
     "title": "Something in the Woods",
     "description": (

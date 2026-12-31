@@ -9,7 +9,7 @@
 EVENT = {
     "id": "alien_galactic_lift_share",
     "stages": ["young_adult", "adult", "senior"],
-    "weight": 1,
+    "weight": 3,
     "title": "Going Your Way",
     "description": "It's pouring, the bus hasn't come, and a small maroon saucer has pulled up beside the stop. The window winds down. 'Going anywhere near a comet?' asks the driver. 'We split the fuel.'",
     "options": [

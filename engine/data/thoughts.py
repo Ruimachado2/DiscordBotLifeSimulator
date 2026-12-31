@@ -10,7 +10,7 @@ and a think_<id> and quirk_<id> trait made from "cost" and "gain".
 
 from typing import Any
 
-THOUGHT_CHANCE = 0.5
+THOUGHT_CHANCE = 0.42
 THOUGHT_DAYS = 4
 QUIRKS_PER_LIFE = 3
 

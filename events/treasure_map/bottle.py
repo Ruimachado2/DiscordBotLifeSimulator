@@ -10,7 +10,7 @@ EVENT = {
     "id": "treasure_bottle",
     "title": "A Message in a Bottle of Pop",
     "description": "There's a bit of old paper rolled up in your bottle of pop. You're sure it wasn't there when you opened it. It has a W on it, for WEST, a dotted line and a small skull that looks as if it's trying not to laugh.\n\nThe neck of the bottle is very narrow. The paper is not.",
-    "weight": 2.5,
+    "weight": 3,
     "conditions": {"flags": ["-map_piece_west", "-treasure_dug"]},
     "options": [
         {

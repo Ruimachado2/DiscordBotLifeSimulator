@@ -603,12 +603,12 @@ can start a house hunting vote with `/home`:
 |---|---|---|
 | Move into a shared flat | 25 | living with your parents |
 | Rent a place of your own | 50 | a job |
-| Buy a house | 200 | a job |
+| Buy a house | 235 | a job |
 | Offer your parents board | 10, then 3 a day | living with your parents |
 | Move back in with your parents | 5 | age 45 or under |
 
 (From age 25 these costs are half as much again, like other prices,
-except the house, which is always 200.) Homeowners can't be evicted.
+except the house, which is always 235.) Homeowners can't be evicted.
 
 #### Parents losing patience
 
@@ -621,7 +621,7 @@ goes half as fast.
 | 20 days | Flat listings start turning up on your pillow |
 | 45 days | They charge board: 2 a day (not if you already pay, or have no money) |
 | 75 days | House rules: −1 happiness and +1 stress every day |
-| 110 days | They change the locks, and you move into a shared flat |
+| 92 days | They change the locks, and you move into a shared flat |
 
 Moving out resets their patience.
 
@@ -1135,7 +1135,7 @@ life is for:
 |---|---|
 | 💎 Make a fortune | Earn a wage • save 200 money • save 500 • save 1,000 |
 | 🏡 Raise a family | Find someone • leave the parents' house • get married • have a child |
-| 🎗️ Be the pride of the town | Standing 3+ with the neighbours • standing 3+ with the council • social 65+ • standing 6+ with either, or win the election |
+| 🎗️ Be the pride of the town | Standing 5+ with the neighbours • standing 5+ with the council • social 70+ • standing 8+ with either, or win the election |
 | 🗝️ Get to the bottom of this town | Meet somebody who can't be explained • standing 4+ with the frogs, the appliances, the cult or Grizelda • bring something odd home • be changed by it |
 | 🧭 Have a great adventure | Learn to drive • fitness 65+ • live somewhere of your own choosing • see somewhere else |
 
