@@ -107,6 +107,12 @@ forms, fines and jury duty, sometimes with a swan on the jury. The neighbours
 see everything: there's a llama on one roof, and a nosy neighbour who always
 knows.
 
+Some lives end up closer to one of them than is sensible. A stranger with a
+new name can turn up behind a council desk. A bin left in the wrong gateway
+can become a war. Sallow House has been looking for good help since its own
+help started talking about retiring, and somewhere a frog in a very small
+waistcoat is writing your name on a lily pad.
+
 ## The librarians
 
 Soft shoes, laminated cards and a very long memory. They want one book back,

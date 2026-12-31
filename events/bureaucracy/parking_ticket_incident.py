@@ -164,5 +164,34 @@ EVENT = {
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
             "money_lost": {"mild_failure": "-XS"},
         },
+        {
+            "label": "Cancel it from your desk",
+            "key": "member_cancel_it_at_your_desk",
+            "description": "It's one button. Probably.",
+            "critical_success": "It's cancelled, and the Grand Duchy sends a crate of its finest biscuits to the official who showed mercy.",
+            "success": "One button. The ticket vanishes and the helicopter goes home.",
+            "mild_success": "It's cancelled, though the helicopter stays on out of habit.",
+            "mild_failure": "The button was Print. You now have ninety copies of your own ticket.",
+            "failure": "Cancelling your own ticket is flagged. There's a fine for that, on top of the fine.",
+            "critical_failure": "You cancel every ticket in town except yours, and pay it in front of the man from the paper.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "conduct": "shifty",
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_lost": {
+                "failure": "-S",
+                "critical_failure": "-S",
+            },
+        },
     ],
 }

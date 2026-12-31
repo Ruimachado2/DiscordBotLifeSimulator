@@ -68,5 +68,32 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "-S", "stress": "-S"},
         },
+        {
+            "label": "Look yourself up on the system",
+            "key": "member_look_yourself_up",
+            "description": "The council knows where you live. You're the council.",
+            "critical_success": "You print your own record, all three proofs at once, and find a rebate nobody had mentioned.",
+            "success": "There you are, three times over. The clerk can't argue with her own printer.",
+            "mild_success": "You find yourself, spelt creatively. It'll do.",
+            "mild_failure": "The system says you live at the bus depot. You print it anyway, and it's refused.",
+            "failure": "You're logged looking yourself up, which isn't allowed. There's a talk about it.",
+            "critical_failure": "You delete your own address by accident. You now live nowhere, officially.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+        },
     ],
 }

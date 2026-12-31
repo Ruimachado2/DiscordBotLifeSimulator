@@ -112,5 +112,43 @@ EVENT = {
                 "critical_success": "+M",
             },
         },
+        {
+            "label": "Lose the closure file",
+            "key": "member_lose_the_closure_file",
+            "description": "Things go missing at work. Some of them on purpose.",
+            "critical_success": "The file goes behind a radiator for ever. The postmistress guesses, says nothing and gives you free stamps for life.",
+            "success": "No file, no closure. The locker is quietly sent back.",
+            "mild_success": "The file is lost until spring, which buys some time.",
+            "mild_failure": "It's found by lunch, with your biscuit crumbs in it.",
+            "failure": "There was a copy. There's always a copy. Ms Hartigan would like a word about it.",
+            "critical_failure": "You lose the petition and keep the closure file.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "conduct": "shifty",
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "standing": {
+                "critical_success": {
+                    "neighbours": "+2",
+                },
+                "success": {
+                    "neighbours": "+1",
+                },
+                "failure": {
+                    "council": "-1",
+                },
+                "critical_failure": {
+                    "neighbours": "-1",
+                },
+            },
+        },
     ],
 }

@@ -61,5 +61,32 @@ EVENT = {
             "conduct": "kind",
             "effects": {"social": "+M", "happiness": "+XS"},
         },
+        {
+            "label": "Give the behind-the-scenes tour",
+            "key": "member_give_the_tour",
+            "description": "You've got the lanyard and most of the facts.",
+            "critical_success": "Your tour ends in the mayor's chair to cheering. Visitors tip you, which has never happened.",
+            "success": "You show them the Big Stamp and they gasp. A splendid afternoon.",
+            "mild_success": "You only get lost once, and pass it off as the archive.",
+            "mild_failure": "Your facts run out on the first landing. You invent a duke.",
+            "failure": "You walk them all into a disciplinary hearing.",
+            "critical_failure": "You lock the whole tour in the records room and take the only key home.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+        },
     ],
 }

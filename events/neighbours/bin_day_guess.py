@@ -64,5 +64,32 @@ EVENT = {
                 }
             ],
         },
+        {
+            "label": "Declare which bin it is",
+            "description": "You're Chief. It's whatever you say it is.",
+            "critical_success": "You're so right that the bin men stop to shake your hand.",
+            "success": "You point. Thirty bins roll out. The lorry's never been so happy.",
+            "mild_success": "Out goes what you said, and it's mostly right.",
+            "mild_failure": "You say 'one of the dark ones'. It's a ruling, of a sort.",
+            "failure": "You declare with great confidence, and the lorry drives straight past all of you.",
+            "critical_failure": "You declare green. It's black. There are calls for the sash.",
+            "key": "member_declare_bin",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

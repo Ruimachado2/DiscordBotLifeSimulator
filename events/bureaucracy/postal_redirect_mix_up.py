@@ -65,5 +65,29 @@ EVENT = {
             "effects": {"stress": "-S", "money": "-S"},
             "money_gained": {"critical_success": "+XS"},
         },
+        {
+            "label": "Look Dennis up",
+            "key": "member_look_dennis_up",
+            "description": "Somebody at work must have a Dennis on file.",
+            "critical_success": "You find the typing error that made Dennis, fix it, and Dennis sends a hamper for freeing him from your catalogues.",
+            "success": "Two clicks and the redirect's gone. Your post comes home.",
+            "mild_success": "You cancel it, though one gas bill has already emigrated.",
+            "mild_failure": "There are forty Dennis Pococks. You write to the wrong one.",
+            "failure": "Looking up members of the public for yourself is frowned upon. You're frowned upon.",
+            "critical_failure": "You redirect the whole council's post to Dennis. He is reading it now.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

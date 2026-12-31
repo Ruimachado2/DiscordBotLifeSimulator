@@ -99,5 +99,32 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"social": "-S"},
         },
+        {
+            "label": "Make a Chief's ruling on bunting",
+            "description": "Both ladders wait.",
+            "critical_success": "You rule so wisely that the two of them hug, on their ladders, which is quite dangerous and very moving.",
+            "success": "Your ruling's obeyed to the inch. The child with the flag salutes.",
+            "mild_success": "You rule, they grumble, up it goes.",
+            "mild_failure": "Red and white on even days. Somebody draws up a chart.",
+            "failure": "Your ruling is appealed before it's finished.",
+            "critical_failure": "You rule for beige. The street unites, against you.",
+            "key": "member_bunting_ruling",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

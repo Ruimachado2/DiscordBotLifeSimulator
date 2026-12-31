@@ -83,5 +83,32 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
+        {
+            "label": "Order a chime ceasefire",
+            "description": "All chimes down by sunset. Chief's orders.",
+            "critical_success": "They're so relieved somebody said it that they hand you the gong as a present.",
+            "success": "By sunset there's nothing but birdsong.",
+            "mild_success": "Most of them come down, with sighing.",
+            "mild_failure": "All but the cowbell comes down.",
+            "failure": "They agree, then each waits for the other to go first. It's very windy.",
+            "critical_failure": "They take down the chimes and buy drums.",
+            "key": "member_chime_ceasefire",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-L",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

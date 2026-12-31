@@ -82,5 +82,32 @@ EVENT = {
             "effects": {"money": "-XS", "stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-XS"},
         },
+        {
+            "label": "Call a lid parade",
+            "description": "Every lid, on the pavement, now.",
+            "critical_success": "Every lid's home in five minutes, and somebody's polished yours.",
+            "success": "A lid for every bin, and yours is handed to you first.",
+            "mild_success": "Lids are matched to bins. Nearly all of them.",
+            "mild_failure": "It takes all morning, and yours comes back cracked.",
+            "failure": "They parade in dressing gowns, and in a gust all the lids leave together.",
+            "critical_failure": "There's one lid too few, and it's decided that the Chief will go without.",
+            "key": "member_lid_parade",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

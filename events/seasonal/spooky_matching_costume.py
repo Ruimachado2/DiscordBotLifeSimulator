@@ -73,5 +73,23 @@ EVENT = {
                 }
             ],
         },
+        {
+            "label": "Nip off for her ladyship's old cape",
+            "key": "member_fetch_the_good_cape",
+            "description": "Three hundred years old. Nobody has that in a shop.",
+            "conditions": {"flags": ["member_vampires"]},
+            "critical_success": "You sweep back in and the room falls silent. The skeleton chef bows and hands you the prize voucher.",
+            "success": "Real velvet, real moth, real menace. Yours is the only costume anybody talks about.",
+            "mild_success": "It's splendid, though it smells strongly of trunk.",
+            "mild_failure": "It's so long that you spend the night being stood on.",
+            "failure": "Somebody spills punch down it. The cleaning bill is yours.",
+            "critical_failure": "The cape turns out to have views on parties, and marches you home.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"failure": "-S"},
+        },
     ],
 }

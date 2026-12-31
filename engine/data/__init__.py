@@ -10,6 +10,7 @@ with no rules in them.
     traits.py        flags that give a lasting bonus to some rolls
     tokens.py        personal tokens, favour, and the blessings and curses
     factions.py      the factions, and what their standings are called
+    memberships.py   faction stories, and the memberships they can end in
     moodlets.py      moods (mood_ flags) that wear off after a few days
     experiences.py   life experiences: things that happened (learning to
                      drive...), a record cards can check
