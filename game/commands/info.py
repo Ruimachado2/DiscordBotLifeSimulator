@@ -17,7 +17,7 @@ from ..identity import dress_embed, image_attachment
 from ..menus import MENU_KINDS, MENU_TEXT, menu_limit, visits_left
 from ..recap import current_recap, recap_embed
 from ..schedule import crazy_on, current_pace
-from ..text import status_text
+from ..text import add_long_field, status_text
 
 
 @bot.tree.command(name="status", description="Check the character's current statistics.")
@@ -41,7 +41,7 @@ async def status(interaction: discord.Interaction):
             "An admin can use /start to begin a new life."
         )
 
-    embed.add_field(name="Statistics", value=status_text(character), inline=False)
+    add_long_field(embed, "Statistics", status_text(character))
 
     unlocked = [
         engine.ACHIEVEMENTS_BY_ID[a]
@@ -51,7 +51,7 @@ async def status(interaction: discord.Interaction):
 
     embed.add_field(
         name=f"{EMOJI.ACHIEVEMENT} Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
-        value=", ".join(a["name"] for a in unlocked) or "None yet",
+        value=(", ".join(a["name"] for a in unlocked) or "None yet")[:1024],
         inline=False,
     )
 

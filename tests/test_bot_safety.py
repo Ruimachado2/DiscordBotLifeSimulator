@@ -10,7 +10,10 @@ import pytest
 
 pytest.importorskip("discord")
 
+import discord
+
 import database
+import engine
 from engine.types import Character
 from game import client, cycle, embeds, identity, text
 from game.commands import admin
@@ -195,3 +198,61 @@ def test_a_capital_letter_in_https_still_shows_the_picture() -> None:
     link = asyncio.run(identity.picture_from(image_url="Https://example.com/goose.png"))
 
     assert identity.image_attachment(link) == ("https://example.com/goose.png", None)
+
+
+def test_start_waits_for_the_last_results_to_finish(
+    channel: FakeChannel, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    order = []
+
+    async def reply(*args: object, **kwargs: object) -> None:
+        order.append("start answered")
+
+    interaction = SimpleNamespace(
+        channel=channel,
+        response=SimpleNamespace(defer=reply, send_message=reply),
+        followup=SimpleNamespace(send=reply),
+    )
+
+    async def run() -> None:
+        async with cycle.poll_lock():  # a death is still being posted
+            starting = asyncio.create_task(admin.start.callback(interaction))
+            await asyncio.sleep(0.01)
+            order.append("results posted")
+
+        await starting
+
+    asyncio.run(run())
+
+    assert order.index("results posted") == 1  # after the defer, before the rest
+    assert database.get_game_state()["active"]
+
+
+def test_a_very_long_status_runs_on_into_more_fields() -> None:
+    embed = discord.Embed()
+    lines = [f"line {n} " + "x" * 100 for n in range(30)]
+
+    text.add_long_field(embed, "Status", "\n".join(lines))
+
+    assert len(embed.fields) > 1
+    assert all(len(field.value or "") <= text.FIELD_MAX_CHARACTERS for field in embed.fields)
+    assert "\n".join(field.value or "" for field in embed.fields) == "\n".join(lines)
+
+
+def test_a_disaster_past_its_last_place_can_still_be_described(character: Character) -> None:
+    disaster, data = next(iter(engine.DISASTERS.items()))
+    database.set_disaster(disaster, len(data["spreads_to"]) + 1)
+    character["flags"] = [f"disaster_{disaster}"]
+
+    assert data["spreads_to"][-1] in (engine.disasters_text(character) or "")
+
+
+def test_an_embed_too_big_to_send_is_shortened() -> None:
+    embed = discord.Embed(title="The end")
+    for number in range(8):
+        embed.add_field(name=f"Part {number}", value="x" * text.FIELD_MAX_CHARACTERS)
+
+    text.fit_embed(embed)
+
+    assert len(embed) <= text.EMBED_MAX_CHARACTERS
+    assert len(embed.fields) == 8

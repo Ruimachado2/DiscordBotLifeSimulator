@@ -19,7 +19,14 @@ from .embeds import death_embed, life_story_embed, make_embed, results_embed
 from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
 from .identity import dress_embed, show_portrait
 from .schedule import crazy_hours_text, crazy_on, next_tick
-from .text import achievements_text, earned_text, status_text, upkeep_text
+from .text import (
+    achievements_text,
+    add_long_field,
+    earned_text,
+    fit_embed,
+    status_text,
+    upkeep_text,
+)
 from .views import VotingView, lucky_armed
 
 # How many names the "Voted for this" message has room for.
@@ -76,14 +83,25 @@ def crazy_notice(state, day):
     return None
 
 
+def poll_lock():
+    """
+    The current game's lock. Held while a poll is posted or closed: take
+    it for anything that mustn't happen in the middle of either.
+    """
+
+    return _poll_locks[database.current_game()]
+
+
 async def start_day(bot, channel):
     """Post a new poll, unless one is open. False if none was posted."""
 
-    async with _poll_locks[database.current_game()]:
-        return await _start_day(bot, channel)
+    async with poll_lock():
+        return await post_poll(bot, channel)
 
 
-async def _start_day(bot, channel):
+async def post_poll(bot, channel):
+    """start_day() for a caller that already holds poll_lock()."""
+
     state = database.get_game_state()
 
     if state["active"]:
@@ -194,7 +212,7 @@ async def finish_day(bot):
 
     asked_for = database.get_game_state()["message_id"]
 
-    async with _poll_locks[database.current_game()]:
+    async with poll_lock():
         # Closed, or replaced by a new poll (a veto), while waiting.
         if database.get_game_state()["message_id"] == asked_for:
             await _finish_day(bot)
@@ -297,7 +315,7 @@ async def _finish_day(bot):
     if report["vetoed"]:
         database.clear_predictions()  # guesses were for the event thrown away
         await veto(channel, state, event, day)
-        await _start_day(bot, channel)
+        await post_poll(bot, channel)
         return
 
     # The day has been played, so the poll is closed before anything is
@@ -352,13 +370,13 @@ async def _finish_day(bot):
 
             embed.add_field(name=f"{EMOJI.BIRTHDAY} Happy birthday!", value=text, inline=False)
 
-        embed.add_field(
-            name=f"{EMOJI.STATUS_UPDATE} Character status",
-            value=status_text(report["character_after"]),
-            inline=False,
+        add_long_field(
+            embed,
+            f"{EMOJI.STATUS_UPDATE} Character status",
+            status_text(report["character_after"]),
         )
 
-        await channel.send(**dress_embed(embed, report["character_after"]))
+        await channel.send(**dress_embed(fit_embed(embed), report["character_after"]))
 
 
 def blamed_text(blamed):
