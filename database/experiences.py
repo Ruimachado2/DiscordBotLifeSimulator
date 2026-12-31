@@ -4,9 +4,10 @@ for the life (learning to drive...), with the day each one happened.
 The list is in engine/data/experiences.py.
 """
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
+@remembered(dict)
 def get_experiences():
     """The character's life experiences as {id: day it happened}."""
 

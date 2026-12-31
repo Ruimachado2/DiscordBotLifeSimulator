@@ -6,7 +6,7 @@ an earlier one. The rules are in engine/consequences.py.
 
 import sqlite3
 
-from .connection import connect, current_game
+from .connection import connect, copy_named_rows, copy_rows, current_game, remembered
 from .history import without_game
 
 
@@ -27,6 +27,7 @@ def drop_cause(cause):
         db.execute("DELETE FROM causes WHERE game_id = ? AND cause = ?", (current_game(), cause))
 
 
+@remembered(copy_named_rows)
 def get_causes():
     """Every cause remembered in this life, as {cause: row}."""
 
@@ -68,6 +69,7 @@ def add_link(day, event_id, event_title, cause_day, cause_title, cause_option):
         )
 
 
+@remembered(copy_rows)
 def get_links():
     """Every day of this life that followed from an earlier choice, oldest first."""
 

@@ -1,8 +1,9 @@
 """The character's standing with each faction, for the current life."""
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
+@remembered(dict)
 def get_reputation():
     """{faction: standing} for the factions the character has dealt with."""
 

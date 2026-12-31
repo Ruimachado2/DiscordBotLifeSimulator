@@ -2,7 +2,7 @@
 Follow-up events waiting for their day.
 """
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
 def schedule_event(event_id, day):
@@ -13,6 +13,7 @@ def schedule_event(event_id, day):
         )
 
 
+@remembered(list)
 def get_scheduled():
     """Every waiting follow-up as (event_id, day), soonest first."""
 

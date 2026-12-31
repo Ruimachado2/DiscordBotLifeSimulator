@@ -27,27 +27,37 @@ def echoed_day(event: Event, character: Character) -> dict[str, Any] | None:
     if kind is None:
         return None
 
-    used = {
-        link["cause_day"]
-        for link in database.get_links()
-        if (card := get_event(link["event_id"])) and card.get("echo")
-    }
-    days = [
-        row
-        for row in database.get_days_by_outcome(
-            sorted(ECHO_OUTCOMES[kind]), character["day"] - DAYS_TO_ECHO
-        )
-        if row["day"] not in used
-        and (card := get_event(row["event_id"]))
-        and card["category"] in ECHO_CATEGORIES
-    ]
+    days = _echo_days(kind, character["day"] - DAYS_TO_ECHO)
 
     if not days:
         return None
 
     # The extreme ones are what people remember.
     extreme = [row for row in days if row["outcome"].startswith("Extreme")]
-    return random.Random(f"{character['day']}:{event['id']}").choice(extreme or days)
+    pick = random.Random(f"{character['day']}:{event['id']}").choice(extreme or days)
+    return dict(pick)
+
+
+@database.remembered(database.as_it_is)
+def _echo_days(kind: str, up_to_day: int) -> list[dict[str, Any]]:
+    """
+    The days a card of this kind could bring up. Every echo card asks on
+    every draw, so it's remembered until something is saved. Don't change
+    what it returns.
+    """
+
+    used = {
+        link["cause_day"]
+        for link in database.get_links()
+        if (card := get_event(link["event_id"])) and card.get("echo")
+    }
+    return [
+        row
+        for row in database.get_days_by_outcome(sorted(ECHO_OUTCOMES[kind]), up_to_day)
+        if row["day"] not in used
+        and (card := get_event(row["event_id"]))
+        and card["category"] in ECHO_CATEGORIES
+    ]
 
 
 def echo_values(event: Event, character: Character) -> dict[str, str]:

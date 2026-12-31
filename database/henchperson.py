@@ -3,9 +3,14 @@ The henchperson: their name and loyalty (engine/henchperson.py). Whether
 the character has one is a flag on the character (has_henchperson).
 """
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
+def _copy_hench(person):
+    return person.copy() if person else None
+
+
+@remembered(_copy_hench)
 def get_henchperson():
     """The henchperson as {"name", "loyalty"}, or None."""
 

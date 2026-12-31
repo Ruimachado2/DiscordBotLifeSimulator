@@ -18,6 +18,8 @@ in the middle, so sharing it is safe. `with connect() as db:` still saves
 the block's changes when it ends, or undoes them all on an error.
 """
 
+import functools
+import itertools
 import os
 import sqlite3
 import threading
@@ -42,6 +44,9 @@ _current_game: ContextVar[int] = ContextVar("current_game")
 # This thread's open connection, the database it is for, and how many
 # connect() blocks are open on it right now.
 _local = threading.local()
+
+# Numbers each opened connection and each undone change, for state_key().
+_changes_seen = itertools.count()
 
 
 def use(path, uri=False):
@@ -72,6 +77,7 @@ def _open():
         close()
         _local.db = sqlite3.connect(DB_PATH, uri=DB_IS_URI, cached_statements=CACHED_STATEMENTS)
         _local.where = where
+        _local.version = next(_changes_seen)
 
     return _local.db
 
@@ -98,9 +104,85 @@ def connect():
         else:
             yield db
 
+    except BaseException:
+        # The changes may be undone, which total_changes doesn't show.
+        _local.version = next(_changes_seen)
+        raise
+
     finally:
         _local.depth -= 1
         db.row_factory = row_factory
+
+
+def state_key():
+    """
+    A value that stays the same only while nothing saved can have changed:
+    this game, the rows this connection has written, and (data_version)
+    anything another connection has. For remembering what was read.
+    """
+
+    db = _open()
+    return (
+        current_game(),
+        _local.version,
+        db.total_changes,
+        db.execute("PRAGMA data_version").fetchone()[0],
+    )
+
+
+def remembered(copy):
+    """
+    For a function that only reads: keep what it returned until something
+    is saved, instead of asking the database again. copy makes the caller's
+    own copy, so changing it can't change what the next caller gets.
+    Lists given as arguments are fine.
+    """
+
+    def decorate(read):
+        memory = {}
+        saved_at = None
+
+        @functools.wraps(read)
+        def reader(*args, **kwargs):
+            nonlocal saved_at
+            now = state_key()
+
+            if now != saved_at:
+                memory.clear()
+                saved_at = now
+
+            key = (_hashable(args), _hashable(tuple(sorted(kwargs.items()))))
+
+            if key not in memory:
+                memory[key] = read(*args, **kwargs)
+
+            return copy(memory[key])
+
+        return reader
+
+    return decorate
+
+
+def _hashable(values):
+    return tuple(_hashable(v) if isinstance(v, (list, tuple)) else v for v in values)
+
+
+def as_it_is(value):
+    """For remembered(): the value can't be changed, so no copy is needed."""
+
+    return value
+
+
+def copy_rows(rows):
+    """For remembered(): a list of dicts."""
+
+    return [row.copy() for row in rows]
+
+
+def copy_named_rows(rows):
+    """For remembered(): a dict of dicts."""
+
+    return {name: row.copy() for name, row in rows.items()}
 
 
 def current_game():

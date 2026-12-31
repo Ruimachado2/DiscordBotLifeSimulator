@@ -23,7 +23,9 @@ from .types import Character, Conditions, Event, Option
 from .witch import frog_option
 
 
-def unmet_conditions(conditions: Conditions | None, character: Character) -> list[str]:
+def unmet_conditions(
+    conditions: Conditions | None, character: Character, first_only: bool = False
+) -> list[str]:
     """
     Readable reasons why conditions aren't met; empty if they are.
 
@@ -44,11 +46,17 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
     {"happened": [{"event": "id", "option": "key", "outcome": "win"}]}
                                          what did / didn't happen earlier
     {"not_happened": [...]}              in this life (past.py)
+
+    first_only stops at the first field that isn't met, for when only
+    "yes or no" is wanted (meets_conditions()).
     """
 
     reasons: list[str] = []
 
     for field, rule in (conditions or {}).items():
+        if first_only and reasons:
+            return reasons
+
         if field == "flags":
             # {"flags": ["abducted", "-famous"]}: needs abducted, not famous.
             have = set(character.get("flags", []))
@@ -134,6 +142,9 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
 
     # {"happened": [...]} and {"not_happened": [...]}: what happened earlier
     # in this life (past.py).
+    if first_only and reasons:
+        return reasons
+
     if conditions and ("happened" in conditions or "not_happened" in conditions):
         reasons += past_problems(
             conditions.get("happened"), conditions.get("not_happened"), character
@@ -143,7 +154,22 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
 
 
 def meets_conditions(conditions: Conditions | None, character: Character) -> bool:
-    return not unmet_conditions(conditions, character)
+    if not conditions:
+        return True
+
+    # Most cards that are ruled out are ruled out by a flag, and that is
+    # by far the quickest thing to check, so it goes first.
+    if "flags" in conditions:
+        have = character.get("flags", [])
+
+        for flag in conditions["flags"]:
+            if flag.startswith("-"):
+                if flag[1:] in have:
+                    return False
+            elif flag not in have:
+                return False
+
+    return not unmet_conditions(conditions, character, first_only=True)
 
 
 def option_blockers(option: Option, character: Character) -> list[str]:
@@ -158,10 +184,20 @@ def option_blockers(option: Option, character: Character) -> list[str]:
     return reasons
 
 
+def can_pick(option: Option, character: Character) -> bool:
+    """not option_blockers(), without working out every reason."""
+
+    if not meets_conditions(option.get("conditions"), character):
+        return False
+
+    cost = money_cost(option, character)
+    return not cost or character["money"] >= cost
+
+
 def real_options(event: Event, character: Character) -> list[Option]:
     """The event's own options the character can pick right now."""
 
-    return [option for option in event["options"] if not option_blockers(option, character)]
+    return [option for option in event["options"] if can_pick(option, character)]
 
 
 def fate_offered(event: Event, character: Character) -> bool:
