@@ -59,5 +59,38 @@ EVENT = {
             "critical_failure": "You go in so far that someone rings the council. They put a second cone in, next to you.",
             "effects": {"stress": "-S"},
         },
+        {
+            "label": "Move it up the list",
+            "key": "member_move_it_up_the_list",
+            "description": "Who'd notice? It's only line 4,000.",
+            "critical_success": "It's filled by breakfast, the whole road's resurfaced by lunch and the neighbours name the smooth bit after you.",
+            "success": "You slide it to the top. A lorry arrives the next morning.",
+            "mild_success": "It moves up to line twelve. That's practically tomorrow.",
+            "mild_failure": "You move it down by mistake. Line 9,000 has good company.",
+            "failure": "Somebody upstairs notices your road getting ideas. There's a note on your desk.",
+            "critical_failure": "You move the pothole, not the job. There's now one outside Ms Hartigan's house.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "conduct": "shifty",
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "standing": {
+                "critical_success": {
+                    "neighbours": "+2",
+                },
+                "success": {
+                    "neighbours": "+1",
+                },
+            },
+        },
     ],
 }

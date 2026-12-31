@@ -55,7 +55,7 @@ def play_through(folder: str, roll: int | None) -> list[str]:
         # What day.py does with flags and follow-ups, without the rest of the day.
         flags = engine.apply_flag_changes(
             character["flags"],
-            [*result["sets"].get("flags", []), *event.get("sets", {}).get("flags", [])],
+            [*result["flag_changes"], *event.get("sets", {}).get("flags", [])],
         )
         database.set_character(flags=flags)
         booked = engine.book_chain_events(event["id"], option, result["outcome"], character["day"])

@@ -10,7 +10,7 @@ EVENT = {
     "id": "treasure_sofa",
     "title": "Down the Back of the Sofa",
     "description": "You lose a coin down the back of the sofa and go in after it, up to the shoulder. There's the coin. There's another hand, briefly. And there's a piece of old paper, torn on two sides, with a compass on it and the word NORTH.\n\nIt's a quarter of a map. The sofa doesn't want to let go of it.",
-    "weight": 2.5,
+    "weight": 3,
     "conditions": {"flags": ["-map_piece_north", "-treasure_dug"]},
     "options": [
         {

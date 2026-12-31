@@ -10,7 +10,7 @@ EVENT = {
     "id": "treasure_gull",
     "title": "Finders, Keepers",
     "description": "A gull lands on the wall next to you with half a sandwich and a torn bit of old map. There's a big S on it, for SOUTH, and a drawing of a chest with rays coming out of it.\n\nThe gull looks at you. It looks at the map. It has seen that you've seen.",
-    "weight": 2.5,
+    "weight": 3,
     "conditions": {"flags": ["-map_piece_south", "-treasure_dug"]},
     "options": [
         {

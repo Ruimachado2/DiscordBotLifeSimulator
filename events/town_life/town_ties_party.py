@@ -57,5 +57,32 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "standing": {"critical_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
         },
+        {
+            "label": "Announce that the Chief's plan is final",
+            "description": "No swapping.",
+            "critical_success": "The plan's so well obeyed that the two of them pass each other the salt. People talk of it for weeks.",
+            "success": "Everyone sits where told, and it goes beautifully.",
+            "mild_success": "Nobody moves. It's a quiet supper.",
+            "mild_failure": "They stay put and throw looks.",
+            "failure": "They both swap anyway, and end up elbow to elbow.",
+            "critical_failure": "They move your own chair out to the pavement.",
+            "key": "member_chiefs_seating",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

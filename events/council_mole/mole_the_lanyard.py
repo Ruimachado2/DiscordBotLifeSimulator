@@ -1,0 +1,121 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   mole_the_hatch [council_mole/mole_the_hatch.py]: any option except pull_down_the_shutter (next day)
+# May book:
+#   mole_the_file [council_mole/mole_the_file.py]: any option except hand_in_your_sticker (next day), if its conditions hold
+# --- End of story links ---
+
+# The Mole, part four: earning a lanyard (mole_lanyard opens a way at the
+# end). Every option but giving notice leads to mole_the_file.
+
+_DONE = [
+    "-mole_moustache",
+    "-mole_reference",
+    "-mole_suspected",
+    "-mole_tea",
+    "-mole_street_knows",
+    "-mole_lanyard",
+    "-mole_copy",
+]
+
+EVENT = {
+    "id": "mole_the_lanyard",
+    "title": "The Lanyard",
+    "description": "All you've had so far is a sticker that says VISITOR. The filing rooms need a lanyard.\n\nMs Hartigan says a lanyard is not given, it's earned, and opens a drawer full of them.",
+    "faction": "council",
+    "stages": ["young_adult", "adult", "senior"],
+    "once": True,
+    "conditions": {"form": "human"},
+    "after": [
+        {"event": "mole_the_hatch", "option": "do_the_voice"},
+        {"event": "mole_the_hatch", "option": "be_unhelpful"},
+        {"event": "mole_the_hatch", "option": "let_him_in_on_it"},
+    ],
+    "options": [
+        {
+            "label": "Stamp four hundred forms",
+            "key": "stamp_the_forms",
+            "description": "Straight, firm and in the box.",
+            "critical_success": "Four hundred, every one in the box. Ms Hartigan lowers a lanyard over your head in front of the whole floor.",
+            "success": "Your wrist will never be the same, but the lanyard's yours.",
+            "mild_success": "Some of the stamps are upside down. You get a lanyard with a slight fray.",
+            "mild_failure": "You stamp your own sleeve more than anything. No lanyard. Keep the sticker.",
+            "failure": "You've been stamping REFUSED on birthday requests for the mayor. No lanyard, and a long look.",
+            "critical_failure": "The stamp flies off and marks Ms Hartigan's forehead VOID. No lanyard. Possibly ever.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["mole_lanyard"]},
+            "failure_sets": {"flags": ["mole_suspected"]},
+        },
+        {
+            "label": "Sit through the Lanyard Committee",
+            "key": "sit_through_committee",
+            "description": "Item one is the minutes of item one.",
+            "critical_success": "You second something without knowing what it was. It passes. You're given a lanyard and a small budget of biscuits.",
+            "success": "You stay upright and nod in the right places for three hours. The lanyard is carried unanimously.",
+            "mild_success": "You're awarded a lanyard under Any Other Business, as people are putting their coats on.",
+            "mild_failure": "The meeting runs out of time just before your item. Keep the sticker.",
+            "failure": "You're caught doodling your street with a sad face. No lanyard, and somebody takes the doodle.",
+            "critical_failure": "You wake to find you've voted against yourself. It's minuted, with your snores.",
+            "checks": {"stress": -1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["mole_lanyard"]},
+            "failure_sets": {"flags": ["mole_suspected"]},
+        },
+        {
+            "label": "Laminate one yourself",
+            "key": "laminate_your_own",
+            "description": "A bootlace and the machine in the corner.",
+            "conduct": "shifty",
+            "critical_success": "Yours is so much better than the real ones that Ms Hartigan asks you to do the whole department.",
+            "success": "It's shiny, it swings and every door opens to it. Nobody reads the small print, which says 'Lesley Is Great'.",
+            "mild_success": "It's a bit warm and bent, but it passes at a distance.",
+            "mild_failure": "The bootlace goes through the machine first. You're left with a flat bootlace.",
+            "failure": "The machine jams and smokes. The photo of you melts into someone who looks very guilty.",
+            "critical_failure": "You laminate your real payslip from somewhere else into it. Ms Hartigan reads it with interest.",
+            "checks": {"intelligence": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "intelligence": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["mole_lanyard"]},
+            "failure_sets": {"flags": ["mole_suspected"]},
+        },
+        {
+            "label": "Let your tea speak for you",
+            "key": "let_your_tea_speak",
+            "description": "One sugar, stirred anticlockwise.",
+            "conditions": {"flags": ["mole_tea"]},
+            "critical_success": "Ms Hartigan hands you the gold lanyard, kept for people who retire or die.",
+            "success": "The lanyard arrives before the mug's half empty.",
+            "mild_success": "You get a lanyard, on condition that there's a biscuit next time.",
+            "mild_failure": "The milk's on the turn. The lanyard goes back in the drawer.",
+            "failure": "You've made it in the wrong mug. Some things can't be undone.",
+            "critical_failure": "You spill it in the lanyard drawer. All of them. Everybody knows who.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["mole_lanyard"]},
+            "failure_sets": {"flags": ["mole_suspected"]},
+        },
+        {
+            "label": "Hand in your sticker",
+            "key": "hand_in_your_sticker",
+            "description": "Nobody should want a lanyard this much.",
+            "critical_success": "You resign with such dignity that there's a whip-round. You go home with a garden voucher and your own name.",
+            "success": "You peel off the sticker and walk out as yourself. It feels lovely.",
+            "mild_success": "You leave. The sticker stays on your jumper for a week.",
+            "mild_failure": "There's a form for leaving, and you fill it in as Lesley. You're free, roughly.",
+            "failure": "The street hears you gave up before the file, and isn't impressed.",
+            "critical_failure": "You resign with a speech, using your real name. Everybody hears both halves of it.",
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "standing": {
+                "failure": {"neighbours": "-1"},
+                "critical_failure": {"neighbours": "-1", "council": "-1"},
+            },
+            "choice_sets": {"flags": _DONE},
+        },
+    ],
+}

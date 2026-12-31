@@ -603,12 +603,12 @@ can start a house hunting vote with `/home`:
 |---|---|---|
 | Move into a shared flat | 25 | living with your parents |
 | Rent a place of your own | 50 | a job |
-| Buy a house | 200 | a job |
+| Buy a house | 235 | a job |
 | Offer your parents board | 10, then 3 a day | living with your parents |
 | Move back in with your parents | 5 | age 45 or under |
 
 (From age 25 these costs are half as much again, like other prices,
-except the house, which is always 200.) Homeowners can't be evicted.
+except the house, which is always 235.) Homeowners can't be evicted.
 
 #### Parents losing patience
 
@@ -621,7 +621,7 @@ goes half as fast.
 | 20 days | Flat listings start turning up on your pillow |
 | 45 days | They charge board: 2 a day (not if you already pay, or have no money) |
 | 75 days | House rules: −1 happiness and +1 stress every day |
-| 110 days | They change the locks, and you move into a shared flat |
+| 92 days | They change the locks, and you move into a shared flat |
 
 Moving out resets their patience.
 
@@ -1135,7 +1135,7 @@ life is for:
 |---|---|
 | 💎 Make a fortune | Earn a wage • save 200 money • save 500 • save 1,000 |
 | 🏡 Raise a family | Find someone • leave the parents' house • get married • have a child |
-| 🎗️ Be the pride of the town | Standing 3+ with the neighbours • standing 3+ with the council • social 65+ • standing 6+ with either, or win the election |
+| 🎗️ Be the pride of the town | Standing 5+ with the neighbours • standing 5+ with the council • social 70+ • standing 8+ with either, or win the election |
 | 🗝️ Get to the bottom of this town | Meet somebody who can't be explained • standing 4+ with the frogs, the appliances, the cult or Grizelda • bring something odd home • be changed by it |
 | 🧭 Have a great adventure | Learn to drive • fitness 65+ • live somewhere of your own choosing • see somewhere else |
 
@@ -1526,6 +1526,32 @@ At **4 or more**, a faction pays friendly visits; at **−4 or less**, it
 makes trouble. Being Honoured earns **Pillar of the Community**; being
 hated by two factions at once earns **Public Enemy**.
 
+### Joining a faction 🗝️
+
+Once in a while, somebody you stand out with starts a long story with you,
+one card every day or two. You get **at most one of these in a life**, and
+most lives get none. At the end you might belong to them.
+
+| Story | Starts when you're an adult and | If you win through |
+|---|---|---|
+| 📋 **The Mole**: go undercover at the council | the council likes you (+3 or more) | **On the Council staff**: +1 on intelligence rolls, +1 money and +1 stress a day |
+| 🏡 **The War of the Wheelie Bins**: a long, epic war with the street | the neighbours hate you (−4 or worse) | **Chief of the Street**: +1 on social rolls, +1 social and +1 stress a day |
+| 🧛 **By Invitation**: run a vampire household | you've done the vampires a good turn | **Of the Household**: −1 stress and −1 social a day |
+| 🐸 **The Pond Party**: frog politics | you've done the frogs a good turn | **Ambassador to the Pond**: +1 happiness and −1 money a day |
+
+- Early in each story you can walk away. Your choices along the way open
+  or close choices later, and the ending can be lost.
+- **In the war, every fight counts.** Winning a battle improves your odds of
+  claiming the street at the end, and losing one hurts them. The last great
+  battle counts twice, and it matters whether you came armed. It can add up to
+  +3, or take away up to 3. A weapon also gives +1 in the battles it suits: the
+  armour in a charge, say, or the hose from your window.
+- Members get **extra choices** on some ordinary events.
+- Members have duties too: a card that comes round now and then. You can
+  hand your membership back there, and a natural 1 on some of its choices
+  gets you thrown out.
+- Membership ends with the life, like everything else.
+
 ### The altar of Grizelda 🗿
 
 Deep in the woods is the altar of **Grizelda, Goddess of Small
@@ -1884,6 +1910,29 @@ you, saying "you too" to a waiter, a delivery "between 7 and 9", tubs with
 no lids, scissors sealed in a packet, a wet sock, holding a door too
 early, a second goodbye and a roll of tape with no end. Little is at
 stake, though not everyone you cross forgets it.
+
+### The giant snail 🐌
+
+Once in a life, a snail the size of a bull parks across the high street. Coax
+it away, report it, ride it or talk to it. If your lettuce goes wrong it
+follows you home and fills the front garden, where a friendship can end nicely
+and a falling-out with it can start a snail infestation. If you once adopted
+Gordon the snail, having a quiet word with the big one may go a little
+differently.
+
+### The top hats 🎩
+
+Once in a life, a man comes selling very tall top hats. It runs over four days:
+
+1. Buy one (costs money), try to run off with one, turn him down or ask
+   about them.
+2. Half the street has one. Wear yours, buy one late, go without or wear a
+   saucepan.
+3. The hats start humming and growing.
+4. He comes back to collect what's in them. Hand yours over for a few coins,
+   send the lot into the sea, or try to keep yours.
+
+A kept hat is an item: +1 on social rolls.
 
 ### The goose lodger
 
@@ -2284,6 +2333,21 @@ can't stop it, it lets you out in Sub-Basement 9.
 
 In all six, if you try to leave and fail, you get another chance **2 days
 later**. If you choose to stay, it's **3 days later**.
+
+### The frozen town 🧊
+
+A white cat with blue stripes and three blue eyes turns up once in a while.
+Stroke it, feed it or follow it and you faint, and wake with the whole town
+under ice. You can try not looking at its eyes: if that works, you stay home.
+
+- Time stands still: no ageing, no bills and nobody notices you're gone.
+- −1 on rolls that check health, and a little stress every day.
+- After 3 days you can find the cat again at the end of the pier. If you don't
+  get home, you can try again 2 days later.
+- Feeding the cat on the way in, or owning the forever-warm pebble, gives you
+  an extra way out.
+
+It happens once in a life.
 
 ### Away with the mushrooms 🍄
 
@@ -2930,6 +2994,10 @@ need finding.
 | They Walk Among Us | Spot who has been swapped for an alien |
 | X Marks the Spot | Dig up the buried treasure |
 | Good Manners | Join the Order of the Left Spoon |
+| The Lanyard | Get taken on by the council you went in to spy on |
+| Chief of the Street | Win the war with the neighbours |
+| Of the Household | Be welcomed into a vampire household |
+| Ambassador to the Pond | Speak for the frogs |
 | A Good Judge of Hats | Be right about the charming stranger |
 | As Good as Your Word | Win the wager over the hedge |
 | Nobody's Been Anywhere | Be there when the town goes quiet |

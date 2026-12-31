@@ -134,5 +134,32 @@ EVENT = {
                 ],
             },
         },
+        {
+            "label": "Put the street on snail patrol",
+            "description": "A Chief doesn't pick up snails in person.",
+            "critical_success": "The whole street weeds, trims and marches the snails home. The judges have never seen a lawn like it.",
+            "success": "Norris is met at your gate by six neighbours with torches. Your lawn wins.",
+            "mild_success": "Your lawn's guarded all night and comes a decent second.",
+            "mild_failure": "They get most of the snails. The snails keep the backpacks.",
+            "failure": "Half the patrol turns out to be loyal to Norris. They bring more snails.",
+            "critical_failure": "The patrol tramples the lawn flat. Norris wins for the twelfth year.",
+            "key": "member_street_snail_patrol",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

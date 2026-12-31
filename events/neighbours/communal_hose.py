@@ -59,5 +59,32 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S"},
         },
+        {
+            "label": "Order the owner to step forward",
+            "description": "In your Chief voice.",
+            "critical_success": "Both ends own up, and it turns out they've not spoken since the hose began. You've reunited them.",
+            "success": "The owner's out in seconds, apologising, and waters your garden to make up.",
+            "mild_success": "A man at the end owns up, and coils it sulkily.",
+            "mild_failure": "Somebody mutters that it's their cousin's. It's a lead.",
+            "failure": "Thirty doors shut as one.",
+            "critical_failure": "The owner steps forward. It's you. You'd forgotten.",
+            "key": "member_order_hose_home",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

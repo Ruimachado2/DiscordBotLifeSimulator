@@ -78,5 +78,33 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "money_gained": {"mild_failure": "+S", "critical_success": "+M"},
         },
+        {
+            "label": "Take the staff stairs",
+            "key": "member_take_the_staff_stairs",
+            "description": "There's a short way. It's behind the mop.",
+            "critical_success": "Your file's in the tea room, propping a window, with a forgotten back payment clipped to it.",
+            "success": "Four steps behind the mop and there you are. The pension starts again.",
+            "mild_success": "You find your file, slightly mopped. The pension starts again.",
+            "mild_failure": "The staff stairs only go to the staff toilet.",
+            "failure": "The door swings shut behind you. You're let out at home time.",
+            "critical_failure": "You knock over the master index. Nobody will be found again this year, you included.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "difficulty": "easy",
+            "effects": {
+                "money": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "income": "+2",
+            },
+        },
     ],
 }

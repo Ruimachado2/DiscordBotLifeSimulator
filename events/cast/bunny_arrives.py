@@ -13,7 +13,7 @@ EVENT = {
     ),
     "conditions": {"cast": {"bunny": "unmet"}, "gloom": {"min": 1}},
     "stages": ["young_adult", "adult", "senior"],
-    "weight": 18,
+    "weight": 24,
     "options": [
         {
             "label": "Wave back",

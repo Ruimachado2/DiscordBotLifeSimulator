@@ -28,6 +28,7 @@ from .data.constants import (
 from .depression import depression_modifiers, is_depressed
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
+from .hedge_war import war_modifiers
 from .helpers import stat_value
 from .partner import compatibility_modifiers, juggling_modifiers
 from .personality import personality_modifiers
@@ -123,6 +124,8 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
 
     # The song contest's final: every faction's jury has had its say.
     modifiers += jury_modifiers(option)
+    # The bin war: weapons in battle, and the war record at the summit.
+    modifiers += war_modifiers(option, character)
 
     # Doing what they're known for, or the opposite.
     modifiers += conduct_modifiers(option, character)

@@ -57,5 +57,32 @@ EVENT = {
             "effects": {"stress": "-S", "health": "+S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Declare a doorbell curfew",
+            "description": "No marches after nine.",
+            "critical_success": "They're so keen to please that they record a lullaby version, just for you.",
+            "success": "Not a note after nine. You sleep like a Chief.",
+            "mild_success": "The doorbell stops at nine. Mostly.",
+            "mild_failure": "It's turned down to a very quiet march, which is somehow worse.",
+            "failure": "They say the curfew doesn't apply to marches, and there's no rule to say it does.",
+            "critical_failure": "They obey, and replace it after nine with a hunting horn.",
+            "key": "member_doorbell_curfew",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

@@ -97,5 +97,34 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-S"},
         },
+        {
+            "label": "Go in by the staff door",
+            "key": "member_use_the_staff_door",
+            "description": "Your lanyard has places to be.",
+            "critical_success": "You're through, served and back out with a custard slice before Geoffrey's owner has blinked. You bring him one too.",
+            "success": "The staff door swings open and there's your ticket on the side. Lovely.",
+            "mild_success": "You get in, but have to help with the washing up before anybody'll serve you.",
+            "mild_failure": "The door code changed on Monday. You press buttons in front of the whole queue.",
+            "failure": "Somebody spots you and gives you a shift on the window. The queue is all yours now.",
+            "critical_failure": "The man with the tent sees you sneak in. The queue turns as one, and it remembers.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "standing": {
+                "critical_failure": {
+                    "neighbours": "-1",
+                },
+            },
+        },
     ],
 }

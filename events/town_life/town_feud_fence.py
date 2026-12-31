@@ -34,5 +34,32 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Order them to shake hands",
+            "description": "You're Chief of the Street.",
+            "critical_success": "They shake hands and find that neither can remember what it was about.",
+            "success": "Orders are orders. They shake hands and swap cuttings.",
+            "mild_success": "They shake, grimly, and go indoors.",
+            "mild_failure": "They touch fingertips and call it done.",
+            "failure": "They remind you, both at once, that they didn't vote for you.",
+            "critical_failure": "They shake hands, then agree that the real problem is you.",
+            "key": "member_chiefs_truce",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

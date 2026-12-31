@@ -866,6 +866,16 @@ class Faction(TypedDict):
     involved_when: NotRequired[list[dict[str, Any]]]
 
 
+class Membership(TypedDict):
+    """A faction story that can end with belonging to it (data/memberships.py)."""
+
+    flag: str
+    folder: str
+    first_card: str
+    conditions: dict[str, Any]
+    chance_per_day: float
+
+
 class CastRole(TypedDict):
     """Someone in the recurring cast (data/cast.py)."""
 

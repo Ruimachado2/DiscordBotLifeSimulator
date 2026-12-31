@@ -73,5 +73,30 @@ EVENT = {
             "checks": {"stress": 1, "happiness": 1},
             "effects": {"stress": "-S", "happiness": "-S"},
         },
+        {
+            "label": "Show him your lanyard",
+            "key": "member_show_your_lanyard",
+            "description": "Colleague to colleague.",
+            "critical_success": "He goes pale, apologises to a senior member of Room 4 and drops you two bands to be safe.",
+            "success": "'Oh, you're one of us,' he says, and puts the measure away. Down a band.",
+            "mild_success": "He knocks a little off, as long as you'll sign his leaving card.",
+            "mild_failure": "He's from a rival floor. He measures everything twice.",
+            "failure": "He reports you for pulling rank. The hallway is declared very aspirational.",
+            "critical_failure": "Ms Hartigan is his aunt's bowls partner, and hears the whole thing by teatime. So does Payroll.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "money": "+S",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "money": "-S",
+            },
+        },
     ],
 }

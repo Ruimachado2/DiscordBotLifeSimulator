@@ -10,6 +10,7 @@ with no rules in them.
     traits.py        flags that give a lasting bonus to some rolls
     tokens.py        personal tokens, favour, and the blessings and curses
     factions.py      the factions, and what their standings are called
+    memberships.py   faction stories, and the memberships they can end in
     moodlets.py      moods (mood_ flags) that wear off after a few days
     experiences.py   life experiences: things that happened (learning to
                      drive...), a record cards can check
@@ -26,6 +27,7 @@ with no rules in them.
     consequences.py  words and scores for showing which choices mattered
     crossovers.py    systems meeting: two states that change rolls and
                      draws together, and what people react to
+    hedge_war.py     the bin war: what battles and weapons are worth
     song_contest.py  the song contest's juries, and what standing is worth
     wishes.py        the wants and fears a character can have
     town_stories.py  the impostor, the treasure map, the Order, the charming

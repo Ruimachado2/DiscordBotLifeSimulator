@@ -100,5 +100,32 @@ EVENT = {
             "failure_effects": {"social": "-M", "stress": "+S"},
             "standing": {"critical_success": {"council": "+1"}},
         },
+        {
+            "label": "Rule on the cone",
+            "description": "The cone answers to you now.",
+            "critical_success": "They move the cone, paint your name on the space and apologise to your visitors.",
+            "success": "The cone's lifted without a murmur, and your visitors are back.",
+            "mild_success": "The cone moves a yard. That's justice.",
+            "mild_failure": "You rule that it may stay on weekdays. No one's sure which are which.",
+            "failure": "Your ruling's read, and a second cone appears beside the first.",
+            "critical_failure": "You rule that nobody may park there, and you've been parked there all along.",
+            "key": "member_cone_by_decree",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

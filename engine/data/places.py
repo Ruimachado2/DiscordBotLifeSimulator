@@ -154,6 +154,17 @@ PLACES: dict[str, Place] = {
         "daily": {"happiness": 2, "stress": -1, "money": -4, "fitness": -1},
         "abroad": True,
     },
+    # The frozen town (events/frozen_town/), from meeting the striped cat.
+    # The same streets under ice, with time stopped; the way out is to find
+    # the cat again.
+    "frozen_town": {
+        "name": "In the frozen town",
+        "emoji": "🧊",
+        "description": "Home under ice, with everyone stopped mid-step: -1 on health rolls, a little stress every day",
+        "checks": {"health": -1},
+        "daily": {"stress": 1},
+        "time_stands_still": True,
+    },
     # Sub-Basement 9 (events/sub_basement/), under the council offices. The
     # way out needs three stamps (the "stamp_" flags), or a week's wait.
     "sub_basement": {
