@@ -4,6 +4,7 @@ with the vampires, the frogs, the council, the neighbours, the gym chads, the
 appliances and the cult, and how card outcomes change it.
 """
 
+from functools import cache
 from typing import cast
 
 import database
@@ -27,7 +28,11 @@ def faction_of(event: Event) -> str | None:
     if "faction" in event:
         return event["faction"]
 
-    category = event.get("category", "")
+    return _faction_of_category(event.get("category", ""))
+
+
+@cache
+def _faction_of_category(category: str) -> str | None:
     return next((key for key, f in FACTIONS.items() if category in f["categories"]), None)
 
 

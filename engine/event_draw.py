@@ -5,7 +5,8 @@ and the weighted draw.
 
 import random
 from collections.abc import Container, Iterable, Mapping
-from typing import NamedTuple
+from functools import cache
+from typing import NamedTuple, cast
 
 import database
 from events import EVENTS, get_event
@@ -38,10 +39,10 @@ from .menus import menu_of
 from .mutations import can_mutate
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
-from .places import fits_place, is_home
+from .places import HOME, fits_place, is_home
 from .stages import fits_age, fits_form, stage_of
 from .storyteller import STORYTELLER_CARD, needs_storyteller
-from .types import Character, Event
+from .types import Character, Event, Season, Trait
 from .wanted import ambush_event
 from .wishes import wish_categories
 
@@ -186,6 +187,21 @@ _ALWAYS_HAS_OPTIONS = {
 }
 
 
+@cache
+def drawable_for(age: int, form: str, place: str) -> list[Event]:
+    """
+    The drawable cards for this age, form and place, in card order. These
+    rules only depend on the three, so they're sifted once for each.
+    """
+
+    character = cast(Character, {"age": age, "form": form, "place": place})
+    return [
+        event
+        for event in _DRAWABLE
+        if fits_age(event, age) and fits_form(event, character) and fits_place(event, character)
+    ]
+
+
 def has_enough_options(event: Event, character: Character) -> bool:
     """Would the poll have at least two options of the event's own?"""
 
@@ -255,7 +271,10 @@ def eligible_events(
     if followup:
         return [followup], "follow-up"
 
-    possible = [event for event in _DRAWABLE if can_happen(event, character, happened)]
+    in_reach = drawable_for(
+        character["age"], character.get("form", "human"), character.get("place", HOME)
+    )
+    possible = [event for event in in_reach if can_happen(event, character, happened)]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
 
@@ -316,11 +335,14 @@ def draw_state(character: Character) -> DrawState:
     wished = wish_categories()
     boosts = crossover_weights(character)
 
+    traits = traits_of(character)
+    season = current_season()
+
     return DrawState(
         recent=recent,
         recent_categories={event.get("category") for event in recent_events if event},
         category_weights={
-            category: category_weight(category, character, wished, boosts)
+            category: category_weight(category, character, wished, boosts, traits, season)
             for category in _CATEGORIES
         },
         causes=database.get_causes(),
@@ -339,6 +361,8 @@ def category_weight(
     character: Character,
     wished: Container[str],
     boosts: Mapping[str, float],
+    traits: list[tuple[str, Trait]],
+    season: Season | None,
 ) -> float:
     """
     How much likelier events of this category are for this character: the
@@ -348,15 +372,13 @@ def category_weight(
 
     weight = personality_weight(category, character)
 
-    for _, trait in traits_of(character):
+    for _, trait in traits:
         weight *= 1 + trait.get("categories", {}).get(category, 0)
 
     weight *= boosts.get(category, 1)
 
     if category in wished:
         weight *= 1 + WISH_EXTRA_WEIGHT
-
-    season = current_season()
 
     if season:
         weight *= season["categories"].get(category, 1)

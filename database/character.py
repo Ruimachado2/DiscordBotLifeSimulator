@@ -5,7 +5,7 @@ The character: reading it, changing its stats and fields, and ageing it.
 import sqlite3
 from typing import TYPE_CHECKING, cast
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 if TYPE_CHECKING:
     # Only for type checks: importing the engine here for real would be circular.
@@ -24,6 +24,11 @@ BOUNDED_STATS = (
 )
 
 
+def _copy_character(character):
+    return {**character, "flags": character["flags"].copy()}
+
+
+@remembered(_copy_character)
 def get_character() -> "Character":
     with connect() as db:
         db.row_factory = sqlite3.Row

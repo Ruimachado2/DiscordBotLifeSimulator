@@ -13,6 +13,7 @@ nothing"), and a choice only happens if more than half of the votes
 picked it. It rolls the dice like any option, but doesn't use up a day.
 """
 
+from functools import cache
 from typing import Any, cast
 
 import database
@@ -37,7 +38,7 @@ from .investments import sync_investments
 from .marks import note_marks
 from .moodlets import sync_moodlets
 from .names import name_best_friend, name_partner, personalise_event
-from .options import option_blockers, unmet_conditions
+from .options import meets_conditions, option_blockers
 from .places import fits_place, moved
 from .rolls import resolve_option, vote_modifiers
 from .stages import fits_age, fits_form
@@ -62,8 +63,9 @@ def menu_of(event: Event) -> str | None:
     return None
 
 
+@cache
 def menu_cards(kind: str) -> list[Event]:
-    """The cards whose options make up this menu."""
+    """The cards whose options make up this menu (they don't change while the game runs)."""
 
     return [event for event in EVENTS if _marked(event, kind)]
 
@@ -85,7 +87,7 @@ def menu_entries(kind: str, character: Character) -> list[Option]:
             not fits_age(card, character["age"])
             or not fits_form(card, character)
             or not fits_place(card, character)
-            or unmet_conditions(card.get("conditions"), character)
+            or not meets_conditions(card.get("conditions"), character)
         ):
             continue
 

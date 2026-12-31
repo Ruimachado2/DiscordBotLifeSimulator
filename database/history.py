@@ -4,7 +4,7 @@ What happened each day: the story so far and past events.
 
 import sqlite3
 
-from .connection import connect, current_game
+from .connection import as_it_is, connect, copy_rows, current_game, remembered
 
 
 def without_game(row):
@@ -53,6 +53,7 @@ def save_history(
         )
 
 
+@remembered(dict)
 def get_recent_days(since_day):
     """{event_id: last day it happened} for events from since_day on."""
 
@@ -65,6 +66,7 @@ def get_recent_days(since_day):
         return dict(rows)
 
 
+@remembered(as_it_is)
 def has_happened(event_id, option_key=None, outcomes=None, since_day=None):
     """
     Whether this event happened in the current life: with this option
@@ -104,6 +106,7 @@ def last_outcome(event_id, option_key):
     return row[0] if row else None
 
 
+@remembered(copy_rows)
 def get_days_by_outcome(outcomes, up_to_day):
     """The channel's own picks up to a day that ended in one of these outcomes, oldest first."""
 
@@ -154,6 +157,7 @@ def count_events(event_ids):
         ).fetchone()[0]
 
 
+@remembered(copy_rows)
 def get_history():
     with connect() as db:
         db.row_factory = sqlite3.Row
