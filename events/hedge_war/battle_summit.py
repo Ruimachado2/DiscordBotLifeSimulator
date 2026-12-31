@@ -14,7 +14,7 @@
 EVENT = {
     "id": "battle_summit",
     "title": "The Street Summit",
-    "description": "The village hall. A trestle table, a tea urn and both sides in their least damaged cardigans. There's custard creams down the middle, and nobody will take the first.\n\nMr Pemberton stands. 'This street,' he says, 'needs somebody in charge.' He looks at himself in the urn. Then everybody looks at you.",
+    "description": "The village hall. A trestle table, a tea urn and both sides in their least damaged cardigans. There's custard creams down the middle, and nobody will take the first.\n\nMr Pemberton stands. 'This street,' he says, 'needs somebody in charge.' He looks at himself in the urn. Then everybody looks at you.\n\nBy the hall's count: {war_record}.",
     "faction": "neighbours",
     "stages": [
         "young_adult",

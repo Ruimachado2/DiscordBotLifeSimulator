@@ -40,6 +40,7 @@ Where things are:
     crossovers.py  systems meeting: two states together change rolls and
                    draws, and big changes bring reactions the next day
     factions.py    standing with the factions, changed by card outcomes
+    hedge_war.py     the bin war: weapons in battle, the war record at the summit
     song_contest.py  the song contest's juries: points by faction standing
     places.py      home, and the places cards send the character to:
                    abroad (Flumpania) or where time stands still
@@ -119,6 +120,7 @@ from .data.emojis import EMOJI
 from .data.experiences import EXPERIENCES
 from .data.factions import FACTIONS
 from .data.forms import FORMS
+from .data.hedge_war import *
 from .data.home import *
 from .data.investments import POTS
 from .data.memberships import AGE_TO_BE_INVITED, MEMBERSHIPS, STORY_STARTED
@@ -163,6 +165,7 @@ from .event_draw import *
 from .experiences import *
 from .factions import *
 from .growth import *
+from .hedge_war import *
 from .helpers import *
 from .henchperson import *
 from .hexes import *

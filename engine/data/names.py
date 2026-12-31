@@ -93,6 +93,7 @@ NAME_FALLBACKS: dict[str, str] = {
     "jury_scores": "The juries are still adding up",
     "jury_total": "some",
     "jury_most": "plenty",
+    "war_record": "too close to call",
     "lover": "your lover",
     # The recurring cast (data/cast.py); cards need a "cast" condition.
     "rival": "your rival",
