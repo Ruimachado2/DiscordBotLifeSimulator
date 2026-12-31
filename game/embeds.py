@@ -24,6 +24,29 @@ FIELD_MAX_CHARACTERS = 1024
 FINAL_MOMENTS_SHOWN = 3
 
 
+def fit_field(text):
+    """
+    Cut a long list of lines to what one field holds: Discord refuses the
+    whole message otherwise.
+    """
+
+    if len(text) <= FIELD_MAX_CHARACTERS:
+        return text
+
+    lines = text.split("\n")
+    kept = []
+    length = 0
+
+    for line in lines:
+        # Room is left for the "and N more" line.
+        if length + len(line) + 1 > FIELD_MAX_CHARACTERS - 30:
+            break
+        kept.append(line)
+        length += len(line) + 1
+
+    return "\n".join([*kept, f"…and {len(lines) - len(kept)} more."])
+
+
 def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
     description = event["description"]
 
@@ -311,7 +334,7 @@ def results_embed(report, votes):
     if report.get("tokens_earned"):
         embed.add_field(
             name=f"{EMOJI.PERSONAL_TOKEN} Personal tokens",
-            value=report["tokens_earned"],
+            value=fit_field(report["tokens_earned"]),
             inline=False,
         )
 

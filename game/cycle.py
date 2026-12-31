@@ -22,8 +22,12 @@ from .schedule import crazy_hours_text, crazy_on, next_tick
 from .text import achievements_text, earned_text, status_text, upkeep_text
 from .views import VotingView, lucky_armed
 
-# One lock per game: see finish_day().
-_closing: defaultdict[int, asyncio.Lock] = defaultdict(asyncio.Lock)
+# How many names the "Voted for this" message has room for.
+BLAMED_SHOWN = 60
+
+# One lock per game, so a poll is never posted and closed at the same
+# time: see start_day() and finish_day().
+_poll_locks: defaultdict[int, asyncio.Lock] = defaultdict(asyncio.Lock)
 
 
 async def tick(bot):
@@ -73,6 +77,13 @@ def crazy_notice(state, day):
 
 
 async def start_day(bot, channel):
+    """Post a new poll, unless one is open. False if none was posted."""
+
+    async with _poll_locks[database.current_game()]:
+        return await _start_day(bot, channel)
+
+
+async def _start_day(bot, channel):
     state = database.get_game_state()
 
     if state["active"]:
@@ -90,6 +101,7 @@ async def start_day(bot, channel):
     omen = engine.omen_for(character)
 
     # The first poll of a game is posted before the channel is saved.
+    channel_before = state["channel_id"]
     state = {**state, "channel_id": channel.id}
     end_time = next_tick(state)
     crazy = crazy_notice(state, datetime.now().astimezone().date())
@@ -120,7 +132,14 @@ async def start_day(bot, channel):
         # Nobody gets a say on a no-vote night: no buttons then.
         send["view"] = VotingView(shown, day, character)
 
-    message = await channel.send(**send)
+    try:
+        message = await channel.send(**send)
+
+    except BaseException:
+        # Nobody saw this poll, so it mustn't stay open and be played.
+        mark_poll_closed()
+        database.update_game_state(channel_id=channel_before)
+        raise
 
     database.update_game_state(message_id=message.id)
 
@@ -175,7 +194,7 @@ async def finish_day(bot):
 
     asked_for = database.get_game_state()["message_id"]
 
-    async with _closing[database.current_game()]:
+    async with _poll_locks[database.current_game()]:
         # Closed, or replaced by a new poll (a veto), while waiting.
         if database.get_game_state()["message_id"] == asked_for:
             await _finish_day(bot)
@@ -278,8 +297,15 @@ async def _finish_day(bot):
     if report["vetoed"]:
         database.clear_predictions()  # guesses were for the event thrown away
         await veto(channel, state, event, day)
-        await start_day(bot, channel)
+        await _start_day(bot, channel)
         return
+
+    # The day has been played, so the poll is closed before anything is
+    # posted: a message that fails must never get the day played again.
+    mark_poll_closed()
+    database.clear_predictions()
+    database.update_game_state(vetoed="")
+    await remove_buttons(channel, state)
 
     if report["result"]:
         await channel.send(**dress_embed(results_embed(report, votes), report["character_before"]))
@@ -299,10 +325,7 @@ async def _finish_day(bot):
         blamed = engine.blamed_voters(user_votes, winning_option)
 
         if report["result"] and report["result"]["deadly"] and blamed:
-            await channel.send(
-                f"{EMOJI.BLAMED} **Voted for this:** " + ", ".join(f"<@{user}>" for user in blamed),
-                allowed_mentions=discord.AllowedMentions.none(),
-            )
+            await channel.send(blamed_text(blamed), allowed_mentions=discord.AllowedMentions.none())
 
         await start_epitaph_vote(channel, report)
     else:
@@ -337,14 +360,25 @@ async def _finish_day(bot):
 
         await channel.send(**dress_embed(embed, report["character_after"]))
 
-    await close_poll(channel, state)
-    database.clear_predictions()
-    database.update_game_state(vetoed="")
+
+def blamed_text(blamed):
+    """Who voted for a deadly option, short enough for one message."""
+
+    names = ", ".join(f"<@{user}>" for user in blamed[:BLAMED_SHOWN])
+
+    if len(blamed) > BLAMED_SHOWN:
+        names += f" and {len(blamed) - BLAMED_SHOWN} more"
+
+    return f"{EMOJI.BLAMED} **Voted for this:** {names}"
 
 
-async def close_poll(channel, state):
-    """Take the buttons off the poll and mark it closed."""
+def mark_poll_closed():
+    database.update_game_state(
+        active=0, current_event=None, message_id=None, ends_at=None, omen=None
+    )
 
+
+async def remove_buttons(channel, state):
     if state["message_id"]:
         try:
             poll_message = await channel.fetch_message(state["message_id"])
@@ -354,26 +388,24 @@ async def close_poll(channel, state):
         except discord.HTTPException:
             pass
 
-    database.update_game_state(
-        active=0, current_event=None, message_id=None, ends_at=None, omen=None
-    )
-
 
 async def veto(channel, state, event, day):
     """The community spent a token to throw today's event away."""
 
     tokens = database.get_character()["tokens"]
 
+    # Saved before anything is posted, as in _finish_day().
+    mark_poll_closed()
+    database.clear_votes(day)
+    vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
+    database.update_game_state(vetoed=",".join([*vetoed, event["id"]]))
+    await remove_buttons(channel, state)
+
     await channel.send(
         f"{EMOJI.VETO} **Vetoed!** The community spent a token to skip "
         f"*{event['title']}*. Here's something else instead. "
         f"({tokens} token(s) left)"
     )
-
-    await close_poll(channel, state)
-    database.clear_votes(day)
-    vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
-    database.update_game_state(vetoed=",".join([*vetoed, event["id"]]))
 
 
 def possession_text(possession, options, votes, winner, pib=False):

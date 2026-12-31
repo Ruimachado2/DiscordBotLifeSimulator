@@ -87,10 +87,15 @@ async def start(
 
     await interaction.followup.send(message)
 
-    success = await start_day(bot, interaction.channel)
+    try:
+        await start_day(bot, interaction.channel)
 
-    if not success:
-        return
+    except discord.HTTPException:
+        await interaction.followup.send(
+            f"{EMOJI.ERROR} I couldn't post the poll here. Check that I can see this "
+            "channel, send messages and embed links, then use `/start` again.",
+            ephemeral=True,
+        )
 
 
 @bot.tree.command(

@@ -86,7 +86,8 @@ async def picture_from(image=None, image_url=None, stem=None):
     if not is_picture_link(image_url):
         raise ValueError("The image link must be a full web address starting with https://")
 
-    return image_url
+    # Phones like to type "Https://", which would be taken for a file name.
+    return "https://" + image_url[len("https://") :]
 
 
 async def set_life_identity(name=None, image=None, image_url=None):
