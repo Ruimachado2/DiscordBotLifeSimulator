@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "You buy a house with a resident owl. Both are now your responsibility.",
             "conditions": {"flags": ["has_job", "-home_owner"]},
             "checks": {"money": 1},
-            "effects": {"money": -200, "happiness": "+M"},
+            "effects": {"money": -235, "happiness": "+M"},
             "failure_effects": {"happiness": "-XS"},
             "sets": {"living": "own_place", "flags": ["home_owner"]},
             "failure_sets": {"living": "own_place", "flags": ["home_owner"]},

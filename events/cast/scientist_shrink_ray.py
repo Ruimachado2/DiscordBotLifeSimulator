@@ -3,7 +3,7 @@
 EVENT = {
     "id": "cast_scientist_shrink_ray",
     "title": "The Shrink Ray",
-    "weight": 2,
+    "weight": 6,
     "once": True,
     "conditions": {"cast": {"scientist": "met"}, "form": "human"},
     "description": "{scientist} has built a shrink ray out of a hairdryer and a colander. It's pointing across the garden, humming.\n\n'For courgettes,' they explain. 'Stops them getting out of hand. Do NOT stand in front of i... is it on?'",

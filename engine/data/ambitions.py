@@ -60,14 +60,14 @@ AMBITIONS: dict[str, Ambition] = {
         "name": "Be the pride of the town",
         "crossroads": "ambition_town_crossroads",
         "steps": [
-            {"name": "Be liked by the neighbours", "any_of": [{"rep": {"neighbours": {"min": 3}}}]},
-            {"name": "Be liked by the council", "any_of": [{"rep": {"council": {"min": 3}}}]},
-            {"name": "Be good company (social 65)", "any_of": [{"social": {"min": 65}}]},
+            {"name": "Be liked by the neighbours", "any_of": [{"rep": {"neighbours": {"min": 5}}}]},
+            {"name": "Be liked by the council", "any_of": [{"rep": {"council": {"min": 5}}}]},
+            {"name": "Be good company (social 70)", "any_of": [{"social": {"min": 70}}]},
             {
                 "name": "Be loved by the neighbours or the council, or win the election",
                 "any_of": [
-                    {"rep": {"neighbours": {"min": 6}}},
-                    {"rep": {"council": {"min": 6}}},
+                    {"rep": {"neighbours": {"min": 8}}},
+                    {"rep": {"council": {"min": 8}}},
                     {"flags": ["elected_councillor"]},
                 ],
             },

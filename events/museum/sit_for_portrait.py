@@ -9,7 +9,7 @@ EVENT = {
     "id": "museum_sit_for_portrait",
     "title": "A Very Good Likeness",
     "conditions": {"form": "human"},
-    "weight": 0.8,
+    "weight": 1.9,
     "description": "The town museum has a visiting painter, and she'd like you to sit for her. She's famous for putting a lot of her sitters into her work.\n\n'Hardly any of them complain,' she says, mixing something that's exactly the colour of your ears.",
     "options": [
         {

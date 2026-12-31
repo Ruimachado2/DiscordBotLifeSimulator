@@ -10,7 +10,7 @@ EVENT = {
     "id": "treasure_jumble",
     "title": "Lot Forty-Two",
     "description": "There's an auction in the church hall. Lot forty-two is 'a picture of a ship, badly done'. It really is. But the frame has come loose, and behind it you can see the corner of an old map with an E on it, for EAST.\n\nNobody else has noticed. The auctioneer has started, and he's very fast.",
-    "weight": 2.5,
+    "weight": 3,
     "conditions": {"flags": ["-map_piece_east", "-treasure_dug"]},
     "options": [
         {

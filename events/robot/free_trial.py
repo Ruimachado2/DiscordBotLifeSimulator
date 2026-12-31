@@ -5,7 +5,7 @@ EVENT = {
     "title": "Thirty Days of a Better You",
     "conditions": {"form": "human"},
     "stages": ["young_adult", "adult", "senior"],
-    "weight": 0.6,
+    "weight": 1.5,
     "once": True,
     "description": "A box the size of a wardrobe has been delivered. It says 'THE NEW YOU: FREE TRIAL' and it already knows your shoe size.\n\nInside is a seat, a helmet and a very friendly booklet with one page stuck together.",
     "options": [
