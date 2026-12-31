@@ -8,6 +8,7 @@ The offline tester's code. Run it with: python playtest.py
     lives.py        --lives: many whole lives, summarised
     balance.py      --balance: many lives in parallel, and a report of
                     how often everything happens (with targets)
+    run_lock.py     only one --balance at a time on this computer
     actions.py      playing a day, typed votes, "set" changes
     view_tester.py  normal mode: the character, the draw, the hall, the story
     view_event.py   normal mode: an event card with odds, and a day's report

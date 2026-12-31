@@ -255,6 +255,10 @@ seeded playtester runs.
   `docs/flags/`) and the share of lives that ever had it, 0% included.
   Each life is its own game, so the report is the same for any
   `--jobs`. A new system should add its line to `HIGHLIGHTS`.
+- Only one `--balance` runs at a time on a computer, whatever the
+  folder or session (`playtester/run_lock.py`). A second one stops at
+  once and says what holds it: wait for it to finish. Never work round
+  the lock or stop someone else's run.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.
