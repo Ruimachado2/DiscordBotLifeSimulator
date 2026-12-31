@@ -92,5 +92,32 @@ EVENT = {
             "failure_effects": {"health": "-M"},
             "checks": {"fitness": 1},
         },
+        {
+            "label": "Judge with the authority of the sash",
+            "description": "Nobody argues with a Chief.",
+            "critical_success": "Your verdict's so fair that all twelve bake you one to say thank you.",
+            "success": "Twelve bakers nod gravely. You're sent home with slices.",
+            "mild_success": "A ruling is made and, to general surprise, obeyed.",
+            "mild_failure": "They accept your ruling and stop saving you a seat.",
+            "failure": "You give first prize to a cake that was only there as a doorstop.",
+            "critical_failure": "Somebody argues with a Chief. Then twelve somebodies, with icing.",
+            "key": "member_chiefs_verdict",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

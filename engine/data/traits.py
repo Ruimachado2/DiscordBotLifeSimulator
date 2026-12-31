@@ -797,6 +797,33 @@ TRAITS: dict[str, Trait] = {
         "description": "Has part of a map. The other parts turn up more often",
         "categories": {"treasure_map": 25.0},
     },
+    # Faction memberships (data/memberships.py): one a life at most.
+    "member_council": {
+        "name": "On the Council staff",
+        "description": "Knows where the forms go: +1 on intelligence rolls, +1 money and +1 stress a day",
+        "checks": {"intelligence": 1},
+        "daily": {"money": 1, "stress": 1},
+        "categories": {"bureaucracy": 1.5, "council_mole": 6.0},
+    },
+    "member_neighbours": {
+        "name": "Chief of the Street",
+        "description": "The street does as it's told: +1 on social rolls, +1 social and +1 stress a day",
+        "checks": {"social": 1},
+        "daily": {"social": 1, "stress": 1},
+        "categories": {"neighbours": 1.5, "hedge_war": 6.0},
+    },
+    "member_vampires": {
+        "name": "Of the Household",
+        "description": "Under vampire protection: -1 stress and -1 social a day",
+        "daily": {"stress": -1, "social": -1},
+        "categories": {"vampire": 2.0, "vampire_household": 6.0},
+    },
+    "member_frogs": {
+        "name": "Ambassador to the Pond",
+        "description": "Speaks fluent croak: +1 happiness and -1 money a day",
+        "daily": {"happiness": 1, "money": -1},
+        "categories": {"frog": 2.0, "pond_party": 6.0},
+    },
     "society_member": {
         "name": "Of the Left Spoon",
         "description": "Has excellent manners, and won't say where they learned them",

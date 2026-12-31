@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-386 flags in 75 files.
+428 flags in 82 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -26,12 +26,13 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Amateur dramatics](amateur_dramatics.md) | 1 | Flags used by the cards in the amateur dramatics category |
 | [Ambitions](ambitions.md) | 5 | Flags used by the cards in the ambitions category |
 | [Appliance march](appliance_march.md) | 9 | Flags used by the cards in the appliance march category |
-| [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
+| [Bureaucracy](bureaucracy.md) | 3 | Flags used by the cards in the bureaucracy category |
 | [Car](car.md) | 1 | Flags used by the cards in the car category |
 | [Cast](cast.md) | 6 | Flags used by the cards in the cast category |
 | [Celebrity encounters](celebrity_encounters.md) | 1 | Flags used by the cards in the celebrity encounters category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
 | [College](college.md) | 2 | Flags used by the cards in the college category |
+| [Council mole](council_mole.md) | 8 | Flags used by the cards in the council mole category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 9 | Flags used by the cards in the disasters category |
@@ -43,11 +44,14 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Flumpania](flumpania.md) | 6 | Flags used by the cards in the flumpania category |
 | [Folk](folk.md) | 14 | Flags used by the cards in the folk category |
 | [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
+| [Frog](frog.md) | 1 | Flags used by the cards in the frog category |
+| [Frozen town](frozen_town.md) | 3 | Flags used by the cards in the frozen town category |
 | [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
 | [Goose court](goose_court.md) | 2 | Flags used by the cards in the goose court category |
 | [Goose lodger](goose_lodger.md) | 1 | Flags used by the cards in the goose lodger category |
 | [Hairdressers](hairdressers.md) | 1 | Flags used by the cards in the hairdressers category |
 | [Haunted manor](haunted_manor.md) | 7 | Flags used by the cards in the haunted manor category |
+| [Hedge war](hedge_war.md) | 13 | Flags used by the cards in the hedge war category |
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Home life](home_life.md) | 1 | Flags used by the cards in the home life category |
@@ -56,7 +60,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Impostor](impostor.md) | 2 | Flags used by the cards in the impostor category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 47 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 48 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 3 | Flags used by the cards in the lintwold category |
 | [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
 | [Long con](long_con.md) | 1 | Flags used by the cards in the long con category |
@@ -67,14 +71,15 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
 | [Mystery](mystery.md) | 7 | Flags used by the cards in the mystery category |
-| [Neighbours](neighbours.md) | 3 | Flags used by the cards in the neighbours category |
+| [Neighbours](neighbours.md) | 4 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
 | [Open prison](open_prison.md) | 3 | Flags used by the cards in the open prison category |
 | [Paths](paths.md) | 8 | Flags used by the cards in the paths category |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
+| [Pond party](pond_party.md) | 8 | Flags used by the cards in the pond party category |
 | [Quiet town](quiet_town.md) | 1 | Flags used by the cards in the quiet town category |
 | [Roundabout expedition](roundabout_expedition.md) | 11 | Flags used by the cards in the roundabout expedition category |
-| [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
+| [Seasonal](seasonal.md) | 2 | Flags used by the cards in the seasonal category |
 | [Secret letters](secret_letters.md) | 2 | Flags used by the cards in the secret letters category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
 | [Set by the game](set_by_the_game.md) | 32 | Flags the game itself gives: no card does |
@@ -88,9 +93,11 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Thimbledown](thimbledown.md) | 3 | Flags used by the cards in the thimbledown category |
 | [Thoughts](thoughts.md) | 7 | Flags used by the cards in the thoughts category |
 | [Time travel](time_travel.md) | 3 | Flags used by the cards in the time travel category |
+| [Top hats](top_hats.md) | 1 | Flags used by the cards in the top hats category |
 | [Townsfolk](townsfolk.md) | 3 | Flags used by the cards in the townsfolk category |
 | [Treasure map](treasure_map.md) | 7 | Flags used by the cards in the treasure map category |
 | [Twilight](twilight.md) | 10 | Flags used by the cards in the twilight category |
+| [Vampire household](vampire_household.md) | 4 | Flags used by the cards in the vampire household category |
 | [Wager](wager.md) | 7 | Flags used by the cards in the wager category |
 | [Wanted](wanted.md) | 5 | Flags used by the cards in the wanted category |
 | [Work](work.md) | 1 | Flags used by the cards in the work category |

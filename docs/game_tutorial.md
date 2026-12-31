@@ -1526,6 +1526,27 @@ At **4 or more**, a faction pays friendly visits; at **−4 or less**, it
 makes trouble. Being Honoured earns **Pillar of the Community**; being
 hated by two factions at once earns **Public Enemy**.
 
+### Joining a faction 🗝️
+
+Once in a while, somebody you stand out with starts a long story with you,
+one card every day or two. You get **at most one of these in a life**, and
+most lives get none. At the end you might belong to them.
+
+| Story | Starts when you're an adult and | If you win through |
+|---|---|---|
+| 📋 **The Mole**: go undercover at the council | the council likes you (+3 or more) | **On the Council staff**: +1 on intelligence rolls, +1 money and +1 stress a day |
+| 🏡 **The War of the Wheelie Bins**: a long, epic war with the street | the neighbours hate you (−4 or worse) | **Chief of the Street**: +1 on social rolls, +1 social and +1 stress a day |
+| 🧛 **By Invitation**: run a vampire household | you've done the vampires a good turn | **Of the Household**: −1 stress and −1 social a day |
+| 🐸 **The Pond Party**: frog politics | you've done the frogs a good turn | **Ambassador to the Pond**: +1 happiness and −1 money a day |
+
+- Early in each story you can walk away. Your choices along the way open
+  or close choices later, and the ending can be lost.
+- Members get **extra choices** on some ordinary events.
+- Members have duties too: a card that comes round now and then. You can
+  hand your membership back there, and a natural 1 on some of its choices
+  gets you thrown out.
+- Membership ends with the life, like everything else.
+
 ### The altar of Grizelda 🗿
 
 Deep in the woods is the altar of **Grizelda, Goddess of Small
@@ -2968,6 +2989,10 @@ need finding.
 | They Walk Among Us | Spot who has been swapped for an alien |
 | X Marks the Spot | Dig up the buried treasure |
 | Good Manners | Join the Order of the Left Spoon |
+| The Lanyard | Get taken on by the council you went in to spy on |
+| Chief of the Street | Win the war with the neighbours |
+| Of the Household | Be welcomed into a vampire household |
+| Ambassador to the Pond | Speak for the frogs |
 | A Good Judge of Hats | Be right about the charming stranger |
 | As Good as Your Word | Win the wager over the hedge |
 | Nobody's Been Anywhere | Be there when the town goes quiet |

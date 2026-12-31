@@ -174,5 +174,37 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+M", "money": "+XS"},
             "sets": {"flags": ["-wanted_any"]},
         },
+        {
+            "label": "Reinstate yourself",
+            "key": "member_reinstate_yourself",
+            "description": "You've got a staff login. Alive: yes or no?",
+            "critical_success": "You tick ALIVE, and while you're in there you find three months of pension sent to your ghost. It's yours.",
+            "success": "One tick of a box and you're breathing again. Officially.",
+            "mild_success": "You're back, though the system insists on 'Alive (Temp)'.",
+            "mild_failure": "You tick the box for the person above you in the list. He's thrilled. You're not.",
+            "failure": "Editing your own file is a serious matter. The file is locked, with you still dead in it.",
+            "critical_failure": "You select all and press something. The whole of your road is now deceased, and they know who did it.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "standing": {
+                "critical_failure": {
+                    "neighbours": "-2",
+                },
+            },
+        },
     ],
 }

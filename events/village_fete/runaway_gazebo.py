@@ -63,5 +63,33 @@ EVENT = {
             "checks": {"happiness": 1},
             "money_lost": {"critical_failure": "-S"},
         },
+        {
+            "label": "Muster the street",
+            "description": "Everybody grab a leg.",
+            "critical_success": "They move like they did in the war. The gazebo's down and pegged before the urn notices.",
+            "success": "Ten neighbours, ten hands, one gazebo, safely landed.",
+            "mild_success": "Between them they bring it down, a bit bent.",
+            "mild_failure": "Six of them hold on and are dragged, politely, to the coconut shy.",
+            "failure": "They wait for you to show them how. It's gone.",
+            "critical_failure": "They all grab the same leg, and the gazebo leaves with the top of your trousers.",
+            "key": "member_muster_the_street",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

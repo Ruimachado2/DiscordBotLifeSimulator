@@ -81,6 +81,7 @@ from .impostor import update_impostor
 from .investments import update_investments
 from .lives import check_achievements, epitaph_options, life_name, record_life
 from .marks import fade_marks, note_marks
+from .memberships import update_memberships
 from .mishaps import close_shave, freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
@@ -123,6 +124,7 @@ TOWN_STORIES = (
     update_society,
     update_wager,
     update_town,
+    update_memberships,
 )
 
 

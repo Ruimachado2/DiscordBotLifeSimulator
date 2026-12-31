@@ -126,5 +126,32 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"gloom": "-2"},
         },
+        {
+            "label": "Ask about the staff hardship fund",
+            "key": "member_ask_the_hardship_fund",
+            "description": "It exists. Ms Hartigan keeps it in a tin.",
+            "critical_success": "The fund hasn't been touched since 1981 and has been gathering interest. It clears a great deal.",
+            "success": "Ms Hartigan opens the tin, counts it out and tells you not to mention it.",
+            "mild_success": "There's a bit in the tin, and some luncheon vouchers. It all helps.",
+            "mild_failure": "The tin's got an IOU in it, from Finance.",
+            "failure": "You're not eligible until you've done forty years.",
+            "critical_failure": "The application goes round the whole office for signing. Everyone knows, and nobody can look at you.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "money": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "gloom": "-2",
+            },
+        },
     ],
 }

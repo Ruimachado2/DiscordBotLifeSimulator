@@ -85,6 +85,7 @@ Where things are:
     wager.py       the neighbour's bet, lost by picking the wrong option
     case_file.py   everything the channel is working out, for /casefile
     mystery.py     the town mystery: a case, its clues and who did it
+    memberships.py faction stories: invitations and belonging to a faction
     university.py  students: graduation is always booked
     twilight.py    old age: health scares, frail or hale, the bucket list
     mishaps.py     freak mishaps: a tiny nightly chance of a sudden silly end
@@ -120,6 +121,7 @@ from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.home import *
 from .data.investments import POTS
+from .data.memberships import AGE_TO_BE_INVITED, MEMBERSHIPS, STORY_STARTED
 from .data.moodlets import COMBOS, MOODLETS
 from .data.mutations import MUTATIONS
 from .data.mystery import CASES, FACTS, MYSTERY_CARDS, SUSPECTS
@@ -172,6 +174,7 @@ from .items import *
 from .lives import *
 from .marks import *
 from .meltdowns import *
+from .memberships import *
 from .menus import *
 from .mishaps import *
 from .modifiers import *
