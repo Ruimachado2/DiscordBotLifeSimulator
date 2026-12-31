@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "cast_scientist_arrives",
+    "weight": 2.5,
     "title": "A Bang From Down the Road",
     "conditions": {"cast": {"scientist": "unmet"}},
     "description": "There is a bang, a purple cloud, and then a shed roof sails past your window. A figure in goggles and a scorched white coat jogs after it.\n\n'{scientist},' they shout, waving. 'Just moved in. Have you seen a turnip the size of a sofa? It bites.'",
