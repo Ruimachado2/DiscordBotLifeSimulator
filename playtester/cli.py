@@ -19,6 +19,7 @@ from .balance import balance_report
 from .interactive import interactive
 from .lives import simulate_lives
 from .output import Colour
+from .run_lock import AlreadyRunning, only_one_run
 from .screen import can_split
 from .story_run import play_story
 
@@ -187,14 +188,24 @@ def main() -> None:
         except ValueError as error:
             parser.error(str(error))
     elif args.balance:
-        balance_report(
-            args.balance,
-            args.max_days,
-            args.policy,
-            seed,
-            args.jobs,
-            None if args.no_log else log_dir / f"{stamp}_balance{args.balance}_seed{seed}.md",
-        )
+        try:
+            with only_one_run(f"--balance {args.balance} --seed {seed}"):
+                balance_report(
+                    args.balance,
+                    args.max_days,
+                    args.policy,
+                    seed,
+                    args.jobs,
+                    None
+                    if args.no_log
+                    else log_dir / f"{stamp}_balance{args.balance}_seed{seed}.md",
+                )
+        except AlreadyRunning as running:
+            parser.exit(
+                1,
+                f"Another balance report is already running: {running}\n"
+                "Only one runs at a time. Start yours when that one has finished.\n",
+            )
     elif args.lives:
         simulate_lives(
             args.lives,
