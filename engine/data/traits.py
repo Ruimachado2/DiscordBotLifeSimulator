@@ -824,6 +824,12 @@ TRAITS: dict[str, Trait] = {
         "daily": {"happiness": 1, "money": -1},
         "categories": {"frog": 2.0, "pond_party": 6.0},
     },
+    "member_cult": {
+        "name": "Of the Flock",
+        "description": "Humbler by the day: -1 stress and -1 money a day",
+        "daily": {"stress": -1, "money": -1},
+        "categories": {"llama_cult": 2.0, "humble_ascent": 6.0},
+    },
     "society_member": {
         "name": "Of the Left Spoon",
         "description": "Has excellent manners, and won't say where they learned them",

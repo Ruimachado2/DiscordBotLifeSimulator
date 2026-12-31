@@ -44,4 +44,14 @@ MEMBERSHIPS: dict[str, Membership] = {
         "conditions": {"rep": {"frogs": {"min": 1}}},
         "chance_per_day": 0.0018,
     },
+    "cult": {
+        "flag": "member_cult",
+        "folder": "humble_ascent",
+        "first_card": "ascent_the_blank_invitation",
+        # Already one of the followers, and one the flock is fond of.
+        "conditions": {"flags": ["llama_follower"], "rep": {"cult": {"min": 2}}},
+        "chance_per_day": 0.01,
+        # Stop being a follower (there are many ways) and the membership goes too.
+        "needs_flag": "llama_follower",
+    },
 }

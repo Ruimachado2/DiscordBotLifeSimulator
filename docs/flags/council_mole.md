@@ -7,7 +7,7 @@ Flags used by the cards in the council mole category. 8 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `had_faction_story` |  | `mole_the_vacancy`, `battle_first_blood`, `pond_the_summons`, `household_the_invitation` |  |  |  |
+| `had_faction_story` |  | `mole_the_vacancy`, `battle_first_blood`, `ascent_the_blank_invitation`, `pond_the_summons`, `household_the_invitation` |  |  |  |
 | `mole_copy` |  | `mole_the_file` | `mole_induction`, `mole_the_desk`, `mole_the_file`, `mole_the_hatch`, `mole_the_lanyard` | `mole_the_desk` |  |
 | `mole_lanyard` |  | `mole_the_lanyard` | `mole_induction`, `mole_the_desk`, `mole_the_file`, `mole_the_hatch`, `mole_the_lanyard` | `mole_the_desk` |  |
 | `mole_moustache` |  | `mole_the_vacancy` | `mole_induction`, `mole_the_desk`, `mole_the_file`, `mole_the_hatch`, `mole_the_lanyard` |  |  |

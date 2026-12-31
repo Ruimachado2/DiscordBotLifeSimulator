@@ -276,6 +276,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Became Chief of the Street", has_flag("member_neighbours"), (3, 5)),
             ("Joined a vampire household", has_flag("member_vampires"), (3, 5)),
             ("Became ambassador to the frogs", has_flag("member_frogs"), (3, 5)),
+            ("Joined the flock", has_flag("member_cult"), (3, 5)),
             ("Made the wager", has_flag("wager_on"), (15, 70)),
             ("Won the wager", has_flag("wager_won"), None),
             ("Was right about Mr Sterling", has_flag("read_mr_sterling"), None),

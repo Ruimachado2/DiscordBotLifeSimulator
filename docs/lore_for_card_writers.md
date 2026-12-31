@@ -130,6 +130,11 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   lids and hoses, never real harm. The Residents' Emergency Committee, the
   Golden Tape Measure, a Chief's sash made of recycling bags, and a spy from
   number 3 with a very small dog (never named).
+- **The Humble Ascent** (`events/humble_ascent/`): a blank beige invitation
+  (members show blank cards), a little bell that has a sock in it with an
+  elder's name tape, and a far-off bleat when it rings that nobody can agree
+  on. Never settle what bleated. The sock is a secret until the story: don't
+  mention it on ordinary cards.
 - An option for members has `"conditions": {"flags": ["member_..."]}` and a
   key starting `member_`.
 
