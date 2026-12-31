@@ -27,7 +27,15 @@ from .views import VotingView
 intents = discord.Intents.default()
 
 
-bot = commands.Bot(command_prefix="!", intents=intents, tree_cls=GameTree)
+# Nothing the bot posts may ping everyone, here or a role, whatever a
+# nickname or a life's name says. Single players can still be pinged (hexes,
+# tokens earned).
+bot = commands.Bot(
+    command_prefix="!",
+    intents=intents,
+    tree_cls=GameTree,
+    allowed_mentions=discord.AllowedMentions(everyone=False, roles=False, replied_user=False),
+)
 
 
 scheduler = AsyncIOScheduler()

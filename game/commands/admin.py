@@ -31,6 +31,7 @@ from ..text import legacy_text, personality_block
     image="Optional: a picture or GIF for this life",
     image_url="Optional: a link to a picture or GIF instead",
 )
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def start(
     interaction: discord.Interaction,
@@ -99,6 +100,7 @@ async def start(
 @app_commands.choices(
     polls_per_day=[app_commands.Choice(name=f"{n} a day", value=n) for n in PACES]
 )
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Choice[int]):
 
@@ -138,6 +140,7 @@ VISIT_CHOICES = [
 )
 @app_commands.describe(visits_per_day="0 closes the shop")
 @app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def shoplimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
@@ -150,6 +153,7 @@ async def shoplimit(interaction: discord.Interaction, visits_per_day: app_comman
 )
 @app_commands.describe(visits_per_day="0 turns house hunting off")
 @app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def homelimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
@@ -162,6 +166,7 @@ async def homelimit(interaction: discord.Interaction, visits_per_day: app_comman
 )
 @app_commands.describe(visits_per_day="0 turns activities off")
 @app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def activitylimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
@@ -175,6 +180,7 @@ async def activitylimit(interaction: discord.Interaction, visits_per_day: app_co
     image="A picture or GIF for this life",
     image_url="A link to a picture or GIF instead of uploading one",
 )
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def name(
     interaction: discord.Interaction,
@@ -237,6 +243,7 @@ async def portrait_choices(interaction: discord.Interaction, current: str):
     remove="Take their picture away",
 )
 @app_commands.autocomplete(character=portrait_choices)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def portrait(
     interaction: discord.Interaction,
@@ -307,6 +314,7 @@ async def portrait(
 
 
 @bot.tree.command(name="nextday", description="Force the current voting session to end.")
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def nextday(interaction: discord.Interaction):
 
@@ -324,6 +332,7 @@ async def nextday(interaction: discord.Interaction):
 
 
 @bot.tree.command(name="reset", description="Reset the entire shared life.")
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def reset(interaction: discord.Interaction):
 

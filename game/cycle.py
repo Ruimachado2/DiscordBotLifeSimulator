@@ -3,6 +3,8 @@ The poll cycle: posting the day's poll, finishing it (votes, dice,
 results), vetoes, and the scheduled change-over (tick).
 """
 
+import asyncio
+from collections import defaultdict
 from datetime import UTC, datetime, timedelta
 
 import discord
@@ -19,6 +21,9 @@ from .identity import dress_embed, show_portrait
 from .schedule import crazy_hours_text, crazy_on, next_tick
 from .text import achievements_text, earned_text, status_text, upkeep_text
 from .views import VotingView, lucky_armed
+
+# One lock per game: see finish_day().
+_closing: defaultdict[int, asyncio.Lock] = defaultdict(asyncio.Lock)
 
 
 async def tick(bot):
@@ -162,6 +167,21 @@ def predictions_text(right):
 
 
 async def finish_day(bot):
+    """
+    Close the open poll and post the results. Posting takes a moment, so
+    a second call in the meantime (/nextday twice, or with the hourly
+    check) waits, then leaves alone: it must never play a day twice.
+    """
+
+    asked_for = database.get_game_state()["message_id"]
+
+    async with _closing[database.current_game()]:
+        # Closed, or replaced by a new poll (a veto), while waiting.
+        if database.get_game_state()["message_id"] == asked_for:
+            await _finish_day(bot)
+
+
+async def _finish_day(bot):
     state = database.get_game_state()
 
     if not state["active"]:

@@ -3,6 +3,8 @@ Text pieces shared by the embeds: stat changes, the status block,
 achievements, the legacy and daily upkeep.
 """
 
+import discord
+
 import engine
 from engine import EMOJI, format_modifier
 
@@ -267,3 +269,12 @@ def earned_text(earned):
         )
 
     return "\n".join(lines)
+
+
+def player_name(user):
+    """
+    A player's server nickname, safe to put in a message: players choose
+    it, so it mustn't ping anyone or change how the message looks.
+    """
+
+    return discord.utils.escape_markdown(discord.utils.escape_mentions(user.display_name))
