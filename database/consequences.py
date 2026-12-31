@@ -79,6 +79,16 @@ def get_links():
         return [without_game(row) for row in rows]
 
 
+def get_link_days():
+    """(day, event_id) of each of those days: cheaper, for counting and checking."""
+
+    with connect() as db:
+        return db.execute(
+            "SELECT day, event_id FROM links WHERE game_id = ? ORDER BY day, rowid",
+            (current_game(),),
+        ).fetchall()
+
+
 def last_link_day():
     """The last day that followed from an earlier choice, or None."""
 

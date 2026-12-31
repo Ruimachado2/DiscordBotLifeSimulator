@@ -62,10 +62,14 @@ def menu_of(event: Event) -> str | None:
     return None
 
 
+# Which cards are in which menu never changes, so it's worked out once.
+_CARDS_IN_MENU = {kind: [event for event in EVENTS if _marked(event, kind)] for kind in MENUS}
+
+
 def menu_cards(kind: str) -> list[Event]:
     """The cards whose options make up this menu."""
 
-    return [event for event in EVENTS if _marked(event, kind)]
+    return _CARDS_IN_MENU[kind]
 
 
 def menu_entries(kind: str, character: Character) -> list[Option]:

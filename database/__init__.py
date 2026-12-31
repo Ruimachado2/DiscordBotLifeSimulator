@@ -48,7 +48,7 @@ from .ambitions import *
 from .cast import *
 from .character import *
 from .conduct import *
-from .connection import close, connect, current_game, game, select_game, use
+from .connection import close, connect, current_game, game, remembering, select_game, use
 from .consequences import *
 from .demon import *
 from .disasters import *

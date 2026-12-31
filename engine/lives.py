@@ -63,7 +63,7 @@ def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
 def life_summary(character: Character, died: bool) -> dict[str, Any]:
     """What achievements are checked against (see data/achievements.py)."""
 
-    history = database.get_life_history()
+    history = database.get_life_rows()
     categories: Counter[str] = Counter()
     young_categories: Counter[str] = Counter()
     unanimous_run = run = 0

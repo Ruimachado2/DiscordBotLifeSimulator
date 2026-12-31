@@ -153,7 +153,7 @@ def quiet_days(character: Character) -> int:
     a baby, would hardly ever be due.
     """
 
-    days = [row["day"] for row in database.get_links() if row["event_id"] not in _CAN_WAIT]
+    days = [day for day, event_id in database.get_link_days() if event_id not in _CAN_WAIT]
     return character["day"] - max(days, default=1)
 
 

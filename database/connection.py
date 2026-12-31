@@ -18,9 +18,11 @@ in the middle, so sharing it is safe. `with connect() as db:` still saves
 the block's changes when it ends, or undoes them all on an error.
 """
 
+import functools
 import os
 import sqlite3
 import threading
+from collections.abc import Iterator
 from contextlib import contextmanager
 from contextvars import ContextVar
 
@@ -38,6 +40,9 @@ DB_IS_URI = False
 CACHED_STATEMENTS = 256
 
 _current_game: ContextVar[int] = ContextVar("current_game")
+
+# Answers already read inside a remembering() block, or None outside one.
+_remembered: ContextVar[dict | None] = ContextVar("remembered", default=None)
 
 # This thread's open connection, the database it is for, and how many
 # connect() blocks are open on it right now.
@@ -101,6 +106,54 @@ def connect():
     finally:
         _local.depth -= 1
         db.row_factory = row_factory
+
+
+@contextmanager
+def remembering() -> Iterator[None]:
+    """
+    Read each @remembered answer only once inside this block, however
+    often it's asked. For checking thousands of cards against the same
+    character: nothing may be saved inside the block, or a later read
+    would miss it.
+    """
+
+    token = _remembered.set({})
+    try:
+        yield
+    finally:
+        _remembered.reset(token)
+
+
+def remembered(read):
+    """
+    Mark a query whose answer a remembering() block may keep. Callers
+    get the same object each time there, so they mustn't change it.
+    """
+
+    @functools.wraps(read)
+    def reader(*args, **kwargs):
+        answers = _remembered.get()
+
+        if answers is None:
+            return read(*args, **kwargs)
+
+        key = (read, current_game(), _fixed(args), _fixed(tuple(kwargs.items())))
+
+        if key not in answers:
+            answers[key] = read(*args, **kwargs)
+
+        return answers[key]
+
+    return reader
+
+
+def _fixed(value):
+    """Lists inside arguments as tuples, so they can be part of a key."""
+
+    if isinstance(value, (list, tuple)):
+        return tuple(_fixed(item) for item in value)
+
+    return value
 
 
 def current_game():

@@ -143,6 +143,10 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
 
 
 def meets_conditions(conditions: Conditions | None, character: Character) -> bool:
+    # Most cards have none, and this is asked of every card on every draw.
+    if not conditions:
+        return True
+
     return not unmet_conditions(conditions, character)
 
 

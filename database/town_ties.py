@@ -3,9 +3,10 @@ How the townsfolk stand with each other (engine/town_ties.py): one row
 for each pair who are pals, feuding or courting.
 """
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
+@remembered
 def get_town_ties():
     """Every tie as (first, second, tie), oldest first."""
 

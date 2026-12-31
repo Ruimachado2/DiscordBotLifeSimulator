@@ -4,9 +4,10 @@ how they feel about the character, and whether the character has met
 them. met is 0 (not yet), 1 (met) or -1 (gone for good).
 """
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
+@remembered
 def get_cast():
     """Everyone in the cast, as {role: {"name", "opinion", "met"}}."""
 

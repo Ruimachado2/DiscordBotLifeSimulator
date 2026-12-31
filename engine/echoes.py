@@ -27,12 +27,28 @@ def echoed_day(event: Event, character: Character) -> dict[str, Any] | None:
     if kind is None:
         return None
 
+    days = echo_days(kind, character)
+
+    if not days:
+        return None
+
+    # The extreme ones are what people remember.
+    extreme = [row for row in days if row["outcome"].startswith("Extreme")]
+    return random.Random(f"{character['day']}:{event['id']}").choice(extreme or days)
+
+
+def echo_days(kind: str, character: Character) -> list[dict[str, Any]]:
+    """
+    The days an echo card of this kind ("triumph" or "disaster") could
+    bring up today. The same for every card of the kind.
+    """
+
     used = {
         link["cause_day"]
         for link in database.get_links()
         if (card := get_event(link["event_id"])) and card.get("echo")
     }
-    days = [
+    return [
         row
         for row in database.get_days_by_outcome(
             sorted(ECHO_OUTCOMES[kind]), character["day"] - DAYS_TO_ECHO
@@ -41,13 +57,6 @@ def echoed_day(event: Event, character: Character) -> dict[str, Any] | None:
         and (card := get_event(row["event_id"]))
         and card["category"] in ECHO_CATEGORIES
     ]
-
-    if not days:
-        return None
-
-    # The extreme ones are what people remember.
-    extreme = [row for row in days if row["outcome"].startswith("Extreme")]
-    return random.Random(f"{character['day']}:{event['id']}").choice(extreme or days)
 
 
 def echo_values(event: Event, character: Character) -> dict[str, str]:

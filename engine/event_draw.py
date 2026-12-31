@@ -30,7 +30,7 @@ from .data.constants import (
 )
 from .data.factions import FACTIONS
 from .dates import current_season
-from .echoes import echoed_day
+from .echoes import echo_days, echoed_day
 from .effects import traits_of
 from .factions import faction_of
 from .meltdowns import meltdown_event
@@ -41,7 +41,7 @@ from .personality import personality_weight
 from .places import fits_place, is_home
 from .stages import fits_age, fits_form, stage_of
 from .storyteller import STORYTELLER_CARD, needs_storyteller
-from .types import Character, Event
+from .types import Character, Event, Season, Trait
 from .wanted import ambush_event
 from .wishes import wish_categories
 
@@ -192,24 +192,78 @@ def has_enough_options(event: Event, character: Character) -> bool:
     return event["id"] in _ALWAYS_HAS_OPTIONS or len(real_options(event, character)) >= 2
 
 
-def can_happen(event: Event, character: Character, happened: set[str]) -> bool:
-    """Same rules as event_blockers, but stops at the first one that fails."""
+def can_happen(
+    event: Event,
+    character: Character,
+    happened: set[str],
+    echoes: dict[str, bool] | None = None,
+) -> bool:
+    """
+    Same rules as event_blockers, but stops at the first one that fails.
+    When many cards are checked for the same character and day, pass the
+    same empty "echoes" dict to each, so the history is searched once for
+    each kind of echo rather than once for every echo card.
+    """
 
     return (
         event["id"] not in _MENU_CARDS
         and fits_age(event, character["age"])
         and fits_form(event, character)
         and fits_place(event, character)
-        and fits_season(event)
+        and _can_happen_here(event, character, happened, {} if echoes is None else echoes)
+    )
+
+
+def _can_happen_here(
+    event: Event, character: Character, happened: set[str], echoes: dict[str, bool]
+) -> bool:
+    """The rest of can_happen(), for a card that fits the age, form and place."""
+
+    return (
+        fits_season(event)
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
-        and (not event.get("echo") or echoed_day(event, character) is not None)
+        and (not event.get("echo") or _has_echo(event["echo"], character, echoes))
         and has_enough_options(event, character)
     )
 
 
+# The drawable cards for each (age, form, place) asked about so far: those
+# three only depend on the card, so most cards are ruled out once, not daily.
+_DRAWABLE_BY_WHERE: dict[tuple[int, str, str], list[Event]] = {}
+
+
+def _drawable_where(character: Character) -> list[Event]:
+    """The cards of _DRAWABLE that fit the character's age, form and place."""
+
+    where = (character["age"], character.get("form", "human"), character.get("place", "home"))
+
+    if where not in _DRAWABLE_BY_WHERE:
+        _DRAWABLE_BY_WHERE[where] = [
+            event
+            for event in _DRAWABLE
+            if fits_age(event, character["age"])
+            and fits_form(event, character)
+            and fits_place(event, character)
+        ]
+
+    return _DRAWABLE_BY_WHERE[where]
+
+
+def _has_echo(kind: str, character: Character, echoes: dict[str, bool]) -> bool:
+    """Is there a past day for this kind of echo to bring up? Remembered in "echoes"."""
+
+    if kind not in echoes:
+        echoes[kind] = bool(echo_days(kind, character))
+
+    return echoes[kind]
+
+
 def due_followup(
-    character: Character, happened: set[str], scheduled: Iterable[tuple[str, int]]
+    character: Character,
+    happened: set[str],
+    scheduled: Iterable[tuple[str, int]],
+    echoes: dict[str, bool] | None = None,
 ) -> Event | None:
     """
     The first scheduled follow-up that is due and can happen, if any.
@@ -225,7 +279,7 @@ def due_followup(
 
         event = get_event(event_id)
 
-        if not event or not can_happen(event, character, happened):
+        if not event or not can_happen(event, character, happened, echoes):
             continue
 
         if not event.get("can_wait"):
@@ -250,12 +304,17 @@ def eligible_events(
     choice does.
     """
 
-    followup = due_followup(character, happened, scheduled)
+    echoes: dict[str, bool] = {}
+    followup = due_followup(character, happened, scheduled, echoes)
 
     if followup:
         return [followup], "follow-up"
 
-    possible = [event for event in _DRAWABLE if can_happen(event, character, happened)]
+    possible = [
+        event
+        for event in _drawable_where(character)
+        if _can_happen_here(event, character, happened, echoes)
+    ]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
 
@@ -315,12 +374,14 @@ def draw_state(character: Character) -> DrawState:
     ]
     wished = wish_categories()
     boosts = crossover_weights(character)
+    traits = traits_of(character)
+    season = current_season()
 
     return DrawState(
         recent=recent,
         recent_categories={event.get("category") for event in recent_events if event},
         category_weights={
-            category: category_weight(category, character, wished, boosts)
+            category: category_weight(category, character, wished, boosts, traits, season)
             for category in _CATEGORIES
         },
         causes=database.get_causes(),
@@ -339,6 +400,8 @@ def category_weight(
     character: Character,
     wished: Container[str],
     boosts: Mapping[str, float],
+    traits: list[tuple[str, Trait]],
+    season: Season | None,
 ) -> float:
     """
     How much likelier events of this category are for this character: the
@@ -348,15 +411,13 @@ def category_weight(
 
     weight = personality_weight(category, character)
 
-    for _, trait in traits_of(character):
+    for _, trait in traits:
         weight *= 1 + trait.get("categories", {}).get(category, 0)
 
     weight *= boosts.get(category, 1)
 
     if category in wished:
         weight *= 1 + WISH_EXTRA_WEIGHT
-
-    season = current_season()
 
     if season:
         weight *= season["categories"].get(category, 1)
@@ -461,13 +522,16 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
     if ambush and ambush["id"] not in exclude:
         return ambush
 
-    eligible, _ = eligible_events(
-        character, past_event_ids(), recent_event_titles(), database.get_scheduled()
-    )
-    eligible = [e for e in eligible if e["id"] not in exclude] or eligible
+    # Nothing is saved while the day's cards are weighed up, so each thing
+    # their conditions ask about only needs reading once.
+    with database.remembering():
+        eligible, _ = eligible_events(
+            character, past_event_ids(), recent_event_titles(), database.get_scheduled()
+        )
+        eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 
-    state = draw_state(character)
-    weights = [event_weight(event, character, state) for event in eligible]
-    weights = keep_factions_around(eligible, weights, faction_shares(character))
+        state = draw_state(character)
+        weights = [event_weight(event, character, state) for event in eligible]
+        weights = keep_factions_around(eligible, weights, faction_shares(character))
 
     return random.choices(eligible, weights=weights)[0]

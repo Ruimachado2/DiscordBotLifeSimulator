@@ -4,7 +4,7 @@ What happened each day: the story so far and past events.
 
 import sqlite3
 
-from .connection import connect, current_game
+from .connection import connect, current_game, remembered
 
 
 def without_game(row):
@@ -65,6 +65,7 @@ def get_recent_days(since_day):
         return dict(rows)
 
 
+@remembered
 def has_happened(event_id, option_key=None, outcomes=None, since_day=None):
     """
     Whether this event happened in the current life: with this option
@@ -127,6 +128,21 @@ def get_life_history():
             "SELECT * FROM history WHERE game_id = ? ORDER BY id", (current_game(),)
         ).fetchall()
         return [without_game(row) for row in rows]
+
+
+def get_life_rows():
+    """
+    The numbers of every day of the current life, oldest first: much
+    cheaper than get_life_history(), for what is counted every day.
+    """
+
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        return db.execute(
+            "SELECT day, event_id, age, dice, votes, voters, fate FROM history "
+            "WHERE game_id = ? ORDER BY id",
+            (current_game(),),
+        ).fetchall()
 
 
 def get_past_events():
