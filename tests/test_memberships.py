@@ -13,7 +13,13 @@ import engine
 from engine.types import Character, Event
 
 # A story's working flags start with this.
-PREFIXES = {"council": "mole_", "neighbours": "battle_", "vampires": "household_", "frogs": "pond_"}
+PREFIXES = {
+    "council": "mole_",
+    "neighbours": "battle_",
+    "vampires": "household_",
+    "frogs": "pond_",
+    "cult": "ascent_",
+}
 # A war has to be a long one.
 CARDS_IN_A_WAR = 10
 
@@ -114,3 +120,12 @@ def test_strangers_are_not_invited(character: Character) -> None:
         engine.update_memberships({}, database.get_character())  # type: ignore[typeddict-item]
 
     assert database.get_scheduled() == []
+
+
+def test_leaving_the_followers_ends_the_membership(character: Character) -> None:
+    membership = engine.MEMBERSHIPS["cult"]
+    database.set_character(flags=[membership["flag"]])
+
+    engine.update_memberships({}, database.get_character())
+
+    assert membership["flag"] not in database.get_character()["flags"]

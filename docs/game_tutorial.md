@@ -1538,6 +1538,7 @@ most lives get none. At the end you might belong to them.
 | 🏡 **The War of the Wheelie Bins**: a long, epic war with the street | the neighbours hate you (−4 or worse) | **Chief of the Street**: +1 on social rolls, +1 social and +1 stress a day |
 | 🧛 **By Invitation**: run a vampire household | you've done the vampires a good turn | **Of the Household**: −1 stress and −1 social a day |
 | 🐸 **The Pond Party**: frog politics | you've done the frogs a good turn | **Ambassador to the Pond**: +1 happiness and −1 money a day |
+| 🦙 **The Humble Ascent**: climb the ranks of the Lesser Llama | you're one of its followers and the cult likes you (+2 or more) | **Of the Flock**: −1 stress and −1 money a day |
 
 - Early in each story you can walk away. Your choices along the way open
   or close choices later, and the ending can be lost.
@@ -1547,6 +1548,8 @@ most lives get none. At the end you might belong to them.
   +3, or take away up to 3. A weapon also gives +1 in the battles it suits: the
   armour in a charge, say, or the hose from your window.
 - Members get **extra choices** on some ordinary events.
+- **The flock only takes followers.** Stop being one, during the story or
+  after it, and the story or your membership ends.
 - Members have duties too: a card that comes round now and then. You can
   hand your membership back there, and a natural 1 on some of its choices
   gets you thrown out.
@@ -2998,6 +3001,7 @@ need finding.
 | Chief of the Street | Win the war with the neighbours |
 | Of the Household | Be welcomed into a vampire household |
 | Ambassador to the Pond | Speak for the frogs |
+| Of the Flock | Belong to the Lesser Llama |
 | A Good Judge of Hats | Be right about the charming stranger |
 | As Good as Your Word | Win the wager over the hedge |
 | Nobody's Been Anywhere | Be there when the town goes quiet |

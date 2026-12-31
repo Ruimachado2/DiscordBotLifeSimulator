@@ -111,7 +111,9 @@ Some lives end up closer to one of them than is sensible. A stranger with a
 new name can turn up behind a council desk. A bin left in the wrong gateway
 can become a war. Sallow House has been looking for good help since its own
 help started talking about retiring, and somewhere a frog in a very small
-waistcoat is writing your name on a lily pad.
+waistcoat is writing your name on a lily pad. And if the flock is fond of
+you, a beige envelope may arrive with nothing written in it at all. They say
+the little bell has never been rung properly. They don't say why.
 
 ## The librarians
 

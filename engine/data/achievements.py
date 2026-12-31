@@ -578,6 +578,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: "member_frogs" in life["character"]["flags"],
     },
     {
+        "id": "of_the_flock",
+        "name": "Of the Flock",
+        "description": "Belong to the Lesser Llama",
+        "check": lambda life: "member_cult" in life["character"]["flags"],
+    },
+    {
         "id": "good_judge",
         "name": "A Good Judge of Hats",
         "description": "Be right about the charming stranger",
@@ -774,6 +780,7 @@ HINTS: dict[str, str] = {
     "chief_of_the_street": "Fall out with everybody first",
     "of_the_household": "Never turn down an invitation",
     "his_excellency": "Pond politics is very damp",
+    "of_the_flock": "Follow the llama, be liked for it, and wait for an empty envelope",
     "good_judge": "He'll buy you a tea. Listen to what he does, not what he says",
     "man_of_your_word": "Get to know the man with the telescope, then prove him wrong",
     "the_quiet": "One morning it'll be very quiet. The geese will know",

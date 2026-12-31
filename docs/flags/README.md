@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-428 flags in 82 files.
+438 flags in 83 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -57,12 +57,13 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Home life](home_life.md) | 1 | Flags used by the cards in the home life category |
 | [Homes](homes.md) | 1 | Flags used by the cards in the homes category |
 | [House](house.md) | 3 | Flags used by the cards in the house category |
+| [Humble ascent](humble_ascent.md) | 10 | Flags used by the cards in the humble ascent category |
 | [Impostor](impostor.md) | 2 | Flags used by the cards in the impostor category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
 | [Items](items.md) | 48 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 3 | Flags used by the cards in the lintwold category |
-| [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
+| [Llama cult](llama_cult.md) | 2 | Flags used by the cards in the llama cult category |
 | [Long con](long_con.md) | 1 | Flags used by the cards in the long con category |
 | [Moods](moods.md) | 19 | Moods that wear off after a few days |
 | [Muddle junction](muddle_junction.md) | 2 | Flags used by the cards in the muddle junction category |
@@ -74,7 +75,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Neighbours](neighbours.md) | 4 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
 | [Open prison](open_prison.md) | 3 | Flags used by the cards in the open prison category |
-| [Paths](paths.md) | 8 | Flags used by the cards in the paths category |
+| [Paths](paths.md) | 7 | Flags used by the cards in the paths category |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Pond party](pond_party.md) | 8 | Flags used by the cards in the pond party category |
 | [Quiet town](quiet_town.md) | 1 | Flags used by the cards in the quiet town category |

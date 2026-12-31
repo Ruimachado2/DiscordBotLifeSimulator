@@ -9,6 +9,7 @@ import random
 import database
 
 from .data.memberships import AGE_TO_BE_INVITED, MEMBERSHIPS, STORY_STARTED
+from .effects import apply_flag_changes
 from .options import meets_conditions
 from .town_stories import book_story_card
 from .types import Character, DayReport
@@ -23,11 +24,28 @@ def story_under_way(character: Character) -> bool:
     )
 
 
+def drop_lapsed_memberships(character: Character) -> None:
+    """End any membership whose "needs_flag" the character no longer has."""
+
+    lapsed = [
+        f"-{story['flag']}"
+        for story in MEMBERSHIPS.values()
+        if "needs_flag" in story
+        and story["flag"] in character["flags"]
+        and story["needs_flag"] not in character["flags"]
+    ]
+    if lapsed:
+        database.set_character(flags=apply_flag_changes(character["flags"], lapsed))
+
+
 def update_memberships(report: DayReport, character: Character) -> list[str]:
     """
     On a new day, maybe book the first card of a faction's story. It's a
     surprise, so nothing is added to the day's news.
+    Memberships that have lapsed are ended first.
     """
+
+    drop_lapsed_memberships(character)
 
     if character["age"] < AGE_TO_BE_INVITED or story_under_way(character):
         return []

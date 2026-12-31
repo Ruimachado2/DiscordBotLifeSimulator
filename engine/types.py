@@ -874,6 +874,8 @@ class Membership(TypedDict):
     first_card: str
     conditions: dict[str, Any]
     chance_per_day: float
+    needs_flag: NotRequired[str]
+    """A flag members must keep: losing it ends the membership."""
 
 
 class CastRole(TypedDict):
