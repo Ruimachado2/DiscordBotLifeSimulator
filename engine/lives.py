@@ -9,7 +9,7 @@ from datetime import datetime
 from typing import Any
 
 import database
-from events import EVENTS, get_event
+from events import EVENTS
 
 from .cast import sync_cast
 from .data import epitaphs
@@ -33,6 +33,24 @@ from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
 from .types import Character, Legacy, LifeRecord
 from .wishes import refresh_wishes
+
+# The cards never change after loading, so these are worked out once.
+_CATEGORY_OF = {event["id"]: event["category"] for event in EVENTS}
+_MELTDOWNS = frozenset(event["id"] for event in EVENTS if is_meltdown(event["id"]))
+
+
+def _most_in_five(dice: list[int], number: int) -> int:
+    """The most times this number came up in any five rolls running."""
+
+    found = [i for i, die in enumerate(dice) if die == number]
+    best = first = 0
+
+    for last, place in enumerate(found):
+        while place - found[first] >= 5:
+            first += 1
+        best = max(best, last - first + 1)
+
+    return best
 
 
 def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
@@ -63,30 +81,30 @@ def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
 def life_summary(character: Character, died: bool) -> dict[str, Any]:
     """What achievements are checked against (see data/achievements.py)."""
 
-    history = database.get_life_history()
-    categories: Counter[str] = Counter()
-    young_categories: Counter[str] = Counter()
-    unanimous_run = run = 0
+    # Worked out every night from the whole life, so it has to be quick.
+    history = database.get_life_decisions()
+    categories: Counter[str] = Counter(
+        _CATEGORY_OF[event_id] for _, event_id, *_ in history if event_id in _CATEGORY_OF
+    )
+    young_categories: Counter[str] = Counter(
+        _CATEGORY_OF[event_id]
+        for _, event_id, age, *_ in history
+        if age is not None and age < 25 and event_id in _CATEGORY_OF
+    )
+    unanimous = unanimous_run = run = 0
 
-    for row in history:
-        event = get_event(row["event_id"])
+    for _, _, _, votes, voters, _, _ in history:
+        if (voters or 0) >= VOTERS_TO_GET_UNANIMOUS_BONUS and votes == voters:
+            unanimous += 1
+            run += 1
+            unanimous_run = max(unanimous_run, run)
+        else:
+            run = 0
 
-        if event:
-            categories[event["category"]] += 1
-
-            if row["age"] is not None and row["age"] < 25:
-                young_categories[event["category"]] += 1
-
-        agreed = (row["voters"] or 0) >= VOTERS_TO_GET_UNANIMOUS_BONUS and row["votes"] == row[
-            "voters"
-        ]
-        run = run + 1 if agreed else 0
-        unanimous_run = max(unanimous_run, run)
-
-    dice = [row["dice"] for row in history]
+    dice = [row[5] for row in history]
 
     # Meltdowns, and the most of them within SPIRAL_WINDOW_DAYS.
-    meltdown_days = [row["day"] for row in history if is_meltdown(row["event_id"])]
+    meltdown_days = [day for day, event_id, *_ in history if event_id in _MELTDOWNS]
     spiral = max(
         (
             sum(1 for d in meltdown_days if day <= d < day + SPIRAL_WINDOW_DAYS)
@@ -95,27 +113,19 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         default=0,
     )
 
-    def most_in_five(number: int) -> int:
-        return max((dice[i : i + 5].count(number) for i in range(len(dice))), default=0)
-
     return {
         "character": character,
         "died": died,
         "days": character["day"],
-        "natural_20s": sum(row["dice"] == 20 for row in history),
-        "natural_1s": sum(row["dice"] == 1 for row in history),
-        "unanimous": sum(
-            1
-            for row in history
-            if (row["voters"] or 0) >= VOTERS_TO_GET_UNANIMOUS_BONUS
-            and row["votes"] == row["voters"]
-        ),
-        "fate": sum(1 for row in history if row["fate"]),
+        "natural_20s": dice.count(20),
+        "natural_1s": dice.count(1),
+        "unanimous": unanimous,
+        "fate": sum(1 for row in history if row[6]),
         "categories": categories,
         "young_categories": young_categories,
         "all_categories": len({event["category"] for event in EVENTS}),
-        "hot_streak": most_in_five(20),
-        "cold_streak": most_in_five(1),
+        "hot_streak": _most_in_five(dice, 20),
+        "cold_streak": _most_in_five(dice, 1),
         "unanimous_run": unanimous_run,
         "reputation": reputation(),
         "new_death": died

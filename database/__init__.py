@@ -48,7 +48,16 @@ from .ambitions import *
 from .cast import *
 from .character import *
 from .conduct import *
-from .connection import close, connect, current_game, game, select_game, use
+from .connection import (
+    as_it_is,
+    close,
+    connect,
+    current_game,
+    game,
+    remembered,
+    select_game,
+    use,
+)
 from .consequences import *
 from .demon import *
 from .disasters import *

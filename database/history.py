@@ -132,6 +132,21 @@ def get_life_history():
         return [without_game(row) for row in rows]
 
 
+def get_life_decisions():
+    """
+    What achievements count from every decision of the current life, oldest
+    first, as (day, event_id, age, votes, voters, dice, fate). Much quicker
+    than get_life_history(), which builds a dict of every column.
+    """
+
+    with connect() as db:
+        return db.execute(
+            "SELECT day, event_id, age, votes, voters, dice, fate "
+            "FROM history WHERE game_id = ? ORDER BY id",
+            (current_game(),),
+        ).fetchall()
+
+
 def get_past_events():
     """Every (event_id, event_title) that has happened so far."""
 
