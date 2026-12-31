@@ -335,6 +335,22 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   patch).
 - Nobody has been to Sub-Basement 10.
 
+## The frozen town and the striped cat
+
+- A white cat, blue stripes, three blue eyes. It never talks. Never say what it
+  is, why it does it or whether the ice was a dream.
+- The town under ice is home, stopped. Everyone is frozen mid-something except
+  the character and the geese, who won't discuss it. Nobody remembers it after.
+- Cards are in `events/frozen_town/` with `"place": "frozen_town"`, no job or
+  home upkeep. It happens once a life.
+
+## The man with the top hats
+
+- No name and no cast entry: "the man". Cheerful, never cross. Never say what
+  he collects. Not Mr Sterling (chairs) or Mr Frost (odd weather).
+- Cards are in `events/top_hats/`, a four-day chain using the `hat_on` flag.
+  Both of the last card's results must take `hat_on` away.
+
 ## The crazy scientist
 
 - Written "{scientist}", and always "they". Cheerful, scorched and careless,

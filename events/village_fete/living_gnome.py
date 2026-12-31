@@ -9,7 +9,7 @@ EVENT = {
     "id": "fete_living_gnome",
     "title": "One Gnome Short",
     "conditions": {"form": "human"},
-    "weight": 0.4,
+    "weight": 0.23,
     "description": "The Best Turned-Out Gnome class at the village fete is one gnome short, and the rules say that there must be six. The steward looks at the empty plinth. She looks at you. She is holding a small red hat.\n\n'It's only until the judging,' she says. 'You just have to keep still.'",
     "options": [
         {

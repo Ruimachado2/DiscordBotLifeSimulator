@@ -112,6 +112,7 @@ from .types import (
     RollResult,
     VoteCounts,
 )
+from .university import update_university
 from .wager import update_wager
 from .wishes import check_wishes, refresh_wishes
 
@@ -588,6 +589,12 @@ def _end_of_day(report: DayReport) -> None:
     # Away from home: the job at home gives up, or home waits (places.py).
     if database.get_character()["alive"]:
         report["place_news"] += update_place(database.get_character())
+
+    # A student always has a graduation coming (university.py).
+    if database.get_character()["alive"] and (
+        booked := update_university(database.get_character())
+    ):
+        report["scheduled"].append(booked)
 
     # Low days build up into depression; good days lift it.
     if database.get_character()["alive"]:

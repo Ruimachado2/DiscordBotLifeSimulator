@@ -603,12 +603,12 @@ can start a house hunting vote with `/home`:
 |---|---|---|
 | Move into a shared flat | 25 | living with your parents |
 | Rent a place of your own | 50 | a job |
-| Buy a house | 200 | a job |
+| Buy a house | 235 | a job |
 | Offer your parents board | 10, then 3 a day | living with your parents |
 | Move back in with your parents | 5 | age 45 or under |
 
 (From age 25 these costs are half as much again, like other prices,
-except the house, which is always 200.) Homeowners can't be evicted.
+except the house, which is always 235.) Homeowners can't be evicted.
 
 #### Parents losing patience
 
@@ -621,7 +621,7 @@ goes half as fast.
 | 20 days | Flat listings start turning up on your pillow |
 | 45 days | They charge board: 2 a day (not if you already pay, or have no money) |
 | 75 days | House rules: −1 happiness and +1 stress every day |
-| 110 days | They change the locks, and you move into a shared flat |
+| 92 days | They change the locks, and you move into a shared flat |
 
 Moving out resets their patience.
 
@@ -719,8 +719,10 @@ adults, and so on).
 Decision**, job or no job (a meltdown or an ambush can push it back a few
 days). With a job, you choose between quitting to study and sticking with
 it. It can also turn up again by chance up to age 24.
-College cards only turn up if they get in, and
-graduating ends student life and gives them a degree.
+College cards only turn up if they get in, and they
+come up often while studying. **Every student graduates**: graduation
+comes 30 days after getting in (later if they're away or not themselves),
+ends student life and gives them a degree.
 
 **Cards fit the character.** Cards and choices that talk about a car,
 children, a pet, a partner or living with parents only turn up when that's
@@ -1133,7 +1135,7 @@ life is for:
 |---|---|
 | 💎 Make a fortune | Earn a wage • save 200 money • save 500 • save 1,000 |
 | 🏡 Raise a family | Find someone • leave the parents' house • get married • have a child |
-| 🎗️ Be the pride of the town | Standing 3+ with the neighbours • standing 3+ with the council • social 65+ • standing 6+ with either, or win the election |
+| 🎗️ Be the pride of the town | Standing 5+ with the neighbours • standing 5+ with the council • social 70+ • standing 8+ with either, or win the election |
 | 🗝️ Get to the bottom of this town | Meet somebody who can't be explained • standing 4+ with the frogs, the appliances, the cult or Grizelda • bring something odd home • be changed by it |
 | 🧭 Have a great adventure | Learn to drive • fitness 65+ • live somewhere of your own choosing • see somewhere else |
 
@@ -1904,6 +1906,29 @@ no lids, scissors sealed in a packet, a wet sock, holding a door too
 early, a second goodbye and a roll of tape with no end. Little is at
 stake, though not everyone you cross forgets it.
 
+### The giant snail 🐌
+
+Once in a life, a snail the size of a bull parks across the high street. Coax
+it away, report it, ride it or talk to it. If your lettuce goes wrong it
+follows you home and fills the front garden, where a friendship can end nicely
+and a falling-out with it can start a snail infestation. If you once adopted
+Gordon the snail, having a quiet word with the big one may go a little
+differently.
+
+### The top hats 🎩
+
+Once in a life, a man comes selling very tall top hats. It runs over four days:
+
+1. Buy one (costs money), try to run off with one, turn him down or ask
+   about them.
+2. Half the street has one. Wear yours, buy one late, go without or wear a
+   saucepan.
+3. The hats start humming and growing.
+4. He comes back to collect what's in them. Hand yours over for a few coins,
+   send the lot into the sea, or try to keep yours.
+
+A kept hat is an item: +1 on social rolls.
+
 ### The goose lodger
 
 If the census goose comes in for tea and the roll fails, it **moves in**.
@@ -2303,6 +2328,21 @@ can't stop it, it lets you out in Sub-Basement 9.
 
 In all six, if you try to leave and fail, you get another chance **2 days
 later**. If you choose to stay, it's **3 days later**.
+
+### The frozen town 🧊
+
+A white cat with blue stripes and three blue eyes turns up once in a while.
+Stroke it, feed it or follow it and you faint, and wake with the whole town
+under ice. You can try not looking at its eyes: if that works, you stay home.
+
+- Time stands still: no ageing, no bills and nobody notices you're gone.
+- −1 on rolls that check health, and a little stress every day.
+- After 3 days you can find the cat again at the end of the pier. If you don't
+  get home, you can try again 2 days later.
+- Feeding the cat on the way in, or owning the forever-warm pebble, gives you
+  an extra way out.
+
+It happens once in a life.
 
 ### Away with the mushrooms 🍄
 

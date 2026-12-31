@@ -11,7 +11,7 @@ EVENT = {
     "description": "The character has been low for a long time. Today, something dark settles on them. They draw the curtains, take a pencil and draw the same shape over and over again until the paper tears.\n\n'I need materials,' they say, very quietly. 'Things that were part of something. Things nobody wants.' It's a fell mood, and it will not be refused.",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "conditions": {"flags": ["-had_strange_mood", "-gone_mad"], "happiness": {"max": 35}},
-    "weight": 0.22,
+    "weight": 0.45,
     "sets": {"flags": ["had_strange_mood"]},
     "options": [
         {

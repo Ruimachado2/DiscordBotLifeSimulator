@@ -79,6 +79,9 @@ TOTAL_TO_GET_HIGH_SUCCESS = 15
 # The University Decision (this event) is booked for the day the character
 # reaches this age, so every life gets to choose.
 AGE_TO_DECIDE_UNIVERSITY = 18
+# How long a course lasts: graduation is booked this far ahead (university.py).
+UNIVERSITY_DAYS = 30
+GRADUATION_CARD = "college_graduation_goose"
 
 
 UNIVERSITY_EVENT_ID = "university"

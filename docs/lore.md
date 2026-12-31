@@ -231,6 +231,16 @@ passes a port now and then. The band plays louder when it does.
 the first counter has been at lunch since 1974. There's a Sub-Basement 10, and
 nobody has ever been there.
 
+## The frozen town and the striped cat
+
+A white cat with blue stripes and three blue eyes. People who meet it sometimes
+wake in a Little Bracing under ice, where only they and the geese still move.
+
+## The man with the top hats
+
+He sells very tall hats, and later comes back for what's in them. He's never
+said what that is.
+
 ## The crazy scientist
 
 Someone down the road who never stops inventing and has never once read the

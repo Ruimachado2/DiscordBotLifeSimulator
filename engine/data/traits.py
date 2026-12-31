@@ -382,6 +382,11 @@ TRAITS: dict[str, Trait] = {
         "description": "Knows every machine by name, and every injury by heart",
         "categories": {"fitness": 1.0, "sports_and_competitions": 0.25},
     },
+    "student": {
+        "name": "Student",
+        "description": "Halls, deadlines and one working radiator",
+        "categories": {"college": 14.0},
+    },
     "course_certificate": {
         "name": "Course certificate",
         "description": "A gold sticker, framed, on the wall",
@@ -654,6 +659,12 @@ TRAITS: dict[str, Trait] = {
         "description": "Still warm, still illegal, and it still smells of cut grass. It makes you fitter and dares you to try things",
         "checks": {"fitness": 1},
         "categories": {"daredevils": 0.5},
+    },
+    # Kept on collection day (events/top_hats/collection.py).
+    "item_top_hat": {
+        "name": "A very tall top hat",
+        "description": "Hums now and then. People make way for it",
+        "checks": {"social": 1},
     },
     "item_frog_ring": {
         "name": "The pond's ring",
