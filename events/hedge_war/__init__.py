@@ -18,5 +18,8 @@ the first card), and winning it makes them Chief of the Street
     battle_chief, battle_truce or battle_surrender: the endings
 
 battle_member_duties is drawn now and then while the character is Chief.
+Battles won and lost and the weapon sway the summit, and a weapon helps
+the battles it suits (engine/hedge_war.py).
+
 Every ending, and nothing else, clears the battle_ flags.
 """

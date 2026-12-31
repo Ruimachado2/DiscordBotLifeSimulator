@@ -1541,6 +1541,11 @@ most lives get none. At the end you might belong to them.
 
 - Early in each story you can walk away. Your choices along the way open
   or close choices later, and the ending can be lost.
+- **In the war, every fight counts.** Winning a battle improves your odds of
+  claiming the street at the end, and losing one hurts them. The last great
+  battle counts twice, and it matters whether you came armed. It can add up to
+  +3, or take away up to 3. A weapon also gives +1 in the battles it suits: the
+  armour in a charge, say, or the hose from your window.
 - Members get **extra choices** on some ordinary events.
 - Members have duties too: a card that comes round now and then. You can
   hand your membership back there, and a natural 1 on some of its choices
