@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-426 uses of 222 different emojis, 114 of them used in more than one place.
+427 uses of 223 different emojis, 114 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -556,6 +556,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👑 | PLACES › goose_court | At the Goose King's Court |  | ×2 |
 | 🚉 | PLACES › muddle_junction | Stranded at Muddle Junction |  |  |
 | 🛳️ | PLACES › endless_cruise | Aboard the SS Second Helping |  | ×2 |
+| 🧊 | PLACES › frozen_town | In the frozen town |  |  |
 | 🗄️ | PLACES › sub_basement | Lost in Sub-Basement 9 |  |  |
 
 ### engine/data/portraits.py

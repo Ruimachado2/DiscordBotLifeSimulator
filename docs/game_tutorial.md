@@ -1883,6 +1883,29 @@ no lids, scissors sealed in a packet, a wet sock, holding a door too
 early, a second goodbye and a roll of tape with no end. Little is at
 stake, though not everyone you cross forgets it.
 
+### The giant snail 🐌
+
+Once in a life, a snail the size of a bull parks across the high street. Coax
+it away, report it, ride it or talk to it. If your lettuce goes wrong it
+follows you home and fills the front garden, where a friendship can end nicely
+and a falling-out with it can start a snail infestation. If you once adopted
+Gordon the snail, having a quiet word with the big one may go a little
+differently.
+
+### The top hats 🎩
+
+Once in a life, a man comes selling very tall top hats. It runs over four days:
+
+1. Buy one (costs money), try to run off with one, turn him down or ask
+   about them.
+2. Half the street has one. Wear yours, buy one late, go without or wear a
+   saucepan.
+3. The hats start humming and growing.
+4. He comes back to collect what's in them. Hand yours over for a few coins,
+   send the lot into the sea, or try to keep yours.
+
+A kept hat is an item: +1 on social rolls.
+
 ### The goose lodger
 
 If the census goose comes in for tea and the roll fails, it **moves in**.
@@ -2282,6 +2305,21 @@ can't stop it, it lets you out in Sub-Basement 9.
 
 In all six, if you try to leave and fail, you get another chance **2 days
 later**. If you choose to stay, it's **3 days later**.
+
+### The frozen town 🧊
+
+A white cat with blue stripes and three blue eyes turns up once in a while.
+Stroke it, feed it or follow it and you faint, and wake with the whole town
+under ice. You can try not looking at its eyes: if that works, you stay home.
+
+- Time stands still: no ageing, no bills and nobody notices you're gone.
+- −1 on rolls that check health, and a little stress every day.
+- After 3 days you can find the cat again at the end of the pier. If you don't
+  get home, you can try again 2 days later.
+- Feeding the cat on the way in, or owning the forever-warm pebble, gives you
+  an extra way out.
+
+It happens once in a life.
 
 ### Away with the mushrooms 🍄
 
