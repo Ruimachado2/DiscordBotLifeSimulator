@@ -210,6 +210,9 @@ can't let someone without Administrator use the admin commands. If you
 want a "game master" who isn't a full admin, that isn't possible yet:
 ask the host.
 
+The bot never pings `@everyone`, `@here` or a role, whatever a nickname
+or a life's name says, so it doesn't need the Mention Everyone permission.
+
 ---
 
 ## 8. Keeping commands tidy
@@ -221,8 +224,8 @@ choose where each command can be used and who sees it:
   and `#life-sim-chat`), so `/shop` and `/token` don't clutter the rest
   of the server. They post in the game channel anyway: a shop vote or a
   token spell started anywhere else is announced in the game channel.
-- **Hide the admin commands** from everyone but admins, so players
-  don't see `/reset` in their command list.
+- **Admin commands are already hidden** from everyone without
+  Administrator, so players don't see `/reset` in their command list.
 
 ---
 

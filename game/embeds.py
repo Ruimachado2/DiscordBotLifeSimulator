@@ -10,18 +10,41 @@ import engine
 from engine import EMOJI, MAX_MODIFIER, available_options, format_modifier
 
 from .text import (
+    FIELD_MAX_CHARACTERS,
     achievements_text,
+    add_long_field,
     describe_changes,
+    fit_embed,
     life_changes_text,
     status_text,
     trait_changes_text,
 )
 
-# Discord's limit for the text of one field.
-FIELD_MAX_CHARACTERS = 1024
-
 # How many of the last events the death card lists.
 FINAL_MOMENTS_SHOWN = 3
+
+
+def fit_field(text):
+    """
+    Cut a long list of lines to what one field holds: Discord refuses the
+    whole message otherwise.
+    """
+
+    if len(text) <= FIELD_MAX_CHARACTERS:
+        return text
+
+    lines = text.split("\n")
+    kept = []
+    length = 0
+
+    for line in lines:
+        # Room is left for the "and N more" line.
+        if length + len(line) + 1 > FIELD_MAX_CHARACTERS - 30:
+            break
+        kept.append(line)
+        length += len(line) + 1
+
+    return "\n".join([*kept, f"…and {len(lines) - len(kept)} more."])
 
 
 def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
@@ -311,7 +334,7 @@ def results_embed(report, votes):
     if report.get("tokens_earned"):
         embed.add_field(
             name=f"{EMOJI.PERSONAL_TOKEN} Personal tokens",
-            value=report["tokens_earned"],
+            value=fit_field(report["tokens_earned"]),
             inline=False,
         )
 
@@ -440,7 +463,7 @@ def death_embed(report):
         )
 
     embed.add_field(name="Final moments", value=highlights, inline=False)
-    embed.add_field(name="Final stats", value=status_text(character), inline=False)
+    add_long_field(embed, "Final stats", status_text(character))
 
     unlocked = [
         engine.ACHIEVEMENTS_BY_ID[a] for a in life["achievements"] if a in engine.ACHIEVEMENTS_BY_ID
@@ -450,7 +473,7 @@ def death_embed(report):
         value=(
             f"{life['days']} days lived, {len(unlocked)} achievement(s)"
             + (": " + ", ".join(a["name"] for a in unlocked) if unlocked else "")
-        ),
+        )[:FIELD_MAX_CHARACTERS],
         inline=False,
     )
 
@@ -482,4 +505,4 @@ def death_embed(report):
 
     embed.set_footer(text="Vote on an epitaph below. An admin can use /start to begin a new life.")
 
-    return embed
+    return fit_embed(embed)

@@ -22,7 +22,14 @@ from engine import EMOJI, format_modifier
 from .channel import find_channel
 from .games import GameView
 from .identity import dress_embed
-from .text import describe_changes, earned_text, status_text
+from .text import (
+    add_long_field,
+    describe_changes,
+    earned_text,
+    fit_embed,
+    player_name,
+    status_text,
+)
 
 # How many times a day each menu can be opened (/shoplimit,
 # /activitylimit); 0 turns it off. A "day" is the computer's local date,
@@ -199,7 +206,7 @@ async def open_menu(bot, kind, user):
     )
 
     state = database.get_game_state()
-    embed = menu_embed(kind, options, character, ends_at, user.display_name, state)
+    embed = menu_embed(kind, options, character, ends_at, player_name(user), state)
 
     try:
         message = await channel.send(
@@ -497,13 +504,11 @@ def result_embed(report):
             inline=False,
         )
 
-    embed.add_field(
-        name=f"{EMOJI.STATUS_UPDATE} Character status",
-        value=status_text(report["character_after"]),
-        inline=False,
+    add_long_field(
+        embed, f"{EMOJI.STATUS_UPDATE} Character status", status_text(report["character_after"])
     )
 
-    return embed
+    return fit_embed(embed)
 
 
 class MenuButton(discord.ui.Button):

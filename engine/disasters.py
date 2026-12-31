@@ -148,7 +148,8 @@ def disasters_text(character: Character) -> str | None:
 
     for disaster, data in DISASTERS.items():
         if f"{PREFIX}{disaster}" in character["flags"]:
-            level = saved.get(disaster, 1)
+            # A card can push it past the last place, until tonight's finale.
+            level = min(saved.get(disaster, 1), len(data["spreads_to"]))
             parts.append(
                 f"{data['emoji']} {data['name']}: has reached {data['spreads_to'][level - 1]} "
                 f"({level}/{len(data['spreads_to'])})"

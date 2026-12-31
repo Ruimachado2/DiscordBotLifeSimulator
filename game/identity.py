@@ -6,6 +6,7 @@ it on embeds.
 
 import contextlib
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import discord
 
@@ -24,6 +25,9 @@ IMAGE_MAX_BYTES = 8 * 1024 * 1024
 
 
 LIFE_NAME_MAX = 80
+
+
+IMAGE_URL_MAX = 2000
 
 
 async def save_image(attachment, stem):
@@ -52,6 +56,24 @@ async def save_image(attachment, stem):
     return str(path)
 
 
+def is_picture_link(url):
+    """
+    Is this a link Discord will accept on an embed? A bad one would be
+    saved and then make every poll fail to post.
+    """
+
+    if len(url) > IMAGE_URL_MAX or any(c.isspace() or not c.isprintable() for c in url):
+        return False
+
+    try:
+        parts = urlsplit(url)
+        host = parts.hostname
+    except ValueError:
+        return False
+
+    return parts.scheme == "https" and bool(host) and "." in host
+
+
 async def picture_from(image=None, image_url=None, stem=None):
     """
     The picture to save from an upload or a direct https link: its path
@@ -61,10 +83,11 @@ async def picture_from(image=None, image_url=None, stem=None):
     if image is not None:
         return await save_image(image, stem)
 
-    if not image_url.startswith("https://"):
-        raise ValueError("The image link must start with https://")
+    if not is_picture_link(image_url):
+        raise ValueError("The image link must be a full web address starting with https://")
 
-    return image_url
+    # Phones like to type "Https://", which would be taken for a file name.
+    return "https://" + image_url[len("https://") :]
 
 
 async def set_life_identity(name=None, image=None, image_url=None):

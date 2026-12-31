@@ -3,6 +3,8 @@ Text pieces shared by the embeds: stat changes, the status block,
 achievements, the legacy and daily upkeep.
 """
 
+import discord
+
 import engine
 from engine import EMOJI, format_modifier
 
@@ -18,12 +20,64 @@ STAT_LABELS = {
     "stress": f"{EMOJI.STRESS} Stress",
 }
 
+# Discord's limit for the text of one field.
+FIELD_MAX_CHARACTERS = 1024
+
+# Discord's limit for a whole embed is 6000: room is left for the life's
+# name, which is put on top afterwards.
+EMBED_MAX_CHARACTERS = 5900
+SHORTEST_CUT_FIELD = 200
+
 
 def describe_changes(changes):
     return ", ".join(
         f"{STAT_LABELS[stat].split(' ', 1)[1]} {format_modifier(amount)}"
         for stat, amount in changes.items()
     )
+
+
+def add_long_field(embed, name, text):
+    """
+    Add text of any length to an embed, running on into more fields:
+    Discord refuses the whole message if one is too long.
+    """
+
+    parts = [""]
+
+    for line in text.split("\n"):
+        line = line[:FIELD_MAX_CHARACTERS]
+
+        if len(parts[-1]) + len(line) + 1 > FIELD_MAX_CHARACTERS:
+            parts.append(line)
+        else:
+            parts[-1] = f"{parts[-1]}\n{line}" if parts[-1] else line
+
+    for number, part in enumerate(parts):
+        # A field must have a name: this one looks empty.
+        embed.add_field(name=name if number == 0 else "\u200b", value=part, inline=False)
+
+
+def fit_embed(embed):
+    """
+    Shorten the longest fields until the whole embed is small enough to
+    send. Call it last, once everything has been added.
+    """
+
+    while embed.fields and len(embed) > EMBED_MAX_CHARACTERS:
+        index = max(range(len(embed.fields)), key=lambda i: len(embed.fields[i].value))
+        field = embed.fields[index]
+        keep = len(field.value) - (len(embed) - EMBED_MAX_CHARACTERS) - 1
+        # No one field loses everything while others can still give.
+        keep = max(keep, SHORTEST_CUT_FIELD)
+
+        if len(field.value) <= SHORTEST_CUT_FIELD + 1:
+            embed.remove_field(index)
+        else:
+            embed.set_field_at(
+                index, name=field.name, value=field.value[:keep] + "…", inline=field.inline
+            )
+
+    return embed
 
 
 def status_text(character):
@@ -267,3 +321,12 @@ def earned_text(earned):
         )
 
     return "\n".join(lines)
+
+
+def player_name(user):
+    """
+    A player's server nickname, safe to put in a message: players choose
+    it, so it mustn't ping anyone or change how the message looks.
+    """
+
+    return discord.utils.escape_markdown(discord.utils.escape_mentions(user.display_name))

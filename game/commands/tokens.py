@@ -14,6 +14,7 @@ from events import EVENTS
 
 from ..channel import find_channel
 from ..client import bot
+from ..text import player_name
 
 token_group = app_commands.Group(name="token", description="Your own personal tokens.")
 
@@ -57,11 +58,11 @@ async def cast(interaction, spell):
     verb = "cursed" if cursed else "blessed"
     name = engine.life_name(character)
     lines = [
-        f"{details['emoji']} **{interaction.user.display_name}** {verb} {name} with "
+        f"{details['emoji']} **{player_name(interaction.user)}** {verb} {name} with "
         f"**{details['name']}**: {details['description'].lower()}. "
         f"It lasts {details['days']} day(s).",
         f"{EMOJI.FAVOUR} {name} now feels: {engine.favour_word(player['favour'])} "
-        f"about {interaction.user.display_name}.",
+        f"about {player_name(interaction.user)}.",
     ]
 
     if cursed:
@@ -115,7 +116,7 @@ async def token_loud(interaction: discord.Interaction):
 
     await announce(
         interaction,
-        f"{EMOJI.LOUD_VOICE} **{interaction.user.display_name}** is using their loud voice: their vote counts "
+        f"{EMOJI.LOUD_VOICE} **{player_name(interaction.user)}** is using their loud voice: their vote counts "
         f"{engine.LOUD_VOTE_WEIGHT} times in today's poll. If what they shout for goes wrong, "
         "they'll get the blame.",
     )
@@ -149,7 +150,7 @@ async def token_sponsor(interaction: discord.Interaction, option: str):
 
     await announce(
         interaction,
-        f"{EMOJI.SPONSOR} **{interaction.user.display_name}** is sponsoring option **{letter}**: if it wins, "
+        f"{EMOJI.SPONSOR} **{player_name(interaction.user)}** is sponsoring option **{letter}**: if it wins, "
         f"its roll gets +{engine.SPONSOR_BONUS}. If it works the character will be grateful; "
         "if it goes wrong, they'll remember who backed it.",
     )
@@ -174,7 +175,7 @@ async def token_name(interaction: discord.Interaction, who: app_commands.Choice[
     picked = engine.pending_names()[who.value][0]
     await announce(
         interaction,
-        f"{EMOJI.NAME_PICKED} **{interaction.user.display_name}** has picked a name: the next "
+        f"{EMOJI.NAME_PICKED} **{player_name(interaction.user)}** has picked a name: the next "
         f"{engine.NAMEABLE[who.value]} will be called **{picked}**.",
     )
 
@@ -191,7 +192,7 @@ async def token_exorcise(interaction: discord.Interaction):
         await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
-    who = interaction.user.display_name
+    who = player_name(interaction.user)
     text = f"{EMOJI.EXORCISE} **{who}** lit a candle and said the words: no spirit can possess them today."
 
     if lifted:
@@ -215,7 +216,7 @@ async def token_donate(interaction: discord.Interaction):
     tokens = database.get_character()["tokens"]
     await announce(
         interaction,
-        f"{EMOJI.DONATE} **{interaction.user.display_name}** gave {engine.PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN} of their own tokens "
+        f"{EMOJI.DONATE} **{player_name(interaction.user)}** gave {engine.PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN} of their own tokens "
         f"to the community: it now has {tokens} community token(s) to veto an event or "
         "reroll a failure, by vote. The character is touched.",
     )

@@ -11,7 +11,7 @@ import engine
 from engine import EMOJI
 
 from ..client import bot
-from ..cycle import finish_day, start_day
+from ..cycle import finish_day, poll_lock, post_poll
 from ..epitaph import pending_epitaph, settle_epitaph
 from ..identity import (
     dress_embed,
@@ -31,6 +31,7 @@ from ..text import legacy_text, personality_block
     image="Optional: a picture or GIF for this life",
     image_url="Optional: a link to a picture or GIF instead",
 )
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def start(
     interaction: discord.Interaction,
@@ -39,18 +40,29 @@ async def start(
     image_url: str | None = None,
 ):
 
-    state = database.get_game_state()
-
-    if state["active"]:
+    if database.get_game_state()["active"]:
         await interaction.response.send_message(
             "A voting session is already active!", ephemeral=True
         )
         return
 
-    new = not database.get_character()["alive"]
-
-    # Saving an uploaded picture can take a moment.
+    # Saving an uploaded picture can take a moment, and so can waiting
+    # for the last results to finish posting.
     await interaction.response.defer()
+
+    async with poll_lock():
+        await begin(interaction, name, image, image_url)
+
+
+async def begin(interaction, name, image, image_url):
+    """/start's work, with the game's poll_lock() held."""
+
+    # Another /start may have got there while this one waited.
+    if database.get_game_state()["active"]:
+        await interaction.followup.send("A voting session is already active!", ephemeral=True)
+        return
+
+    new = not database.get_character()["alive"]
 
     if new and pending_epitaph():
         await settle_epitaph(bot)
@@ -86,10 +98,15 @@ async def start(
 
     await interaction.followup.send(message)
 
-    success = await start_day(bot, interaction.channel)
+    try:
+        await post_poll(bot, interaction.channel)
 
-    if not success:
-        return
+    except discord.HTTPException:
+        await interaction.followup.send(
+            f"{EMOJI.ERROR} I couldn't post the poll here. Check that I can see this "
+            "channel, send messages and embed links, then use `/start` again.",
+            ephemeral=True,
+        )
 
 
 @bot.tree.command(
@@ -99,6 +116,7 @@ async def start(
 @app_commands.choices(
     polls_per_day=[app_commands.Choice(name=f"{n} a day", value=n) for n in PACES]
 )
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Choice[int]):
 
@@ -138,6 +156,7 @@ VISIT_CHOICES = [
 )
 @app_commands.describe(visits_per_day="0 closes the shop")
 @app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def shoplimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
@@ -150,6 +169,7 @@ async def shoplimit(interaction: discord.Interaction, visits_per_day: app_comman
 )
 @app_commands.describe(visits_per_day="0 turns house hunting off")
 @app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def homelimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
@@ -162,6 +182,7 @@ async def homelimit(interaction: discord.Interaction, visits_per_day: app_comman
 )
 @app_commands.describe(visits_per_day="0 turns activities off")
 @app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def activitylimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
@@ -175,6 +196,7 @@ async def activitylimit(interaction: discord.Interaction, visits_per_day: app_co
     image="A picture or GIF for this life",
     image_url="A link to a picture or GIF instead of uploading one",
 )
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def name(
     interaction: discord.Interaction,
@@ -237,6 +259,7 @@ async def portrait_choices(interaction: discord.Interaction, current: str):
     remove="Take their picture away",
 )
 @app_commands.autocomplete(character=portrait_choices)
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def portrait(
     interaction: discord.Interaction,
@@ -307,6 +330,7 @@ async def portrait(
 
 
 @bot.tree.command(name="nextday", description="Force the current voting session to end.")
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def nextday(interaction: discord.Interaction):
 
@@ -318,19 +342,27 @@ async def nextday(interaction: discord.Interaction):
         )
         return
 
+    if poll_lock().locked():
+        await interaction.response.send_message(
+            "The poll is still being posted or closed. Try again in a moment.", ephemeral=True
+        )
+        return
+
     await interaction.response.send_message("Closing the poll and calculating the results!")
 
     await finish_day(bot)
 
 
 @bot.tree.command(name="reset", description="Reset the entire shared life.")
+@app_commands.default_permissions(administrator=True)
 @app_commands.checks.has_permissions(administrator=True)
 async def reset(interaction: discord.Interaction):
 
     await interaction.response.send_message("Resetting the game...")
 
-    database.update_game_state(epitaph=None, epitaph_message=None)
-    engine.new_life(inherit=False)
+    async with poll_lock():
+        database.update_game_state(epitaph=None, epitaph_message=None)
+        engine.new_life(inherit=False)
 
     await interaction.followup.send("The character has been reset. Use `/start` to begin again!")
 
