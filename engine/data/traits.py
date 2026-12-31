@@ -660,6 +660,12 @@ TRAITS: dict[str, Trait] = {
         "checks": {"fitness": 1},
         "categories": {"daredevils": 0.5},
     },
+    # Kept on collection day (events/top_hats/collection.py).
+    "item_top_hat": {
+        "name": "A very tall top hat",
+        "description": "Hums now and then. People make way for it",
+        "checks": {"social": 1},
+    },
     "item_frog_ring": {
         "name": "The pond's ring",
         "description": "A ring from the frogs, cold and slightly damp. People trust you a bit more with it on",

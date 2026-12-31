@@ -9,6 +9,7 @@ TAKE_ANY_ITEM_FLAG = "item_any"
 
 ITEMS_LEAST_VALUABLE_FIRST: list[str] = [
     "item_napping_trophy",
+    "item_top_hat",
     "item_show_rosette",
     "item_signed_helmet",
     "item_florian_apron",
