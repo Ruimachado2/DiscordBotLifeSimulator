@@ -101,5 +101,33 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Blow the Chief's whistle",
+            "description": "Three blasts. Everyone stops.",
+            "critical_success": "They stop, turn the whole lot round and finish by spelling CHIEF over the sea.",
+            "success": "Three blasts and silence. Even the Catherine wheel lies down.",
+            "mild_success": "The display stops and is turned politely away from your house.",
+            "mild_failure": "They stop, all but one rocket, which has its own ideas.",
+            "failure": "They can't hear it over the rockets.",
+            "critical_failure": "The whistle's full of fluff. The Catherine wheel takes this as encouragement.",
+            "key": "member_call_ceasefire",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "stress": -1,
+            },
+            "effects": {
+                "stress": "-M",
+                "social": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+                "health": "-XS",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

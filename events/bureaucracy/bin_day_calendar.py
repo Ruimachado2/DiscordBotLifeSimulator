@@ -72,5 +72,43 @@ EVENT = {
                 "success": {"neighbours": "+1"},
             },
         },
+        {
+            "label": "Get the master copy",
+            "key": "member_get_the_master_copy",
+            "description": "Room 4 has one that makes sense.",
+            "critical_success": "The master copy is a beer mat that says 'Mondays'. You tell the whole street and they carry you about.",
+            "success": "The real calendar has two colours and no footnotes. Your bins have never been so right.",
+            "mild_success": "The master copy's a year old, but most of it holds.",
+            "mild_failure": "The master copy has thirteen colours. The public one was the simple version.",
+            "failure": "You send the street the Christmas rota by mistake. It's June.",
+            "critical_failure": "You spill tea on the only master copy. Nobody in town will ever know a bin day again.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "standing": {
+                "critical_success": {
+                    "neighbours": "+2",
+                },
+                "success": {
+                    "neighbours": "+1",
+                },
+                "failure": {
+                    "neighbours": "-1",
+                },
+                "critical_failure": {
+                    "neighbours": "-2",
+                },
+            },
+        },
     ],
 }

@@ -109,6 +109,30 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 - Frogs are numerous, damp and oddly political. Vampires are well-mannered,
   old-fashioned and always waiting to be invited in.
 
+- **Sallow House** (`events/vampire_household/`): Lady Sallow (she) is its
+  head, gracious and fond of the ceiling. Mr Hobday (he) has been the
+  household's human since 1961, bakes seed cake and wields a warming pan.
+  The House and the Vampire Hunters' Guild have feuded since 1809, over a
+  hat.
+- **The pond** (`events/pond_party/`): the frog king wears a bottle top and
+  does nothing; the First Frog runs the pond. Mrs Puddock has a ledger and
+  reading glasses she doesn't need; Bellows has a party-balloon throat and
+  promises every frog a fly. Who wins differs from life to life, so never
+  say elsewhere. A clerk in a very small waistcoat writes on lily pads.
+
+## Faction stories and members
+
+- A life gets one of these stories at most (`engine/data/memberships.py`).
+- **The Mole**: the character works at the council as "Lesley Binns". Ms
+  Hartigan of Room 4 is central; the council's plan is "Tasteful Gravel",
+  and there is a Big Stamp.
+- **The War of the Wheelie Bins** (`events/hedge_war/`): petty and huge, bin
+  lids and hoses, never real harm. The Residents' Emergency Committee, the
+  Golden Tape Measure, a Chief's sash made of recycling bags, and a spy from
+  number 3 with a very small dog (never named).
+- An option for members has `"conditions": {"flags": ["member_..."]}` and a
+  key starting `member_`.
+
 ## The council and the neighbours
 
 - Play them completely straight. They are the least surprised people in any
@@ -310,6 +334,22 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   never say what the moss is for) and the invisible (kept by the ghost with a
   patch).
 - Nobody has been to Sub-Basement 10.
+
+## The frozen town and the striped cat
+
+- A white cat, blue stripes, three blue eyes. It never talks. Never say what it
+  is, why it does it or whether the ice was a dream.
+- The town under ice is home, stopped. Everyone is frozen mid-something except
+  the character and the geese, who won't discuss it. Nobody remembers it after.
+- Cards are in `events/frozen_town/` with `"place": "frozen_town"`, no job or
+  home upkeep. It happens once a life.
+
+## The man with the top hats
+
+- No name and no cast entry: "the man". Cheerful, never cross. Never say what
+  he collects. Not Mr Sterling (chairs) or Mr Frost (odd weather).
+- Cards are in `events/top_hats/`, a four-day chain using the `hat_on` flag.
+  Both of the last card's results must take `hat_on` away.
 
 ## The crazy scientist
 

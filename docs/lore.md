@@ -107,6 +107,12 @@ forms, fines and jury duty, sometimes with a swan on the jury. The neighbours
 see everything: there's a llama on one roof, and a nosy neighbour who always
 knows.
 
+Some lives end up closer to one of them than is sensible. A stranger with a
+new name can turn up behind a council desk. A bin left in the wrong gateway
+can become a war. Sallow House has been looking for good help since its own
+help started talking about retiring, and somewhere a frog in a very small
+waistcoat is writing your name on a lily pad.
+
 ## The librarians
 
 Soft shoes, laminated cards and a very long memory. They want one book back,
@@ -224,6 +230,16 @@ passes a port now and then. The band plays louder when it does.
 **Sub-Basement 9** is under the council offices, some way under. The clerk at
 the first counter has been at lunch since 1974. There's a Sub-Basement 10, and
 nobody has ever been there.
+
+## The frozen town and the striped cat
+
+A white cat with blue stripes and three blue eyes. People who meet it sometimes
+wake in a Little Bracing under ice, where only they and the geese still move.
+
+## The man with the top hats
+
+He sells very tall hats, and later comes back for what's in them. He's never
+said what that is.
 
 ## The crazy scientist
 

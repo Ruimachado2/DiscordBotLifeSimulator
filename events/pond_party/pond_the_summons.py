@@ -1,0 +1,76 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pond_the_ditch_question [pond_party/pond_the_ditch_question.py]: any option except say_you_ve_got_a_wash_on (in 1 to 2 days), if its conditions hold
+# --- End of story links ---
+
+# The Pond Party, part one: the frogs send for you. Booked by engine/memberships.py.
+
+EVENT = {
+    "id": "pond_the_summons",
+    "title": "A Damp Summons",
+    "description": "There's a frog on your doorstep in a very small waistcoat. Behind it is a lily pad, and on the lily pad, in slime, is your name. Nearly your name.\n\n'The Pond,' says the clerk, 'requires a sensible outsider. There's to be an election, and not one of us can be trusted with it.' It looks you up and down. 'You'll do.'",
+    "faction": "frogs",
+    "stages": ["young_adult", "adult", "senior"],
+    "once": True,
+    "followup_only": True,
+    "conditions": {"form": "human"},
+    "weight": 3,
+    "sets": {"flags": ["had_faction_story"]},
+    "options": [
+        {
+            "label": "Follow the clerk to the pond",
+            "description": "You've nothing on that can't wait.",
+            "checks": {"fitness": 1},
+            "difficulty": "easy",
+            "effects": {"fitness": "+XS", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_success": "The clerk is so pleased that it lets you carry the lily pad. Three hundred frogs rise to watch you arrive.",
+            "success": "It's a pleasant walk at the pace of a small hop. You're shown to a dry stone, the best seat they have.",
+            "mild_success": "You get there, after several stops for the clerk to be admired. There's a stone for you. It's a bit wet.",
+            "mild_failure": "You get ahead of the clerk and have to stand about at the pond looking as if nobody asked you.",
+            "failure": "You lose the clerk, find it again and arrive with mud up to your knees. They let you stay.",
+            "critical_failure": "You very nearly step on the clerk. It takes you to the pond anyway, walking a long way behind.",
+        },
+        {
+            "label": "Turn up with a present",
+            "description": "A tin of something. Frogs like things.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+M"},
+            "failure_effects": {"social": "-S"},
+            "critical_success": "You bring a washing-up bowl. It's the finest holiday home any of them has seen. They applaud for a full minute.",
+            "success": "A saucer of the best rainwater. There are murmurs of approval, and one of real envy.",
+            "mild_success": "They accept the present, form a committee to look at it and let you sit down.",
+            "mild_failure": "Both sides think the present is meant for them. You leave it on the bank and back away.",
+            "failure": "You bring bread. Frogs don't eat bread. The ducks do, and they've come.",
+            "critical_failure": "It's a jar. An empty jar, with holes in the lid. The silence goes on and on.",
+        },
+        {
+            "label": "Show them the pond's ring",
+            "description": "They ought to know who they're asking.",
+            "conditions": {"flags": ["item_frog_ring"]},
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_success": "Every frog bows. You're carried to the middle of the meeting on a raft of willing backs.",
+            "success": "A hush, and then a very respectful croak. Nobody will be checking your references.",
+            "mild_success": "They admire the ring and give you a stone near the front.",
+            "mild_failure": "Both sides claim that you're theirs on account of it. You haven't even sat down.",
+            "failure": "An old frog asks where you got it, and writes down the answer in a way you don't like.",
+            "critical_failure": "It drops in the shallows. The election is put back while you all look for it.",
+        },
+        {
+            "label": "Say you've got a wash on",
+            "description": "Pond business can stay in the pond.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_success": "The clerk quite understands, having a wash on itself. It leaves you a very fine pebble and hops off. That's the end of it.",
+            "success": "The clerk nods, makes a note and goes to ask somebody else. That's the end of it.",
+            "mild_success": "The clerk waits to see if the wash finishes. It does, eventually. So does the clerk's patience.",
+            "mild_failure": "The clerk asks to see the wash. You show it an empty machine. It leaves, and that's that.",
+            "failure": "The clerk takes it hard, and reads your excuse aloud all the way back to the pond.",
+            "critical_failure": "The clerk gets into the washing machine to check. It comes out clean and furious, and you're not asked again.",
+        },
+    ],
+}

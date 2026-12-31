@@ -102,5 +102,32 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "money_lost": {"critical_failure": "-M"},
         },
+        {
+            "label": "Send word that the Chief wants it",
+            "description": "No biscuits will change hands.",
+            "critical_success": "It comes back with a packet of custard creams for your trouble. They'd no idea it was yours.",
+            "success": "It comes back with an apology made of newspaper letters.",
+            "mild_success": "It's on your step within the hour.",
+            "mild_failure": "You get the box back, and they keep the bubble wrap.",
+            "failure": "A second note arrives. It now wants two packets, 'Chief'.",
+            "critical_failure": "Number 9 doesn't recognise your authority, and has opened the parcel to prove it.",
+            "key": "member_demand_release",
+            "conditions": {
+                "flags": [
+                    "member_neighbours",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
     ],
 }

@@ -100,5 +100,29 @@ EVENT = {
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Stamp Form 9 yourself",
+            "key": "member_stamp_it",
+            "description": "You know which drawer it lives in.",
+            "critical_success": "You stamp Form 9, then abolish Form 9a while you're at it. The woman behind the glass asks for your autograph.",
+            "success": "One thump and you're done. The library card is yours before the ink's dry.",
+            "mild_success": "It's stamped, but with yesterday's date. The library lets it go.",
+            "mild_failure": "You've brought the DOG LICENCE stamp by mistake. Your library card says it's had its jabs.",
+            "failure": "The woman behind the glass works upstairs from you, and doesn't care for queue-jumping.",
+            "critical_failure": "Stamping your own form is a matter for a committee. You're the minutes secretary.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

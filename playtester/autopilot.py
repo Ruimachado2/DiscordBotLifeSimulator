@@ -31,7 +31,8 @@ def pick_for_policy(options: list[Option], policy: str) -> int:
     How the simulated community votes:
     random  - any option
     careful - any option except ones marked deadly (if possible),
-              nothing the clues rule out and nothing that loses a wager
+              nothing the clues rule out, nothing that loses a wager, and
+              no walking out half-way through a faction story
     """
 
     # Simulated voters never veto (they use tokens as lucky rerolls).
@@ -44,8 +45,18 @@ def pick_for_policy(options: list[Option], policy: str) -> int:
         character = database.get_character()
         safe = [i for i in safe if engine.makes_sense(options[i], character)] or safe
         choices = safe or choices
+        choices = [i for i in choices if not _walks_out(options[i])] or choices
 
     return random.choice(choices)
+
+
+def _walks_out(option: Option) -> bool:
+    """Would this option end a faction story early (nothing follows from it)?"""
+
+    stories = {story["folder"] for story in engine.MEMBERSHIPS.values()}
+    return option.get("category") in stories and not engine.follows_option(
+        option.get("event_id", ""), option.get("key")
+    )
 
 
 # Chance that a simulated voter backs the crowd's favourite instead of

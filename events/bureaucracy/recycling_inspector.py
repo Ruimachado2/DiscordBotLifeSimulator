@@ -74,5 +74,29 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
         },
+        {
+            "label": "Talk shop",
+            "key": "member_talk_shop",
+            "description": "You've sat through the same bin training.",
+            "critical_success": "You swap bin gossip until dusk. She gives your bins a ten and you a first look at the new caddies.",
+            "success": "One look at your lanyard and it's an eight, between colleagues.",
+            "mild_success": "She gives you a six, and asks if you can sort out her parking.",
+            "mild_failure": "She's still waiting for Room 4 to answer her email. She takes it out on your pizza box.",
+            "failure": "You call the blue bin green. She asks to see that lanyard again.",
+            "critical_failure": "She audits you as staff, which is stricter. It takes all evening and there's a leaflet with your name on.",
+            "conditions": {
+                "flags": ["member_council"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }
