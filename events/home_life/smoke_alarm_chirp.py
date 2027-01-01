@@ -33,7 +33,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"stress": "-L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Fell off a tower of chairs hunting a chirp at 3 a.m.",
             "money_lost": {"mild_failure": "-S"},
         },

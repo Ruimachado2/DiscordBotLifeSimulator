@@ -14,7 +14,8 @@ EVENT = {
             "mild_success": "You arrive, mostly upright, waving your arms like a windmill.",
             "mild_failure": "You make a long, slow tour of other people's gates.",
             "failure": "You land on your backside, twice in the same place.",
-            "critical_failure": "You go the whole hill on your front and demolish a bird table.",
+            "critical_failure": "You go the whole hill on your front, at enormous speed, over the harbour wall and through the ice. Everyone agrees it was very stylish.",
+            "deadly": "Glided with great style down an icy hill into the harbour",
             "checks": {
                 "fitness": 1,
                 "health": 1,
@@ -25,7 +26,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-L",
+                "health": -25,
             },
             "money_lost": {
                 "critical_failure": "-S",
@@ -48,7 +49,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "social": "-S",
             },
             "money_gained": {
@@ -82,6 +83,7 @@ EVENT = {
             "mild_failure": "You were using sugar.",
             "failure": "You put your back out.",
             "critical_failure": "You were using the plaster of Paris. The postman is still there.",
+            "critical_failure_effects": {"social": -20},
             "checks": {
                 "health": 1,
             },
@@ -90,7 +92,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
                 "stress": "+S",
             },
             "sets": {

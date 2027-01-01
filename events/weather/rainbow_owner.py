@@ -54,6 +54,7 @@ EVENT = {
             "mild_failure": "He sits on your step until dark.",
             "failure": "You still smell of the skip. He follows the smell.",
             "critical_failure": "Every coin you own turns to chocolate overnight, and soft chocolate at that.",
+            "critical_failure_effects": {"money": "=0"},
             "effects": {"happiness": "+M"},
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-M"},

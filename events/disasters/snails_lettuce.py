@@ -87,6 +87,7 @@ EVENT = {
             "failure_sets": {
                 "flags": ["spread_snails"],
             },
+            "critical_failure_effects": {"happiness": -30},
         },
     ],
 }

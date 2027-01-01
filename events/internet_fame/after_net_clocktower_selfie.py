@@ -33,12 +33,13 @@ EVENT = {
             "mild_success": "It approves one of four hundred.",
             "mild_failure": "It dislikes its beak in all of them.",
             "failure": "It bites the camera end of the phone.",
-            "critical_failure": "It knocks your phone into the pond.",
+            "critical_failure": "The duck insists on the high wall, for the light. You step back to fit it all in, and there is no more wall. The duck asks to see the picture.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-M"},
+            "deadly": "Reversed off a high wall by a duck who wanted their good side",
         },
         {
             "label": "Offer a peace offering",
@@ -50,7 +51,7 @@ EVENT = {
             "failure": "It brings friends, all of whom want peas.",
             "critical_failure": "It eats the peas, then bites you anyway.",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "conduct": "kind",
         },
         {
@@ -63,7 +64,7 @@ EVENT = {
             "failure": "The pigeon flies off with your chip.",
             "critical_failure": "The duck and pigeon join forces, and you are chased down the high street.",
             "effects": {"happiness": "+S", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

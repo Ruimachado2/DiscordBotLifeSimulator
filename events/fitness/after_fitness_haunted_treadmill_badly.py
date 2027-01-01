@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You fly off the back into the stretching mats.",
             "critical_failure": "The speed climbs until your shoes smoke, and you're carried to the first aid room.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {
@@ -49,7 +49,7 @@ EVENT = {
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -180},
         },
         {
             "label": "Unplug it and leave",

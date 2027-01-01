@@ -33,7 +33,7 @@ EVENT = {
             "checks": {"social": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+XS"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Cook with him",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "The blowtorch comes out again.",
             "critical_failure": "The flambé takes your curtains.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-M"},

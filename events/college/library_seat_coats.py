@@ -60,6 +60,7 @@ EVENT = {
             "critical_failure": "You fall asleep sitting up and wake with the print of a stair on your cheek, and a deadline an hour closer.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"intelligence": "+S", "health": "-XS"},
+            "critical_failure_effects": {"health": -15},
         },
         {
             "label": "Start a seat-sharing rota",

@@ -61,7 +61,7 @@ EVENT = {
             "failure": "He switches himself back on at three in the morning, mid-sentence.",
             "critical_failure": "The switch comes off in your hand, and he reads out street names at full volume all week.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
         },
     ],
 }

@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "You say the word nobody says.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

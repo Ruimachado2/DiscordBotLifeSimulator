@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L"},
-            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_effects": {"stress": 20, "health": "-XS"},
             "text_variants": [
                 {
                     "conditions": {

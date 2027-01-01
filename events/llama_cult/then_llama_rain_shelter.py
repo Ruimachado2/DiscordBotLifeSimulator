@@ -31,7 +31,7 @@ EVENT = {
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -160},
         },
         {
             "label": "Make tea for the street",

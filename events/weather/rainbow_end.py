@@ -28,8 +28,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+S",
+                "health": -15,
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+XXL",

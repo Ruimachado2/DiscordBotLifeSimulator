@@ -40,6 +40,7 @@ EVENT = {
             "critical_failure": "You fall in completely and come up with a swan on your head. The swan wants to be sorted out by a vet.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "social": "+S", "health": "-XS"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Propose a replacement jack",

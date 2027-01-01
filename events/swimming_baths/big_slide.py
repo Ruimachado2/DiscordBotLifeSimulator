@@ -23,7 +23,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "critical_failure_sets": {
                 "flags": ["mood_humiliated"],

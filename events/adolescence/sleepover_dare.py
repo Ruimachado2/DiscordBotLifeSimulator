@@ -62,7 +62,8 @@ EVENT = {
             "critical_failure": "It was hot English mustard. You never see the end of the night.",
             "checks": {"health": 1},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "social": "-XS"},
+            "failure_effects": {"health": -15, "social": "-XS"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Fall asleep, suddenly",

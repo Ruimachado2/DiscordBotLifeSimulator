@@ -34,7 +34,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["-gone_mad"], "cast": {"mentor": "+1"}},
         },
         {

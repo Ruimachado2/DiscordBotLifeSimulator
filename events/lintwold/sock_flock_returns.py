@@ -29,7 +29,8 @@ EVENT = {
             "critical_failure": "You're buried. It takes the shepherd till what passes for morning to dig you out.",
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"fitness": 1},
-            "failure_effects": {"health": "-S", "stress": "+XS"},
+            "failure_effects": {"health": -15, "stress": "+XS"},
+            "critical_failure_effects": {"health": -20, "stress": 25},
         },
         {
             "label": "Lead them somewhere nice",

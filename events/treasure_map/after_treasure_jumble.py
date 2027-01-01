@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You've brought soup.",
             "critical_failure": "The flask and the urn take against each other and the pensioners flee the steam.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},

@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "You demonstrate a header into the washing line and he copies it on live television.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {

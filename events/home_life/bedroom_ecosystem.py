@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M", "money": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Lost under their own bed for good",
         },
         {

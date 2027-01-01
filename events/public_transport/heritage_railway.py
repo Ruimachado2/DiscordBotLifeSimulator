@@ -30,7 +30,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "deadly": "Buried under a tonne of heritage coal while reaching for a toffee",
             "text_variants": [

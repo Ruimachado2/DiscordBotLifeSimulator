@@ -29,15 +29,13 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "social": "-S",
             },
             "money_gained": {
                 "critical_success": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-L",
-            },
+            "money_lost": {"critical_failure": -240},
         },
         {
             "label": "Lie in the sun instead",

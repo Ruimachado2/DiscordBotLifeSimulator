@@ -46,15 +46,13 @@ EVENT = {
                 "fitness": "+M",
             },
             "failure_effects": {
-                "health": "-L",
-                "stress": "+S",
+                "health": -25,
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+M",
             },
-            "money_lost": {
-                "critical_failure": "-L",
-            },
+            "money_lost": {"critical_failure": -250},
             "standing": {
                 "mild_success": {
                     "neighbours": "-1",
@@ -108,12 +106,13 @@ EVENT = {
             "mild_success": "It's gone, leaving the padlock.",
             "mild_failure": "It's still there on Friday.",
             "failure": "Someone else moves into it.",
-            "critical_failure": "A second shed lands on the first.",
+            "critical_failure": "A second shed lands on the first. You were between them. The owner of neither comes forward.",
+            "deadly": "Hit by a second shed on the way to the back door",
             "effects": {
                 "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+S",

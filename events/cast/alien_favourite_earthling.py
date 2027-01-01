@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "The tune-up runs backwards. You creak for days.",
             "checks": {"health": 1},
             "effects": {"health": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Share the prize with the street",

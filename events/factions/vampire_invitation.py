@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "The Count grants your favour, then sends a bill. It's in blood. It's a lot of blood.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "difficulty": "hard",
             "sets": {"rep": {"vampires": "-1"}},
         },

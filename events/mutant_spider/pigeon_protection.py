@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S", "health": "-S"},
-            "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "failure_effects": {"health": -30, "happiness": -15},
             "deadly": "Lost a duel with a pigeon on the church roof. The pigeon still visits the grave",
         },
         {

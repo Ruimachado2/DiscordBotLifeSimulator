@@ -20,9 +20,10 @@ EVENT = {
             "mild_success": "The soup is decent and you give it a six.",
             "mild_failure": "The soup is odd and you score it 'a bit odd'.",
             "failure": "The soup is mostly pepper. You cry for an hour and score it 'fire'.",
-            "critical_failure": "The soup is a very old soup. You become the first person to be a bit ill in a hi-vis.",
+            "critical_failure": "The soup is a very, very old soup. You're carried out in your hi-vis and spend a week being ill.",
             "checks": {"health": 1},
             "effects": {"money": "+S", "happiness": "+S", "health": "-XS"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Take notes like a sommelier",

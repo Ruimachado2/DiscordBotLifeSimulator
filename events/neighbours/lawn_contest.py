@@ -61,9 +61,11 @@ EVENT = {
             "mild_success": "You come second. Norris wins again, but this time he looks worried.",
             "mild_failure": "You water the lawn so much it becomes a bog. A duck moves in.",
             "failure": "You use the wrong fertiliser. The grass turns bright blue and the judges are frightened.",
-            "critical_failure": "Your lawnmower runs away down the hill and mows Norris's lawn into the shape of a rude word. He wins on sympathy.",
+            "critical_failure": "Your lawnmower runs away down the hill, mows Norris's lawn into the shape of a rude word and finishes in his greenhouse, which you pay for. He wins on sympathy.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
+            "critical_failure_effects": {"stress": 25},
+            "money_lost": {"critical_failure": -120},
         },
         {
             "label": "Recruit the snails",

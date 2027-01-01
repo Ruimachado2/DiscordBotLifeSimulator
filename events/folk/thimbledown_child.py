@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "Ordinary lasts four minutes.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

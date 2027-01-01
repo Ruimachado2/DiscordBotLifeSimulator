@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You twirl into the post.",
             "critical_failure": "The bulb blows at the big finish and the council charges you for it.",
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

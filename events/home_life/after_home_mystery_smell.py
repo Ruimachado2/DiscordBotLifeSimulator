@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You lift a floorboard to check and can't get it back.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -180},
         },
         {
             "label": "Celebrate with visitors",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "A guest's shoes bring in a new one.",
             "critical_failure": "The old smell returns mid-party, directly behind the guest of honour.",
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Recreate it",

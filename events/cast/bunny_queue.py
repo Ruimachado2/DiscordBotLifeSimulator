@@ -26,6 +26,8 @@ EVENT = {
             "failure_effects": {"stress": "+S", "money": "-XS"},
             "sets": {"cast": {"bunny": "+1"}},
             "failure_sets": {"cast": {"bunny": "+0"}},
+            "money_lost": {"critical_failure": -80},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Pretend you don't know him",

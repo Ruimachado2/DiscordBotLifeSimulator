@@ -18,9 +18,10 @@ EVENT = {
             "mild_success": "The traffic stops, but one duckling takes a very long time. You hear a lot of hooting.",
             "mild_failure": "The bus stops an inch from you. The ducks stop to stare at it.",
             "failure": "A car ignores the sign, and you have to jump out of the way. The ducks are fine, you are not.",
-            "critical_failure": "The bus swerves into a hedge. Everybody is safe but the driver gets out and shouts at you in front of the ducks.",
+            "critical_failure": "You stand firm. The number 7 does not. The ducks cross safely over what's left of your whistle, and each one bows its head.",
             "checks": {"social": 1, "health": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "deadly": "Stood firm with a lollipop sign in front of the number 7 bus",
         },
         {
             "label": "Quack at the ducks",

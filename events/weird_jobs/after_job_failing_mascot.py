@@ -45,7 +45,7 @@ EVENT = {
             "failure": "The captain outruns you and keeps going home.",
             "critical_failure": "The goalposts fall on the kit bag and you're under the goalposts.",
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "checks": {"fitness": 1},
         },
         {

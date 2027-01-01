@@ -49,7 +49,7 @@ EVENT = {
             "failure": "He counts the nothing aloud.",
             "critical_failure": "He does nothing so hard that he switches off, and the bus company blames you.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Suggest he tries a hobby",

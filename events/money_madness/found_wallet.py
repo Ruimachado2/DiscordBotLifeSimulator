@@ -43,11 +43,12 @@ EVENT = {
             "mild_success": "You find him eventually, two buses later.",
             "mild_failure": "You pay two bus fares to find a different guinea pig in a different bow tie.",
             "failure": "You spend the whole day and your bus fare on it.",
+            "critical_failure_effects": {"social": -15},
             "critical_failure": "You're taken for a burglar at the wrong door and drop your own money running away.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+XS"},
-            "money_lost": {"mild_failure": "-XS", "failure": "-XS", "critical_failure": "-S"},
+            "money_lost": {"mild_failure": "-XS", "failure": "-XS", "critical_failure": -70},
         },
         {
             "label": "Step over it",

@@ -64,7 +64,7 @@ EVENT = {
             "failure": "He settles on the wall to wait for the real occupier.",
             "critical_failure": "He catches you taking in your own milk. There's a fine.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "shifty",
             "money_lost": {"critical_failure": "-M"},
             "standing": {"failure": {"council": "-1"}, "critical_failure": {"council": "-1"}},

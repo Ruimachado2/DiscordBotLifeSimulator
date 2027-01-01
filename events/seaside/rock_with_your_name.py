@@ -69,7 +69,7 @@ EVENT = {
                 "fitness": "+XS",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "money_gained": {
                 "critical_success": "+M",
@@ -89,13 +89,15 @@ EVENT = {
             "mild_success": "A bit soft.",
             "mild_failure": "It's stuck to the bag.",
             "failure": "It's the hard sort and your jaw aches.",
-            "critical_failure": "It pulls a filling clean out.",
+            "critical_failure": "It pulls a filling clean out, and the dentist charges by the crumb.",
+            "critical_failure_effects": {"health": -15},
+            "money_lost": {"critical_failure": -90},
             "effects": {
                 "happiness": "+S",
                 "money": "-XS",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "money_gained": {
                 "critical_success": "+S",

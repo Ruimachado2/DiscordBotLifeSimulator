@@ -20,7 +20,7 @@ EVENT = {
         {
             "label": "Piece the night together",
             "description": "Photos, receipts and a lot of detective work.",
-            "critical_success": "You crack the case: you won a karaoke contest, returned a lost dog and were crowned VIP for it. You come out of this a local hero.",
+            "critical_success": "You crack the case: you won a karaoke contest, returned a lost dog and were crowned VIP for it. You come out of this a local hero, and half the town now wants to be your friend.",
             "success": "The photos tell the story: some dancing, some singing, nothing terrible. You return the traffic cone and feel at peace.",
             "mild_success": "You work most of it out. The cone remains a mystery, but you decide it's yours now. You name it Colin.",
             "mild_failure": "The more you find out, the worse it gets. You stop at the photo of you in a borrowed wig and decide not to know.",
@@ -34,6 +34,7 @@ EVENT = {
                 }
             ],
             "checks": {"intelligence": 1},
+            "critical_success_effects": {"social": 35},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"failure": "-S"},

@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You flex so hard that your shirt splits and the crowd gasps. Winston throws his own over you and carries you off like a hero.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+S", "happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "sets": {"rep": {"gym_chads": "+1"}},
             "text_variants": [
                 {

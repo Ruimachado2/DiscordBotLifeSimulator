@@ -14,11 +14,12 @@ EVENT = {
             "mild_success": "A bit rubbery, but they stay down.",
             "mild_failure": "Your stomach files a complaint and you go home early.",
             "failure": "You spend two days on the bathroom floor, making promises to the ceiling.",
-            "critical_failure": "It's the worst food poisoning the doctor has seen since the last prawn ring. You're flattened.",
+            "deadly": "Ate an entire prawn ring that had been looking back",
+            "critical_failure": "You eat every one, including the looking one and its friends. The doctor says it's the finest case of prawn he has ever seen, and takes a photograph, as you won't mind now.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "failure_effects": {"health": -30, "happiness": -15},
         },
         {
             "label": "Try just one",
@@ -31,7 +32,7 @@ EVENT = {
             "critical_failure": "It was the looking one. You're violently ill and weak as a kitten.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
         },
         {
             "label": "Bin it before anyone else does",
@@ -44,7 +45,7 @@ EVENT = {
             "critical_failure": "You slip on the spilled sauce and go down hard in front of the whole hall.",
             "checks": {"social": 1},
             "effects": {"social": "+S"},
-            "failure_effects": {"health": "-M", "social": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "social": "-M", "stress": "+M"},
         },
     ],
 }

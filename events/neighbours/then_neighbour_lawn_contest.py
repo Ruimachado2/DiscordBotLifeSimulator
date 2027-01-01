@@ -47,7 +47,7 @@ EVENT = {
             "failure": "You dig through the water pipe.",
             "critical_failure": "The whole snail population of the county moves in and takes your pots.",
             "effects": {"health": "+S", "happiness": "+S", "fitness": "+XS"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-S"},

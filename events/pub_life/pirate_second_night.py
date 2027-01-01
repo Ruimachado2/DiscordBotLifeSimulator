@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "They take the dartboard, and you pay to get it back.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
         {

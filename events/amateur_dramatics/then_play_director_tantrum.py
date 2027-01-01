@@ -59,7 +59,7 @@ EVENT = {
             "failure": "You lean on the light switch.",
             "critical_failure": "You're locked in the wings until morning.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

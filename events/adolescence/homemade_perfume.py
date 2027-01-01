@@ -68,6 +68,7 @@ EVENT = {
             "failure_effects": {"stress": "+S", "happiness": "-XS", "money": "-M"},
             # Meets the nosy neighbour, for neighbours/roast_drain_inquiry.py.
             "critical_failure_sets": {"cast": {"neighbour": "+0"}},
+            "money_lost": {"critical_failure": -80},
         },
     ],
 }

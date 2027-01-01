@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "The bus drives through a puddle the size of a lake and straight past. You're ill for days.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-XS"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
         },
         {
             "label": "Offer to drive",

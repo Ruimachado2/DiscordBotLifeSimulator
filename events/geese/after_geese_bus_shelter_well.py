@@ -29,7 +29,7 @@ EVENT = {
             "failure": "The umbrella blows inside out.",
             "critical_failure": "The wind takes you and the umbrella into their ranks.",
             "effects": {"social": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "conduct": "kind",
             "money_gained": {"critical_success": "+XS"},
             "standing": {

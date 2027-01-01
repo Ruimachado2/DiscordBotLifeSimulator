@@ -37,6 +37,7 @@ EVENT = {
             "mild_failure": "The tap gets very hot very suddenly. The lolly lets go and so does your composure.",
             "failure": "The tap sprays everywhere and you're soaked. The lolly is still stuck.",
             "critical_failure": "The tap comes off the wall. There is a fountain. The lolly is the least of your problems.",
+            "money_lost": {"critical_failure": -150},
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S"},

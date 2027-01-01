@@ -77,7 +77,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "deadly": "Fell out of a bathroom window running from the bailiffs",
         },
         {
@@ -93,7 +93,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-wanted_bailiffs"]},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -200},
         },
         {
             "label": "Let Pib get the door",
@@ -142,7 +142,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+M",
             },
         },

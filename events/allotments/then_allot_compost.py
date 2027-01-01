@@ -32,10 +32,10 @@ EVENT = {
             "mild_success": "It's soup, but it's watery soup, and plenty of it.",
             "mild_failure": "The marrow won't fit through the door.",
             "failure": "The pot boils over and takes the hob with it.",
-            "critical_failure": "You cut it open and find a smaller, angrier marrow.",
+            "critical_failure": "You cut it open and find a smaller, angrier marrow. It takes your knife, breaks your pan and bites you.",
             "effects": {"social": "+M", "health": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"failure": "-S"},
+            "money_lost": {"failure": "-S", "critical_failure": -40},
         },
         {
             "label": "Write a grovelling apology",

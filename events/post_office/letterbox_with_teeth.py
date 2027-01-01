@@ -19,6 +19,7 @@ EVENT = {
             "mild_success": "It's quieter, but still nips.",
             "mild_failure": "It licks up the oil and wants more.",
             "failure": "It gets you, hard, on the thumb.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "It swallows the oil can, the post and your fingertip.",
             "checks": {
                 "intelligence": 1,
@@ -28,7 +29,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
         {

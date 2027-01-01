@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You pull something doing the invisible ladder.",
             "critical_failure": "He leaves in silent disgust, and your front door gets an invisible lock he won't lift.",
             "effects": {"fitness": "+M", "intelligence": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_lost": {"mild_failure": "-S"},
         },

@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Went down the neighbour's tunnel and the brass band played them out",
         },
         {

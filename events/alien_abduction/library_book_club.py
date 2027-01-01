@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "Their notes conclude that all humans are herring. The chair has to go for a lie-down.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Try the moving snacks",
@@ -83,7 +83,7 @@ EVENT = {
             "critical_failure": "They walk you to your door, take notes on your hallway and leave a review of your coat rack.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "text_variants": [
                 {
                     "conditions": {

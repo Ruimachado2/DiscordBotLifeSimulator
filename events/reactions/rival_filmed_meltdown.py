@@ -31,6 +31,7 @@ EVENT = {
                     "failure": "It's the second video. Viewers have subscribed to {rival} for more.",
                 }
             ],
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Report the video",
@@ -43,7 +44,7 @@ EVENT = {
             "critical_failure": "{rival} finds out you reported it and makes a second video about that.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Film {rival} having a meltdown",
@@ -57,7 +58,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": 25},
             "sets": {"cast": {"rival": "-1"}},
             "failure_sets": {"cast": {"rival": "-1"}},
         },

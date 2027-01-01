@@ -23,10 +23,11 @@ EVENT = {
             "mild_success": "It grows well, though in a slightly banana shape. Still show material.",
             "mild_failure": "It sulks and stops growing. You may have overdone the seaweed.",
             "failure": "It splits down the middle with a noise like a sigh.",
-            "critical_failure": "It goes off with a bang. You are wearing most of it.",
+            "critical_failure": "Destiny swells, shudders and goes off with a bang they hear two towns away. A large piece of marrow gets you. It was, after all, Destiny.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M"},
+            "deadly": "Exploded a marrow called Destiny",
         },
         {
             "label": "Sing to it at night",
@@ -39,7 +40,7 @@ EVENT = {
             "critical_failure": "You are woken by the committee, with photographs.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S", "social": "-S"},
+            "failure_effects": {"health": -15, "social": "-S"},
         },
         {
             "label": "Cook it while you're ahead",

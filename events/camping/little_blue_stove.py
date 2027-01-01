@@ -64,14 +64,12 @@ EVENT = {
                 "health": "+XS",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "money_gained": {
                 "critical_success": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -90},
             "text_variants": [
                 {
                     "conditions": {
@@ -94,6 +92,7 @@ EVENT = {
                     "failure": "The wasp guard arrives to protect your sausages and mistakes you for a threat to them. You eat from a distance, badly.",
                 },
             ],
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Walk to the chip van",
@@ -111,6 +110,7 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "critical_failure_effects": {"health": -15},
         },
     ],
 }

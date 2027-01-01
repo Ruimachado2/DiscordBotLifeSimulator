@@ -27,9 +27,10 @@ EVENT = {
             "mild_success": "You clear one side. He says it's the other side.",
             "mild_failure": "The leaves go down your sleeve and stay there.",
             "failure": "You pull the downpipe off. He watches you, chewing.",
-            "critical_failure": "The whole gutter comes with you, and there's a bill.",
+            "critical_failure": "The whole gutter comes away, and the ladder, and you. The man finishes his crisps and says, 'So is that a no?'",
             "effects": {"fitness": "+S", "money": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "deadly": "Had an opinion about a gutter from the top of a ladder",
         },
         {
             "label": "Talk him through it",

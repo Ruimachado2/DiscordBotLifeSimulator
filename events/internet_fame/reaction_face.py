@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "Your angry message gets the face added to it in capital letters. A newspaper runs both pictures side by side.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Hide indoors until it blows over",

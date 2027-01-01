@@ -32,7 +32,7 @@ EVENT = {
             "failure": "There's a waiting list for your own slippers.",
             "critical_failure": "You're fined for returning your own vase late.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-S"},
         },
         {
@@ -59,7 +59,7 @@ EVENT = {
             "failure": "The vicar puts your noble speech in the parish newsletter, misquoted.",
             "critical_failure": "You're held up as an example and asked to give away the sideboard.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
         },
     ],

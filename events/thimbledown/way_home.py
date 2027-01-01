@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "The pocket has a hole. It's a long way down.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"place": "home"},
         },
         {

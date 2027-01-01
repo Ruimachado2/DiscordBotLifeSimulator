@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The clock filibusters.",
             "critical_failure": "They all walk out, and you buy sandwiches all week.",
             "effects": {"intelligence": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

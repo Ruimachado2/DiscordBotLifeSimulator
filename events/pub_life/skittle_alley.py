@@ -72,7 +72,7 @@ EVENT = {
             "critical_failure": "You find what happened in here last time, and it follows you home, then loses interest.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+S"},
             "failure_sets": {"flags": ["mood_paranoid"]},
         },

@@ -49,7 +49,7 @@ EVENT = {
             "failure": "Your own photos show peanuts.",
             "critical_failure": "The minibar uses your photo album as exhibit A, then B to Z.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
         },

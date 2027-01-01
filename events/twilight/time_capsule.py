@@ -52,6 +52,7 @@ EVENT = {
             "checks": {
                 "intelligence": 1,
             },
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Give a speech at the burial",
@@ -78,6 +79,7 @@ EVENT = {
             "checks": {
                 "social": 1,
             },
+            "critical_failure_effects": {"health": -35},
         },
         {
             "label": "Slip in a biscuit",

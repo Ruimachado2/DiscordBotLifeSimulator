@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You pull a face while tasting it, and the whole market sees the stallholder see you.",
             "sets": {"rep": {"geese": "+2"}},
             "effects": {"money": "-S", "happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "critical_failure_sets": {"rep": {"geese": "-2"}},
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "They produce paperwork proving it was never yours. Lying to a market goose has consequences.",
             "conduct": "shifty",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "failure_sets": {"rep": {"geese": "-2"}},
         },
         {

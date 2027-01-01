@@ -66,8 +66,9 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"health": -20, "social": -25},
         },
         {
             "label": "Let your mum handle it",

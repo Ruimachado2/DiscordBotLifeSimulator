@@ -16,7 +16,7 @@ EVENT = {
             "failure": "You sleep through your name three times.",
             "critical_failure": "You wake in the dark with a blanket, a label and no way out until morning.",
             "effects": {"health": "+S", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Stay awake with exercises",
@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "You pull something, which at least gives the doctor something to look at.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"failure": "-XS"},
             "text_variants": [
                 {

@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "The street has been watching you both count bins in the dark. Somebody has written to the council.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "standing": {
                 "critical_success": {"neighbours": "+1"},
                 "critical_failure": {"neighbours": "-1"},

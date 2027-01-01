@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Picked a fight with a swan called Gerald and lost on points",
             "sets": {"personality": {"daring": "+1"}},
             "critical_success_sets": {"pets": "+1"},

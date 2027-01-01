@@ -93,7 +93,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-L", "stress": "+S"},
+            "failure_effects": {"health": -25, "stress": 15},
             "deadly": "Insulted a goose on School Photo Day",
         },
     ],

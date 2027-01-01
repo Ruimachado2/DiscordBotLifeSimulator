@@ -47,7 +47,7 @@ EVENT = {
             "failure": "You miss your stop and most of the point.",
             "critical_failure": "She takes your advice seriously and you worry all night.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M"},
         },

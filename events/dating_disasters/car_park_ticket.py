@@ -42,7 +42,7 @@ EVENT = {
             "failure": "You find a very old sandwich. Your date says it isn't theirs, a bit too quickly.",
             "critical_failure": "You find the ticket, but it is the wrong one, from 2019, and it's a parking fine. You gallantly offer to pay half.",
             "checks": {"intelligence": 1, "fitness": 1},
-            "money_lost": {"critical_failure": "-XS"},
+            "money_lost": {"critical_failure": -70},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+M", "social": "-XS"},
             "money_gained": {"critical_success": 10},

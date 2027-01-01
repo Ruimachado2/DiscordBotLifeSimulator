@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You are bounced off your own post by a very large man.",
             "critical_failure": "A gust takes it again, with you, and the vicar just sighs and fetches the rope.",
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+S"},
         },
         {

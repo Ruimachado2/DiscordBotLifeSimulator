@@ -70,7 +70,7 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "happiness": "-M",
+                "happiness": -20,
             },
         },
         {

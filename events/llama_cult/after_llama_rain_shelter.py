@@ -33,7 +33,7 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Throw a tea party under it",

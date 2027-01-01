@@ -63,7 +63,7 @@ EVENT = {
             "failure": "Your cousin does an episode all about yours.",
             "critical_failure": "The whole family is made to choose, and they choose the other one.",
             "effects": {"happiness": "+S", "social": "+S", "stress": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

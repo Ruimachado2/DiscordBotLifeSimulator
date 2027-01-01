@@ -25,10 +25,11 @@ EVENT = {
             "mild_success": "You catch it, minus a tier. The couple call it 'minimalist'.",
             "mild_failure": "The cake outruns you to the bus stop and gets on the number 12. You stand there panting.",
             "failure": "You trip over a bollard chasing it. The cake doesn't even look back.",
-            "critical_failure": "You chase it into the duck pond. The cake floats. You don't.",
+            "critical_failure": "You chase it into the duck pond. The cake floats. You don't. The couple are very sorry, and serve it anyway.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-M"},
+            "deadly": "Chased a wedding cake into the duck pond",
         },
         {
             "label": "Reason with it",

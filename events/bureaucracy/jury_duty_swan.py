@@ -49,7 +49,7 @@ EVENT = {
             "checks": {"intelligence": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Cross-examined a swan without legal protection",
         },
         {
@@ -65,7 +65,7 @@ EVENT = {
             "difficulty": "easy",
             "money_lost": {"failure": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Try to get out of jury duty",

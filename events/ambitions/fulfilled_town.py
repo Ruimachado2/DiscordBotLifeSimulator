@@ -34,7 +34,7 @@ EVENT = {
             "mild_success": "It gets painted, in cream and brown.",
             "mild_failure": "It's painted on the wrong road, where nothing comes.",
             "failure": "The geese claim it, and now nothing crosses at all.",
-            "critical_failure": "The paperwork makes you liable for it. Somebody slips.",
+            "critical_failure": "The paperwork makes you liable for it. Somebody slips, and their claim is enormous.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "standing": {
@@ -42,7 +42,7 @@ EVENT = {
                 "critical_success": {"council": "+2", "neighbours": "+2"},
             },
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -160},
         },
         {
             "label": "Say you'd rather not",

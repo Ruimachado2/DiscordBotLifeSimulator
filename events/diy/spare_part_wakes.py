@@ -21,11 +21,12 @@ EVENT = {
             "mild_success": "It goes in sideways. The bookcase grumbles but sleeps.",
             "mild_failure": "You drop the part behind it and can't reach.",
             "failure": "The bookcase sheds a shelf onto your foot.",
-            "critical_failure": "The bookcase lies down on top of you and will not discuss it.",
+            "deadly": "Lain on by a bookcase that had had enough",
+            "critical_failure": "The bookcase lies down on top of you, shelf by shelf, and will not discuss it. It will not get up either, and that is that.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "money_gained": {"critical_success": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "sets": {"flags": ["-diy_spare_part"]},
         },
         {
@@ -53,7 +54,7 @@ EVENT = {
             "critical_failure": "You wake to find it standing over the bed.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

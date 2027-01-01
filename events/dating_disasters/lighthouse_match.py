@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"partner": "dating"},
             "deadly": "Fell off a lighthouse on a second date",
         },

@@ -48,9 +48,10 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+L", "happiness": "-M"},
+            "failure_effects": {"stress": 25, "happiness": "-M"},
             "sets": {"flags": ["open_relationship"]},
             "failure_sets": {"lovers": "-1"},
+            "critical_failure_effects": {"happiness": -30},
         },
         {
             "label": "Buy {partner} flowers. Lots of flowers",
@@ -63,7 +64,7 @@ EVENT = {
             "critical_failure": "{partner} is allergic. They spend the night sneezing and suspecting you.",
             "checks": {"money": 1},
             "effects": {"happiness": "+S", "stress": "-S", "money": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

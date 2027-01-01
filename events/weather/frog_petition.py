@@ -29,6 +29,7 @@ EVENT = {
             "mild_failure": "You misread 'spawn' as 'spoon' and lose the room.",
             "failure": "A frog heckles you throughout.",
             "critical_failure": "You tread on the delegation's chairman. Only slightly. It's enough.",
+            "critical_failure_effects": {"social": -20},
             "effects": {"social": "+L", "intelligence": "+S"},
             "difficulty": "hard",
             "sets": {"rep": {"frogs": "+2"}},

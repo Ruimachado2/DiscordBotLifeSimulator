@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Burst a lung outsinging an opera diva in the frozen foods",
         },
         {
@@ -70,7 +70,7 @@ EVENT = {
             "critical_failure": "You're mistaken for her bodyguard and hit by a bouquet thrown by an overexcited fan. It was full of rocks.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"money": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Answer with your jingle voice",

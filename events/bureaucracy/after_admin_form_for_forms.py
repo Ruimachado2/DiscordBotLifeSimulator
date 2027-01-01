@@ -50,7 +50,7 @@ EVENT = {
             "failure": "A cabinet falls on your toe.",
             "critical_failure": "You shred the original Form 9 and everyone goes very quiet.",
             "effects": {"stress": "-S", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": "-S", "stress": 20},
             "conduct": "kind",
             "standing": {
                 "critical_success": {"council": "+1"},

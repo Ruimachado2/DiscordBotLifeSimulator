@@ -29,9 +29,7 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+XS",
             },
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -110},
         },
         {
             "label": "Ask the fan who it prefers",
@@ -78,7 +76,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "money_lost": {
                 "critical_failure": "-M",

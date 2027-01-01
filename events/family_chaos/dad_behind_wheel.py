@@ -52,7 +52,7 @@ EVENT = {
                 "intelligence": 1,
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
         {

@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Insist on a safety inspection",
             "description": "With a torch and a clipboard.",
-            "critical_failure": "You lean on the wrong lever. It's you who goes up, briefly, and comes down in a skip.",
+            "critical_failure": "You lean on the wrong lever. It's you who goes up, clipboard and all, and you don't come down. Dolores marks the inspection 'failed'.",
             "failure": "You find forty faults. She blames you for all of them.",
             "mild_failure": "You find a sock in the engine and she says that's structural.",
             "mild_success": "You tighten a few things. She grumbles, but it flies better for it.",
@@ -60,6 +60,7 @@ EVENT = {
                 "stress": "+XS",
                 "health": "-S",
             },
+            "deadly": "Inspected the wrong lever and left for the Moon without a coat",
         },
         {
             "label": "Talk her into a kite instead",

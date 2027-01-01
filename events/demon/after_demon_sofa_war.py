@@ -30,7 +30,7 @@ EVENT = {
             "failure": "You sink so deep you miss tea.",
             "critical_failure": "It swallows you to the chin and your keys to somewhere worse.",
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+XS"},
         },
         {
@@ -58,6 +58,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S", "health": "-XS"},
             "money_gained": {"critical_success": "+S", "success": "+XS"},
+            "critical_failure_effects": {"health": -25},
         },
     ],
 }

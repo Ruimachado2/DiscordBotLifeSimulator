@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "It drops straight down, the way icicles do.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "standing": {"critical_success": {"neighbours": "+1"}},
             "deadly": "Skewered by an icicle on their own doorstep",
         },
@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Raced an icicle out of the front door and lost",
             "text_variants": [
                 {
@@ -78,7 +78,7 @@ EVENT = {
             "critical_failure": "You climb the gate and get stuck on top of it in front of the whole street.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_gained": {"critical_success": 10},
         },
         {
@@ -106,7 +106,7 @@ EVENT = {
             "critical_failure": "The pebble melts the icicle, the doormat and a neat hole in the step.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
     ],
 }

@@ -36,7 +36,7 @@ EVENT = {
             "failure": "The treadmill speeds up whenever you complain.",
             "critical_failure": "The ghost forgets you need breathing and you are carried off to the café.",
             "effects": {"fitness": "+M", "health": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"fitness": 1},
         },
         {
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "Every screen at the centre now says PLEASE.",
             "critical_failure": "You hear a treadmill humming outside your window on Tuesday night.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

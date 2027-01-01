@@ -29,12 +29,12 @@ EVENT = {
             "mild_success": "The tile goes back on, slightly crooked. It holds.",
             "mild_failure": "The ladder blows over and you sit on the roof until teatime. The hole stays.",
             "failure": "You knock off three more tiles getting to the first.",
-            "critical_failure": "You go through the roof. Now there's a you-shaped hole.",
+            "critical_failure": "You go through the roof, the loft, the bedroom floor and the kitchen table. There is now a you-shaped hole the whole way down.",
             "effects": {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "checks": {
                 "fitness": 1,
@@ -48,6 +48,7 @@ EVENT = {
                 "event": "house_roof_builder",
                 "in_days": 2,
             },
+            "deadly": "Fell through their own roof",
         },
         {
             "label": "Get a roofer in",
@@ -87,9 +88,7 @@ EVENT = {
                 "happiness": "+XS",
             },
             "difficulty": "hard",
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -140},
             "failure_sets": {
                 "flags": [
                     "disaster_roof",

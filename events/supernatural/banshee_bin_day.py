@@ -51,6 +51,7 @@ EVENT = {
                     "failure": "You try your night ferry voice. It comes out as a squeak, and she records it.",
                 }
             ],
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Invite her in for tea",
@@ -79,6 +80,7 @@ EVENT = {
                     "failure": "She spots the cup Death used and wails for nine hours about how HE never calls her.",
                 }
             ],
+            "critical_failure_effects": {"stress": 25, "happiness": -20},
         },
         {
             "label": "Buy earplugs",
@@ -92,6 +94,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+XS", "money": "-XS"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Have Gerald moan back",

@@ -61,7 +61,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"health": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "choice_sets": {"flags": ["ascent_grudge"]},
             "critical_success": "You sleep like a log and he doesn't move an inch. He just watches. He'll bring it up.",
             "success": "A fine night's rest. In the morning he won't look at you.",

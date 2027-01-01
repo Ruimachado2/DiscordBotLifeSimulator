@@ -58,7 +58,7 @@ EVENT = {
             "failure": "You drop the lid in a puddle and the queue watches it go.",
             "critical_failure": "You pour a full cup into the clipboard.",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Hand in your clipboard",

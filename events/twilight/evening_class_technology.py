@@ -22,7 +22,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "social": "-S",
             },
             "checks": {
@@ -67,7 +67,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "social": "-S",
             },
             "checks": {

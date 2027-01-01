@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "A dozen spoons are found in your coat by pure accident. Nobody believes it, and you're asked to leave the household.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-S"},
             "critical_failure_sets": {"flags": ["-member_vampires"]},

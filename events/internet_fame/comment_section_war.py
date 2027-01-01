@@ -70,9 +70,10 @@ EVENT = {
             "mild_success": "You finish with chopsticks, but it takes nine hours and the soup is stone cold. The internet calls you 'a legend, technically'.",
             "mild_failure": "You give up after an hour and drink straight from the bowl. Someone films it. You are now a peasant AND a quitter.",
             "failure": "You've been eating one bowl of soup for three days now. You are very hungry and very stubborn.",
-            "critical_failure": "You poke yourself in the eye with a chopstick and fall face-first into the bowl. The clip is titled 'Peasant Drowns in Minestrone'. Your reputation doesn't survive.",
+            "critical_failure": "You poke yourself in the eye with a chopstick and fall face-first into the bowl. It's a very deep bowl. The clip is titled 'Peasant Drowns in Minestrone', and for once it's accurate.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "deadly": "Drowned in minestrone to prove a point about spoons",
         },
         {
             "label": "Log off and go outside",

@@ -59,7 +59,7 @@ EVENT = {
                     "frogs": "-2",
                 }
             },
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Keep it company",

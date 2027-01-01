@@ -37,7 +37,7 @@ EVENT = {
             "failure": "The teapot people heckle you with a lid.",
             "critical_failure": "You tip the sample bucket over the front row and are asked to sweep it all up.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "standing": {
                 "critical_success": {"council": "+1"},
@@ -68,7 +68,7 @@ EVENT = {
             "failure": "They hold the meeting on your front step.",
             "critical_failure": "A load of sample gravel is left across your path, with an invoice.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

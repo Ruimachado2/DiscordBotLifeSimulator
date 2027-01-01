@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "The homemade amp still works. That is the problem. The hall needs a new back wall.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"happiness": "-S", "health": "-S"},
+            "failure_effects": {"happiness": "-S", "health": -15},
             "text_variants": [
                 {
                     "conditions": {"flags": ["signed_rockstar"]},

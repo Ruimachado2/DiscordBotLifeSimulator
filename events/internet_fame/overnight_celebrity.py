@@ -148,7 +148,7 @@ EVENT = {
             "effects": {"money": "+L", "social": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
             "critical_success_effects": {"money": 3000},
-            "critical_failure_effects": {"money": -200},
+            "critical_failure_effects": {"money": -200, "stress": 20},
         },
         {
             "label": "Post a humble explanation",

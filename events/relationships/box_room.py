@@ -60,7 +60,7 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {

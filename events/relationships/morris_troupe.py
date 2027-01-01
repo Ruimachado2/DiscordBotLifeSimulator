@@ -46,7 +46,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-L", "happiness": "-S"},
+            "failure_effects": {"health": -25, "happiness": "-S"},
             "deadly": "Morris danced too close to the flaming swords",
             "money_lost": {"failure": "-XS"},
         },

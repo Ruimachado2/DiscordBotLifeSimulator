@@ -60,7 +60,7 @@ EVENT = {
                 "money": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "standing": {"critical_failure": {"geese": "-1"}, "critical_success": {"geese": "+1"}},
         },

@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "You get out, but a bit of web stays on the light fitting. The caretaker spends a week trying to work out what it is.",
             "mild_failure": "A latecomer spots you and points. You leave very fast. The rumour is that a ghost sat your exam.",
             "failure": "You get stuck to the fire alarm. The whole building ends up outside in the rain.",
-            "critical_failure": "You crawl straight into the ceiling fan. It spins you round for twenty minutes while the entire hall films it.",
+            "critical_failure": "You crawl straight into the ceiling fan. It spins you faster and faster, then lets go. You leave the hall by a high window, and the exam carries on under strict silence.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-M"},
@@ -47,6 +47,7 @@ EVENT = {
                     "failure": "You leave a strand of silk across the fire alarm. The whole hall ends up outside in the rain.",
                 }
             ],
+            "deadly": "Met a ceiling fan while revising",
         },
         {
             "label": "Cough loudly to get help",
@@ -75,7 +76,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-M", "health": "-S"},
+            "failure_effects": {"social": "-M", "health": -15},
         },
     ],
 }

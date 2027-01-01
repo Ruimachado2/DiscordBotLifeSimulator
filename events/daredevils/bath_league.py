@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-M"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Coach the newcomers",
@@ -59,10 +60,12 @@ EVENT = {
             "mild_success": "You break even and eat the float.",
             "mild_failure": "You back the jacuzzi. Word gets out.",
             "failure": "A wave from the jacuzzi takes the takings.",
-            "critical_failure": "The vicar asks to see your betting licence.",
+            "critical_failure": "The vicar asks to see your betting licence, then keeps the whole tin until you can find one.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},
             "failure_effects": {"money": "-S"},
+            "critical_failure_effects": {"stress": 20},
+            "money_lost": {"critical_failure": -80},
         },
         {
             "label": "Say your bath days are done",

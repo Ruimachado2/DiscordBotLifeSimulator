@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Took a dare to hold an electric fence with both hands",
             "sets": {"personality": {"daring": "+1"}},
             "failure_sets": {"personality": {"daring": "-1"}},
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "You slip on the wet grass and fall onto the fence.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Slipped onto an electric fence while finding a loophole",
             "text_variants": [
                 {

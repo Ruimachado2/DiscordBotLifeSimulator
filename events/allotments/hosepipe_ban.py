@@ -17,7 +17,7 @@ EVENT = {
             "mild_success": "You save the tomatoes. The lettuces are a memory.",
             "mild_failure": "Most of the water ends up in your shoes.",
             "failure": "The cans are heavy, the sun is hot and the tomatoes die anyway.",
-            "critical_failure": "You faint into the water butt and have to be fished out by strangers.",
+            "critical_failure": "On trip thirty-nine you go head first into the water butt and stick there. The man from the council notes that no hose was involved.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
@@ -36,6 +36,7 @@ EVENT = {
                     "success": "All that midnight bucket work at home pays off. The tomatoes live and your arms are magnificent.",
                 }
             ],
+            "deadly": "Fell head first into a water butt during a hosepipe ban",
         },
         {
             "label": "Sneak out the hose at midnight",
@@ -121,7 +122,7 @@ EVENT = {
             "critical_failure": "It gets carried away and washes the tomatoes into the next plot.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

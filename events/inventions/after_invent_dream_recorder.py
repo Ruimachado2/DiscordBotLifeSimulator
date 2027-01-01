@@ -33,7 +33,7 @@ EVENT = {
             "failure": "Your dream is rather rude about one of the guests.",
             "critical_failure": "Your dream shows Mr Pemberton in a tutu. Mr Pemberton is on the sofa.",
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S"},
             "standing": {"critical_failure": {"neighbours": "-2"}, "failure": {"neighbours": "-1"}},
         },
@@ -47,7 +47,7 @@ EVENT = {
             "failure": "Every clue points to a clue you can't find.",
             "critical_failure": "You watch yourself watching it on the tape, and have to lie down.",
             "effects": {"intelligence": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
         },
         {

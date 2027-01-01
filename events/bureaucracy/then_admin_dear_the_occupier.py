@@ -62,7 +62,7 @@ EVENT = {
             "failure": "It goes on till neither of you knows what you mean.",
             "critical_failure": "He scores you down for tone and issues a penalty.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
         },

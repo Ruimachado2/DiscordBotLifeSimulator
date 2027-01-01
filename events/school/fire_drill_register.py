@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "The hat dissolves, your homework runs, and the ink leaves a blue beard on your face that doesn't wash off until Thursday.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Sneak back inside",

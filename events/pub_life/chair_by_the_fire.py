@@ -82,6 +82,7 @@ EVENT = {
                     "failure": "He has been practising since last time. He wins five games and you stand all night.",
                 },
             ],
+            "critical_failure_effects": {"social": -25},
         },
     ],
 }

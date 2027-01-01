@@ -36,7 +36,7 @@ EVENT = {
             "failure": "Your legs remember the last race and refuse. You walk the final bend to sympathetic clapping.",
             "critical_failure": "You run the wrong way with enormous speed and hand the baton to their team.",
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"fitness": 1},
         },
         {

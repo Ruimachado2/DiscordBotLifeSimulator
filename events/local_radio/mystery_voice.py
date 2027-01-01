@@ -30,7 +30,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "happiness": "-S",
+                "happiness": -15,
             },
             "money_gained": {
                 "mild_success": "+XS",

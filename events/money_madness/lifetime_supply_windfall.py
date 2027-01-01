@@ -18,9 +18,7 @@ EVENT = {
             "label": "Sell them online",
             "description": "Someone out there needs a spoon.",
             "critical_success": (
-                "A museum of cutlery buys the lot for its new 'Left-Handed "
-                "Wing'. They even send a lorry to take them away, which feels "
-                "like the real prize."
+                "A museum of cutlery buys the lot for its new 'Left-Handed Wing' and pays a magnificent sum. They even send a lorry to take them away."
             ),
             "success": (
                 "It turns out left-handed decorative spoons are a niche "
@@ -47,6 +45,7 @@ EVENT = {
                 "single one."
             ),
             "checks": {"intelligence": 1, "social": 1},
+            "critical_success_effects": {"money": 1200},
             "effects": {"money": "+S", "happiness": "+S"},
         },
         {
@@ -77,10 +76,9 @@ EVENT = {
                 "giant mirror and sets fire to your neighbour's hedge. He "
                 "has not spoken to you since. Except to say 'spoons'."
             ),
+            "deadly": "Sat out a thunderstorm inside a fortress made of spoons",
             "critical_failure": (
-                "A thunderstorm turns your fortress into the largest "
-                "lightning rod in the county. You spend the night inside it, "
-                "singed and humming slightly."
+                "A thunderstorm turns your fortress into the largest lightning rod in the county, with you in the middle of it. The spoons survive beautifully. They're now very shiny."
             ),
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+L", "money": "+XS", "social": "+S"},

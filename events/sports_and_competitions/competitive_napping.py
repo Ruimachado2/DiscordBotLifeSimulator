@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You're so nervous you stay awake for three days straight afterwards. You start to see the judges everywhere.",
             "checks": {"stress": -1},
             "effects": {"money": "+S", "happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "critical_success_sets": {"flags": ["item_napping_trophy"]},
             "text_variants": [
                 {
@@ -67,6 +67,7 @@ EVENT = {
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-M"},
             "sets": {"personality": {"daring": "+1"}},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Just have a nice nap in the crowd",

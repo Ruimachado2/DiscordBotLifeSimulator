@@ -15,6 +15,7 @@ EVENT = {
             "label": "Drive till nearly dawn",
             "description": "See how far you get.",
             "critical_failure": "Dawn catches you on the motorway. You finish the journey in the boot, smoking.",
+            "critical_failure_effects": {"health": -30},
             "failure": "A flat tyre at half past five.",
             "mild_failure": "You get lost and hurry home.",
             "mild_success": "A pleasant loop of the ring road.",

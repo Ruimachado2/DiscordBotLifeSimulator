@@ -67,8 +67,9 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Take the lies out, one at a time",
@@ -94,7 +95,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": [
@@ -120,7 +121,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {
@@ -166,7 +167,7 @@ EVENT = {
                 "intelligence": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
     ],

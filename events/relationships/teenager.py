@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"social": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"happiness": "-M", "health": "-XS"},
+            "failure_effects": {"happiness": -20, "health": "-XS"},
             "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {

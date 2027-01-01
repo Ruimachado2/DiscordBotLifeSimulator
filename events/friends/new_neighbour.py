@@ -57,7 +57,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "health": "-XS"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": 15},
             "sets": {"flags": ["best_friend"]},
             "text_variants": [
                 {
@@ -73,6 +73,7 @@ EVENT = {
                     "success": "Box nine turns out to be a parcel of yours that was never carded. You're laughing like old friends by teatime.",
                 },
             ],
+            "critical_failure_effects": {"social": -20, "happiness": -20},
         },
         {
             "label": "Keep yourself to yourself",

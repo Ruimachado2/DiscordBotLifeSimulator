@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"stress": "-M", "health": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Taken out by a weekend zombie-hunting course. They all got a certificate",
         },
         {
@@ -56,7 +56,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Offer them a tea break",
@@ -85,7 +85,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Call the Sunday ramble for backup",
@@ -99,7 +99,7 @@ EVENT = {
             "critical_failure": "The ramble leader can't find the address. You're left holding the whistle as the bats come out.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
     ],
 }

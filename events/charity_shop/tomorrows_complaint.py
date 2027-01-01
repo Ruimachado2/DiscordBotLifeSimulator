@@ -43,7 +43,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Take it back to the box",

@@ -26,7 +26,8 @@ EVENT = {
             "mild_success": "You clear half a path before your back files a complaint. It's a path to nowhere, but it is a very tidy nowhere.",
             "mild_failure": "Every time you clear a bit, a snowplough drives past and fills it in again. You and the plough are now enemies.",
             "failure": "You dig with great energy straight into the neighbour's hedge. Your back clicks in a way that sounds expensive.",
-            "critical_failure": "You dig a magnificent tunnel, crawl in to admire it and the roof collapses. You are found two hours later by a dog, who is very pleased with themself.",
+            "deadly": "Built a very fine snow tunnel and stayed to admire it",
+            "critical_failure": "You dig a magnificent tunnel, crawl in to admire it and the roof collapses. You're found in the thaw, still looking pleased with the arch.",
             "text_variants": [
                 {
                     "conditions": {
@@ -62,7 +63,7 @@ EVENT = {
             ],
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Hibernate properly",
@@ -144,7 +145,7 @@ EVENT = {
             "critical_failure": "Mr Hobday sets off to rescue you and needs rescuing. You dig until you ache.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "standing": {"critical_success": {"neighbours": "+1"}},
         },
     ],

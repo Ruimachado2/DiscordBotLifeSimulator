@@ -55,7 +55,7 @@ EVENT = {
             "failure": "They fuse the whole end of the street.",
             "critical_failure": "The council removes them and charges you for the trouble.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {
                 "success": "-S",
                 "mild_success": "-S",

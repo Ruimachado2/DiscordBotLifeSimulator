@@ -49,7 +49,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Investigate yourself thoroughly",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "You sentence yourself, and they accept it.",
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+L"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -70},
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
         },

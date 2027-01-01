@@ -48,7 +48,7 @@ EVENT = {
             "failure": "Each thinks you favoured the other.",
             "critical_failure": "They unite against you.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "conduct": "honest",
         },

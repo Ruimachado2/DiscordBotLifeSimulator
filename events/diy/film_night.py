@@ -42,7 +42,7 @@ EVENT = {
             "critical_failure": "The remote is now stuck full of spines, and so are you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Invite the street",

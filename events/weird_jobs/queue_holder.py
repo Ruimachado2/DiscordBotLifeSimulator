@@ -84,7 +84,7 @@ EVENT = {
             "conditions": {"experiences": ["juggling"]},
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

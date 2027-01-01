@@ -48,6 +48,7 @@ EVENT = {
             "mild_success": "They eat it and call it a start.",
             "mild_failure": "It's underbaked and they notice.",
             "failure": "It looks like a fox.",
+            "critical_failure_effects": {"social": -25},
             "critical_failure": "It looks like a roast goose. The silence is very long.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M"},

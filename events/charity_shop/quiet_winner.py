@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "She comes back every hour to report how unlucky you've made her.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

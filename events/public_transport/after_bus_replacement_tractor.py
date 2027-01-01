@@ -64,7 +64,7 @@ EVENT = {
             "failure": "A passer-by asks if you are hurt.",
             "critical_failure": "You lose your voice entirely the night before.",
             "effects": {"fitness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

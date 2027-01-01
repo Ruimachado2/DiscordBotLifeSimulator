@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S"},
+            "failure_effects": {"happiness": -15},
         },
         {
             "label": "Just the lettering",

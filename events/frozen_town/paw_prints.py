@@ -48,7 +48,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

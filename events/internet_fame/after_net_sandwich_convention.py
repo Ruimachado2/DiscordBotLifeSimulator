@@ -43,11 +43,11 @@ EVENT = {
             "mild_success": "They sell, slowly, to people who like a thick strap.",
             "mild_failure": "The copies of your new range are out by teatime.",
             "failure": "The ink runs and every customer goes home blue.",
-            "critical_failure": "You order ten thousand and they arrive spelt 'Sandwhich'.",
+            "critical_failure": "You order ten thousand, pay up front, and they arrive spelt 'Sandwhich'.",
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
-            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": -250},
         },
         {
             "label": "Sign the fakes",

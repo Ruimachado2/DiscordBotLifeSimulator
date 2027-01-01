@@ -20,13 +20,14 @@ EVENT = {
         {
             "label": "Star in Nan's video",
             "description": "Family first. Leaf blower second.",
-            "critical_success": "The video breaks every record. You and Nan are booked for a Christmas TV special. She buys you a gold-plated leaf blower out of her merch money.",
+            "critical_success": "The video breaks every record. You and Nan are booked for a Christmas TV special with a very fat fee, and she buys you a gold-plated leaf blower out of her merch money.",
             "success": "You and Nan are a hit. 'Well I never, did I?' is printed on mugs. You get a cut.",
             "mild_success": "Decent views, though the comments all say 'we want just Nan'.",
             "mild_failure": "You fluff your line six times. Nan replaces you with a cardboard cut-out mid-shoot.",
             "failure": "The leaf blower takes off with you holding it. Nan doesn't stop filming. Nan never stops filming.",
             "critical_failure": "The video is about you being the 'disappointing grandchild'. It's her most popular ever. She won't take it down.",
             "checks": {"social": 1},
+            "critical_success_effects": {"money": 800},
             "effects": {"social": "+M", "money": "+S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
@@ -37,6 +38,7 @@ EVENT = {
                     "failure": "The leaf blower takes off with you and unravels Nan's costume, live. Nan never stops filming.",
                 },
             ],
+            "critical_failure_effects": {"happiness": -30},
         },
         {
             "label": "Become Nan's manager",
@@ -64,7 +66,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S"},
+            "failure_effects": {"happiness": -15},
         },
         {
             "label": "Stay out of it",

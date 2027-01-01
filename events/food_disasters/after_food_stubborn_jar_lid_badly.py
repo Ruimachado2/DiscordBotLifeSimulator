@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You strain your thumb.",
             "critical_failure": "You squeeze so hard you break the jar and need to buy another.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-XS"},
         },
@@ -50,6 +50,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"intelligence": 1},
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Admit defeat quietly",

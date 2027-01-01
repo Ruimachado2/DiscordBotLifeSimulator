@@ -60,7 +60,7 @@ EVENT = {
             "failure": "You catch a bus to prove your theory and end up at the car park again.",
             "critical_failure": "The timetable says the next bus is for the sheep. It gets on. You're left holding its place in the queue.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
         },

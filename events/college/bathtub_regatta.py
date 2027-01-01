@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Sailed a bathtub over a weir for charity",
         },
         {
@@ -103,7 +103,7 @@ EVENT = {
             "failure": "You reverse into the umpire.",
             "critical_failure": "Whoever taught you to drive never covered weirs. Over you go.",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"intelligence": 1},
         },
     ],

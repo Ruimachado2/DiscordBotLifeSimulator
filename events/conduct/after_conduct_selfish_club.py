@@ -30,7 +30,7 @@ EVENT = {
             "failure": "The rest of the club bursts in during seconds.",
             "critical_failure": "Stew goes everywhere and they each bill you for their trousers.",
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

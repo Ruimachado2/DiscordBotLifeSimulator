@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You capsize in the shallows.",
             "critical_failure": "The canoe sails off without either of you, and you're walking home in weed.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+XS"},

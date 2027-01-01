@@ -61,7 +61,7 @@ EVENT = {
             "failure": "It falls off the wall, empty, thank goodness.",
             "critical_failure": "You fall off the stepladder with a hammer in your hand.",
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-XS"},
         },

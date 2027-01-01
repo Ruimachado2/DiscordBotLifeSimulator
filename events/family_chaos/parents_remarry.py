@@ -81,7 +81,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"money": "-M", "happiness": "+XL", "social": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Unhorsed by Uncle Ron at their parents' fourth wedding",
         },
         {

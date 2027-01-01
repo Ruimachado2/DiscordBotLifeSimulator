@@ -40,6 +40,7 @@ EVENT = {
                     "success": "The Admiral says 'lovely' and 'well done, dear', just as you taught him. She is visibly softened.",
                 }
             ],
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Offer to keep him",

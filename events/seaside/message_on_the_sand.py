@@ -45,8 +45,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-M",
-                "stress": "+S",
+                "health": -20,
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+M",
@@ -62,17 +62,18 @@ EVENT = {
         {
             "label": "Sell the bottle",
             "description": "Keep the mystery.",
-            "critical_success": "A collector says it's very rare and pays accordingly.",
+            "critical_success": "A collector says it's very rare and pays you a surprisingly large sum.",
             "success": "It fetches a nice price at the junk stall.",
             "mild_success": "You get the price of a cornet.",
             "mild_failure": "Nobody wants a wet bottle.",
             "failure": "It breaks in your bag.",
             "critical_failure": "It breaks in your bag and the note tuts.",
+            "critical_success_effects": {"money": 250},
             "effects": {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
                 "health": "-XS",
             },
             "money_gained": {

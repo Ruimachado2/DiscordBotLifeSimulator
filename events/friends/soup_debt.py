@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You catch the whole cold.",
             "critical_failure": "You catch it, give it back and catch it again.",
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Leave a get well card",

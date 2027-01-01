@@ -25,7 +25,7 @@ EVENT = {
             "mild_success": "You lift a bit more than usual. Winston narrates the whole thing in a hushed voice, like a nature documentary.",
             "mild_failure": "Winston spots you so closely that his chin rests on your head. It's sweet, but you can't focus.",
             "failure": "Winston gets so emotional about your first rep that he forgets to spot you. You hold the bar for a long, shaky minute until he remembers.",
-            "critical_failure": "Winston blinks away a happy tear at exactly the wrong moment. The bar pins you gently to the bench and it takes four chads to lift it. They apologise for a week.",
+            "critical_failure": "Winston blinks away a happy tear at exactly the wrong moment. The bar comes down on you with every plate in the gym. He cries for a month.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -51,6 +51,7 @@ EVENT = {
                     "failure": "Winston asks how the sofa is, gets emotional about it and forgets to spot you.",
                 },
             ],
+            "deadly": "Spotted by a man with something in his eye",
         },
         {
             "label": "Ask them to teach you a lift",

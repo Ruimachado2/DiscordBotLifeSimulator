@@ -34,26 +34,25 @@ EVENT = {
         {
             "label": "Hand them in",
             "description": "And ask after your own.",
-            "critical_success": "The grateful owner arrives with your shoes, polished, and a reward.",
+            "critical_success": "The grateful owner of the golden slippers arrives with your shoes, polished, and a very generous reward.",
             "success": "Your shoes turn up in the next cubicle.",
             "mild_success": "You go home in paper overshoes, but yours follow by post.",
             "mild_failure": "The lost property man writes it all down for an hour.",
             "failure": "You walk home in wet socks.",
             "critical_failure": "Both pairs vanish from lost property and you're billed for the slippers.",
+            "critical_success_effects": {"money": 200},
             "effects": {
                 "social": "+S",
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "health": "-XS",
             },
             "money_gained": {
                 "critical_success": "+M",
             },
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -140},
             "conduct": "honest",
         },
         {
@@ -64,13 +63,13 @@ EVENT = {
             "mild_success": "You find one shoe.",
             "mild_failure": "The prints lead back to you.",
             "failure": "You burst in on the wrong cubicle.",
-            "critical_failure": "The prints lead into the plant room, where the door shuts behind you.",
+            "critical_failure": "The prints lead into the plant room, where the door shuts behind you and the big pump takes an interest. You go round the whole system and arrive in the shallow end, too late.",
             "effects": {
                 "intelligence": "+M",
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+XS",
@@ -79,6 +78,7 @@ EVENT = {
             "checks": {
                 "intelligence": 1,
             },
+            "deadly": "Followed wet footprints into the plant room",
         },
         {
             "label": "Go home barefoot",
@@ -94,12 +94,13 @@ EVENT = {
                 "health": "+XS",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "money_gained": {
                 "critical_success": "+XS",
             },
             "difficulty": "easy",
+            "critical_failure_effects": {"health": -15},
         },
     ],
 }

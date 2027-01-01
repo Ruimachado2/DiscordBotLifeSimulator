@@ -23,7 +23,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "checks": {"social": 1},
             "difficulty": "hard",
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
         },
         {
             "label": "Time the wags properly",

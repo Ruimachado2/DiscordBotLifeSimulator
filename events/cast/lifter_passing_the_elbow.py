@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+L", "happiness": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"cast": {"lifter": "+1"}},
         },
         {
@@ -66,7 +66,7 @@ EVENT = {
             "failure": "You get an eyeful of melon and have to sit down.",
             "critical_failure": "A flying chunk of rind catches you on the nose. She is beside herself.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

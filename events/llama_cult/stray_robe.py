@@ -51,6 +51,7 @@ EVENT = {
             "critical_failure": "It becomes a shrine. People queue outside your home.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Cut it up for dusters",

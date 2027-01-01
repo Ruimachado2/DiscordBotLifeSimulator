@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "The pole comes down, gently, on the tea urn.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
@@ -38,6 +38,7 @@ EVENT = {
                     "success": "Whatever happens, you take it in your stride, and the dance holds together.",
                 }
             ],
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Play the accordion for it",

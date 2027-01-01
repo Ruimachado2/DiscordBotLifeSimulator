@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "money": "-M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"flags": ["bucket_voyage"]},
             "deadly": "Went down with the ship, at a grand old age",
         },
@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "You fall into a bog and are rescued by a helicopter. It's on the news.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"flags": ["bucket_summit"]},
         },
         {

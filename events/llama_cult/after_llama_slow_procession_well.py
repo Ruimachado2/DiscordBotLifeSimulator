@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You walk too fast and the robes pant behind you, hurt.",
             "critical_failure": "He sits down on your foot and stays until evening.",
             "effects": {"health": "+S", "stress": "-M"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"health": 1},
             "money_lost": {"mild_failure": "-XS"},
         },

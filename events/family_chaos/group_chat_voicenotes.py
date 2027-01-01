@@ -26,6 +26,7 @@ EVENT = {
             "mild_failure": "You fall asleep during note nine. You wake up knowing everything about the hat, and nothing about the party.",
             "failure": "You listen to all of them at double speed and come out of it sounding like Auntie Maureen on helium.",
             "critical_failure": "Note fourteen is a call that was recorded by accident, and you hear a family secret. Auntie Maureen sees that you've played it.",
+            "critical_failure_effects": {"stress": 30},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+S", "happiness": "+XS"},
         },

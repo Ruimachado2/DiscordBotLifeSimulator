@@ -33,7 +33,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": 15, "health": "-XS"},
         },
         {
             "label": "Be their coach on the side",

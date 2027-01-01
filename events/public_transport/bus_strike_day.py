@@ -32,9 +32,7 @@ EVENT = {
                 "stress": "+S",
                 "health": "-S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -80},
         },
         {
             "label": "Drive, and give lifts",
@@ -44,7 +42,7 @@ EVENT = {
             "mild_success": "They all get there. One of them leaves a kipper under the seat.",
             "mild_failure": "Each passenger wants a different end of town.",
             "failure": "You scrape the car reversing for the fifth one.",
-            "critical_failure": "A passenger insists he knows a short cut. The car is now in a hedge.",
+            "critical_failure": "A passenger insists he knows a short cut. The car is now in a hedge, you are in the steering wheel and the repairs are yours.",
             "conditions": {
                 "flags": ["item_car"],
                 "experiences": ["driving"],
@@ -59,10 +57,8 @@ EVENT = {
                 "success": "+S",
                 "critical_success": "+M",
             },
-            "money_lost": {
-                "failure": "-S",
-                "critical_failure": "-L",
-            },
+            "money_lost": {"failure": "-S", "critical_failure": -180},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Take biscuits to the picket line",
@@ -84,7 +80,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "sets": {
                 "rep": {

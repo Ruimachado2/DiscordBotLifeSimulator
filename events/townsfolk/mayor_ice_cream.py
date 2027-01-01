@@ -46,6 +46,7 @@ EVENT = {
             "conduct": "selfish",
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"social": "-M"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Walk past",
@@ -55,11 +56,12 @@ EVENT = {
             "mild_success": "He calls your name once.",
             "mild_failure": "He calls your name all the way to the pier.",
             "failure": "You walk into his sign.",
-            "critical_failure": "You walk into the cart. It rolls into the sea.",
+            "critical_failure": "You walk into the cart, tip into the freezer and the lid shuts. The whole thing rolls down the slipway and sails off, chimes playing.",
             "money_gained": {"critical_success": "+XS"},
             "money_lost": {"critical_failure": "-M"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "deadly": "Rolled into the sea inside an ice cream cart",
         },
     ],
 }

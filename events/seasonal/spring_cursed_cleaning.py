@@ -81,6 +81,7 @@ EVENT = {
             "mild_success": "The doll accepts your hospitality but insists, somehow, on watching every TV programme with you.",
             "mild_failure": "The doll prefers a different chair. Yours. You find it there every morning, warm.",
             "failure": "Your friends refuse to visit while 'that thing' is in the house. The doll looks hurt. So do you.",
+            "critical_failure_effects": {"stress": 30},
             "critical_failure": "The doll invites its friends. You now have eleven small wooden house guests, and they hold meetings at night.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+XS"},

@@ -22,7 +22,7 @@ EVENT = {
             "mild_success": "It's brilliant until the last thirty seconds, which are only quite good.",
             "mild_failure": "You scream once and he takes it personally. You walk sideways all the way to the bus stop.",
             "failure": "Your shoe leaves at speed and is never recovered. A new pair is needed.",
-            "critical_failure": "You are sick in a perfect circle. The whole ride gets it, and there is a small round of boos.",
+            "critical_failure": "The lad takes you at your word. Your car leaves the ride altogether and clears the church. You are screaming for faster the whole way down, and then not at all.",
             "money_lost": {"failure": "-S", "critical_failure": "-S"},
             "checks": {"fitness": 1},
             "effects": {"money": "-XS", "happiness": "+M", "stress": "-S"},
@@ -42,6 +42,7 @@ EVENT = {
                     "failure": "You were unbeatable on the roundabout. Your shoe wasn't, and it leaves at speed. A new pair is needed.",
                 },
             ],
+            "deadly": "Flung off the waltzers into the next county",
         },
         {
             "label": "Sit very still",

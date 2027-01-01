@@ -28,7 +28,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+L",
+                "stress": 25,
             },
         },
         {

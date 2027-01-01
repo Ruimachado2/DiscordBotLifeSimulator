@@ -35,7 +35,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Lost a fight with a goose at their own graduation",
         },
         {
@@ -93,7 +93,7 @@ EVENT = {
             "critical_failure": "It was a peanut butter sandwich. The goose is allergic. You're now wanted by the university for goose crimes.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "text_variants": [
                 {
                     "conditions": {

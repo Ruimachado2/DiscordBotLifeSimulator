@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "It slips, rolls and takes you through the side of the tent with it.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-S", "happiness": "-M"},
+            "failure_effects": {"health": -15, "happiness": "-M"},
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "sets": {"flags": ["mood_smug"]},
             "deadly": "Rolled flat by their own prize marrow.",

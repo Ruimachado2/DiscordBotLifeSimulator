@@ -37,7 +37,7 @@ EVENT = {
             "failure": "It says UNEXPECTED PERSON IN THE BAGGING AREA.",
             "critical_failure": "It charges you for the basket you left, in full.",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
         },

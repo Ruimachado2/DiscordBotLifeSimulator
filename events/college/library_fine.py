@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": 15},
             "text_variants": [
                 {
                     "conditions": {
@@ -54,7 +54,7 @@ EVENT = {
             "critical_failure": "You find it in the library's own basement, where it attacks you. It has teeth now.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S", "academics": "+S"},
-            "failure_effects": {"stress": "+M", "academics": "-S"},
+            "failure_effects": {"stress": 20, "academics": "-S"},
             "money_gained": {"critical_success": 50},
         },
         {
@@ -84,7 +84,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Hunted down by librarians over a book about moss",
             "sets": {"flags": ["wanted_librarians"]},
         },

@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"stress": "-XL", "health": "+S", "money": "-S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": 20},
             "deadly": "Went off-grid during a meltdown and never quite came back",
         },
         {
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "Your shout starts a small landslide. Nobody is hurt, but you're on the regional news.",
             "checks": {"health": 1},
             "effects": {"stress": "-L", "fitness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "text_variants": [
                 {
                     "conditions": {"partner": ["dating", "married"]},
@@ -101,9 +101,10 @@ EVENT = {
             "mild_failure": "The last bus has gone. You spend the night in the bus shelter with a fox.",
             "failure": "You get on the wrong bus and end up somewhere even more remote. It takes two days to get home.",
             "critical_failure": "The bus breaks down in the middle of nowhere. The driver also has a meltdown. You comfort him.",
+            "critical_failure_effects": {"stress": 30},
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M", "money": "-S"},
+            "failure_effects": {"stress": 20, "money": "-S"},
             "text_variants": [
                 {
                     "conditions": {

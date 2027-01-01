@@ -97,6 +97,7 @@ EVENT = {
                     "song_triumph",
                 ],
             },
+            "critical_failure_effects": {"happiness": -35},
         },
         {
             "label": "Bring in the harmony",
@@ -150,7 +151,7 @@ EVENT = {
                 "happiness": "+XL",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "happiness": "-S",
             },
             "sets": {
@@ -264,7 +265,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": [

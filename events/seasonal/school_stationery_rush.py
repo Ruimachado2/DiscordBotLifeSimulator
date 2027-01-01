@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You charge so hard you crash into the glue stick tower. It topples. You are stuck to the floor, a pencil case and a stranger until the shop closes.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
         {
             "label": "Buy a planner and become a new person",

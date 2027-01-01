@@ -14,10 +14,11 @@ EVENT = {
             "mild_success": "You find a tap. It's the wrong one.",
             "mild_failure": "You're soaked halfway.",
             "failure": "The hose leads back to where you started.",
-            "critical_failure": "You yank it and pull down three washing lines.",
+            "critical_failure": "You reach the end, which is not a tap. The hose rears up, wraps you round the middle and flings you over three gardens. You don't get up, and nobody will admit to owning it.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"social": "+S", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "deadly": "Flung over a fence by a hose that belonged to nobody",
         },
         {
             "label": "Water your own patch",

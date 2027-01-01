@@ -24,6 +24,7 @@ EVENT = {
             "mild_success": "You're reassured, without quite knowing why.",
             "mild_failure": "You meet. It washes its face throughout.",
             "failure": "The hamster is 'unavailable'. It's visibly asleep.",
+            "critical_failure_effects": {"health": -15, "social": -15},
             "critical_failure": "You're bitten in front of the other investors.",
             "effects": {
                 "stress": "-M",

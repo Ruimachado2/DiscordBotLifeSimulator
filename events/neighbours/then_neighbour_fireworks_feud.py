@@ -58,7 +58,7 @@ EVENT = {
             "failure": "They leave the stick insect on your mat.",
             "critical_failure": "Word gets round that you're only fond of tortoises, and it causes offence.",
             "effects": {"stress": "-S", "health": "+XS"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
         },
     ],
 }

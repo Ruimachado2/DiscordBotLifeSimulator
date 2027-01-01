@@ -85,6 +85,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"cast": {"clown": "+2"}},
             "failure_sets": {"cast": {"clown": "-1"}},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Juggle seven balls",

@@ -14,10 +14,11 @@ EVENT = {
             "mild_success": "You manage, with a few little rests.",
             "mild_failure": "Your arms give up and the sails stick across the hole.",
             "failure": "You turn them the wrong way and confuse a birthday party.",
-            "critical_failure": "A sail comes off in your hand and rolls down to the sea.",
+            "critical_failure": "Your jumper catches on a sail. Round you go, faster and faster, until the whole sail comes off and takes you with it into the sea. Neither of you is seen again.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+S", "mild_success": "+XS"},
+            "deadly": "Carried off by a sail of the crazy golf windmill",
         },
         {
             "label": "Help the children score",
@@ -32,7 +33,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "conduct": "kind",
             "money_gained": {"critical_success": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Block the serious golfer",

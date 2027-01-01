@@ -48,7 +48,7 @@ EVENT = {
             "description": "It isn't getting any younger. Nor are you.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "social": "-M"},
+            "failure_effects": {"health": -15, "social": "-M"},
             "critical_failure": "You are caught mid-crunch by the whole committee. Your photograph replaces the onion's.",
             "failure": "It has been in that cabinet too long. You know this now.",
             "mild_failure": "You drop the lid. Everyone turns round.",

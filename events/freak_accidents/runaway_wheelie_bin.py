@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "The bin does not slow down. Neither does the second one behind it.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "standing": {"critical_success": {"council": "+1"}},
             "deadly": "Run down by a wheelie bin on bin day",
         },
@@ -58,7 +58,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Overtaken by a wheelie bin on Cranberry Hill",
         },
         {
@@ -72,7 +72,7 @@ EVENT = {
             "critical_failure": "You step aside into the path of the recycling box, which was also escaping.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Send {hench} to deal with it",

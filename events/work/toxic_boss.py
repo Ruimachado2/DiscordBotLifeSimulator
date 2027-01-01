@@ -68,6 +68,7 @@ EVENT = {
             "mild_success": "HR takes your side, but your boss is only moved two desks along. You can still hear the sighing.",
             "mild_failure": "HR loses your complaint, finds it, then loses it again. Months pass. You start to suspect your boss is HR.",
             "failure": "HR sides with management. Now everyone knows you complained.",
+            "critical_failure_effects": {"stress": 40, "social": -20},
             "critical_failure": "HR accidentally forwards your complaint to the whole company, including your boss, with your name in the subject line.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -108,7 +109,7 @@ EVENT = {
             },
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

@@ -32,7 +32,7 @@ EVENT = {
             "conduct": "shifty",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -140},
             "failure_sets": {"rep": {"geese": "-2"}},
         },
         {
@@ -43,11 +43,12 @@ EVENT = {
             "mild_success": "A second copy arrives, marked 'Are you sure?'",
             "mild_failure": "A second, third and fourth copy arrive.",
             "failure": "A goose delivers it back by hand and waits on the step while you fill it in.",
+            "critical_failure_effects": {"stress": 35},
             "critical_failure": "They take it as a declaration of something. The honking outside lasts all night.",
             "difficulty": "hard",
             "failure_sets": {"rep": {"geese": "-2"}},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": 25},
         },
     ],
 }

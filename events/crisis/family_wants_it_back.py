@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"social": 1, "health": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+S", "stress": "-S", "fitness": "+XS"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
         },
         {
             "label": "Take them all out for a thank-you dinner",

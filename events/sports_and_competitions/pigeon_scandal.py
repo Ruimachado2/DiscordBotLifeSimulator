@@ -75,14 +75,16 @@ EVENT = {
         {
             "label": "Accept the bribe",
             "description": "The pigeon owners offer you a bag of 'treats'.",
-            "critical_success": "The bag is full of gold coins and a signed photo of Sir Flapsworth. You clear the pigeon and spend the money on a long, pigeon-free holiday.",
+            "critical_success": "The bag is crammed with far more gold coins than any pigeon is worth, and a signed photo of Sir Flapsworth. You clear the pigeon and go home rich.",
             "success": "The treats are actually a bag of gold coins. You declare Sir Flapsworth innocent and buy yourself a very nice hat. It has no feathers in it. You checked.",
             "mild_success": "The bag holds a few coins and a lot of seeds. You declare Sir Flapsworth innocent and spend a week picking seeds out of your pockets.",
             "mild_failure": "The bag holds one coin and a note saying 'more to follow'. Nothing follows. Except, eventually, quite a lot of pigeons.",
             "failure": "The treats are actually a bag of birdseed. Every pigeon in the county now follows you everywhere, cooing accusingly.",
             "critical_failure": "The bribe was a sting by the Pigeon Racing Board. You're stripped of your INSPECTOR hat and publicly pecked by the whole committee.",
             "checks": {"money": 1, "social": 1},
+            "critical_success_effects": {"money": 500},
             "effects": {"money": "+S", "stress": "-S"},
+            "critical_failure_effects": {"social": -35},
         },
     ],
 }

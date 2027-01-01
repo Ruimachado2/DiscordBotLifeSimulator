@@ -63,7 +63,7 @@ EVENT = {
             "failure": "Someone else wins with the answer you muttered in the shop.",
             "critical_failure": "The station runs a feature called 'Where Is Our Ear?' outside your window.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": 15},
         },
     ],
 }

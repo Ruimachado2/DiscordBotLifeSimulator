@@ -20,11 +20,12 @@ EVENT = {
             "mild_success": "Lovely, apart from the fly you swallowed.",
             "mild_failure": "You're sick over the leisure centre. She pretends not to notice.",
             "failure": "You slip off over the duck pond. It breaks your fall, mostly.",
-            "critical_failure": "You grab the wrong end and go into a spin. You land in a skip, several miles from your shoes.",
+            "critical_failure": "You grab the wrong end, go into a spin and part company with the broom well above the church spire. The broom lands perfectly.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-M"},
             "sets": {"cast": {"witch": "+1"}},
+            "deadly": "Fell off a witch's broom above the church",
         },
         {
             "label": "Just share the flask",

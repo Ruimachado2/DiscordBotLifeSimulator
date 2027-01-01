@@ -95,7 +95,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-M", "happiness": "+S"},
-            "money_lost": {"mild_success": "-S"},
+            "money_lost": {"mild_success": "-S", "critical_failure": -170},
             "sets": {"cast": {"witch": "-1"}},
             "failure_sets": {"cast": {"witch": "-1"}},
         },

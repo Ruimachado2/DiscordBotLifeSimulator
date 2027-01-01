@@ -130,6 +130,7 @@ EVENT = {
             "mild_success": "The landlord gives you another month, but now knocks every Monday to 'see how things are going'.",
             "mild_failure": "A sterner letter arrives, in red ink this time. You hide it under the first one. It has been copied to the bailiffs.",
             "failure": "You come home to find the locks changed and your things on the street. The bailiffs have your name now.",
+            "critical_failure_effects": {"stress": 40, "happiness": -25},
             "critical_failure": "The landlord changes the locks while you're inside. You climb out of the window and ask a neighbour to pass you your shoes. The bailiffs are told before breakfast.",
             "checks": {"social": 1},
             "effects": {"money": "+XS", "stress": "-XS", "happiness": "+XS"},

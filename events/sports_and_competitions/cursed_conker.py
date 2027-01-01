@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "The conker absorbs your luck. For weeks afterwards, every bus leaves just as you arrive.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
         },
         {
             "label": "Use your own honest conker",
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "The conker tree that grows from it drops cursed conkers on the whole village for a month. Everyone knows it was you.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

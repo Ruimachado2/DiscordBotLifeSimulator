@@ -45,7 +45,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Did the confused lobster on a school roof, confusing gravity",
             "sets": {"flags": ["mood_viral"]},
         },
@@ -60,7 +60,7 @@ EVENT = {
             "critical_failure": "The new dance is so embarrassing it makes the old one unfashionable too. You're blamed for killing both.",
             "checks": {"happiness": 1, "fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Stay anonymous",

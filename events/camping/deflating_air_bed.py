@@ -56,6 +56,7 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-XS",
             },
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Sleep on the ground",
@@ -75,11 +76,12 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "critical_success_sets": {
                 "flags": ["mood_smug"],
             },
+            "critical_failure_effects": {"health": -25},
         },
     ],
 }

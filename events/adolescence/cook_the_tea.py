@@ -19,6 +19,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "money_gained": {"critical_success": "+S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"stress": 25, "social": -20},
         },
         {
             "label": "Toast. Lots of toast",

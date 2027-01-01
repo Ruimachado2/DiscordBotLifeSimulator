@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Pushed off a roof by a llama called Professor Fluff",
         },
         {

@@ -31,7 +31,7 @@ EVENT = {
             ],
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Rally the street into an ambush",

@@ -34,7 +34,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Fell to a wasp, defending Thimbledown",
             "sets": {"flags": ["thimbledown_hero"]},
         },
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The jam summons every wasp for a mile. You all hide underground until night.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "sets": {"flags": ["pocket_buttons"]},
         },
         {
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "You get wedged and take the bunker with you when you stand up.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
         },
         {
             "label": "Turn the wasp queen into a frog",
@@ -85,8 +85,8 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
-                "health": "-S",
+                "stress": 20,
+                "health": -15,
             },
         },
         {

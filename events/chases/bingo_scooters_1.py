@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "A scooter runs over your foot. You hobble away and they follow at a steady four miles an hour.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "failure_followup": {"event": "chase_bingo_scooters_2", "in_days": 1},
         },
         {
@@ -121,7 +121,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+M",
             },
         },

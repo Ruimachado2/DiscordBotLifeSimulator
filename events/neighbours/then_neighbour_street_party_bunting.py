@@ -62,7 +62,7 @@ EVENT = {
             "failure": "The expert is one of the trifle cooks.",
             "critical_failure": "The expert bites a wax apple, and you are blamed.",
             "effects": {"stress": "-S", "health": "+XS"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S"},
         },
     ],

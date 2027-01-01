@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "The sofa won't turn back. It's upside down forever now, and you have to sit on the floor.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"money": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "money_lost": {"critical_failure": "-S"},
             "text_variants": [
                 {
@@ -77,7 +77,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Lost forever down the back of the sofa",
         },
     ],

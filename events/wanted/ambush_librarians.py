@@ -97,7 +97,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-wanted_librarians"]},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -160},
         },
         {
             "label": "Let Pib get the door",
@@ -153,7 +153,7 @@ EVENT = {
                 "stress": "-L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "social": "-S",
             },
         },

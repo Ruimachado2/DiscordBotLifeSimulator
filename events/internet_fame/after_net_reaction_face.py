@@ -36,7 +36,7 @@ EVENT = {
             "failure": "They film your advice and you're both trending.",
             "critical_failure": "They tell everyone where you live, and the old picture comes back with it.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "conduct": "kind",
         },

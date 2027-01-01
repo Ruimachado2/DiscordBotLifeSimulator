@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "You summon the guard, a very cross announcement with your name in it and a fine.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -120},
         },
         {
             "label": "Hold it until your stop",
@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+S", "stress": "-S"},
             "money_lost": {"critical_failure": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Ask a stranger to guard the door",

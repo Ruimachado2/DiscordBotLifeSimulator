@@ -20,10 +20,10 @@ EVENT = {
             "mild_success": "A bumpy run with one spin. You stop in a drift, laughing, with snow in every pocket.",
             "mild_failure": "The tray flips over halfway and you slide the rest on your front. The children are very kind about it.",
             "failure": "You hit a molehill and the tray shoots off alone. You walk down the hill looking for it, with dignity.",
-            "critical_failure": "You and the tray go through the hedge and into the vicar's snowman. The vicar's snowman had been rather good.",
+            "critical_failure": "You and the tray hit the vicar's snowman at full speed. It had been built round a stone bird bath. The snowman wins, and the vicar is very quiet at the funeral.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -38,6 +38,7 @@ EVENT = {
                     "success": "You read the slope like a drainage ditch and arrive upright, red-cheeked and delighted.",
                 },
             ],
+            "deadly": "Flattened by a very good snowman",
         },
         {
             "label": "Wax the tray first",
@@ -47,9 +48,9 @@ EVENT = {
             "mild_success": "The wax helps a bit, and your trousers get ruined, which is a fair trade.",
             "mild_failure": "You use too much wax and spend five minutes sitting on the start line sliding backwards.",
             "failure": "The tray is so slippery you cannot sit on it at all. You fall off six times and give up with grace.",
-            "critical_failure": "The tray is so fast it leaves the hill, crosses the road and ends up in the bakery's window. The baker is pleased with the snow display.",
+            "critical_failure": "The tray is so fast it leaves the hill, crosses the road and ends up through the bakery's window. The baker sends you the glazier's bill.",
             "checks": {"intelligence": 1},
-            "money_lost": {"mild_success": "-XS"},
+            "money_lost": {"mild_success": "-XS", "critical_failure": -180},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

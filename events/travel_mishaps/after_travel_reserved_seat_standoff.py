@@ -51,7 +51,7 @@ EVENT = {
             "failure": "He thinks you're still cross about the seat.",
             "critical_failure": "He makes a sales pitch you can't escape.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"social": 1},
         },
         {

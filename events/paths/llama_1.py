@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "They're returned to you, one by one, by the whole congregation.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Walk away from all this",

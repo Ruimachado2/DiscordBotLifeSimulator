@@ -25,7 +25,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+M",
             },
         },
@@ -46,7 +46,7 @@ EVENT = {
                 "social": "+L",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
                 "social": "-S",
             },
         },

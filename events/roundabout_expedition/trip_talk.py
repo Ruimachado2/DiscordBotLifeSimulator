@@ -97,8 +97,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
-                "happiness": "-S",
+                "stress": 20,
+                "happiness": -15,
             },
             "standing": {
                 "critical_failure": {
@@ -131,9 +131,7 @@ EVENT = {
             "money_gained": {
                 "mild_failure": "+XS",
             },
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -160},
         },
     ],
 }

@@ -24,7 +24,8 @@ EVENT = {
             "mild_success": "A decent corner with most of a desk.",
             "mild_failure": "A corner, shared with a man from accounts.",
             "failure": "You get the corner with the buttons and press them all day.",
-            "critical_failure": "You're pinned by a delivery of carpet until home time.",
+            "deadly": "Flattened in the lift by a delivery of rolled carpet",
+            "critical_failure": "The doors open and a delivery of carpet falls in on you, roll after roll. By home time you are very flat, and the lift takes you down to the lobby and back all night.",
             "effects": {
                 "happiness": "+S",
                 "job_performance": "+S",

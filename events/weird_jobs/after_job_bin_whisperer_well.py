@@ -67,7 +67,7 @@ EVENT = {
             "failure": "Your arm gets stuck until teatime.",
             "critical_failure": "You're caught with an armful of post and have a great deal of explaining to do.",
             "effects": {"fitness": "+S", "money": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "standing": {"failure": {"council": "-1"}, "critical_failure": {"council": "-2"}},
         },

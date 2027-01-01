@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_gym"]},
@@ -87,7 +87,7 @@ EVENT = {
             "critical_failure": "The welly belonged to the head judge, who is now watching you throw it into a pond.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Hold the tape measure",
@@ -97,9 +97,10 @@ EVENT = {
             "mild_success": "You measure a few throws. A child tells you that you are doing it wrong.",
             "mild_failure": "You trip over the tape and measure one throw twice.",
             "failure": "A flying welly clips your hat. You are not injured, only offended.",
-            "critical_failure": "You are measuring when a welly lands on the tea tent. You are the one who has to apologise.",
+            "critical_failure": "You are bent over the tape when a size twelve welly arrives from the far end of the field at record speed. It is the longest throw since 1987, and you never hear it measured.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "social": "+XS"},
+            "deadly": "Struck down by a welly while measuring somebody else's",
         },
         {
             "label": "Wang it with your third arm",

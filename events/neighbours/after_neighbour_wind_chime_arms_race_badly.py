@@ -46,7 +46,7 @@ EVENT = {
             "mild_success": "It's loud. So, now, is everyone's.",
             "mild_failure": "It only clanks.",
             "failure": "The wind gets up and nobody sleeps, you least of all.",
-            "critical_failure": "It falls on your head at midnight.",
+            "critical_failure": "It falls on your head at midnight with one enormous, final BONG. The whole street agrees that you won.",
             "effects": {"happiness": "+M", "intelligence": "+XS"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
             "money_lost": {
@@ -57,6 +57,7 @@ EVENT = {
                 "critical_failure": "-S",
             },
             "standing": {"failure": {"neighbours": "-1"}, "critical_failure": {"neighbours": "-1"}},
+            "deadly": "Flattened at midnight by their own wind chime",
         },
         {
             "label": "Buy earplugs",

@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "You back up to fit them all in, straight off the wall, camera and all.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},
             "text_variants": [
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "The child sells the camera and you have to replace it.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"failure": "-XS", "critical_failure": "-M"},
         },
         {

@@ -44,7 +44,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "text_variants": [
                 {

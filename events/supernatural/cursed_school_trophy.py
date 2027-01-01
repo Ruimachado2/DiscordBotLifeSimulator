@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"health": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Drank from the cursed Under-12s Netball Cup, 1963",
             "critical_success_sets": {"flags": ["mood_pumped"]},
         },

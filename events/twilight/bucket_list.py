@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-M", "stress": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["bucket_skydive"]},
             "deadly": "Skydived at a great age. The landing was less great",
         },
@@ -119,7 +119,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
     ],

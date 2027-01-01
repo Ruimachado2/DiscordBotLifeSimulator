@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You fall asleep in the garlic. You wake up with two small marks on your neck and a terrible headache.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
             "standing": {"mild_success": {"neighbours": "-1"}},
             "text_variants": [
                 {
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "You knock on the wrong coffin. It's not a good start.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": 20},
             "difficulty": "hard",
             "deadly": "Went to apologise to the vampires, at night, alone",
             "sets": {"rep": {"vampires": "+4"}},
@@ -73,6 +73,7 @@ EVENT = {
             "mild_failure": "The hunter is a teenager with a water pistol full of holy water. It doesn't go well.",
             "failure": "The hunter turns out to be a vampire. A very good business model.",
             "critical_failure": "The hunter shoots your front door with a crossbow, sends you the bill and leaves.",
+            "money_lost": {"critical_failure": -90},
             "checks": {"money": 1},
             "effects": {"stress": "-L", "money": "-M"},
             "failure_effects": {"stress": "+M"},

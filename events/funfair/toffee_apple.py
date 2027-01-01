@@ -23,11 +23,11 @@ EVENT = {
             "mild_failure": "Your jaw is stuck shut for most of an afternoon.",
             "failure": "A filling comes out with the toffee, and the dentist charges to put it back.",
             "critical_failure": "The apple wins. You wear it on your front teeth all the way to the dentist, who is very expensive about it.",
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -140},
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -37,6 +37,7 @@ EVENT = {
                     "failure": "Your teeth had only just forgiven you for the candyfloss. Out comes a filling, and the dentist charges to put it back.",
                 },
             ],
+            "critical_failure_effects": {"happiness": -20},
         },
         {
             "label": "Smash it on a wall",

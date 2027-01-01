@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "You're thought to be showing off.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["path_llama_top"]},
         },
         {

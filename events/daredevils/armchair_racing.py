@@ -37,7 +37,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Crashed a racing armchair on the ring road at midnight",
             "sets": {"personality": {"daring": "+1"}},
         },
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You're hit by a sofa. A three-seater.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Rammed by a three-seater sofa in a midnight race",
         },
         {

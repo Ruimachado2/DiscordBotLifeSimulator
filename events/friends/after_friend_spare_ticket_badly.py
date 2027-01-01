@@ -71,7 +71,7 @@ EVENT = {
             "failure": "The row moves on to who brought the napkins.",
             "critical_failure": "All three decide it was your fault and go home together.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
         },
     ],
 }

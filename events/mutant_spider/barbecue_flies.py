@@ -26,6 +26,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"social": "+S", "happiness": "+XS"},
             "failure_effects": {"social": "-M"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Web up the flies for later",
@@ -35,10 +36,11 @@ EVENT = {
             "mild_success": "You catch the flies but also the tablecloth. Lunch is served on the lawn.",
             "mild_failure": "Your uncle walks straight into the web and thinks he's been attacked by a ghost.",
             "failure": "The web catches the dog. The dog is not happy. The dog is still stuck.",
-            "critical_failure": "The web catches the barbecue, which catches fire, which catches the shed. The fire brigade has a lovely afternoon.",
+            "critical_failure": "The web catches the barbecue, which catches fire, which catches the shed. The fire brigade has a lovely afternoon and you have a shed to pay for.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-M", "money": "-S"},
+            "money_lost": {"critical_failure": -230},
         },
         {
             "label": "Snap them out of the air",
@@ -53,7 +55,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+L", "health": "+S"},
-            "failure_effects": {"social": "-L", "health": "-S"},
+            "failure_effects": {"social": "-L", "health": -15},
         },
         {
             "label": "Say you feel ill and go home",

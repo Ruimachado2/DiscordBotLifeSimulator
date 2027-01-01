@@ -51,6 +51,7 @@ EVENT = {
             "mild_failure": "It wanted the long one. You ate the long one.",
             "failure": "Word spreads. You are now feeding nine of them.",
             "critical_failure": "It takes the chip, the bag and the end of your finger.",
+            "critical_failure_effects": {"health": -20},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-XS"},
             "text_variants": [
@@ -81,7 +82,7 @@ EVENT = {
             "critical_failure": "You burn the roof of your mouth so badly you speak like a kettle all day.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Invoke your friendship with the crab",

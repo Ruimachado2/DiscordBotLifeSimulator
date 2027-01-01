@@ -36,6 +36,7 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
             "failure_sets": {"rep": {"council": "-1"}},
+            "critical_failure_effects": {"social": -25, "stress": 30},
         },
         {
             "label": "Follow the advice",

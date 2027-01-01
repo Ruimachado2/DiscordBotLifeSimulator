@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "The driver pulls over and asks you to stop singing. Your date gets out first, to 'stretch their legs', and doesn't come back on.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": 15},
             # "happened" needs every entry, so there's one variant for each song
             "text_variants": [
                 {

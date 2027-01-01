@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You part company with the saddle at speed.",
             "critical_failure": "You roll into his van and leave a dent you have to pay for.",
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-M"},

@@ -42,6 +42,7 @@ EVENT = {
             "critical_failure": "He spoils the ending of every show you'll ever watch. You can't enjoy a single thing again. Briefly.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "-XS"},
+            "critical_failure_effects": {"happiness": -35},
         },
         {
             "label": "Bargain with him",

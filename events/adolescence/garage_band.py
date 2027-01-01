@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Blown off a stage by their own amplifier",
             "critical_success_sets": {"flags": ["signed_rockstar"], "income": "+8"},
         },
@@ -71,7 +71,7 @@ EVENT = {
             "critical_failure": "The speakers are stolen during the interval by a rival band. You owe the music shop forever.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M", "money": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Cancel the gig",

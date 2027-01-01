@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Carried off by a giant inflatable gorilla",
         },
         {
@@ -42,7 +42,7 @@ EVENT = {
             "critical_failure": "You get free very high up indeed.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Fell off an inflatable gorilla at a great height",
         },
         {

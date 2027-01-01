@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": -15},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {

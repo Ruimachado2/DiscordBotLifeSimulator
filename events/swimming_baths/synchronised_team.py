@@ -19,7 +19,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "social": "-S",
             },
             "difficulty": "hard",

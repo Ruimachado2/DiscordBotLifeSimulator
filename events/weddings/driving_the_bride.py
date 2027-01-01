@@ -39,6 +39,7 @@ EVENT = {
             "mild_success": "You pass, though your coach now has a twitch.",
             "mild_failure": "You never get out of second gear.",
             "failure": "You and your coach stop speaking.",
+            "critical_failure_effects": {"social": -20},
             "critical_failure": "The car rolls gently into the duck pond with both of you in it.",
             "sets": {
                 "experiences": ["driving"],
@@ -52,7 +53,7 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
         {
@@ -73,7 +74,7 @@ EVENT = {
                 "fitness": 1,
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
                 "health": "-XS",
             },
         },

@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "When you finally peek out it's midday, and {bunny} has written YOUR FAILURES, VOLUME 5 on your bedroom wall. In crayon. In your handwriting.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": 15, "health": "-XS"},
             "sets": {"cast": {"bunny": "+0"}},
             "failure_sets": {"gloom": "+1"},
         },

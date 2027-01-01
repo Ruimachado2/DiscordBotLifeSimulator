@@ -62,6 +62,7 @@ EVENT = {
             ],
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"social": "+M", "stress": "+S", "money": "-XS"},
+            "critical_failure_effects": {"social": -25, "happiness": -20},
         },
         {
             "label": "Buy one and decant it",
@@ -98,6 +99,7 @@ EVENT = {
             "critical_failure": "A formal complaint is filed about the biscuits. It is read out at the next meeting with the minutes of the cake rota.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-XS", "happiness": "+XS", "social": "-XS"},
+            "critical_failure_effects": {"stress": 25},
         },
     ],
 }

@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"stress": "-M", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Served an eviction notice on a badger in person",
             "money_lost": {"mild_success": "-M"},
         },
@@ -62,6 +62,7 @@ EVENT = {
             "mild_success": "It's lovely, though the badger snores and smells strongly of soil.",
             "mild_failure": "The badger keeps you up all night digging. You get no sleep and a lot of dirt.",
             "failure": "The neighbours see you sleeping in a shed with a badger. They call your family.",
+            "critical_failure_effects": {"happiness": -20, "stress": 25},
             "critical_failure": "The badger locks you out of the shed AND the house. It has your keys now.",
             "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Badger"},
             "text_variants": [

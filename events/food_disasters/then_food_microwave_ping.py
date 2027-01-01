@@ -61,7 +61,7 @@ EVENT = {
             "failure": "You pour with too much confidence and wear some of it.",
             "critical_failure": "A week of cereal leaves you so weary that toast seems like a distant dream.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

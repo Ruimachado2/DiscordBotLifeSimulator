@@ -37,9 +37,10 @@ EVENT = {
             "mild_success": "You get most of it down. You are sticky and sugary, and the officer looks quietly impressed.",
             "mild_failure": "You can't finish it and the officer makes you throw the rest away while the queue judges you.",
             "failure": "You feel quite ill by the gate and spend the walk to the plane breathing carefully through your nose.",
-            "critical_failure": "You choke on a piece of peel and have to be patted on the back by four strangers and a security guard.",
+            "critical_failure": "You eat the lot in one go and a great rope of peel goes down the wrong way. The officer asks you to take your shoes off. You are past caring.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "health": "-XS"},
+            "deadly": "Finished a jar of marmalade at airport security",
         },
         {
             "label": "Blame the previous owner of the coat",

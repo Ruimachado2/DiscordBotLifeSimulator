@@ -59,7 +59,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+M",
+                "stress": 20,
             },
             "difficulty": "hard",
             "checks": {

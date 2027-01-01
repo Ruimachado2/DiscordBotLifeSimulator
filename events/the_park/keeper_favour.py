@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You get a rash from something he insists is friendly.",
             "critical_failure": "The cutting grows overnight through your window and you have to replace the glass.",
             "effects": {"happiness": "+S", "intelligence": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -100},
         },
         {
             "label": "Ask him to sort out the geese",
@@ -48,13 +48,14 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"social": 1},
             "effects": {"stress": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {
                 "critical_failure": {"geese": "-2"},
                 "failure": {"geese": "-1"},
                 "success": {"geese": "+1"},
                 "critical_success": {"geese": "+1"},
             },
+            "critical_failure_effects": {"stress": 30},
         },
     ],
 }

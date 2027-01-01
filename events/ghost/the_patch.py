@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "It has been moaning since 1911. You're blown clean out of the building.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "difficulty": "hard",
             "standing": {"mild_failure": {"neighbours": "-1"}},
         },

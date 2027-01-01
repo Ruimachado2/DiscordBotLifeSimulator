@@ -44,7 +44,7 @@ EVENT = {
                 "health": "+XS",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
         {
@@ -100,7 +100,7 @@ EVENT = {
             "critical_failure": "It flies out of your arms and through a pane of glass.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
         },

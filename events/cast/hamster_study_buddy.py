@@ -40,6 +40,7 @@ EVENT = {
             "effects": {"stress": "-M", "academics": "+S"},
             "failure_effects": {"academics": "-S"},
             "sets": {"cast": {"hamster": "+1"}},
+            "critical_failure_effects": {"intelligence": -15, "stress": 25},
         },
         {
             "label": "Ask him to be quiet",

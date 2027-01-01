@@ -9,12 +9,13 @@ EVENT = {
         {
             "label": "Drag it all in",
             "description": "Muscle and optimism.",
-            "critical_success": "Under the canoe is an antique clock. The shop makes a record week and you get a finder's share.",
+            "critical_success": "Under the canoe is an antique clock. It sells for a fortune, the shop makes a record week and your finder's share is a very good one.",
             "success": "All inside by ten, and the canoe sells by noon.",
             "mild_success": "You get most of it in. The rocking horse keeps the door from shutting.",
             "mild_failure": "A bag splits, and it's all nappies. Clean ones, but still.",
             "failure": "You do your back under half a canoe.",
             "critical_failure": "The pile collapses and you're found hours later, being priced.",
+            "critical_success_effects": {"money": 350},
             "effects": {"fitness": "+M"},
             "failure_effects": {"health": "-S"},
             "checks": {"fitness": 1},
@@ -58,6 +59,7 @@ EVENT = {
                     "failure": "'Councillor,' says the voice, 'you voted for that doorway fine yourself.'",
                 }
             ],
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Ask the geese to carry it",

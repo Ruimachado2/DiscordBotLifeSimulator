@@ -68,7 +68,7 @@ EVENT = {
             "failure": "You're made Deputy Acting Clerk instead.",
             "critical_failure": "They say refusing is itself an office, and you now hold it on your own step.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {"critical_failure": {"geese": "-1"}},
         },
     ],

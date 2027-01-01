@@ -36,15 +36,16 @@ EVENT = {
         {
             "label": "Stick with being a goth",
             "description": "Black coat, sad face, nothing to see.",
-            "critical_success": "You are so convincing that Sam gives you all their old records. Some are worth a fortune.",
+            "critical_success": "You are so convincing that Sam gives you all their old records. Several are worth a fortune, and you sell those.",
             "success": "A lovely evening of talking about music you pretend to like.",
             "mild_success": "You push the garlic bread round your plate and nobody notices.",
             "mild_failure": "Priya insists you try the garlic bread. Your lip swells like a plum.",
             "failure": "You blink at the candle and hiss. It's hard to take that back.",
             "critical_failure": "The hall mirror gives you away, or rather it doesn't.",
             "checks": {"intelligence": 1},
+            "critical_success_effects": {"money": 350},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Fix their loft as a thank-you",
@@ -58,7 +59,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "money": "+S"},
             "failure_effects": {"money": "-S", "stress": "+XS"},
-            "money_lost": {"failure": "-S", "critical_failure": "-S"},
+            "money_lost": {"failure": "-S", "critical_failure": -170},
         },
     ],
 }

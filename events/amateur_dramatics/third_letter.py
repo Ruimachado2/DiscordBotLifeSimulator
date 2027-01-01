@@ -33,7 +33,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "difficulty": "hard",
             "money_gained": {"critical_success": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Invite him to tea",

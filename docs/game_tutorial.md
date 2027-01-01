@@ -332,8 +332,14 @@ Each option has **costs** and **rewards**.
 
 Some options have their own failure outcomes instead (a botched
 operation hurts in its own way); those hit ×0.5, ×1 and ×1.5 for mild,
-high and extreme failures. A few have wild extras on a natural 20 or 1:
-the lottery jackpot, the day everything goes wrong at once.
+high and extreme failures. Many of these hit much harder: a plain
+failure can cost 15 to 30 health, stress or happiness. Some have wild extras on a natural 20 or 1:
+the lottery jackpot, the day everything goes wrong at once. About 120 events
+hide a jackpot on a natural 20, mostly 150 to 1,500 money and now and then
+thousands, or a huge lift to one stat. On a natural 1
+they are common and they hurt: on top of the usual penalty, an option can
+take 15 to 40 points off a stat or 40 to 250 money, and the very worst set
+one outright (stress straight to 100, or every penny gone).
 
 Difficulty multiplies what's at stake: a hard option pays 1.5× more
 on success, and loses 1.5× more on a plain failure.
@@ -346,7 +352,8 @@ success, and some only on a failure.
 ### Deadly options
 
 Options marked ☠️ can kill. They only do it on an **extreme failure**
-(a natural 1, a 5% chance), but then the life is over.
+(a natural 1, a 5% chance), but then the life is over. About one event
+in seven (15%) has a deadly option, so look before you vote.
 
 ### Follow-ups
 

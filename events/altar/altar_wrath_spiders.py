@@ -80,7 +80,8 @@ EVENT = {
             "critical_failure": "They have a vote and decide you should leave. You lose.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
+            "critical_failure_effects": {"social": -20, "happiness": -20},
         },
     ],
 }

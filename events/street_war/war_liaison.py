@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "You mistranslate 'good evening' as a declaration of war, in front of the vicar. The meeting is adjourned and the vicar has to sit down.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "sets": {"rep": {"council": "+1"}},
             "failure_sets": {"rep": {"neighbours": "-1"}},
             "followup": {"event": "war_leak", "in_days": 1},

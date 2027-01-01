@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You give one of them the wrong letter.",
             "critical_failure": "All three letters insult the same person, and it takes all week to untangle.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},

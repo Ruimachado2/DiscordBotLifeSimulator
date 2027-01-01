@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
             "difficulty": "hard",
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Look behind the panel first",

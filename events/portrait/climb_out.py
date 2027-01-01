@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You fall off the radiator, flat, and slide under it. You're found with a ruler and hung back up, creased.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+XL"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "difficulty": "hard",
             "sets": {"form": "human"},
         },
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "It's got no sense of perspective. The ladder's the size of a cathedral, and it goes through the ceiling.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"form": "human"},
         },
         {

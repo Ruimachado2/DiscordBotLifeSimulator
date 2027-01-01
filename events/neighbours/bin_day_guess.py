@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "One rolls into the vicar's fete stall.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Trust your gut",

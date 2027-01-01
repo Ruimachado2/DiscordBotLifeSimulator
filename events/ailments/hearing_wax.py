@@ -19,7 +19,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
             "money_gained": {
@@ -40,7 +40,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "checks": {
                 "fitness": 1,
@@ -73,13 +73,14 @@ EVENT = {
             "mild_success": "You scrape out a little and stop while you can.",
             "mild_failure": "Ouch. No change.",
             "failure": "You push it further in.",
+            "critical_failure_effects": {"health": -30},
             "critical_failure": "You do real damage and have to be rushed round, hairgrip and all.",
             "effects": {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-L",
-                "stress": "+S",
+                "health": -25,
+                "stress": 15,
             },
             "difficulty": "hard",
             "checks": {

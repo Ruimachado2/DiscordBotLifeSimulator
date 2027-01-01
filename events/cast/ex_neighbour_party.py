@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "The guests boo you all the way back down the path, in time to the music.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["-ex_neighbour"]},
             "failure_sets": {"cast": {"ex": "-1"}},
         },

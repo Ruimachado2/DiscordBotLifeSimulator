@@ -52,7 +52,7 @@ EVENT = {
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
-            "money_lost": {"critical_failure": "-M", "failure": "-S"},
+            "money_lost": {"critical_failure": -120, "failure": "-S"},
         },
         {
             "label": "Put it on the bed",
@@ -64,7 +64,7 @@ EVENT = {
             "failure": "It rolls you up in itself at dawn.",
             "critical_failure": "It tears from end to end with a long, satisfied noise.",
             "effects": {"happiness": "+S", "health": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

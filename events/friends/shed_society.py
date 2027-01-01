@@ -29,6 +29,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+S"},
             "followup": {"event": "friend_shed_society_summons", "in_days": 12},
+            "critical_failure_effects": {"social": -30, "stress": 20},
         },
         {
             "label": "Start a rival society",

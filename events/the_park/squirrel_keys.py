@@ -61,7 +61,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Send Gerald up",

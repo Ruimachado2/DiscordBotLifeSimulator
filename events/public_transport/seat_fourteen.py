@@ -86,7 +86,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "social": "-S",
             },
             "critical_failure_sets": {

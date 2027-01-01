@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-XL", "happiness": "-M"},
+            "failure_effects": {"health": -30, "happiness": "-M"},
             "deadly": "Speed-dated a vampire hunter. The third date was a stake dinner",
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "They take a group photo. You're not in it. You're very obviously not in it.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M", "social": "+S"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": "+M"},
             "deadly": "Joined the vampire hunters' club as a disguise and was voted the first target",
         },
         {
@@ -65,7 +65,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": "-M", "stress": 15},
         },
         {
             "label": "Find the one other vampire in the room",

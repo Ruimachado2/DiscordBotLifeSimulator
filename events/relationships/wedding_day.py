@@ -71,7 +71,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
         },
         {
             "label": "Let Grandma handle it",

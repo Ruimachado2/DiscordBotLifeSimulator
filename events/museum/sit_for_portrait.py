@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "One of them mouths 'RUN'. You're so busy trying to read its lips that you knock over the turps.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "easy",
         },
         {

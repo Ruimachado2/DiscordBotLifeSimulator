@@ -118,7 +118,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "sets": {
                 "flags": [
@@ -175,7 +175,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "sets": {
                 "flags": [

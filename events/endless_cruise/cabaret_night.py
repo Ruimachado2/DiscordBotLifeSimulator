@@ -33,7 +33,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Dance, and let the band worry",
@@ -47,7 +47,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -100},
         },
     ],
 }

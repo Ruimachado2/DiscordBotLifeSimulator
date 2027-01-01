@@ -46,7 +46,7 @@ EVENT = {
             "mild_failure": "The blanket falls on you at midnight.",
             "failure": "You oversleep into the afternoon in the dark and miss half the day.",
             "critical_failure": "The curtain rail comes down with a chunk of the wall's paint, and the lamp seems pleased.",
-            "money_lost": {"critical_failure": "-XS"},
+            "money_lost": {"critical_failure": -80},
             "effects": {"health": "+S", "stress": "-S"},
         },
         {

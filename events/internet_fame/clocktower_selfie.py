@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Leaned back for a better angle on the town hall clock",
             "sets": {"flags": ["mood_viral"]},
             "money_lost": {"critical_failure": "-M", "mild_failure": "-M"},

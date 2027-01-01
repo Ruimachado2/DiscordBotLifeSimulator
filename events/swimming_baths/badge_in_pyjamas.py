@@ -13,13 +13,13 @@ EVENT = {
             "mild_success": "You get it on the third go.",
             "mild_failure": "You reach it but can't lift it.",
             "failure": "You swallow a great deal of the deep end.",
-            "critical_failure": "You sink with the brick and are fished out with a pole.",
+            "critical_failure": "You sink with the brick, your pyjamas fill like two wet sails and you stay sunk. You are awarded the badge after all.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
                 "happiness": "-S",
             },
             "money_gained": {
@@ -29,6 +29,7 @@ EVENT = {
             "checks": {
                 "fitness": 1,
             },
+            "deadly": "Went down for a rubber brick in pyjamas and stayed there",
         },
         {
             "label": "Make floats from the trousers",

@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "His supervisor is on holiday until the spring. Your form goes to the bottom of a very deep tray, and you're a ghost in the meantime.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "health": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"form": "ghost"},
         },
     ],

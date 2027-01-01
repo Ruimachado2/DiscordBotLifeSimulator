@@ -30,6 +30,7 @@ EVENT = {
                     "failure": "It's the bank door all over again. You are sick behind the swings and the toddler gets the next turn.",
                 },
             ],
+            "critical_failure_effects": {"health": -25, "happiness": -20},
         },
         {
             "label": "Spin it yourself instead",
@@ -42,7 +43,7 @@ EVENT = {
             "critical_failure": "The roundabout hits your knee, then your other knee, then the bench. A pensioner offers you a plaster.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Just have a go on the swings",
@@ -67,6 +68,7 @@ EVENT = {
             "critical_failure": "The toddler cries, the bench people laugh at you and someone's dog bites your sandwich.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "critical_failure_effects": {"social": -20},
         },
     ],
 }

@@ -50,7 +50,7 @@ EVENT = {
             "failure": "You put it on a high shelf, and it comes down on your head.",
             "critical_failure": "You put it in the fitting room by mistake. The scream is heard at the bus stop.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"stress": -1},
             "difficulty": "easy",
             "money_gained": {"critical_success": "+S"},

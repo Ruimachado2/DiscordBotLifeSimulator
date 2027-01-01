@@ -62,7 +62,7 @@ EVENT = {
                 "mild_success": "-XS",
                 "mild_failure": "-XS",
                 "failure": "-S",
-                "critical_failure": "-M",
+                "critical_failure": -110,
             },
         },
     ],

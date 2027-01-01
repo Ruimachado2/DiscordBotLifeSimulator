@@ -65,7 +65,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "sets": {"flags": ["-election_scandal"]},
             "failure_sets": {"flags": ["election_scandal"]},
             "followup": {"event": "election_polling_day", "in_days": 1},

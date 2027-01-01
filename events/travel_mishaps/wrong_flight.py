@@ -50,6 +50,7 @@ EVENT = {
             "effects": {"intelligence": "+L", "social": "+S"},
             "sets": {"place": "flumpania", "flags": ["speaks_flumpanian"]},
             "failure_sets": {"place": "flumpania"},
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Demand a flight home",
@@ -79,10 +80,11 @@ EVENT = {
             "mild_success": "You win, but only after a recount. The swan becomes your deputy and hisses at you through every meeting.",
             "mild_failure": "You lose to the swan by a single vote. Its first act is to make you Minister for Spoons. Its second is to deport you for holding one wrong.",
             "failure": "You lose to the swan. The swan's first act is to deport you by being extremely aggressive at the airport. You land at home, honking slightly.",
-            "critical_failure": "You lose to the swan, who chases you across the airport, onto the runway and into the cargo hold of a plane home, via Belgium.",
+            "critical_failure": "You lose to the swan, who chases you across the airport, onto the runway and straight into a jet engine. The swan gives a short, moving speech and takes office.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS", "stress": "+S"},
             "sets": {"place": "flumpania", "flags": ["flumpania_grand_duke"]},
+            "deadly": "Chased into a jet engine by a swan candidate",
         },
     ],
 }

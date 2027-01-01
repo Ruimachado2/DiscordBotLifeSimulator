@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "He lands on your tutor's car. Geoffrey is fine. The windscreen is not, and you're paying.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M"},
-            "money_lost": {"failure": "-XS", "critical_failure": "-M"},
+            "money_lost": {"failure": "-XS", "critical_failure": -180},
             "failure_effects": {"stress": "+M"},
         },
         {

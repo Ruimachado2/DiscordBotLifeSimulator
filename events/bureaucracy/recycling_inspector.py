@@ -20,6 +20,7 @@ EVENT = {
             "critical_failure": "You explain so badly that she sits on the kerb and sighs for a full minute. You get a zero, and the hedgehog leaflet is delivered by hand.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "critical_failure_effects": {"happiness": -20},
         },
         {
             "label": "Hurry out and sort it now",
@@ -33,6 +34,7 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"stress": "-S", "social": "+S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Offer her a cup of tea",

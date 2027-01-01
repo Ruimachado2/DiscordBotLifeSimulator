@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "You stamp the pension book, the counter and a passing dog.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S", "success": "+XS"},
         },
         {

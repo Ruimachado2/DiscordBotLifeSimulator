@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "The escalator takes a deep breath and swallows the rest of the scarf.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Eaten scarf-first by a shopping centre escalator",
         },
         {
@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Ran down an up escalator until it won",
         },
         {
@@ -76,7 +76,7 @@ EVENT = {
             "critical_failure": "Your shouting sets off the fire alarm. You're carried out with the escalator still attached.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "money_gained": {"mild_failure": "+XS", "critical_success": "+S"},
         },
     ],

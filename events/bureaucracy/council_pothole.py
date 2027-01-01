@@ -56,8 +56,9 @@ EVENT = {
             "mild_success": "You miss it most days.",
             "mild_failure": "You forget on the one wet evening that matters. One sock is lost to the deep.",
             "failure": "In you go, up to the shin, in front of a full bus stop.",
-            "critical_failure": "You go in so far that someone rings the council. They put a second cone in, next to you.",
+            "critical_failure": "You walk round it, badly, and go in. It is much deeper than the paperwork says. The council, finding no response, puts a second cone on top and marks the job as closed.",
             "effects": {"stress": "-S"},
+            "deadly": "Fell in a pothole and was coned over",
         },
         {
             "label": "Move it up the list",
@@ -91,6 +92,7 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
+            "critical_failure_effects": {"social": -20, "stress": 20},
         },
     ],
 }

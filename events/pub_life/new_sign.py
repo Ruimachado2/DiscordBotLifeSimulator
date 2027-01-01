@@ -52,7 +52,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
             "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+XS"},
-            "failure_effects": {"happiness": "-S"},
+            "failure_effects": {"happiness": -15},
             "critical_success_sets": {"flags": ["mood_inspired"]},
         },
         {

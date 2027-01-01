@@ -50,10 +50,7 @@ EVENT = {
             "failure_effects": {
                 "social": "-S",
             },
-            "money_lost": {
-                "failure": "-S",
-                "critical_failure": "-M",
-            },
+            "money_lost": {"failure": "-S", "critical_failure": -150},
             "sets": {
                 "flags": ["mood_smug"],
             },

@@ -31,7 +31,7 @@ EVENT = {
             "failure": "You trip on the last step and feel very judged.",
             "critical_failure": "The cover takes off your shoe and does not return it.",
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

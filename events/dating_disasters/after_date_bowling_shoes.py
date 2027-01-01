@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You drop it in a puddle on the way.",
             "critical_failure": "You skid down lane four and take out the trophy table.",
             "effects": {"fitness": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"fitness": 1},
             "conduct": "honest",
             "money_gained": {"critical_success": "+S"},

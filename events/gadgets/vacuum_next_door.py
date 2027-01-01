@@ -81,7 +81,7 @@ EVENT = {
             "mild_success": "You manage two houses before your knees give out.",
             "mild_failure": "It makes you wait outside.",
             "failure": "It blames every missed crumb on you.",
-            "critical_failure": "You trip over it on somebody's stairs.",
+            "critical_failure": "You go with it, over it and down the whole flight of somebody's stairs. It hoovers round you politely.",
             "checks": {
                 "fitness": 1,
             },
@@ -90,8 +90,9 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
+            "deadly": "Tripped over next door's robot vacuum",
         },
     ],
 }

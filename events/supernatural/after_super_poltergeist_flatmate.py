@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The pudding hits the ceiling and stays there.",
             "critical_failure": "The oven door slams on your best dish, then every door in the street slams in sympathy.",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},

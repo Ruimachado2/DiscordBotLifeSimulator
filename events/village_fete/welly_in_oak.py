@@ -19,22 +19,24 @@ EVENT = {
             "mild_success": "You get the welly but your trousers stay with the oak, partly.",
             "mild_failure": "You reach the first branch and discover you don't care for heights.",
             "failure": "You fall into the hook-a-duck pool and surface wearing a duck.",
-            "critical_failure": "The branch goes and so do you, straight through the roof of the tea tent.",
+            "critical_failure": "The branch goes and so do you, past the welly, past the bunting and on to the spike of the tea tent pole. The welly stays up there for years, as a memorial.",
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "deadly": "Fell out of an oak after a welly",
         },
         {
             "label": "Knock it down with your own",
             "description": "Fight welly with welly.",
-            "critical_success": "A perfect shot. Both wellies land side by side on the winner's spot and you're declared champion.",
+            "critical_success": "A perfect shot. Both wellies land side by side on the winner's spot, you're declared champion and the crowd carries you off to celebrate with your many new friends.",
             "success": "Clonk! Down it comes to a great cheer.",
             "mild_success": "It comes down on the third go, with several acorns.",
             "mild_failure": "Now there are two wellies in the oak.",
             "failure": "Your welly comes down on the man with the clipboard.",
             "critical_failure": "You hit a wasps' nest. The fête ends early and at speed.",
+            "critical_success_effects": {"social": 35},
             "effects": {"social": "+S", "happiness": "+S"},
             "checks": {"fitness": 1, "happiness": 1},
             "text_variants": [
@@ -44,6 +46,7 @@ EVENT = {
                     "failure": "You give the welly a show-off spin first, and it lands on the man with the clipboard.",
                 }
             ],
+            "critical_failure_effects": {"health": -35},
         },
         {
             "label": "Ask a goose",
@@ -76,6 +79,7 @@ EVENT = {
                     "mild_success": "The goose remembers your receipt and brings the welly down, but keeps the insole for its own records.",
                 }
             ],
+            "critical_failure_effects": {"stress": 30},
         },
     ],
 }

@@ -50,6 +50,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+M"},
+            "critical_failure_effects": {"social": -35, "happiness": -20},
         },
         {
             "label": "Delete it for good",

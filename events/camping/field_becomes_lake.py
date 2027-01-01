@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "It helps a bit. The puddle in your porch is now merely a puddle.",
             "mild_failure": "You dig the trench the wrong way and pipe the lake indoors.",
             "failure": "You hit the shower block's water pipe.",
-            "critical_failure": "The bank gives way and you, the tent and the saucepan lid go downhill together.",
+            "critical_failure": "The bank gives way and you, the tent and the saucepan lid go downhill together, then over the weir. The saucepan lid is recovered.",
             "checks": {
                 "fitness": 1,
                 "intelligence": 1,
@@ -32,6 +32,7 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_soggy"],
             },
+            "deadly": "Sailed away down a hillside of mud",
         },
         {
             "label": "Embrace it",
@@ -70,6 +71,7 @@ EVENT = {
                     "failure": "You try your breath-holding trick face down by the warden's awning, and bring the awning down.",
                 },
             ],
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Drive to a hotel",
@@ -119,7 +121,7 @@ EVENT = {
                 "critical_success": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "failure_sets": {
                 "flags": ["mood_soggy"],

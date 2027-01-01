@@ -56,7 +56,7 @@ EVENT = {
             "failure": "Your neighbours hear and have words.",
             "critical_failure": "It arrives, blocks your door and you climb out of the window.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "selfish",
             "standing": {"failure": {"neighbours": "-1"}, "critical_failure": {"neighbours": "-1"}},
         },

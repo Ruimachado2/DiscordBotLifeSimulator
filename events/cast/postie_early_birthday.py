@@ -114,7 +114,7 @@ EVENT = {
                 "critical_success": "+M",
             },
             "money_lost": {
-                "critical_failure": "-S",
+                "critical_failure": -180,
             },
             "sets": {
                 "cast": {

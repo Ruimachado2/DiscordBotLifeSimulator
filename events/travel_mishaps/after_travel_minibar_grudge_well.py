@@ -36,13 +36,14 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -100},
             "standing": {
                 "critical_success": {"appliances": "+2"},
                 "success": {"appliances": "+1"},
                 "failure": {"appliances": "-1"},
                 "critical_failure": {"appliances": "-2"},
             },
+            "critical_failure_effects": {"stress": 20},
         },
         {
             "label": "Arrange a peaceful talk",

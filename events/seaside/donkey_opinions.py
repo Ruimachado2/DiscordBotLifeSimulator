@@ -21,10 +21,11 @@ EVENT = {
             "mild_success": "There, but not back. You walk home beside her.",
             "mild_failure": "She sits down with you on board.",
             "failure": "She deposits you in a rock pool.",
-            "critical_failure": "She sets off for the next town with you aboard and no intention of stopping.",
+            "critical_failure": "She sets off with you aboard and no intention of stopping, gallops down the slipway and stops dead at the end. You don't.",
+            "deadly": "Rode an opinionated donkey straight off the end of the slipway",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "failure_sets": {"flags": ["mood_soggy"]},
         },
         {

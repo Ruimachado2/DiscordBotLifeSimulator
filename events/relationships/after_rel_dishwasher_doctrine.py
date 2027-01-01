@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "It empties itself onto the floor, plate by plate, while looking at you. Somehow.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -200},
             "standing": {
                 "critical_success": {"appliances": "+1"},
                 "success": {"appliances": "+1"},

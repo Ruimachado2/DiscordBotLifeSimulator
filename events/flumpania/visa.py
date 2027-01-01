@@ -70,6 +70,7 @@ EVENT = {
             "failure_effects": {"money": "-M", "stress": "+M"},
             "followup": {"event": "flumpania_visa", "in_days": 8},
             "failure_sets": {"place": "home"},
+            "critical_failure_effects": {"money": -150},
         },
         {
             "label": "Argue it out in fluent Flumpanian",
@@ -99,7 +100,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "conditions": {"flags": ["item_golden_turnip"]},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"place": "home"},
             "followup": {"event": "flumpania_visa", "in_days": 8},
         },

@@ -25,7 +25,7 @@ EVENT = {
             "performance_lost": {"critical_failure": "-M", "failure": "-S", "mild_failure": "-XS"},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"cast": {"clown": "+1"}},
             "critical_success_sets": {"income": "+1"},
             "failure_sets": {"cast": {"clown": "-1"}},

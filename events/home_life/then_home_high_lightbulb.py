@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The gutter comes off in their hand.",
             "critical_failure": "Ladder, gutter and neighbour all end up in your flower bed.",
             "effects": {"happiness": "+S", "social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"failure": "-S", "critical_failure": "-S"},
             "standing": {
                 "critical_success": {"neighbours": "+1"},

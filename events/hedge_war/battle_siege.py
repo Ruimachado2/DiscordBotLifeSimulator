@@ -46,7 +46,7 @@ EVENT = {
                 "health": "+XS",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+M",
             },
             "text_variants": [
@@ -78,7 +78,7 @@ EVENT = {
             },
             "failure_effects": {
                 "health": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "money_lost": {
                 "mild_success": "-XS",

@@ -41,7 +41,8 @@ EVENT = {
             "critical_failure": "You burn your nose on the glass and the soufflé burns too.",
             "checks": {"stress": -1, "fitness": 1},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Share with the class next door",

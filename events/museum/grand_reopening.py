@@ -88,7 +88,7 @@ EVENT = {
             "mild_success": "Fine, though the hand dryer has opinions.",
             "mild_failure": "The lock sticks during the speeches.",
             "failure": "The tap bursts over your front.",
-            "critical_failure": "The wall falls away mid-visit, revealing you to Mayor {mayor} and the brass band.",
+            "critical_failure": "You lean on the wall to show how solid it is. It lies down, with you under it, in front of Mayor {mayor}. The brass band plays on for a bit.",
             "checks": {
                 "health": 1,
             },
@@ -100,6 +100,7 @@ EVENT = {
                     "mood_humiliated",
                 ],
             },
+            "deadly": "Squashed under the grand reopening of the new wing",
         },
     ],
 }

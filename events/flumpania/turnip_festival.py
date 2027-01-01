@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "You choke on the ceremonial turnip. A goat performs the Heimlich manoeuvre. You'll never live it down.",
             "checks": {"health": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Hide from the festivities",

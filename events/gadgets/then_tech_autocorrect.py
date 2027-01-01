@@ -35,7 +35,7 @@ EVENT = {
             "failure": "There is a great deal of nutmeg, and a message in it.",
             "critical_failure": "You break a tooth on a cherry stone and must explain it very carefully.",
             "effects": {"happiness": "+M", "social": "+S", "health": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": 15, "health": "-S"},
         },
         {
             "label": "Send it back refilled",

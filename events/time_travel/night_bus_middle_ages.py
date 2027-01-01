@@ -19,7 +19,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Jousted a medieval knight for the bus fare home",
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "They put you in the stocks for witchcraft. The turnips are surprisingly hard.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Ask the frogs for directions",
@@ -79,7 +79,7 @@ EVENT = {
             "critical_failure": "You reverse into the moat. You wade home through history, very slowly.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S", "money": "-S"},
+            "failure_effects": {"stress": 15, "money": "-S"},
         },
     ],
 }

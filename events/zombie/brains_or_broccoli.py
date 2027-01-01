@@ -67,7 +67,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-M", "social": "-M"},
+            "failure_effects": {"health": -20, "social": "-M"},
         },
         {
             "label": "Sew yourself back together first",

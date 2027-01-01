@@ -53,9 +53,10 @@ EVENT = {
             "mild_success": "You free Lionel, but take a wrong turn and release Lionel into the staff toilet. It still counts.",
             "mild_failure": "Lionel wriggles free halfway, scuttles under the fridge and refuses to come out. You're still looking when the credits roll.",
             "failure": "Lionel does not want to be freed. Lionel wants to fight. Lionel pinches your nose for the entire ad break.",
-            "critical_failure": "Lionel clamps onto your ear and rides you round the studio like a horse. The clip goes viral as 'The Lobster Knight'.",
+            "critical_failure": "Lionel clamps on, rides you out of the studio like a horse and steers you off the harbour wall. He swims away. You don't.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
+            "deadly": "Carried off by a lobster called Lionel",
         },
         {
             "label": "Out-shout Florian",

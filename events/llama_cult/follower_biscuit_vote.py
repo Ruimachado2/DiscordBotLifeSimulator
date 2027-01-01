@@ -32,7 +32,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Propose another year of thought",

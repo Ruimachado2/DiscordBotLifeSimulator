@@ -43,6 +43,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "A lie as old as the towel itself.",
             "critical_failure": "A guest finds the Good Towel in the airing cupboard, still in its bag. The silence is longer than any towel.",
+            "critical_failure_effects": {"social": -20},
             "failure": "You are caught in the lie by a child who says 'but it's right there'. You become the villain of the weekend.",
             "mild_failure": "Your excuse is wobbly. The guests accept it, but one of them checks the airing cupboard anyway.",
             "mild_success": "You hand over some perfectly decent ordinary towels and nobody says anything. A quiet win.",

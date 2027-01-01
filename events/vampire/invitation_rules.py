@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "You wake up on the doorstep just before sunrise and have to sprint home under a bin bag.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
             "text_variants": [
                 {
                     "conditions": {
@@ -80,7 +80,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "health": "-S"},
-            "failure_effects": {"health": "-L", "social": "-S"},
+            "failure_effects": {"health": -25, "social": "-S"},
             "standing": {"failure": {"neighbours": "-1"}},
         },
         {

@@ -33,7 +33,7 @@ EVENT = {
             "failure": "Rain gets into the flapjacks.",
             "critical_failure": "The urn tips over, the table goes and you pay for a new one.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "money_lost": {"critical_failure": "-S"},

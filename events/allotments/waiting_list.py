@@ -27,6 +27,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Ask the old hands for advice",

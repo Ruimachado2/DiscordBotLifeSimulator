@@ -17,9 +17,10 @@ EVENT = {
             "mild_success": "One crunchy lettuce leaf gives you away, but nobody says anything. You count it a win.",
             "mild_failure": "The crisps in your bag go off like fireworks. Eleven heads turn.",
             "failure": "The sandwich wrapper is the loudest object in the county. You are asked to leave the carriage by a stare.",
-            "critical_failure": "You choke on a pickle and the coughing echoes through the carriage for a full minute. Someone hands you a leaflet about silence.",
+            "critical_failure": "You choke on a pickle and, being in the quiet carriage, try very hard not to cough. You succeed. Nobody notices until the end of the line.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "deadly": "Choked on a pickle so as not to disturb the quiet carriage",
         },
         {
             "label": "Take the call",
@@ -78,6 +79,7 @@ EVENT = {
             ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M", "stress": "+XS"},
+            "critical_failure_effects": {"social": -20, "stress": 20},
         },
         {
             "label": "Fake being asleep",

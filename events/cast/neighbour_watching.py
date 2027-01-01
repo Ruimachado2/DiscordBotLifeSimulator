@@ -46,7 +46,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"cast": {"neighbour": "+2"}, "rep": {"neighbours": "+1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}, "rep": {"neighbours": "-1"}},
             "critical_failure_sets": {"flags": ["mood_paranoid"]},
@@ -81,6 +81,7 @@ EVENT = {
             "sets": {"cast": {"neighbour": "-1"}, "rep": {"neighbours": "-1"}},
             "failure_sets": {"cast": {"neighbour": "+0"}},
             "money_lost": {"critical_success": "-XS"},
+            "critical_failure_effects": {"health": -30},
         },
     ],
 }

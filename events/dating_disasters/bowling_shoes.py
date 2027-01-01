@@ -25,6 +25,7 @@ EVENT = {
             "mild_success": "You flap down the lane and score eleven. Your date says it was the most entertaining eleven they have ever seen. You start dating.",
             "mild_failure": "You lose a shoe halfway down the lane. It knocks over two pins, which is your best result of the night.",
             "failure": "You trip over the toe of your own shoe and slide gently into the gutter with the ball. Your date films none of it, which is almost worse.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "You slide the full length of the lane and take out the pins yourself. A man in a polo shirt announces it as a foul over the speakers.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},

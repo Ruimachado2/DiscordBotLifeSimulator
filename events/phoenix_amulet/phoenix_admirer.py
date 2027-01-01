@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You fall off the ladder while chasing The Raven and land in the rose bush. They don't even get the amulet. You just hurt.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
         },
         {
             "label": "Write The Raven a letter back",
@@ -71,7 +71,7 @@ EVENT = {
             "critical_failure": "The Raven publishes your letter online. Now three more people in dark coats are hanging around your gate.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Give the amulet to The Raven",
@@ -84,7 +84,7 @@ EVENT = {
             "critical_failure": "The Raven takes the amulet and leaves a note saying it was a dare. The amulet is gone. You feel very silly.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["-item_phoenix_amulet"]},
             "failure_sets": {"flags": ["-item_phoenix_amulet"]},
             "money_lost": {"failure": "-XS"},

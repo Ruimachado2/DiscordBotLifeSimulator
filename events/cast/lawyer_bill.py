@@ -82,6 +82,7 @@ EVENT = {
             "failure_effects": {"stress": "+S", "health": "-XS"},
             "sets": {"cast": {"lawyer": "+1"}},
             "failure_sets": {"cast": {"lawyer": "-1"}},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Pretend you're not in",

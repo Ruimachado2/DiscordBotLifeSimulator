@@ -63,7 +63,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"stress": "-L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Unplugged a hotel minibar that held a grudge",
         },
         {

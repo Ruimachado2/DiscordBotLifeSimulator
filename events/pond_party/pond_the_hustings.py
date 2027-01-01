@@ -150,7 +150,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"flags": ["pond_won"]},
             "critical_success": "You open an umbrella in its face at the perfect moment. It never comes back, and they'd vote any way you liked.",
             "success": "You stand your ground, arms wide, until it loses interest. The voters stay, and the vote goes your way.",

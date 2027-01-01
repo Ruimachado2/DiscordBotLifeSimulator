@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You fold the teacher's chair with the teacher in it.",
             "critical_failure": "You catch your thumb so badly that it needs a bag of peas all evening.",
             "effects": {"intelligence": "+M", "social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "checks": {"intelligence": 1},
         },
         {

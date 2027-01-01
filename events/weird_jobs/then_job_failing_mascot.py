@@ -33,6 +33,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Play whist with them",

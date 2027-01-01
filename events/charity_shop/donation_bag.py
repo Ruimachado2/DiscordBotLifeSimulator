@@ -79,6 +79,7 @@ EVENT = {
                     "failure": "You can't finish. After what it cost to get it back, you and the jumper go indoors together.",
                 }
             ],
+            "critical_failure_effects": {"social": -25, "happiness": -20},
         },
     ],
 }

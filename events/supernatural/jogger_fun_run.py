@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "His head rolls into the canal and you're the one who goes in after it.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Race him properly",

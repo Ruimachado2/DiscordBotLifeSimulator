@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Followed a cow off the number 42 and met her husband",
             "money_lost": {"success": "-XS"},
         },

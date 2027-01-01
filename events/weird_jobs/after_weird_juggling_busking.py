@@ -45,7 +45,7 @@ EVENT = {
             "failure": "She goes for your nose.",
             "critical_failure": "The hens revolt as one and chase you across three fields.",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"social": 1},
             "conduct": "selfish",
             "money_gained": {"critical_success": "+M", "success": "+S"},

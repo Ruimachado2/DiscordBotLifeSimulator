@@ -37,12 +37,12 @@ EVENT = {
             "mild_success": "You get in, but have to stay in the coat the whole time. It's hot. Very hot.",
             "mild_failure": "You make it to the ticket desk before your friend sneezes and you both topple over.",
             "failure": "You fall down the cinema steps in a single heap of coat.",
-            "critical_failure": "You topple into the pick-and-mix stand. You're banned, and you're paying for the jelly snakes.",
+            "critical_failure": "The top half of the coat topples into the pick-and-mix wall. It all comes down, forty drawers of it, and you are at the bottom. They find the moustache first.",
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
@@ -51,6 +51,7 @@ EVENT = {
                     "failure": "{friend} laughs from the top of the coat, and you both go down the cinema steps in a heap.",
                 }
             ],
+            "deadly": "Buried under an avalanche of pick-and-mix",
         },
         {
             "label": "Watch the kids' film instead",

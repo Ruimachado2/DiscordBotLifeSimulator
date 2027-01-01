@@ -43,7 +43,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+M"},
-            "failure_effects": {"happiness": "-L"},
+            "failure_effects": {"happiness": -25},
         },
         {
             "label": "Sell tickets and stay in the wings",
@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "It finds the cash box. The next morning everything you own is beige.",
             "checks": {"social": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
         },
     ],
 }

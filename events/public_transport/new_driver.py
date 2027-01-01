@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "You get the bus there in the end, after two goes at the roundabout.",
             "mild_failure": "You guide him confidently into a cul-de-sac. It takes nine manoeuvres to get out.",
             "failure": "You send the bus down a farm track. Everyone has to push, and they know who to thank.",
-            "critical_failure": "The bus ends up in a duck pond. Your shoes are never the same.",
+            "critical_failure": "'Left!' you cry, and left he goes, off the end of the jetty into the deep end of the duck pond. Everyone swims out but you, who stayed to fold the map.",
             "key": "guide",
             "checks": {
                 "intelligence": 1,
@@ -36,6 +36,7 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "deadly": "Directed a bus into a very deep duck pond",
         },
         {
             "label": "Take the wheel yourself",
@@ -58,7 +59,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_lost": {
                 "failure": "-M",

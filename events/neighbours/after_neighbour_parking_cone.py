@@ -50,7 +50,7 @@ EVENT = {
             "failure": "You nod off, and wake to find five cones around you.",
             "critical_failure": "A lorry hoots and you throw your tea over your lap and your phone.",
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
         {

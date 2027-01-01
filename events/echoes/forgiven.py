@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "It turns out you're forgiving them for something that you did. There's a list. It's on a lily.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": 15},
             "failure_sets": {"rep": {"neighbours": "-1"}},
         },
         {

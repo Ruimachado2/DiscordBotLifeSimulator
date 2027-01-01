@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "You sit on it. Again, the same it.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Share the sofa",

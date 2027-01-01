@@ -101,7 +101,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_lost": {
-                "critical_failure": "-S",
+                "critical_failure": -150,
             },
             "sets": {
                 "cast": {

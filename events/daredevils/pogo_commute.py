@@ -69,9 +69,11 @@ EVENT = {
             "mild_success": "The child gets one bounce, then sits on the pavement and eats a crisp. Still progress.",
             "mild_failure": "The child is not interested and prefers your bell. You hand it over, reluctantly.",
             "failure": "The child pogos straight into a bush and you have to explain it to their gran.",
-            "critical_failure": "The child pogos directly into the parent's shopping and eggs go everywhere. You offer your pound, which is all you have, and it is refused.",
+            "critical_failure": "The child pogos directly into the parent's shopping and eggs go everywhere. You pay for the lot, including a surprisingly dear cheese.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "critical_failure_effects": {"social": -20},
+            "money_lost": {"critical_failure": -60},
         },
     ],
 }

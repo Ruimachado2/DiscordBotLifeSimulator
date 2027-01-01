@@ -66,6 +66,7 @@ EVENT = {
             "checks": {
                 "intelligence": 1,
             },
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Use the neighbour's",

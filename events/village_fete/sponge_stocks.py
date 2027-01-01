@@ -21,7 +21,7 @@ EVENT = {
             "failure": "Somebody has left the sponges in the duck pond overnight.",
             "critical_failure": "The latch jams. The fête packs up around you and the fire brigade comes after dark.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"happiness": 1},
             "sets": {"flags": ["mood_soggy"], "rep": {"neighbours": "+1"}},
             "failure_sets": {"flags": ["mood_soggy"]},

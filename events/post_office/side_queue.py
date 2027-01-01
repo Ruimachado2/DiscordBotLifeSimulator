@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Sell numbered tickets",
             "description": "A queue this good is worth something.",
-            "critical_success": "You sell the lot, and a collector wants number one framed.",
+            "critical_success": "You sell the lot, and a collector pays a silly amount for number one, to be framed.",
             "success": "A tidy little profit and a very well-organised Tuesday.",
             "mild_success": "You sell two, one to yourself by mistake, but still come out ahead.",
             "mild_failure": "Nobody will pay to stand up.",
@@ -65,6 +65,7 @@ EVENT = {
             "checks": {
                 "intelligence": 1,
             },
+            "critical_success_effects": {"money": 200},
             "effects": {
                 "happiness": "+S",
             },

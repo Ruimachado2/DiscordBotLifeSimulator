@@ -28,7 +28,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["-demon_haunting"]},
             "deadly": "Jumped off a shed roof on a demon's dare",
         },
@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "You sing, and it's filmed, and it's everywhere by teatime.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": 15},
             "sets": {"flags": ["-demon_haunting"]},
         },
         {

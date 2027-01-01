@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"happiness": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Went to meet the badger side of the family. They weren't expecting visitors",
         },
         {

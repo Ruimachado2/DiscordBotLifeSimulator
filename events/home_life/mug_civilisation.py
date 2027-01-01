@@ -29,7 +29,8 @@ EVENT = {
         {
             "label": "Declare yourself their god",
             "description": "Somebody has to.",
-            "critical_failure": "They're atheists. They're also armed with tiny pins.",
+            "critical_failure": "They're atheists. They're also armed with tiny pins, there are nine million of them, and by morning there is a very small statue where you used to be.",
+            "deadly": "Overthrown by the civilisation in their own mug",
             "failure": "They pray for a new charger, loudly, until four in the morning.",
             "mild_failure": "They accept you, but only as a minor god, for weekends.",
             "mild_success": "A small offering of one crumb appears daily. It's something.",

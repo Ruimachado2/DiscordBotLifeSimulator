@@ -61,7 +61,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"happiness": "-S", "social": "-S"},
+            "failure_effects": {"happiness": -15, "social": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
     ],

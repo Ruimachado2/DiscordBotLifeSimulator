@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "She dunks the tea bag, then you. When you surface, you're a frog.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"cast": {"witch": "+1"}},
             "failure_sets": {"cast": {"witch": "-1"}},
             "critical_failure_sets": {"form": "frog"},

@@ -48,7 +48,7 @@ EVENT = {
             "failure": "Everyone wants to know why they're listed below the prompter.",
             "critical_failure": "Each of them now thinks they are the director, all at once.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
         },
         {

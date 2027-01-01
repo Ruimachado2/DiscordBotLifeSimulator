@@ -48,8 +48,9 @@ EVENT = {
             "failure": "Your friend suggests a physio. A real one. Their cousin. It's booked for Tuesday.",
             "critical_failure": "You pretend so hard that you actually trip over the kerb. A real injury beats a fake one every time.",
             "checks": {"social": 1, "intelligence": 1},
-            "failure_effects": {"health": "-S", "social": "-S"},
+            "failure_effects": {"health": -15, "social": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Come to the finish line with snacks",

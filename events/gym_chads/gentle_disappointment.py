@@ -65,6 +65,7 @@ EVENT = {
                     "failure": "They show you a chart of your visits. Then they look at your face, put it away, and don't know what to say.",
                 }
             ],
+            "critical_failure_effects": {"social": -25},
         },
     ],
 }

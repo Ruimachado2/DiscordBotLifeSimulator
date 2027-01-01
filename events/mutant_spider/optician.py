@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
-            "failure_effects": {"social": "-M", "health": "-S"},
+            "failure_effects": {"social": "-M", "health": -15},
         },
         {
             "label": "Ignore it and hope it goes away",

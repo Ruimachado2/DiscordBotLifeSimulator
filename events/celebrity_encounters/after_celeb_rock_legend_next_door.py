@@ -38,7 +38,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M", "success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Calm his nerves",
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "He hides in your shed all afternoon.",
             "critical_failure": "He decides to retire again, in your front room, with the bagpipes.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
         },
         {

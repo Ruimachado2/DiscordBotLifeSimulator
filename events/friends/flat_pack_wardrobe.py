@@ -59,9 +59,10 @@ EVENT = {
             "mild_success": "The pizza is fine and the wardrobe is fine. Everyone is a bit fine.",
             "mild_failure": "The pizza arrives with the wrong toppings. Someone says they are allergic and is not.",
             "failure": "A slice lands on the wardrobe. The grease finds the screw holes.",
-            "critical_failure": "The delivery driver wobbles the wardrobe by walking past it. It falls on the pizza.",
+            "critical_failure": "The delivery driver walks past and the wardrobe falls on you, all thirty-two panels. The pizza is unharmed.",
             "checks": {"social": 1},
             "effects": {"money": "-XS", "happiness": "+M", "social": "+S"},
+            "deadly": "Flattened by a flat-pack wardrobe",
         },
         {
             "label": "Take a photo and call it a feature",

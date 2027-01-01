@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "They walk for so long they get lost, and the madness takes the scenic route back.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["-gone_mad"]},
         },
         {
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "They move into the armchair. Not onto. Into. Nobody knows how.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "hard",
             "sets": {"flags": ["-gone_mad"]},
         },

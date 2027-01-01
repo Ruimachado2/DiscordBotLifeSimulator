@@ -21,7 +21,7 @@ EVENT = {
             "key": "pier",
             "answer": "pier",
             "effects": {"money": "+XL", "happiness": "+M"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": 15},
             "sets": {"flags": ["treasure_found", "treasure_dug", "-treasure_hunter"]},
             "failure_sets": {"flags": ["treasure_dug", "-treasure_hunter"]},
         },

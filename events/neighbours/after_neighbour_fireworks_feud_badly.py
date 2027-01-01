@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "It accepts the outer leaves only.",
             "mild_failure": "The lettuce is limp and so is the reception.",
             "failure": "You bring a cabbage. There are words.",
-            "critical_failure": "The tortoise bites your finger instead and will not let go.",
+            "critical_failure": "The tortoise bites your finger and will not let go. You're still wearing him at the hospital.",
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
             "conduct": "kind",
@@ -39,6 +39,7 @@ EVENT = {
                 "critical_failure": "-XS",
             },
             "standing": {"critical_success": {"neighbours": "+1"}},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Offer to tortoise-sit",
@@ -67,6 +68,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "conduct": "shifty",
             "standing": {"failure": {"neighbours": "-1"}, "critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

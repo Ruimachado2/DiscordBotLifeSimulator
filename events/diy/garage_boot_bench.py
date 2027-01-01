@@ -29,11 +29,12 @@ EVENT = {
             "mild_success": "You make it with one leg fewer.",
             "mild_failure": "You abandon it halfway and sit on it to think.",
             "failure": "It lands on your foot.",
+            "critical_failure_effects": {"health": -25, "social": -15},
             "critical_failure": "You're found under it at dusk and the fire brigade send a photo to the paper.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Leave it for someone else",

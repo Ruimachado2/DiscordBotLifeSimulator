@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L", "health": "-S"},
-            "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "failure_effects": {"health": -30, "happiness": -15},
             "standing": {"critical_success": {"council": "+2"}},
             "deadly": "Struck by the town clock's minute hand at quarter past heroics",
             "text_variants": [

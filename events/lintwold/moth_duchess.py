@@ -68,7 +68,7 @@ EVENT = {
             "critical_failure": "She orders you thrown into the Moth Pit. It's just a pit full of moths, but it's a long night.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["lintwold_map"]},
             "difficulty": "hard",
         },

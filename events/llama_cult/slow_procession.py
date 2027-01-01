@@ -74,7 +74,7 @@ EVENT = {
             "conditions": {"flags": ["member_cult"]},
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "critical_success": "He listens, sets off at once and is home by lunch. The robes can't believe it.",
             "success": "A word from you, and he moves aside like a gentleman.",
             "mild_success": "He moves, after thinking about the word.",

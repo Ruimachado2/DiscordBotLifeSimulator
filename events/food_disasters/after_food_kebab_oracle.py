@@ -58,9 +58,10 @@ EVENT = {
             "mild_success": "He allows it, under protest.",
             "mild_failure": "Ketchup shows you nothing but ketchup.",
             "failure": "He confiscates the bottle.",
-            "critical_failure": "The van's sauces rise up against the ketchup and you are caught in the splash.",
+            "critical_failure": "The van's sauces rise up against your ketchup in one great red wave. You go under by the chilli and are never seen again. The ketchup surrenders.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "deadly": "Drowned in a tidal wave of chilli sauce",
         },
     ],
 }

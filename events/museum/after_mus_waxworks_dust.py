@@ -39,7 +39,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+M", "success": "+M", "mild_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -150},
             "standing": {
                 "critical_success": {"council": "+1"},
                 "critical_failure": {"council": "-1"},
@@ -53,11 +53,11 @@ EVENT = {
             "mild_success": "Two turn up and one brings a hairdryer.",
             "mild_failure": "Somebody blows your notes into the canal.",
             "failure": "The class turns on you as one.",
-            "critical_failure": "All six start at once and the windows come out.",
+            "critical_failure": "All six start at once and the windows come out. You're paying for the glass.",
             "effects": {"social": "+M"},
             "failure_effects": {"happiness": "-S"},
             "checks": {"social": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -180},
         },
         {
             "label": "Say you've gone back to feather dusters",

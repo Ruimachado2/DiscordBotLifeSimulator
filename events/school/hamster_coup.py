@@ -29,6 +29,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Storm the classroom",
@@ -38,11 +39,12 @@ EVENT = {
             "mild_success": "You get in, but Nibbles escapes into the walls. He'll be back.",
             "mild_failure": "You get stuck in the window. Nibbles writes a sticky note that just says 'LOL'.",
             "failure": "You fall through the window into the recycling bins. Nibbles watches, munching.",
-            "critical_failure": "Nibbles had booby-trapped the windowsill with marbles. You go out of the window faster than you came in.",
+            "critical_failure": "Nibbles had booby-trapped the windowsill with marbles. You go out of the second floor window far faster than you came in. Nibbles sends a very small wreath.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
+            "deadly": "Slipped on a hamster's marbles",
         },
         {
             "label": "Support the revolution",

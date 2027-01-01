@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "She wins, then plays your kettle for double or nothing and wins that too.",
             "effects": {"happiness": "+M", "money": "+S"},
             "difficulty": "hard",
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -90},
         },
         {
             "label": "Ask her to teach you the shuffle",

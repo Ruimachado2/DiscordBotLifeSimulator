@@ -22,7 +22,7 @@ EVENT = {
             "description": "It's up at three anyway. So are you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+L", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "critical_failure": "It counts backwards, on purpose. You are still squatting at midnight.",
             "failure": "You pull something trying to keep up with a sink.",
             "mild_failure": "It insists on leg day and the pipes knock until you give in.",

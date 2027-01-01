@@ -25,7 +25,7 @@ EVENT = {
             "money_gained": {"critical_success": "+L", "success": "+M"},
             "standing": {"success": {"neighbours": "+1"}},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Ask them to use the zebra crossing",

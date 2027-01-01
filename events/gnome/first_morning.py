@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "Something goes 'crack'. It wasn't an eyebrow. You don't have eyebrows.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "difficulty": "hard",
         },
         {

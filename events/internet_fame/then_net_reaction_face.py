@@ -64,7 +64,7 @@ EVENT = {
             "failure": "They say fame has changed you.",
             "critical_failure": "They pull the face at your door, all together, and it goes everywhere.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
         },
     ],
 }

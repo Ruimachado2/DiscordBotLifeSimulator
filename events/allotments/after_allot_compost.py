@@ -63,7 +63,7 @@ EVENT = {
             "failure": "They blame your refusal at great length over the fence.",
             "critical_failure": "The marrow rolls off its bed and across your foot.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": 15, "health": "-S"},
         },
     ],
 }

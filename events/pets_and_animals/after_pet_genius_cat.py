@@ -59,7 +59,7 @@ EVENT = {
             "failure": "The cat bills you by the flake.",
             "critical_failure": "You wake to find your alarm reset to four, for ever.",
             "effects": {"happiness": "+S", "health": "+XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "conduct": "selfish",
             "money_lost": {"failure": "-S"},
         },

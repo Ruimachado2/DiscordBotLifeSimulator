@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"health": 1},
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -85,7 +85,8 @@ EVENT = {
             "mild_success": "It's lovely and cool until the manager starts walking past you every ten minutes. You buy some fish fingers to look legitimate.",
             "mild_failure": "You get politely asked to leave the freezer you were leaning into. Your head was inside it.",
             "failure": "Security escorts you out into the blazing car park, where the tarmac has reached the temperature of the sun.",
-            "critical_failure": "You climb into the walk-in freezer for 'just a moment' and the door clicks shut. The staff find you an hour later, frosty, holding a frozen chicken for warmth.",
+            "deadly": "Froze solid in the walk-in freezer, holding a chicken",
+            "critical_failure": "You climb into the walk-in freezer for 'just a moment' and the door clicks shut. It's a bank holiday. They find you on Tuesday, frosty and clutching a frozen chicken.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
@@ -99,6 +100,7 @@ EVENT = {
             "mild_success": "It cools exactly one corner of one room. You live in that corner now.",
             "mild_failure": "It works, but sounds like a helicopter landing. You're cool, but you can't hear yourself think.",
             "failure": "It blows hot air. The shop says that's 'a feature'. You've paid for a very loud hairdryer.",
+            "critical_failure_effects": {"social": -30},
             "critical_failure": "You plug it in and the whole street's power goes out. Everyone knows it was you. Nobody waves at you all summer.",
             "checks": {"money": 1},
             "effects": {"money": "-L", "stress": "-L", "health": "+S"},

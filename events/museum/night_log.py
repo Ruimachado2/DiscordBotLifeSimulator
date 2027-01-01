@@ -39,6 +39,7 @@ EVENT = {
                 "intelligence": "+S",
                 "social": "+S",
             },
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Embellish wildly",

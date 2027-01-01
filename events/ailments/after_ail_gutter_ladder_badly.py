@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You wobble off the bottom step and turn your ankle.",
             "critical_failure": "The step folds with you on it, and takes a shelf of mugs on the way down.",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-S"},
         },
@@ -43,7 +43,7 @@ EVENT = {
             "failure": "You hit your thumb with the hammer and blame the ladder.",
             "critical_failure": "The ladder falls on the mender, which is you.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
         },
         {

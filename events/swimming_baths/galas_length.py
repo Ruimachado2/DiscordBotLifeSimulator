@@ -29,8 +29,8 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+S",
+                "health": -15,
+                "stress": 15,
             },
             "sets": {
                 "rep": {
@@ -77,10 +77,7 @@ EVENT = {
                 "money": "-S",
                 "happiness": "+S",
             },
-            "money_lost": {
-                "failure": "-S",
-                "critical_failure": "-M",
-            },
+            "money_lost": {"failure": "-S", "critical_failure": -120},
         },
         {
             "label": "Send in Brenda's class as a relay",
@@ -117,7 +114,7 @@ EVENT = {
             "critical_failure": "They get into the filter. The sponsored swim becomes a sponsored rescue.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"rep": {"neighbours": "+1"}},
         },
     ],

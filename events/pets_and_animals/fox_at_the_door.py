@@ -53,13 +53,14 @@ EVENT = {
             "mild_success": "You follow it as far as the recycling centre.",
             "mild_failure": "It loses you at the first hedge.",
             "failure": "You're stuck in a fence until a dog walker helps.",
-            "critical_failure": "It leads you into a stream and watches with interest.",
+            "deadly": "Followed a fox into a stream to see what it wanted",
+            "critical_failure": "It leads you into a stream, much deeper and faster than it looked, and watches with interest until you're out of sight. It keeps the other glove.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "money_gained": {
                 "critical_success": "+S",

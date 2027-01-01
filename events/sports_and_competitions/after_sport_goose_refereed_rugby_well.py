@@ -34,8 +34,9 @@ EVENT = {
             "failure": "You're chased into the car park with the ball and left there.",
             "critical_failure": "Forty geese answer one honk, and every one of them sits on you.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
+            "critical_failure_effects": {"health": -35},
         },
         {
             "label": "Referee it instead",

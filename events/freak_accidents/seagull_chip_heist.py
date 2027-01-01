@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "You hang on. The gull hangs on. The cliff doesn't.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Pulled off a cliff by a seagull over a bag of chips",
         },
         {
@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "Every seagull in town answers your call.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
         },
         {
             "label": "Offer it a trade",

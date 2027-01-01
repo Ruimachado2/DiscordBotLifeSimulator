@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You fall in the pond during the star jumps.",
             "critical_failure": "The swan adds a week of dawn drills and stands outside to make sure.",
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

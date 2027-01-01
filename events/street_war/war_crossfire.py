@@ -82,6 +82,7 @@ EVENT = {
             "followup": {"event": "war_leak", "in_days": 1},
             "failure_followup": {"event": "war_leak", "in_days": 1},
             "money_gained": {"critical_failure": "+S"},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Fly a white flag (a tea towel)",

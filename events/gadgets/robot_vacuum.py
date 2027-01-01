@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "You do your back in, and it hoovers round you as you lie there.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Show it the door",

@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You press the wrong button. 'Bing,' it says, and there's no bong. Nobody can settle.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Ask for a refund",

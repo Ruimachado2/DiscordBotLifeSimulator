@@ -50,7 +50,7 @@ EVENT = {
             "failure": "A rival club starts across the road, with better bells.",
             "critical_failure": "A member sends you the bill for a broken greenhouse, with a photo of them mid-bounce through it.",
             "effects": {"money": "+M", "stress": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-M"},
         },
         {

@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "You swing it too hard and it goes into the front row. The front row takes it personally.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
         },
         {
             "label": "Work the merch table",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "You sell the band's equipment to a man with a van. It's the first time that has happened at a village hall.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+S"},
-            "failure_effects": {"money": "-S", "stress": "+M"},
+            "failure_effects": {"money": "-S", "stress": 20},
         },
         {
             "label": "Join the crowd at the back",

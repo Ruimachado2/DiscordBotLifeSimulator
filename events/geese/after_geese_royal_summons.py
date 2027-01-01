@@ -45,7 +45,7 @@ EVENT = {
             "failure": "The apology is filed under 'late'.",
             "critical_failure": "She reads your apology aloud in the street, in a silly voice.",
             "effects": {"stress": "-S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "honest",
             "standing": {
                 "critical_success": {"geese": "+2"},

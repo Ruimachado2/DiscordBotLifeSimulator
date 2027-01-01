@@ -21,10 +21,11 @@ EVENT = {
             "mild_success": "A few people roll, a few more watch. The tin gets a modest bump.",
             "mild_failure": "The cheese is faster than anyone expected and ends up in a duck pond. The ducks are very happy.",
             "failure": "Two people crash into a hedge and the rest refuse to pay. The tin ends up lighter than before.",
-            "critical_failure": "The cheese hits a passing lecturer and you are summoned to a hearing about 'dairy incidents'. The society is suspended.",
+            "critical_failure": "You trip halfway down the hill. The cheese, which was behind you, does not stop. The society raises a record sum in your memory.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"money": "+S", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "deadly": "Overtaken and flattened by a sponsored cheese",
         },
         {
             "label": "Do the accounts properly",

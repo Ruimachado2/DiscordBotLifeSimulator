@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You fall off at no miles an hour, which still hurts.",
             "critical_failure": "Your bike rolls backwards into the tea tent, and the urn is yours to replace.",
             "effects": {"money": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-S"},
         },

@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You trip while looking behind you.",
             "critical_failure": "It takes a short cut through a wall and you follow. You do not fit.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
     ],

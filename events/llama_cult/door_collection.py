@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The basket tips over. Every small worry in the street lands on you.",
             "effects": {"stress": "-M", "happiness": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"stress": 40},
         },
         {
             "label": "Ask to carry the basket with them",

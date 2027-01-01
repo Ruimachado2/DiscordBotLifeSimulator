@@ -18,7 +18,8 @@ EVENT = {
             "mild_success": "You pass your test eventually, and only the semi-skimmed suffers.",
             "mild_failure": "The float and you do not agree. The round is finished on foot.",
             "failure": "You drop two crates.",
-            "critical_failure": "The float rolls downhill on its own with you running after it.",
+            "critical_failure": "The float rolls downhill on its own with you running after it. At the bottom it reverses. It has never reversed before.",
+            "deadly": "Run over by a runaway milk float they were trying to learn on",
             "sets": {
                 "experiences": ["driving"],
             },

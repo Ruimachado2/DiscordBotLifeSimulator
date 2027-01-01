@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["mut_random"]},
             "deadly": "Drank from the glowing puddle behind the chemical works",
         },
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "Your feet stick to the bottom of the puddle. The fire brigade have to dig you out in hazmat suits.",
             "checks": {"health": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-M", "money": "-S"},
+            "failure_effects": {"health": -20, "money": "-S"},
             "sets": {"flags": ["mut_random"]},
         },
         {

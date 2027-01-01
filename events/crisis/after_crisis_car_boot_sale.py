@@ -42,7 +42,7 @@ EVENT = {
             "failure": "You sell the same thing twice and have to refund them both.",
             "critical_failure": "You accidentally bid for all your own things, and win.",
             "effects": {"money": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },

@@ -19,7 +19,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"failure": "-XS"},
             "effects": {"health": "+L", "happiness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Went for a check-up at a dentist that only opened after dusk",
         },
         {
@@ -118,7 +118,7 @@ EVENT = {
                 ]
             },
             "effects": {"health": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Say Lady Sallow sent you",
@@ -134,7 +134,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
     ],
 }

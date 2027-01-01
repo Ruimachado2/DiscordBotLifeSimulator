@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The casserole escapes and you both chase it up the street.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Make your excuses",

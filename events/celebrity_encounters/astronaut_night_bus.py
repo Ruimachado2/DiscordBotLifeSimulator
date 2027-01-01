@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Went to space in a rocket made of biscuit tins",
         },
         {

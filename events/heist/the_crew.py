@@ -75,7 +75,7 @@ EVENT = {
             "critical_failure": "Gary accidentally posts the plan on the village noticeboard instead of his shopping list. The plan moves on, but so does the gossip.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "failure_sets": {"flags": ["heist_suspected"]},
             "followup": {"event": "heist_casing_the_joint", "in_days": 1},
             "failure_followup": {"event": "heist_casing_the_joint", "in_days": 1},

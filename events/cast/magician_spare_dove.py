@@ -68,7 +68,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+S",

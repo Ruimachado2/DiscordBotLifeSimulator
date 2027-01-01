@@ -31,7 +31,7 @@ EVENT = {
             "failure": "The rung goes and you land in a water butt.",
             "critical_failure": "The ladder folds up entirely with you halfway, and the slipper stays put.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "checks": {"fitness": 1},
             "standing": {"success": {"neighbours": "+1"}, "critical_success": {"neighbours": "+1"}},
         },

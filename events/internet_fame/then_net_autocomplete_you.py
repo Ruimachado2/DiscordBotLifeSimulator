@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Start a proper club",

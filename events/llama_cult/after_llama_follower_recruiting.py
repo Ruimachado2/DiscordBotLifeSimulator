@@ -77,6 +77,7 @@ EVENT = {
                 "success": {"cult": "+1"},
                 "critical_failure": {"cult": "-1"},
             },
+            "critical_failure_effects": {"stress": 30},
         },
     ],
 }

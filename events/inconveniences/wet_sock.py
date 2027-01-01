@@ -48,12 +48,13 @@ EVENT = {
             "difficulty": "hard",
             "failure_effects": {
                 "health": "-XS",
-                "happiness": "-S",
+                "happiness": -15,
             },
         },
         {
             "label": "Burn the socks",
             "description": "Never again.",
+            "critical_failure_effects": {"social": -20, "stress": 20},
             "critical_failure": "The smoke alarm, the neighbours and a fire engine, for one sock.",
             "failure": "Wet socks don't burn. They smoulder and stink.",
             "mild_failure": "Your other foot feels left out all day.",

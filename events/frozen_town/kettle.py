@@ -29,9 +29,10 @@ EVENT = {
             "mild_failure": "It crumbles.",
             "failure": "It's sharper than it looks.",
             "critical_failure": "The whole cloud comes down on your head.",
+            "critical_failure_effects": {"health": -20},
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Shut the door quietly",
@@ -46,7 +47,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
     ],
 }

@@ -75,7 +75,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "happiness": "-M",
+                "happiness": -20,
             },
         },
     ],

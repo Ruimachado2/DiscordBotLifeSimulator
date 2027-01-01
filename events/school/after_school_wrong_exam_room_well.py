@@ -32,7 +32,7 @@ EVENT = {
             "failure": "You run out of words by the second corridor and walk in silence for an hour.",
             "critical_failure": "You say something so strange that the visitor asks to phone home.",
             "effects": {"social": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
         },
         {

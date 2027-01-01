@@ -63,7 +63,7 @@ EVENT = {
             "failure": "Clearing it takes all weekend and you strain your back.",
             "critical_failure": "The thing in the mug is rehomed to your pillow.",
             "effects": {"stress": "-M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
         },

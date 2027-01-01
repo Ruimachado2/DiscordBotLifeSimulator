@@ -47,7 +47,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -110},
             "text_variants": [
                 {
                     "conditions": {
@@ -88,7 +88,7 @@ EVENT = {
             "critical_failure": "You're stuck in the hatch until the dray arrives.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "money_gained": {"critical_success": "+S"},
             "failure_sets": {"flags": ["mood_smells_of_fish"]},
         },

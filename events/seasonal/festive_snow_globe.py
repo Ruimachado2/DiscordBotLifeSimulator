@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "The globe falls into a box marked 'SOLD'. You spend three days on someone's mantelpiece being shaken by their grandparent every evening at six.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": "+M"},
         },
         {
             "label": "Befriend the tiny snowman",
@@ -40,6 +40,7 @@ EVENT = {
             "mild_success": "The snowman knows the way out but insists you stay for a cup of snow first. You get home late, with a brain freeze and a friend.",
             "mild_failure": "The snowman is friendly but only speaks in jingles. You learn nothing useful and hum 'Jingle Bells' for a week once you finally escape.",
             "failure": "The snowman is grumpy and spends the whole time complaining about the glitter. You escape only when the shopkeeper finally opens the globe, hours later.",
+            "critical_failure_effects": {"happiness": -25},
             "critical_failure": "The snowman takes your place in the real world and leaves you holding a carrot nose. By the time you swap back, they have eaten all your Christmas biscuits.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
@@ -71,7 +72,7 @@ EVENT = {
             "critical_failure": "You relax so hard you freeze solid. A shopkeeper thaws you on the radiator. You're fine, but you sneeze snowflakes until New Year.",
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
     ],
 }

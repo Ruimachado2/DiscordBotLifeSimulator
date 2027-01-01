@@ -66,7 +66,8 @@ EVENT = {
             "mild_success": "A draw, with casualties among the cushions.",
             "mild_failure": "You're repelled by a slipper.",
             "failure": "You put your back out on the pouffe.",
-            "critical_failure": "The lamp goes over, then the shelf, then your dignity.",
+            "critical_failure": "You charge the den. The lamp goes over, then the shelf, then the whole bookcase, on to you. The den is unharmed and remains undefeated.",
+            "deadly": "Flattened by a bookcase while storming a den",
             "effects": {
                 "happiness": "+L",
                 "fitness": "+S",
@@ -76,7 +77,7 @@ EVENT = {
                 "fitness": 1,
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
         {

@@ -72,7 +72,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"money": "-S", "stress": "+M"},
+            "failure_effects": {"money": "-S", "stress": 20},
         },
         {
             "label": "Give up and buy the books",

@@ -70,7 +70,7 @@ EVENT = {
             "critical_failure": "The pigeons go on hunger strike, and it's somehow your fault in the local paper.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M", "money": "-XS"},
+            "failure_effects": {"stress": 20, "money": "-XS"},
         },
         {
             "label": "Hire scab seagulls",
@@ -84,7 +84,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"stress": "-L", "happiness": "+M"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": 25},
         },
         {
             "label": "Join the union",
@@ -114,7 +114,8 @@ EVENT = {
             "mild_success": "Most of the pigeons leave. Derek stays. He's earned it.",
             "mild_failure": "You seal the loft with yourself inside it. Derek lets you out, eventually.",
             "failure": "The pigeons get in through the chimney. They're furious now, and very sooty.",
-            "critical_failure": "You fall through the loft floor into the bathroom. The pigeons applaud from above.",
+            "critical_failure": "You fall through the loft floor, then the bathroom floor, then the kitchen floor. The pigeons applaud from above and take over the house.",
+            "deadly": "Fell through the loft floor while locking out the pigeons",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "-S", "stress": "-M"},
             "failure_effects": {"health": "-M"},

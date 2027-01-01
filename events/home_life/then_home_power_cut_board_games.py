@@ -42,7 +42,7 @@ EVENT = {
             "failure": "Your ghost gets a tax problem and the crowd drifts off.",
             "critical_failure": "You contradict the whole first story and are booed by candlelight.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "money_gained": {"critical_success": "+S"},
         },
         {

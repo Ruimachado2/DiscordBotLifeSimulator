@@ -21,10 +21,11 @@ EVENT = {
             "mild_success": "You get a sunbed, though it faces the bins and the kitchen door.",
             "mild_failure": "You arrive at six and every bed is taken, even the broken ones.",
             "failure": "You lay your towel on a bed that turns out to belong to a very big man.",
-            "critical_failure": "You slip on the wet tiles and slide into the pool with your towel and your dignity.",
+            "critical_failure": "You slip on the wet tiles, shoot up the ramp on your towel and off the top of the slide tower. You claim one last sunbed, from a great height.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
             "failure_effects": {"health": "-XS"},
+            "deadly": "Skidded off the water park's tallest slide wrapped in a towel",
         },
         {
             "label": "Take a stand against towel-bagging",

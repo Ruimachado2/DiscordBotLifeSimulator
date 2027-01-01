@@ -36,6 +36,7 @@ EVENT = {
             "mild_failure": "The book is out. It's been out since before the library was built.",
             "failure": "You ask at the desk. The whole room stops turning pages.",
             "critical_failure": "You look it up, and the Order looks you up. They read out what they found. It takes a while.",
+            "critical_failure_effects": {"stress": 30},
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S"},
             "choice_sets": {"flags": ["society_invited"]},

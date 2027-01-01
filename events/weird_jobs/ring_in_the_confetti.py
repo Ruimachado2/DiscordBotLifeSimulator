@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": -15},
         },
         {
             "label": "Say you'll need the swan",

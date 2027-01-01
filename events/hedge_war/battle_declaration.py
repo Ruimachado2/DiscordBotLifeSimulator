@@ -72,6 +72,7 @@ EVENT = {
             "mild_success": "You snip it in two with the kitchen scissors. It gets the message across.",
             "mild_failure": "You fold it in half with great menace. It springs open again.",
             "failure": "You can't tear laminate. You try teeth.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "It's laminated. You pull until something in your shoulder goes. The street counts to sixty.",
             "checks": {
                 "fitness": 1,

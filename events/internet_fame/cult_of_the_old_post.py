@@ -64,10 +64,11 @@ EVENT = {
             "mild_success": "You eat half the shrine, then get full. The Sandwichites display the rest in a glass case as 'holy leftovers'.",
             "mild_failure": "Some of the rolls are a bit stale. You spend the afternoon chewing very, very slowly in front of a silent, horrified crowd.",
             "failure": "Some of those rolls were three weeks old. You spend the weekend regretting your theology.",
-            "critical_failure": "The shrine was held together with wallpaper paste. You spend a week in bed, and the Sandwichites declare your stomach ache a sign.",
+            "critical_failure": "The shrine was held together with wallpaper paste, and you eat the lot. It sets. So, for ever, do you. The Sandwichites build a second shrine round you.",
             "checks": {"health": 1},
             "effects": {"health": "+M", "happiness": "+M", "stress": "-S"},
             "choice_sets": {"flags": ["cult_following"]},
+            "deadly": "Ate a shrine held together with wallpaper paste",
         },
     ],
 }

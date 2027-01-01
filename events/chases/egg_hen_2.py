@@ -29,7 +29,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "stress": "-L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["escaped_a_chase"]},
             "deadly": "Lost a wrestling match with a giant hen",
         },
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "The egg hatches into another, smaller Bertha. Both of them peck you.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": "+M"},
             "sets": {"flags": ["escaped_a_chase"], "pets": "+1"},
         },
         {

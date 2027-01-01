@@ -56,7 +56,7 @@ EVENT = {
             "failure": "Someone films it from an upstairs window.",
             "critical_failure": "You spin off the kerb and land with a crunch.",
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

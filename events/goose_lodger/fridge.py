@@ -69,7 +69,7 @@ EVENT = {
             "critical_failure": "The goose takes your silence as an invitation and eats tomorrow's as well.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
     ],
 }

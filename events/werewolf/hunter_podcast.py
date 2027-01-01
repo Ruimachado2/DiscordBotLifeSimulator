@@ -41,7 +41,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Chased a podcaster down the high street and caught his one silver bullet",
         },
         {
@@ -52,6 +52,7 @@ EVENT = {
             "mild_success": "He pays, but he edits out all the good bits and keeps in a burp.",
             "mild_failure": "He 'forgets' to pay. The episode does well, though.",
             "failure": "He gives your address out in the episode. Every hunter in the county now knows where you live.",
+            "critical_failure_effects": {"stress": 35, "health": -20},
             "critical_failure": "The episode reaches a hunting club. They turn up at dawn with a minibus and a lot of nets.",
             "text_variants": [
                 {
@@ -77,7 +78,7 @@ EVENT = {
             ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+L", "health": "-M"},
+            "failure_effects": {"stress": "+L", "health": -20},
         },
         {
             "label": "Pretend you're not in",

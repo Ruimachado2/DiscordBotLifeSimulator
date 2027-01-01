@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"money": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_gained": {"failure": "+XS"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Ask for a discount instead",
@@ -64,6 +65,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "conduct": "shifty",
+            "critical_failure_effects": {"social": -25},
         },
     ],
 }

@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You prompt the wrong play.",
             "critical_failure": "You drop the script and reassemble it in an order nobody has seen before.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "checks": {"intelligence": 1},
         },
         {
@@ -59,7 +59,7 @@ EVENT = {
             "failure": "The urn blows the fuses mid-scene.",
             "critical_failure": "You tip the urn over the costume rail and have to make good.",
             "effects": {"happiness": "+S", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

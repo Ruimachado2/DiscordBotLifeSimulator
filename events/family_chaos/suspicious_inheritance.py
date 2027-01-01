@@ -26,7 +26,8 @@ EVENT = {
             "mild_success": "The lighthouse is lovely, but the lamp only works if you sing to it. You do, every night. The passing ships seem to appreciate it.",
             "mild_failure": "The lighthouse is fine, but the Fish Council send a strongly worded letter in a bottle every morning. The bottle is wet. So is the letter.",
             "failure": "The accordion plays itself at 3am every night. The Fish Council send a herring to collect the debt. The herring is very persistent.",
-            "critical_failure": "The accordion plays itself, the lighthouse lamp spins you round the room and the Fish Council repossess your sofa. A herring now lives in your bath.",
+            "critical_failure": "The accordion plays itself, the lighthouse lamp spins you round the room and the Fish Council repossess your sofa and your savings tin. A herring now lives in your bath.",
+            "money_lost": {"critical_failure": -180},
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+M"},
             "text_variants": [
@@ -68,6 +69,7 @@ EVENT = {
             "mild_failure": "The curse is 'mild seagulls'. Only three come, but they follow you everywhere and join in with the chorus, badly.",
             "failure": "The curse turns out to be 'every seagull within 10 miles answers the call'. They all come. They stay for the weekend.",
             "critical_failure": "The accordion won't stop. You dance down to the harbour against your will, followed by every seagull in the county, and accidentally start a ferry strike.",
+            "critical_failure_effects": {"health": -25},
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "-S"},

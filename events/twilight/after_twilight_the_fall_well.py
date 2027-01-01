@@ -32,7 +32,7 @@ EVENT = {
             "failure": "You overreach and come home stiff as a board.",
             "critical_failure": "You topple into the next person and the whole row goes down like skittles.",
             "effects": {"fitness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "checks": {"fitness": 1},
         },
         {
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "They don't believe you and sign you up for two terms.",
             "critical_failure": "Your demonstration goes wrong and you spend the afternoon on a bean bag with your foot up.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "checks": {"health": 1},
         },
     ],

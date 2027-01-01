@@ -62,7 +62,7 @@ EVENT = {
             "mild_success": "You get about an inch off the ground. Still counts.",
             "mild_failure": "The rake just rakes.",
             "failure": "The hoe takes off without you and she makes you fetch it.",
-            "critical_failure": "You fly straight into the compost heap, at some speed.",
+            "critical_failure": "You fly straight into the compost heap, broom first and at enormous speed. The heap is deeper than it looks and very, very warm. The beans grow beautifully that year.",
             "checks": {
                 "fitness": 1,
             },
@@ -71,8 +71,9 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
+            "deadly": "Flew a broom into the compost at speed",
         },
         {
             "label": "Make her a cup of tea",

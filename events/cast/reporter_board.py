@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "sets": {"cast": {"reporter": "-2"}},
             "failure_sets": {"cast": {"reporter": "+1"}},
         },

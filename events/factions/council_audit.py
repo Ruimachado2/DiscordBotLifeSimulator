@@ -19,7 +19,7 @@ EVENT = {
             "critical_failure": "You argue so hard you get a fine for 'aggressive bylaw interpretation'. That's a real fine now.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"money": "-M", "stress": "+M"},
+            "failure_effects": {"money": "-M", "stress": 20},
             "difficulty": "hard",
             "sets": {"rep": {"council": "+3"}},
             "text_variants": [
@@ -43,7 +43,8 @@ EVENT = {
             "mild_success": "You pay, but they find another thing while they're here. And another.",
             "mild_failure": "Paying takes three forms and a cheque. Nobody has a cheque any more.",
             "failure": "You pay twice by mistake. Getting it back will take years.",
-            "critical_failure": "They take the money and open a second file. It's for paying too quickly.",
+            "critical_failure": "They take every penny you have and open a second file. It's for paying too quickly.",
+            "critical_failure_effects": {"money": "=0"},
             "checks": {"money": 1},
             "effects": {"stress": "-M", "money": "-L"},
             "failure_effects": {"stress": "+S"},

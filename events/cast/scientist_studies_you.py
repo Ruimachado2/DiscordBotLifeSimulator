@@ -40,7 +40,7 @@ EVENT = {
             },
             "failure_effects": {
                 "stress": "+M",
-                "health": "-S",
+                "health": -15,
             },
         },
         {

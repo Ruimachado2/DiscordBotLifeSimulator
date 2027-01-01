@@ -55,6 +55,7 @@ EVENT = {
             ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Rescue it with icing",

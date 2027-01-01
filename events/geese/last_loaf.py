@@ -23,7 +23,7 @@ EVENT = {
             "sets": {"rep": {"geese": "+2"}},
             "difficulty": "easy",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Offer to halve it",
@@ -53,7 +53,7 @@ EVENT = {
             "conduct": "selfish",
             "failure_sets": {"rep": {"geese": "-2"}},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": 20},
         },
     ],
 }

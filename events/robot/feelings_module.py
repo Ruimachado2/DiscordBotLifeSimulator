@@ -17,8 +17,9 @@ EVENT = {
             "critical_failure": "You flood your own chest. Something goes 'fzzt', and the advert comes on again.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "difficulty": "easy",
+            "critical_failure_effects": {"intelligence": -20},
         },
         {
             "label": "Work out where it's coming from",

@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "They vote to have you turned to face the wall. By morning, somehow, you are.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "hard",
         },
         {

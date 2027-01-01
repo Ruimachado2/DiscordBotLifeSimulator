@@ -50,6 +50,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M", "stress": "+S"},
             "conduct": "shifty",
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Admit your heart isn't in it, and leave",

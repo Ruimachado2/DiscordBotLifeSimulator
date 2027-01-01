@@ -41,7 +41,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "sets": {"flags": ["household_truce"]},
         },
         {
@@ -91,6 +91,7 @@ EVENT = {
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+M"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

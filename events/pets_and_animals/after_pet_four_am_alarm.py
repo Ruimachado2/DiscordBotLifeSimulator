@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You've still got your slippers on.",
             "critical_failure": "A goose is up too, and doesn't care to be disturbed.",
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "standing": {"critical_failure": {"geese": "-1"}},

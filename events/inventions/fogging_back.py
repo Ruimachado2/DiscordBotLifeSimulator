@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "It rains toast. The number 9 bus has to be guided in with a bell, and the driver knows your name.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
             "sets": {"rep": {"neighbours": "+1"}},
         },
         {

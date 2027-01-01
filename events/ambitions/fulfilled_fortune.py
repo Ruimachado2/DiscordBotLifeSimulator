@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+L"},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"mild_failure": "-S", "failure": "-M", "critical_failure": "-L"},
+            "money_lost": {"mild_failure": "-S", "failure": "-M", "critical_failure": -240},
         },
         {
             "label": "Buy the scouts a minibus",

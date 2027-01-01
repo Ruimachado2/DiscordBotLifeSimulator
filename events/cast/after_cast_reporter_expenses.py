@@ -33,7 +33,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
             "conduct": "honest",
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -120},
             "standing": {"success": {"neighbours": "+1"}, "critical_failure": {"council": "-1"}},
         },
         {

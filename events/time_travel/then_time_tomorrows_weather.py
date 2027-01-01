@@ -34,7 +34,7 @@ EVENT = {
             "failure": "Your voice goes up an octave and stays.",
             "critical_failure": "You promise sunshine to the whole town on the morning of the big downpour.",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
             "standing": {"critical_failure": {"neighbours": "-1"}},

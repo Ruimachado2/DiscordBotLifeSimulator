@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "He wipes, stops, and says 'oh'. He says 'oh no'.",
             "checks": {"health": 1},
             "effects": {"health": "+XL"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Restored beyond recognition, with a sponge",
         },
         {
@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "He spills the bottle. Your sky runs into your ear.",
             "checks": {"stress": -1},
             "effects": {"health": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Look finished already",
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "He takes it as a challenge.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "difficulty": "easy",
         },
     ],

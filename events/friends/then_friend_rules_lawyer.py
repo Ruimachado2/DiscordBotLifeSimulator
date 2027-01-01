@@ -51,6 +51,7 @@ EVENT = {
             "effects": {"stress": "-M", "social": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
             "conduct": "honest",
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Cross-examine them",
@@ -62,7 +63,7 @@ EVENT = {
             "failure": "You object to something that isn't a thing.",
             "critical_failure": "You are held in contempt and the custard creams are taken away.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
         },
     ],

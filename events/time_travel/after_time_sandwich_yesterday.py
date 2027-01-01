@@ -35,7 +35,8 @@ EVENT = {
             "failure": "It's the leftovers of a meal you're going to regret.",
             "critical_failure": "It's a prawn from a fortnight ago. Time has not been kind to the prawn.",
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
+            "critical_failure_effects": {"health": -35},
         },
         {
             "label": "Send back something better",
@@ -62,9 +63,9 @@ EVENT = {
             "failure": "Customers complain of bite marks.",
             "critical_failure": "Every sandwich you ever sold comes back at once, wanting refunds.",
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "shifty",
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -200},
         },
     ],
 }

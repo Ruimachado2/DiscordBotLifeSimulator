@@ -31,7 +31,7 @@ EVENT = {
             "failure": "You fail the practical in front of a school trip.",
             "critical_failure": "The exam chair snaps shut and you are charged for repairing it.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
         },

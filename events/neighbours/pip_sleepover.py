@@ -25,7 +25,7 @@ EVENT = {
         {
             "label": "Do a proper sleepover",
             "description": "Films, snacks, a den.",
-            "critical_failure": "Pip's den achieves lift-off with your duvet and most of your ceiling.",
+            "critical_failure": "Pip's den achieves lift-off with your duvet and most of your ceiling. The builder's bill is out of this world.",
             "failure": "Pip doesn't sleep. Pip has never slept. Neither do you.",
             "mild_failure": "Pip eats the remote and is very sorry about it.",
             "mild_success": "A nice evening. Pip circles everything good in the listings.",
@@ -41,6 +41,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "money_lost": {"critical_failure": -220},
         },
         {
             "label": "Teach Pip cards",
@@ -61,6 +62,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+XS",
             },
+            "money_lost": {"critical_failure": -80},
         },
         {
             "label": "Take Pip over to Mr Pemberton's",

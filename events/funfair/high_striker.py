@@ -22,7 +22,7 @@ EVENT = {
             "mild_success": "You reach STURDY AUNT, just below the bell. A respectable place.",
             "mild_failure": "DAMP BISCUIT. The man offers you a smaller mallet.",
             "failure": "You miss the pad entirely and dig a small trench.",
-            "critical_failure": "The mallet goes over your shoulder and through the window of the ticket van, which you'll be replacing.",
+            "critical_failure": "The mallet flies straight up, rings the bell and comes back down the same way. You're underneath it, looking pleased.",
             "money_lost": {"critical_failure": "-S"},
             "checks": {"fitness": 1},
             "difficulty": "hard",
@@ -48,6 +48,7 @@ EVENT = {
                     "failure": "You miss the pad entirely. A pupil from the LEARN THE WRIST stall looks away politely.",
                 },
             ],
+            "deadly": "Flattened by their own mallet",
         },
         {
             "label": "Hit the sweet spot",
@@ -89,6 +90,7 @@ EVENT = {
             "effects": {"money": "-XS", "fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
             "conditions": {"flags": ["item_gym"]},
+            "critical_failure_effects": {"health": -30, "fitness": -20},
         },
     ],
 }

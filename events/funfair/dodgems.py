@@ -20,7 +20,7 @@ EVENT = {
             "critical_failure": "You spin backwards for the whole ride while everyone takes turns on you.",
             "checks": {"fitness": 1},
             "effects": {"money": "-XS", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Drive properly at him",

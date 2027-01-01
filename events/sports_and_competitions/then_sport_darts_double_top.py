@@ -34,7 +34,7 @@ EVENT = {
             "failure": "Your dart bounces off the wire into a pint.",
             "critical_failure": "Your dart pins the man's coat to the wall, and you're paying for the coat.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},

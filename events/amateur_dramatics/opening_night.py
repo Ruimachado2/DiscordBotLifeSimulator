@@ -58,6 +58,7 @@ EVENT = {
                     "failure": "You accuse a man in the front row. The school play didn't prepare you for him answering back.",
                 }
             ],
+            "critical_failure_effects": {"happiness": -30},
         },
         {
             "label": "Improvise boldly",

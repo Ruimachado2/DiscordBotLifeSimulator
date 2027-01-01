@@ -19,15 +19,12 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_gained": {
                 "critical_success": "+M",
             },
-            "money_lost": {
-                "failure": "-S",
-                "critical_failure": "-M",
-            },
+            "money_lost": {"failure": "-S", "critical_failure": -200},
             "standing": {
                 "critical_success": {
                     "council": "+1",
@@ -51,7 +48,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "happiness": "-S",
             },
             "money_lost": {

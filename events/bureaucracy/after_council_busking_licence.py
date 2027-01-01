@@ -71,7 +71,7 @@ EVENT = {
             "failure": "They whistle under your window all night.",
             "critical_failure": "They report your humming out of spite, and you're fined.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "You show off and drop a plate by her tea. She isn't cross. She is just so worried about you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "sets": {"cast": {"lifter": "+2"}},
             "failure_sets": {"cast": {"lifter": "-1"}},
         },

@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "You find the sun. At dawn. With your eye.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Flip to the page about you",

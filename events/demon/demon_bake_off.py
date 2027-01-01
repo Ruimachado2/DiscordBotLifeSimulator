@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "The gingerbread man gets up off the plate, calls you a coward and runs away. You chase him and lose.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "text_variants": [
                 {
                     "conditions": {

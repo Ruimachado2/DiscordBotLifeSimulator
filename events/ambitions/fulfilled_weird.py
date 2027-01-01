@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "It hums you inside out, briefly. You come back with your jumper the wrong way round inside.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Make something up",

@@ -36,7 +36,7 @@ EVENT = {
             "failure": "The drawer takes a glove.",
             "critical_failure": "The drawer comes out entirely and lands on your foot.",
             "effects": {"happiness": "+S", "intelligence": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+M"},
         },
         {
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You bin the key with the takeaway menus.",
             "critical_failure": "You pull too hard and the drawer's contents cover the whole kitchen.",
             "effects": {"stress": "-M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"fitness": 1},
         },
         {
@@ -64,7 +64,7 @@ EVENT = {
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
-            "money_lost": {"failure": "-M", "critical_failure": "-M"},
+            "money_lost": {"failure": "-M", "critical_failure": -150},
         },
     ],
 }

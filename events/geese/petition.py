@@ -46,6 +46,7 @@ EVENT = {
             "mild_success": "The goose frowns at it, shrugs and turns the page.",
             "mild_failure": "The goose checks. It holds out its wing until you sign properly.",
             "failure": "The goose compares your print with a large index of prints. There's a fuss.",
+            "critical_failure_effects": {"social": -20, "stress": 20},
             "critical_failure": "Forging a signature is a very serious matter to geese. Posters of your face go up by the duck pond.",
             "conduct": "shifty",
             "failure_sets": {"rep": {"geese": "-2"}},

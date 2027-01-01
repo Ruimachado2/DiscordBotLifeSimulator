@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"job_performance": 1},
             "difficulty": "hard",
             "effects": {"job_performance": "+M", "stress": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "performance_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-L"},
             "sets": {"cast": {"boss": "+2"}},
             "failure_sets": {"cast": {"boss": "-1"}},

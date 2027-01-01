@@ -50,7 +50,7 @@ EVENT = {
             "failure": "Your sleeve catches, briefly and theatrically.",
             "critical_failure": "The smoke blankets the street's washing and you buy new sheets for three households.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-M"},
             "standing": {"success": {"neighbours": "+1"}, "critical_failure": {"neighbours": "-2"}},

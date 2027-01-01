@@ -61,7 +61,7 @@ EVENT = {
             "failure": "Your figures prove she is, in fact, wearing it out.",
             "critical_failure": "The wind takes your chart into the duck pond and she thinks you never made one.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "conduct": "honest",
             "money_gained": {"critical_success": "+S"},

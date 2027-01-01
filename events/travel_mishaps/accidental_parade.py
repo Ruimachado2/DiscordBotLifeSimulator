@@ -24,7 +24,7 @@ EVENT = {
             "mild_success": "The crowd likes you, but you're made Deputy Marrow, which mostly means carrying the giant vegetable's watering can.",
             "mild_failure": "You wave a bit too hard and hit a trombonist in the face. The parade carries on, slightly off-key.",
             "failure": "You wave so enthusiastically that you knock the head off the papier-mâché marrow. A silence falls. Old women weep.",
-            "critical_failure": "Your sash snags on the marrow float and drags you the length of the route. You're the main attraction, unwillingly.",
+            "critical_failure": "Your sash snags on the marrow float and drags you the length of the route, over the cobbles and off the end of the pier. The marrow takes a bow. You don't come up.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "text_variants": [
@@ -34,6 +34,7 @@ EVENT = {
                     "failure": "You wave like a champion marrow grower and knock the head off the papier-mache marrow. Old women weep.",
                 }
             ],
+            "deadly": "Dragged to their doom by a marrow float",
         },
         {
             "label": "Do a dance routine",

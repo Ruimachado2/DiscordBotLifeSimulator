@@ -50,7 +50,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+M"},
+            "failure_effects": {"social": "-M", "stress": 20},
             "failure_sets": {"rep": {"neighbours": "-2"}},
         },
     ],

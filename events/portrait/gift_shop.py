@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "You see through all of them at once, including the one in the dishwasher.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "hard",
         },
     ],

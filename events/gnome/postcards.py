@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "You long so hard that you get a crack.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

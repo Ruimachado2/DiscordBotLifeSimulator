@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "Your speech is so bad that he starts you a second book.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"rep": {"council": "+1"}},
         },
         {

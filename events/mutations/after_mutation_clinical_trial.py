@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You wait three hours and catch a cold in the waiting room.",
             "critical_failure": "The doctor has read the same leaflet and hides behind the desk.",
             "effects": {"health": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_effects": {"stress": 20, "health": "-XS"},
         },
         {
             "label": "Keep a symptom diary",

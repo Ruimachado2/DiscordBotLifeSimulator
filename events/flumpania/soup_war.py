@@ -19,7 +19,8 @@ EVENT = {
             "critical_failure": "You're hit by the enemy's secret weapon: boiling French onion. You spend days in the soup hospital. They only serve soup.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Negotiate a peace",
@@ -61,7 +62,7 @@ EVENT = {
             "critical_failure": "You've insulted both armies' grandmothers in one syllable. They're united at last, against you.",
             "effects": {"happiness": "+M", "social": "+L"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
     ],
 }

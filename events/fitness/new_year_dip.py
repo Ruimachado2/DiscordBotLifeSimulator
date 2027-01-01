@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+M", "health": "+S", "happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Froze solid mid-smug at the dawn sea swim",
             "text_variants": [
                 {
@@ -51,6 +51,7 @@ EVENT = {
             "mild_failure": "A wave goes up to your chest without warning. Your scream frightens a seal.",
             "failure": "You slip on seaweed and go fully under. You come up yelling words that make the Bobbles blush.",
             "critical_failure": "A seagull steals your towel while you're in. You walk home wet in midwinter.",
+            "critical_failure_effects": {"health": -25},
             "checks": {"health": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -93,7 +94,7 @@ EVENT = {
             "critical_failure": "The pebble is so warm that it makes a cloud of steam, and the lifeguard thinks it's an emergency.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

@@ -64,6 +64,7 @@ EVENT = {
             "mild_failure": "The wind is worse than you thought and your teeth start a small drum solo.",
             "failure": "A sudden rain shower arrives and you stand at the stop soaked, noticing the dry coat in your bag.",
             "critical_failure": "It sleets, the bus is late and you arrive blue to the lips. You sneeze for a week.",
+            "critical_failure_effects": {"health": -25},
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+S", "health": "-S", "stress": "+XS"},
         },

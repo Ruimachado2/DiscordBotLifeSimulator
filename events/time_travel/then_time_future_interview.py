@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You touch something.",
             "critical_failure": "You're locked in the Hall of Bins till closing, which is in 3001.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
         },
         {

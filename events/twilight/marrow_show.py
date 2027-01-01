@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Make marrow chutney instead",

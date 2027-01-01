@@ -24,7 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Shushed out of existence by a librarian from the future",
         },
         {

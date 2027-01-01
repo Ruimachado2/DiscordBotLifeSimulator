@@ -34,7 +34,7 @@ EVENT = {
             "failure": "It's been out in the sun. So have your insides.",
             "critical_failure": "Baked in the middle is a rude message and a great deal of mustard.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "conduct": "kind",
         },
         {
@@ -68,7 +68,7 @@ EVENT = {
             "failure": "You give yourself indigestion in the name of science.",
             "critical_failure": "Their spy sees your notes, and they send round a second, ruder pie.",
             "effects": {"intelligence": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"intelligence": 1},
         },
     ],

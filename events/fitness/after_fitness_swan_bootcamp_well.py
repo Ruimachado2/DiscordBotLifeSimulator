@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You're stuck with a sack of stale baps.",
             "critical_failure": "The swan finds you undercutting its own supplier and chases you round the bandstand, and the takings blow away.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"critical_failure": "-S"},
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You collapse in a flower bed during star jumps.",
             "critical_failure": "The swan, deprived of bread, makes you do burpees until the park closes.",
             "effects": {"fitness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

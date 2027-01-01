@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You buy something they already own two of.",
             "critical_failure": "The present smashes in your arms on their doorstep.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_lost": {
                 "critical_success": "-S",

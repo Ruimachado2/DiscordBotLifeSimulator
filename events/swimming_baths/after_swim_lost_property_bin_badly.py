@@ -47,11 +47,12 @@ EVENT = {
             "mild_success": "You find a snorkel. Possibly not that one.",
             "mild_failure": "You find a single flipper and a lot of regret.",
             "failure": "You come up with an itch that lasts for days.",
-            "critical_failure": "The basket closes over you and a lifeguard has to fish you out.",
+            "critical_failure": "The basket closes over you. Under the odd socks there is no bottom. You are never claimed, and after three months you go to a charity shop.",
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"health": 1},
             "conduct": "kind",
+            "deadly": "Swallowed by the lost property basket",
         },
         {
             "label": "Say nothing at all",

@@ -81,6 +81,7 @@ EVENT = {
             ],
             "checks": {"health": 1, "fitness": 1},
             "effects": {"fitness": "+XS", "stress": "+XS"},
+            "critical_failure_effects": {"health": -20, "happiness": -20},
         },
         {
             "label": "Say nice things about the weather",

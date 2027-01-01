@@ -29,10 +29,11 @@ EVENT = {
             "mild_success": "You stay on, come second and win a consolation button.",
             "mild_failure": "Your beetle stops for a snack.",
             "failure": "You're knocked into a puddle in front of everyone.",
-            "critical_failure": "Your beetle opens its wings and takes you over the fence and back, screaming.",
+            "deadly": "Flown over the garden fence on a jousting beetle and into a bird bath",
+            "critical_failure": "Your beetle opens its wings, takes you over the fence and back, screaming, and then lets go over the bird bath. To you it is a very large sea.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"flags": ["pocket_buttons"]},
         },
         {
@@ -60,7 +61,7 @@ EVENT = {
             "critical_failure": "A runaway beetle ploughs into your seat.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Ride Gerald instead",
@@ -86,7 +87,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "sets": {
                 "flags": ["pocket_buttons"],

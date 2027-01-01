@@ -19,7 +19,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "happiness": "-S",
             },
             "money_gained": {
@@ -54,7 +54,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
                 "social": "-S",
             },
             "money_gained": {
@@ -86,12 +86,13 @@ EVENT = {
             "mild_success": "A short ride on a slow tray.",
             "mild_failure": "The tray goes without you.",
             "failure": "You meet a post box.",
-            "critical_failure": "You shoot across the bottom road and into a frozen water butt.",
+            "critical_failure": "You shoot across the bottom road and through the ice of a frozen water butt, and it's some time before your legs work again.",
+            "critical_failure_effects": {"health": -30},
             "effects": {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "health": "-L",
+                "health": -25,
             },
             "difficulty": "hard",
             "checks": {

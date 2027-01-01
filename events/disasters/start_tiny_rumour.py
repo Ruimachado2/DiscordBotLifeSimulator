@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "You deny it so loudly the whole bus stop hears. By lunchtime the goat has a name.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "failure_sets": {"flags": ["disaster_rumour"]},
         },
         {

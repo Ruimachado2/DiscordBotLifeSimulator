@@ -29,8 +29,9 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "+M"},
-            "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "failure_effects": {"happiness": "-M", "stress": 20},
             "failure_sets": {"lovers": "-1"},
+            "critical_failure_effects": {"happiness": -35, "social": -30},
         },
         {
             "label": "Go to {partner}'s dinner",
@@ -66,7 +67,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+L", "happiness": "-S"},
+            "failure_effects": {"stress": 25, "happiness": "-S"},
             "money_lost": {"mild_success": "-S"},
         },
         {

@@ -48,10 +48,10 @@ EVENT = {
             "mild_success": "Good letters, though they get smaller as you run out of room.",
             "mild_failure": "It says 'A CUT ABOVF'. He's trying to live with it.",
             "failure": "You drip paint onto a parked bicycle and its owner.",
-            "critical_failure": "You paint over the window, the door and part of a waiting customer.",
+            "critical_failure": "You paint over the window, the door and part of a waiting customer, and pay to have all three cleaned.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -140},
             "sets": {
                 "rep": {
                     "council": "+1",

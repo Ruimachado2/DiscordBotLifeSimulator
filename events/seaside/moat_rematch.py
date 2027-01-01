@@ -56,6 +56,7 @@ EVENT = {
             "mild_failure": "He refuses your surrender.",
             "failure": "He sends a list of terms.",
             "critical_failure": "He tells the whole of Little Bracing.",
+            "critical_failure_effects": {"social": -25},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
         },

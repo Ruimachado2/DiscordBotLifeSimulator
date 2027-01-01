@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "Three of them stay the week and you're up all night, every night.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+S"},
             "sets": {"rep": {"vampires": "+2"}},
         },

@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": "-L"},
-            "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "failure_effects": {"happiness": -20, "stress": 20},
             "failure_sets": {"lovers": "-1"},
             "critical_failure_sets": {"flags": ["mood_heartbroken"]},
         },
@@ -58,7 +58,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-M", "stress": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"lovers": "-1"},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
@@ -102,7 +102,7 @@ EVENT = {
                 }
             ],
             "difficulty": "easy",
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -180},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "standing": {
                 "critical_failure": {"neighbours": "-1"},

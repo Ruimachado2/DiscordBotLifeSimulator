@@ -33,6 +33,7 @@ EVENT = {
             "mild_success": "You escape, but Nan appears three rows behind you in the cinema halfway through. She waves.",
             "mild_failure": "You get stuck in the bathroom window. Nan feeds you a sandwich while you wait for the fire brigade.",
             "failure": "Nan is already on the other side of the window, in her coat, holding the flask.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "You climb out of the window and land in Nan's prize roses. She talks about it at every family gathering for the rest of her life.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},

@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "You knock over the whole table. You pay for the cakes, and she is terribly brave about it.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "money_lost": {"critical_failure": "-S"},
             "sets": {"cast": {"lifter": "+1"}},
@@ -121,7 +121,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_lost": {
-                "critical_failure": "-S",
+                "critical_failure": -190,
             },
             "sets": {
                 "cast": {

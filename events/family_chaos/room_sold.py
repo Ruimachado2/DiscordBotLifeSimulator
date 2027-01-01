@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "Maurice moves in properly. The doves move in properly. You move into the bath.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"mild_failure": "-S"},
             "money_gained": {"critical_success": "+XS"},
         },
@@ -42,6 +42,7 @@ EVENT = {
             "mild_failure": "Nobody wants his room. It smells of feet. Your listing gets one-star reviews.",
             "failure": "Your parents find out first. You're grounded, and Maurice still has your room.",
             "critical_failure": "You accidentally list the whole house. It sells. Your parents find out at teatime.",
+            "critical_failure_effects": {"stress": "=100"},
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"money": "+S", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
@@ -71,7 +72,7 @@ EVENT = {
             "checks": {"intelligence": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Sawn in half by a retired magician. He said it was the easy one",
             "text_variants": [
                 {

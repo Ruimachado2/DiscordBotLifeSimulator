@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Defend the lily pad",
@@ -36,7 +37,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Sunbathe all day",
@@ -46,7 +47,7 @@ EVENT = {
             "mild_success": "A lovely day, but a cloud parks over your stone every few minutes. You spend the afternoon hopping after the warm bits.",
             "mild_failure": "You doze off and wake up a little dry and sticky. You have to sit in a puddle for an hour to feel like yourself again.",
             "failure": "You fall asleep and dry out a bit. You're slightly crispy at the edges.",
-            "critical_failure": "You fall asleep, dry out completely and get blown off the stone like a crisp packet. You land, crackling, in the duck's nest.",
+            "critical_failure": "You fall asleep, dry out completely and get blown off the stone like a crisp packet. You land, crackling, in the duck's nest, and the duck has been looking for a snack.",
             "text_variants": [
                 {
                     "conditions": {
@@ -66,6 +67,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "deadly": "Blown away like a crisp packet",
         },
         {
             "label": "Make friends with the other frogs",

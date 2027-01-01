@@ -54,7 +54,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"health": 1},
             "effects": {"intelligence": "+L", "happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": 20},
             "sets": {"flags": ["mood_wired"]},
             "failure_sets": {"flags": ["mood_wired"]},
             "failure_followup": {"event": "food_coffee_parcels", "in_days": 1},

@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "They won't leave. They're watching you sleep. They're taking it in turns, and they're commenting.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": 25},
         },
         {
             "label": "Go live from the window",
@@ -39,11 +39,12 @@ EVENT = {
             "mild_success": "You do ten minutes with the lamp. They cheer the lamp.",
             "mild_failure": "The signal's awful. They can hear you perfectly well, but they'd rather wait for it to load.",
             "failure": "You're live, and you've forgotten that you're in your pants.",
-            "critical_failure": "You lean out too far. It's the most-watched clip of the month. There's a version with a slide whistle.",
+            "critical_failure": "You lean out too far and go all the way. Sixty people film it and not one of them catches you. toastlord_88 types 'F'.",
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
-            "failure_effects": {"happiness": "-M", "health": "-S"},
+            "failure_effects": {"happiness": "-M", "health": -15},
+            "deadly": "Fell out of a window while waving to toastlord_88",
         },
         {
             "label": "Tell them to go outside",

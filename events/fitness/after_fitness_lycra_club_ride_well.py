@@ -46,7 +46,7 @@ EVENT = {
             "failure": "Your chain comes off at the steepest point and you freewheel backwards.",
             "critical_failure": "You topple into a hedge in slow motion in front of the entire club.",
             "effects": {"fitness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

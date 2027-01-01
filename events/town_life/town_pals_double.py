@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "They fear the worst and fetch a man with a ladder.",
             "checks": {},
             "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
         },
     ],
 }

@@ -52,7 +52,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "text_variants": [
                 {
@@ -89,7 +89,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "money_lost": {
                 "failure": "-S",

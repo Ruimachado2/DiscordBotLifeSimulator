@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Struck by a regulation dodgeball at the speed of sound",
             "sets": {"personality": {"daring": "+1"}},
         },
@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "The elbows, it turns out, were on Mr Brackley's team all along. You're out before the whistle.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Fake an injury",

@@ -24,7 +24,7 @@ EVENT = {
             "mild_failure": "A crack runs across every face in your photos.",
             "failure": "It's a spider's web from edge to edge, and needs mending.",
             "critical_failure": "It's shattered, buzzing and stuck on a call to someone you've been avoiding.",
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -160},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },

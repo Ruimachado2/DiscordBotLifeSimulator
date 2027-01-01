@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "They finish it, and then they smash it, and then they sit in the wreckage, laughing. They have gone quite mad.",
             "checks": {"social": 1},
             "effects": {"stress": "-L", "intelligence": "+M"},
-            "failure_effects": {"stress": "+L", "health": "-M"},
+            "failure_effects": {"stress": "+L", "health": -20},
             "conditions": {"flags": ["fell_bones"]},
             "sets": {
                 "flags": [

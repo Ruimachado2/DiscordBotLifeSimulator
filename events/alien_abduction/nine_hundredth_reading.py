@@ -24,7 +24,7 @@ EVENT = {
         {
             "label": "Offer them the sequel",
             "description": "There are eleven.",
-            "critical_success": "They weep. In thanks, a small fortune in library tokens and one perfectly good gold bar appears on your step.",
+            "critical_success": "They weep. In thanks, a small fortune in library tokens and one perfectly good gold bar appear on your step. The gold bar sells for a lovely sum.",
             "success": "Joy. They bring you a cake that only moves a little.",
             "mild_success": "They'll take it, but they're nervous.",
             "mild_failure": "The vicar isn't in it. There is uproar.",
@@ -36,12 +36,13 @@ EVENT = {
             "checks": {
                 "social": 1,
             },
+            "critical_success_effects": {"money": 500},
             "effects": {
                 "social": "+M",
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
         {

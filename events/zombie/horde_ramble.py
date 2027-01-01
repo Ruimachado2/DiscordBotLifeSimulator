@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "The horde shambles straight across a field being harvested. You come home considerably shorter.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Went on a Sunday ramble with the horde. Shambled into a combine harvester",
         },
         {
@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-L", "social": "-M"},
+            "failure_effects": {"health": -25, "social": "-M"},
             "deadly": "Led the zombie horde onto the motorway. The horde was fine",
         },
         {

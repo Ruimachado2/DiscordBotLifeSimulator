@@ -74,7 +74,7 @@ EVENT = {
             "critical_failure": "The printer files a grievance with HR. It wins. You are moved to a desk next to the bins, facing the wall.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "sets": {"rep": {"appliances": "-1"}},
         },
         {
@@ -89,7 +89,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+S", "happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Swallowed by the office printer during a paper jam",
         },
     ],

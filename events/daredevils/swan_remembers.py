@@ -34,6 +34,7 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-M"},
             "standing": {"critical_success": {"geese": "+1"}},
+            "critical_failure_effects": {"health": -30, "stress": 25},
         },
         {
             "label": "Babysit the cygnets",

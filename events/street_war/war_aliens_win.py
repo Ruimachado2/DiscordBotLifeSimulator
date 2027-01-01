@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "The leaflet is read out at the embassy, in a very kind voice. The whole saucer applauds. They put you on the mailing list.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["war_aliens_won", *CLEAR]},
             "failure_sets": {"flags": ["war_aliens_won", *CLEAR]},
         },

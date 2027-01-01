@@ -59,7 +59,8 @@ EVENT = {
             "mild_success": "You get halfway and are talked back.",
             "mild_failure": "You get one leg over and think again.",
             "failure": "You're stuck on a spoke until the fire brigade come.",
-            "critical_failure": "You drop both shoes on the pier manager.",
+            "deadly": "Climbed down a big wheel in wedding shoes",
+            "critical_failure": "You drop both shoes on the pier manager, and then, having nothing left to grip with, you drop yourself on him too. He's fine. He was wearing a very good hat.",
             "effects": {
                 "fitness": "+S",
                 "happiness": "+S",
@@ -69,8 +70,8 @@ EVENT = {
                 "fitness": 1,
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+S",
+                "health": -15,
+                "stress": 15,
             },
         },
         {

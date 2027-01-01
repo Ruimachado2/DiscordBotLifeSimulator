@@ -45,7 +45,7 @@ EVENT = {
             "failure": "Her hand closes on your sleeve until morning.",
             "critical_failure": "Her head comes off, and the pier owner wants paying.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"intelligence": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+M"},

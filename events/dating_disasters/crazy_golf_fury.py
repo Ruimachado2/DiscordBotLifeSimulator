@@ -33,6 +33,7 @@ EVENT = {
             "mild_success": "You narrowly win, and spend the next ten minutes consoling your date. It still feels like a victory.",
             "mild_failure": "You are ahead until the windmill, which swallows your ball for ever. Your date takes the lead.",
             "failure": "Your date wins with a series of trick shots that appear to be rehearsed. You suspect they practise at night.",
+            "critical_failure_effects": {"happiness": -25},
             "critical_failure": "Your date goes into a fury over the clown hole, hurls a putter into the pond and has to be talked out by a teenager in a visor.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "social": "-XS", "stress": "+S"},

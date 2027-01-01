@@ -72,7 +72,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
             "sets": {"partner": "dating"},
             "deadly": "Followed a very charming ghost into the light",
         },

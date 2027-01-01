@@ -34,7 +34,7 @@ EVENT = {
             "failure": "It's a call from the dentist, on the big speakers.",
             "critical_failure": "Your phone flies from your hand into the hook-a-duck pool.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "money_lost": {"critical_failure": "-M"},
         },

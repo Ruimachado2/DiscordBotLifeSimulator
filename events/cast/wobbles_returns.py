@@ -67,9 +67,10 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "fitness": "+XS"},
             "failure_effects": {"health": "-S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -60},
             "sets": {"cast": {"wobbles": "+2"}},
             "failure_sets": {"cast": {"wobbles": "-1"}},
+            "critical_failure_effects": {"health": -15},
         },
         {
             "label": "Tell him you're too old for this",

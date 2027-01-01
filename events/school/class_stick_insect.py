@@ -55,6 +55,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+M", "fitness": "+XS", "social": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "key": "pass_kevin_to_your_sibling",

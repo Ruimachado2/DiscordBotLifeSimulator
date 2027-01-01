@@ -25,8 +25,9 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"health": "+L", "happiness": "+L"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": 15},
             "sets": {"form": "human"},
+            "critical_failure_effects": {"stress": 40},
         },
         {
             "label": "Try Grandma's soup",
@@ -75,7 +76,7 @@ EVENT = {
             "critical_failure": "Bits of you fall off all over town. The library starts a lost property shelf just for you. Your nose is on it, between two umbrellas.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

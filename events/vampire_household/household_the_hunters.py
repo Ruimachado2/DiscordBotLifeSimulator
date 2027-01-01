@@ -30,8 +30,9 @@ EVENT = {
             "critical_failure": "They push past and open every curtain. Her ladyship is found under the stairs in a tea cosy.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "sets": {"flags": ["household_defended"]},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Ask to see their paperwork",
@@ -76,7 +77,7 @@ EVENT = {
             "mild_success": "You hand over the keys. The Guild finds nobody, eats the seed cake and you go home feeling a bit of a heel.",
             "mild_failure": "The Guild gets lost in the cellars and blames you. So does everyone else. You go home.",
             "failure": "Her ladyship wakes, looks at you and says nothing. You'll remember that look. You go home.",
-            "critical_failure": "The floorboards give way and take the whole Guild with them. Both sides agree it was your fault, and you go home in disgrace.",
+            "critical_failure": "The floorboards give way and take the whole Guild with them. The Guild land on the sofa. You miss it, and find out how many cellars the house has.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-M"},
@@ -84,6 +85,7 @@ EVENT = {
                 "flags": ["-household_reliable", "-household_manners"],
                 "rep": {"vampires": "-2"},
             },
+            "deadly": "Went through the floor of Sallow House",
         },
     ],
 }

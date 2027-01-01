@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Issue a grovelling apology",
@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"social": -35, "happiness": -25},
         },
         {
             "label": "Rally the pigeons",
@@ -94,7 +95,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Log off and make toast",

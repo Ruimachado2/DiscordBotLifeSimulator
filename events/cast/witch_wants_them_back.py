@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"flags": ["-witch_powers"], "cast": {"witch": "+5"}},
             "failure_sets": {"flags": ["-witch_powers"], "cast": {"witch": "+3"}},
         },

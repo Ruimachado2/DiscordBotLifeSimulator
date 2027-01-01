@@ -35,7 +35,7 @@ EVENT = {
             "critical_failure": "The swan decides you're a deserter and chases you round the park for an hour. Best cardio you've ever done. Worst morning of your life.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+L", "stress": "+XS"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"personality": {"active": "+1"}},
         },
         {
@@ -76,7 +76,7 @@ EVENT = {
             "critical_failure": "You're reported to the Park Authority for bribery and swan-feeding. Two fines.",
             "checks": {"social": 1},
             "effects": {"money": "-XS", "happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
         {

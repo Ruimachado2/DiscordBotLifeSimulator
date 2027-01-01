@@ -29,7 +29,7 @@ EVENT = {
             "failure": "The chairs are facing the wall. So is your host.",
             "critical_failure": "You blink and it's next morning, and you're holding a teapot you can't put down.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
         },
         {

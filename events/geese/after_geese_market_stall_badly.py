@@ -65,9 +65,9 @@ EVENT = {
             "failure": "They catch you and keep the mug.",
             "critical_failure": "The whole market honks, the mug smashes and you pay for the stall.",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": "-S", "stress": 20},
             "checks": {"fitness": 1},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -110},
             "standing": {
                 "success": {"geese": "-1"},
                 "mild_success": {"geese": "-1"},

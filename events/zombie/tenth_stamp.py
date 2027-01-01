@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "You drink it by mistake in the dark and spend a very grey, very unwell week.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+XS"},
+            "failure_effects": {"health": -20, "stress": "+XS"},
         },
     ],
 }

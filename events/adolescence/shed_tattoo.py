@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "The pigeon flies away completely, leaving a pigeon-shaped bald patch and a very sore arm.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S", "money": "-S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
         {
             "label": "Ask for something cooler",
@@ -41,7 +41,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "money": "-S"},
-            "failure_effects": {"health": "-M", "happiness": "-S"},
+            "failure_effects": {"health": -20, "happiness": "-S"},
         },
         {
             "label": "Draw it on in biro instead",

@@ -35,6 +35,7 @@ EVENT = {
                     "failure": "Halfway through you break into one of Brenda's kicks. You surface coughing and the music stops.",
                 },
             ],
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Explain it's a mistake",

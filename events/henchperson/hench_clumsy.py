@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "You demonstrate a dive roll into the hedge and stay there for an hour. {hench} takes photos. Less loyal.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"health": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"flags": ["hench_loyalty_up"]},
             "failure_sets": {"flags": ["hench_loyalty_down"]},
         },
@@ -64,7 +64,7 @@ EVENT = {
             "critical_failure": "{hench} rolls down the hill in their bubble wrap and into the duck pond. They float, and they look very betrayed.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {

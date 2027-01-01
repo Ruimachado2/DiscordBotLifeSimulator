@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You're asked to say grace and burst gently into smoke. You leave under a tablecloth.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+XS"},
+            "failure_effects": {"health": -20, "stress": "+XS"},
         },
         {
             "label": "Give her a drawer",

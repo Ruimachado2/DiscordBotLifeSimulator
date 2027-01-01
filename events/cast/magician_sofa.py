@@ -75,7 +75,7 @@ EVENT = {
             "checks": {"intelligence": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"cast": {"magician": "+1"}},
             "failure_sets": {"cast": {"magician": "-1"}},
         },
@@ -117,7 +117,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+M",

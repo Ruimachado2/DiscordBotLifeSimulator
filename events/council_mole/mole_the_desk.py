@@ -104,6 +104,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "choice_sets": {"flags": _DONE},
             "sets": {"flags": ["member_council"]},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Run it from the inside",

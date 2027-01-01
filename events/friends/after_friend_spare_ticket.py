@@ -36,7 +36,7 @@ EVENT = {
             "failure": "Both pull a short one. Nobody can explain it.",
             "critical_failure": "While they argue over the straws, the cake slides off the plate on to the floor.",
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Judge it on merit",

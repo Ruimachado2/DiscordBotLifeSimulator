@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "The nest blocks the plughole and floods the landing.",
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -170},
         },
         {
             "label": "Let it stay until spring",

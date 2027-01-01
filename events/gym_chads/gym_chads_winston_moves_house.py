@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "The sofa goes through the banisters. Winston cries, then you do.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"rep": {"gym_chads": "+2"}},
         },
         {

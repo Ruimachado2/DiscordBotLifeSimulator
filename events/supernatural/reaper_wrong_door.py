@@ -22,7 +22,7 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"health": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Lost a game of snap to Death himself",
         },
         {
@@ -96,7 +96,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
         },

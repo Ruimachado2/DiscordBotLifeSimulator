@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The barista thought you were the one flirting, and says so loudly.",
             "critical_failure": "You trip on the step and throw cold coffee over the health inspector.",
             "effects": {"stress": "-M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
         },
         {

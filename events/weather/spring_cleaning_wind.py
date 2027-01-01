@@ -14,13 +14,14 @@ EVENT = {
             "mild_failure": "The line snaps once.",
             "failure": "It rains the moment the last peg goes on.",
             "critical_failure": "The line, the post and the whole wet load come down on you.",
+            "critical_failure_effects": {"health": -25},
             "effects": {
                 "happiness": "+L",
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+M",
+                "health": -15,
+                "stress": 20,
             },
             "money_gained": {
                 "critical_success": "+S",
@@ -79,7 +80,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "happiness": "-S",
             },
             "money_gained": {
@@ -99,7 +100,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "happiness": "-S",
             },
             "money_gained": {

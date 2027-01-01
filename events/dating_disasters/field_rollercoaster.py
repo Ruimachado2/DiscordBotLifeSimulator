@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
             "sets": {"partner": "dating"},
             "deadly": "Went round Farmer Gill's loop-the-loop and just kept going",
             "critical_success_sets": {"flags": ["mood_in_love"]},
@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "The back car uncouples and rolls three miles to the next village. Your date gets out in Lower Snoddington and stays there.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "sets": {"partner": "dating"},
         },
         {

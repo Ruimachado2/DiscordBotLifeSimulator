@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "They try to take you instead of Daisy, to see what you're like. You're back by midnight, very cross.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"mild_failure": "-XS"},
         },
         {

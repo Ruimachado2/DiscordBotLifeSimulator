@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Out-jogged by a haunted treadmill",
         },
         {
@@ -74,7 +74,8 @@ EVENT = {
             "mild_success": "Fine, though the treadmill's display reads COWARD the whole time.",
             "mild_failure": "The bike's seat is mysteriously warm. You don't stay long.",
             "failure": "The bike starts going uphill on its own. You've upset the whole gym.",
-            "critical_failure": "The bike and the treadmill race each other with you on the bike. You lose.",
+            "critical_failure": "The bike and the treadmill race each other with you on the bike. You lose, over the handlebars and through the vending machine.",
+            "critical_failure_effects": {"health": -30},
             "effects": {"fitness": "+S", "stress": "-S"},
         },
     ],

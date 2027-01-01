@@ -22,12 +22,13 @@ EVENT = {
         {
             "label": "Accept the refund",
             "description": "See what it has brought.",
-            "critical_success": "It drops a gold ring at your feet. The owner is traced and rewards you handsomely.",
+            "critical_success": "It drops a gold ring at your feet. The owner is traced and rewards you with a very generous sum.",
             "success": "A perfectly good umbrella. Call it square.",
             "mild_success": "Half a packet of mints, unopened.",
             "mild_failure": "It's a single sock, wet.",
             "failure": "It's a crab, very much awake.",
             "critical_failure": "It's a parking ticket, and somehow it has your name on it now.",
+            "critical_success_effects": {"money": 300},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
             "money_gained": {"critical_success": "+M"},
@@ -57,7 +58,7 @@ EVENT = {
             "failure": "It leaves its opinion all over the pane.",
             "critical_failure": "It gets in through the bathroom instead and eats your tea.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "It's a wheel of the very hard cheese. The extra-mature one. The heavy one.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Flattened by forty wheels of mature cheddar",
         },
         {
@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Mistimed a jump over a runaway cheese",
         },
         {
@@ -67,10 +67,12 @@ EVENT = {
             "mild_success": "You save one wheel. He hugs you. It's a strong hug and he smells of cheese.",
             "mild_failure": "You save nothing, but you get a lot of thanks for trying.",
             "failure": "You trip and bring down the honey stall as well. You're not popular.",
-            "critical_failure": "The cheese man thinks you tipped the stall over. So does the local paper.",
+            "critical_failure": "The cheese man thinks you tipped the stall over. So does the local paper. You pay for every wheel you didn't touch.",
+            "critical_failure_effects": {"social": -30},
+            "money_lost": {"critical_failure": -80},
             "checks": {"social": 1, "fitness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "money_gained": {"success": "+S"},
         },
         {

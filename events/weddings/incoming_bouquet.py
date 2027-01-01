@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "critical_success_sets": {"flags": ["mood_pumped"]},
             "money_lost": {"critical_failure": "-S"},
             "deadly": "Dived for a bouquet and simply never stopped",

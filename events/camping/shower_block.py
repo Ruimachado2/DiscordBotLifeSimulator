@@ -22,12 +22,11 @@ EVENT = {
                 "health": "+S",
                 "happiness": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -70},
             "failure_sets": {
                 "flags": ["mood_soggy"],
             },
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Take your sweet time",
@@ -47,6 +46,7 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_humiliated"],
             },
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Swim in the stream instead",
@@ -56,7 +56,7 @@ EVENT = {
             "mild_success": "Cold, weedy and technically a wash.",
             "mild_failure": "You come out dirtier than you went in.",
             "failure": "A frog takes offence at your technique and you're splashed out of the stream.",
-            "critical_failure": "The current takes your towel, your clothes and your shoes to the next village.",
+            "critical_failure": "The current takes your towel, your clothes and your shoes to the next village, then takes you over the mill wheel. It goes round three times with you on it. The campsite adds a sign.",
             "checks": {
                 "fitness": 1,
             },
@@ -66,7 +66,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "sets": {
                 "rep": {
@@ -93,6 +93,7 @@ EVENT = {
                     "failure": "You tell the frogs you've been in colder. A frog takes offence and splashes you out.",
                 },
             ],
+            "deadly": "Went for a dip and kept going",
         },
     ],
 }

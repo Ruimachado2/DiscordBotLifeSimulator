@@ -43,7 +43,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             # Grounded until thirty: no events for the missing years, and
             # nothing left in the tank (the next card, dog_lawyer_thirty.py,
             # is the day it ends).

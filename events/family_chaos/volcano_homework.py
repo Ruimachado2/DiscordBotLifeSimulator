@@ -67,7 +67,8 @@ EVENT = {
             "mild_success": "It won't fit through the classroom door, but it's admired from the corridor.",
             "mild_failure": "It never goes off.",
             "failure": "It goes off in the car park early.",
-            "critical_failure": "The school is evacuated, and {child} is delighted.",
+            "critical_failure": "The school is evacuated, apart from you, who went back to admire it. You're now under three tonnes of papier-mache. {child} gets top marks.",
+            "deadly": "Buried under a homework volcano of their own design",
             "effects": {
                 "happiness": "+L",
                 "stress": "+S",
@@ -78,7 +79,7 @@ EVENT = {
                 "intelligence": 1,
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
         {

@@ -30,7 +30,7 @@ EVENT = {
             "effects": {"money": "+L"},
             "checks": {"intelligence": 1},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -230},
         },
         {
             "label": "Get the spirit board out and thank him",

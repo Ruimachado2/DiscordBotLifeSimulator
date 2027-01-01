@@ -25,10 +25,11 @@ EVENT = {
             "mild_success": "The doors open on a corridor. You walk it, feel faintly calm and come back with a slightly better mood.",
             "mild_failure": "The doors open on a carpeted void with a single stapler. You say hello. The stapler doesn't.",
             "failure": "The doors open on a meeting that's already in progress. They all look at you. You are late.",
-            "critical_failure": "The doors open on a floor full of your old performance reviews. They have all been annotated.",
+            "critical_failure": "The doors open on the thirteenth floor and you step out confidently. The building hasn't got one. It's a long way down past twelve floors of colleagues, several of whom wave.",
             "performance_lost": {"failure": "-S"},
             "checks": {"intelligence": -1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "deadly": "Stepped out on a floor that wasn't there",
         },
         {
             "label": "Take the stairs",

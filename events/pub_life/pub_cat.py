@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "You're there until Sunday. Your legs file a complaint.",
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Stand up holding the cat",
@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S", "social": "-S"},
+            "failure_effects": {"health": -15, "social": "-S"},
             "money_lost": {"critical_failure": "-S"},
         },
         {

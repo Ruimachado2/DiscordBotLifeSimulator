@@ -55,11 +55,12 @@ EVENT = {
             "mild_success": "You doze until a gull lands on your stomach.",
             "mild_failure": "You sunburn one side only.",
             "failure": "You sink straight through the canvas and have to be pulled out.",
-            "critical_failure": "You wake with the tide round your ankles and the takings bobbing towards France, to be paid back by you.",
+            "critical_failure": "The deckchair folds shut with you in it, snap, like a sandwich. The tide comes in, takes the chair, and you with it. The takings wash up on Tuesday.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L"},
             "money_lost": {"critical_failure": "-S"},
             "money_gained": {"critical_success": "+S"},
+            "deadly": "Folded up in a deckchair as the tide came in",
         },
     ],
 }

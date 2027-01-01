@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "The beanbag swallows you. It takes Clive and two security guards an hour to find you.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Volunteer for the Sofa Cannon",
@@ -70,7 +70,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
             "sets": {"flags": ["has_job"], "income": "+3"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fired from a cannon at a sofa that wasn't there",
         },
     ],

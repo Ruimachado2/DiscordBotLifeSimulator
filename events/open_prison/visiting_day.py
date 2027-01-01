@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "He delivers it to the town crier. It was quite personal.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

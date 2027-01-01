@@ -25,10 +25,11 @@ EVENT = {
             "mild_success": "You shift half, mostly to people who think it's marmalade.",
             "mild_failure": "A woman spreads it on toast in front of the queue.",
             "failure": "The sun comes out and the whole stock turns to soup.",
-            "critical_failure": "You demonstrate on your own head and the bees arrive in numbers.",
+            "critical_failure": "You demonstrate on your own head and every bee in the county arrives. They carry you off, and the barber sells out in your memory.",
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "deadly": "Sold honey balm to every bee in the county",
         },
         {
             "label": "Read out the ingredients honestly",

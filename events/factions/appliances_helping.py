@@ -70,7 +70,7 @@ EVENT = {
             "critical_failure": "As you reach for the last plug, every light in the house flickers at once. Message received.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"rep": {"appliances": "-2"}},
             "money_lost": {"failure": "-S"},
         },

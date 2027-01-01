@@ -32,6 +32,7 @@ EVENT = {
             "money_gained": {"critical_success": "+M"},
             "effects": {"happiness": "+M"},
             "failure_effects": {"social": "-M", "health": "-XS"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Ask for the old menu back",

@@ -14,12 +14,13 @@ EVENT = {
             "mild_success": "You get the sausage rolls but lose the good sandwiches.",
             "mild_failure": "You're caught with your hand under the cling film.",
             "failure": "Your towering plate collapses down the front of you.",
+            "critical_failure_effects": {"health": -15},
             "critical_failure": "You trip and take the whole trestle table with you. There is a charge for the china.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
             "critical_success_sets": {"flags": ["mood_smug"]},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -110},
             "text_variants": [
                 {
                     "conditions": {

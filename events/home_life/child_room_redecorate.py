@@ -61,8 +61,8 @@ EVENT = {
                 "fitness": 1,
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+M",
+                "health": -15,
+                "stress": 20,
             },
         },
         {

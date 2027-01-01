@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"stress": "-M", "health": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Forgot the clocks went forward. The sunrise was very punctual",
         },
         {
@@ -122,7 +122,7 @@ EVENT = {
             },
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": "+M"},
         },
     ],
 }

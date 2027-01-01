@@ -27,6 +27,7 @@ EVENT = {
             "mild_success": "You keep it, amid tutting.",
             "mild_failure": "A walking stick is placed pointedly by your foot.",
             "failure": "You're ignored for a month.",
+            "critical_failure_effects": {"social": -20},
             "critical_failure": "The queue stages a coup and carries you out of the door.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},

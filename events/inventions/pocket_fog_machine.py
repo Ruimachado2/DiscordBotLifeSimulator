@@ -37,6 +37,7 @@ EVENT = {
                     "critical_failure": "{neighbour} has a torch ready. They've seen this sort of thing before.",
                 }
             ],
+            "critical_failure_effects": {"social": -30, "stress": 25},
         },
         {
             "label": "Spook the neighbours",
@@ -96,6 +97,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "social": "+XS"},
             "failure_effects": {"money": "-S"},
+            "money_lost": {"critical_failure": -220},
         },
         {
             "label": "Vanish from Gary",

@@ -60,13 +60,14 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {
             "label": "Carry it down and open it over tea",
             "description": "Do it properly.",
             "critical_failure": "You drop it on the stairs. Something inside says 'oi', and then nothing ever again.",
+            "critical_failure_effects": {"happiness": -35},
             "failure": "The lid sticks, the tea spills and you both end up on the carpet.",
             "mild_failure": "You open it and find sixty years of someone else's receipts. You read them all.",
             "mild_success": "A wind-up gramophone and one record. The song is called 'Reg's Waltz'. It's all right.",

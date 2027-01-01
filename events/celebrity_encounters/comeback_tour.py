@@ -33,8 +33,8 @@ EVENT = {
                 "money": "+M",
             },
             "failure_effects": {
-                "health": "-M",
-                "stress": "+M",
+                "health": -20,
+                "stress": 20,
             },
         },
         {

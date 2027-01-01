@@ -19,10 +19,11 @@ EVENT = {
             "mild_failure": "You try Sandra's pose. It's designed for four legs. You fall over sideways.",
             "failure": "Sandra headbutts you in the bottom for poor form. The class pretends not to see.",
             "critical_failure": "You do a backbend and get stuck. Sandra eats your shoelaces while you wait for help.",
+            "critical_failure_effects": {"health": -20},
             "checks": {"fitness": 1},
             "money_lost": {"mild_success": "-XS"},
             "effects": {"fitness": "+S", "stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -61,11 +62,12 @@ EVENT = {
             "mild_success": "A draw. Sandra glares but lets you off. You share her hay at the break.",
             "mild_failure": "Sandra balances on one hoof on a chair. You can't compete with that.",
             "failure": "Sandra knocks you over just as you're winning. The judges (the committee) say it's fair.",
-            "critical_failure": "You lose, wobble, and fall through the stage curtain. Sandra stands on top of you in victory.",
+            "critical_failure": "You lose, wobble and go backwards off the stage, through the curtain and into the orchestra pit. Sandra peers over the edge, still on one hoof.",
+            "deadly": "Lost a balance-off with a goat at a great height",
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {

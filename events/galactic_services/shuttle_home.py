@@ -84,7 +84,7 @@ EVENT = {
             "critical_failure": "You hide in the luggage hold, and are loaded on the wrong shuttle. It's heading for a different galaxy, and you only just get off.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"place": "home", "flags": ["escaped_galactic_services"]},
         },
         {

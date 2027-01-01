@@ -93,6 +93,7 @@ EVENT = {
             "critical_failure": "The frogs and the committee unite for the first time, against you.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+M"},
+            "critical_failure_effects": {"social": -35},
         },
     ],
 }

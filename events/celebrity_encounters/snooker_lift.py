@@ -38,7 +38,7 @@ EVENT = {
             "mild_success": "You eat the sausage roll. It's only a little flat, and tastes of pocket.",
             "mild_failure": "It turns out to be a sausage roll from last Tuesday. You're quiet for some time.",
             "failure": "Dennis explains the roll is a good-luck charm and you've eaten it. He is polite, which is worse.",
-            "critical_failure": "The sausage roll disagrees with you completely. The lift is a poor place for it.",
+            "critical_failure": "A large flake of pastry goes down the wrong way. Dennis knows only snooker first aid, and pots you gently in the back with the cue.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
@@ -47,7 +47,8 @@ EVENT = {
             ],
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
+            "deadly": "Choked on a world champion's sausage roll",
         },
         {
             "label": "Ask for tips on staying calm",
@@ -76,6 +77,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Juggle to pass the time",
@@ -88,7 +90,7 @@ EVENT = {
             "critical_failure": "The sausage roll goes through the hatch in the roof and is never seen again.",
             "conditions": {"experiences": ["juggling"]},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

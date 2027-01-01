@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S"},
             "difficulty": "hard",
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"failure": "-S"},
             "text_variants": [
                 {

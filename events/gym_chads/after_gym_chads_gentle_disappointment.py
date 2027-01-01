@@ -34,7 +34,7 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+XS"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -170},
         },
         {
             "label": "Promise to come on Fridays",

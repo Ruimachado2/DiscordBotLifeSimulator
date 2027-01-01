@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Walked out to a smug duck on thin ice",
             "sets": {"personality": {"daring": "+1"}},
             "failure_sets": {"personality": {"daring": "-1"}},
@@ -84,7 +84,7 @@ EVENT = {
                 },
             ],
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Warm a path across with the forever-warm pebble",

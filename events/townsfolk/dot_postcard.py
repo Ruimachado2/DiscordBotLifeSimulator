@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Send a card",

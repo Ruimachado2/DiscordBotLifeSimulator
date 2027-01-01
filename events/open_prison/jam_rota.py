@@ -15,11 +15,12 @@ EVENT = {
             "mild_success": "It's more of a sauce, but it's a good sauce.",
             "mild_failure": "It catches a bit. Soft Pauline looks out to sea.",
             "failure": "It sets in the pan, with the spoon in it, upright, for ever.",
-            "critical_failure": "It boils over and takes the good lino with it. The lino comes out of your wages.",
+            "critical_failure": "You stir so hard that the paddle takes you in with it. It's a rolling boil. The batch is labelled with your name, and Governor Thrupp is Disappointed.",
             "checks": {"fitness": 1},
             "effects": {"money": "+S", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "deadly": "Fell into the prison jam vat",
         },
         {
             "label": "Suggest a new flavour",
@@ -32,7 +33,7 @@ EVENT = {
             "critical_failure": "You've insulted damsons in front of damson people. You eat alone, on dry toast.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
         },
         {
             "label": "Smuggle out a few jars",
@@ -47,8 +48,9 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
+            "critical_failure_effects": {"happiness": -30},
         },
     ],
 }

@@ -22,6 +22,7 @@ EVENT = {
             "mild_success": "The fine drops to £30 on a technicality.",
             "mild_failure": "You are asked for more evidence. You send a photo of your car on the drive and a thumbs-up.",
             "failure": "Your appeal is lost, then found, then lost again. The fine is the same.",
+            "money_lost": {"critical_failure": -90},
             "critical_failure": "Your appeal is rejected and the fine doubles. It also includes a fine for 'tone'.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},

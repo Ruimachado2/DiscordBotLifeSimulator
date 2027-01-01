@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "sets": {"rep": {"geese": "+2"}},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "critical_failure_sets": {"rep": {"geese": "-2"}},
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The procession halts outside and stays until you come out in your slippers to apologise.",
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

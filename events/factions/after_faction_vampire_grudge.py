@@ -49,7 +49,7 @@ EVENT = {
             "failure": "A different, less polite friend of his slips in and eats your supper.",
             "critical_failure": "You wake with a stiff neck, two marks and an empty biscuit tin.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "conduct": "kind",
             "standing": {
                 "critical_success": {"vampires": "+3"},

@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "You get one decent scream and a lot of polite waves. Ray says there's promise there.",
             "mild_failure": "You jump out at an empty car, repeatedly, with great commitment.",
             "failure": "A pensioner hits you with her handbag, then asks for Ray to complain about the quality of the skeleton.",
-            "critical_failure": "You jump out, get caught on the track and are pushed round the whole ride on the front of a car, apologising.",
+            "critical_failure": "You leap out shouting 'Boo!' onto the track. The next car is not the least bit frightened, and doesn't stop. You join the ride's cast permanently.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "money": "+XS"},
             "text_variants": [
@@ -41,6 +41,7 @@ EVENT = {
                     "failure": "You wait for a spotlight that isn't coming, step out late and get a handbag for it.",
                 },
             ],
+            "deadly": "Run over by the ghost train",
         },
         {
             "label": "Fix the train",
@@ -55,6 +56,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"intelligence": "+S", "money": "+S"},
             "failure_sets": {"flags": ["mood_electrified"]},
+            "critical_failure_effects": {"stress": 30, "social": -20},
         },
         {
             "label": "Stay in your car",

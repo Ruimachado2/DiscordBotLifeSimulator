@@ -32,6 +32,7 @@ EVENT = {
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"fitness": 1},
             "conduct": "kind",
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Show off instead",

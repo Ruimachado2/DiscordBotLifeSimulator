@@ -20,7 +20,8 @@ EVENT = {
             "mild_success": "You come third, which is respectable, and you only clip one bin on the way.",
             "mild_failure": "Your chair has a wobbly wheel and spins you in slow circles while the others pass. You finish last, quite dizzy.",
             "failure": "You hit the fire extinguisher at speed and it goes off. Everyone is covered in foam and you are covered in apologies.",
-            "critical_failure": "You steer into the lift doors just as they open and arrive in the lobby in front of the managing director, still seated, still pointing.",
+            "deadly": "Steered a swivel chair into an open lift shaft, still pointing",
+            "critical_failure": "You steer into the lift doors just as they open onto no lift. You go down the shaft still seated, still pointing, and, on a technicality, win.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "text_variants": [

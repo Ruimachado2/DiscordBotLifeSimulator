@@ -65,6 +65,7 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "conduct": "honest",
             "standing": {"critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "intelligence": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Shrunk to the size of a crumb and hoovered up",
         },
         {

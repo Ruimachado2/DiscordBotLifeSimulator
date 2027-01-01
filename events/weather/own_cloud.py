@@ -30,7 +30,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "happiness": "-S",
             },
             "failure_sets": {
@@ -63,6 +63,7 @@ EVENT = {
             "mild_failure": "It takes the short cut.",
             "failure": "You slip in your own private puddle.",
             "critical_failure": "You run into a lamp post, and the cloud rains on you while you lie there.",
+            "critical_failure_effects": {"health": -30},
             "checks": {
                 "fitness": 1,
             },
@@ -71,7 +72,7 @@ EVENT = {
                 "fitness": "+L",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
         },
         {

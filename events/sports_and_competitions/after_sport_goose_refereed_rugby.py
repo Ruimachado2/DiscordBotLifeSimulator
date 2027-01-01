@@ -52,7 +52,7 @@ EVENT = {
             "failure": "You accidentally confess in honk.",
             "critical_failure": "You insult its mother in honk and are chased out of the shed.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"intelligence": 1},
             "standing": {"critical_success": {"geese": "+1"}, "critical_failure": {"geese": "-2"}},
         },

@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Lean into it",
@@ -49,7 +50,7 @@ EVENT = {
             "critical_failure": "He cries, you cry, and the phone autocorrects the tears.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Put the phone in a drawer",

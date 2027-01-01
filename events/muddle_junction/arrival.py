@@ -20,7 +20,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Study the timetable",

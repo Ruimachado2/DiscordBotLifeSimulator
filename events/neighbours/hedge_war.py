@@ -40,10 +40,11 @@ EVENT = {
             "mild_success": "Your hedge Clive looks great from the garden, but from the road it looks like a giant broccoli. Half the street gets the joke, which is enough.",
             "mild_failure": "Your topiary is decent, but a gust of wind gives it a wonky lean. Clive says it looks drunk. Clive is not wrong.",
             "failure": "You slip with the shears and turn your half into what can only be described as a hedge potato. Clive laughs so hard he falls off his chair.",
-            "critical_failure": "You get carried away with the electric shears and cut the whole hedge to the ground. Both topiaries are gone and Clive can now see into your kitchen.",
+            "critical_failure": "You get carried away with the electric shears and trim the very ladder you're standing on. You land head first in Clive's topiary, and that's your lot.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"},
             "standing": {"success": {"council": "+1"}},
+            "deadly": "Trimmed their own ladder while carving a hedge",
         },
         {
             "label": "Invite Clive round for tea",

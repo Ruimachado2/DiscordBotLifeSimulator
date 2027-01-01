@@ -45,7 +45,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Lost a one-sitting contest with a raffle tray",
         },
         {

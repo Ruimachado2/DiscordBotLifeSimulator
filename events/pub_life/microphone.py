@@ -19,7 +19,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"happiness": "-S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -130},
             "critical_success_sets": {"flags": ["mood_viral"]},
             "text_variants": [
                 {
@@ -83,6 +83,7 @@ EVENT = {
                     "failure": "It has been talking to a toaster you know. It plays the same song at you until you leave.",
                 },
             ],
+            "critical_failure_effects": {"social": -25, "happiness": -15},
         },
     ],
 }

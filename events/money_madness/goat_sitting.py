@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "He crashes another wedding. You are billed for a three-tier cake.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+S", "social": "+M", "happiness": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -150},
             "failure_effects": {"stress": "+XS", "health": "-XS"},
         },
         {

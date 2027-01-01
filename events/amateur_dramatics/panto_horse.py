@@ -50,6 +50,7 @@ EVENT = {
                     "failure": "You give it a trolley derby shove and the horse splits in the middle.",
                 }
             ],
+            "critical_failure_effects": {"health": -20, "social": -15},
         },
         {
             "label": "Fight for the front",

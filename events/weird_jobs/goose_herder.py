@@ -70,7 +70,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Herded geese across the dual carriageway at rush hour",
         },
         {
@@ -90,7 +90,7 @@ EVENT = {
                 "money": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "conditions": {
                 "flags": [

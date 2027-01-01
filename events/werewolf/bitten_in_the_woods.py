@@ -39,12 +39,13 @@ EVENT = {
             "mild_success": "You win, but your tent is shredded and you spend the night in a hedge. Still: no bite, no fur, no full moons.",
             "mild_failure": "You land one good blow before it nips your ankle, whimpers an apology and limps off. You're a werewolf now, with a bruise.",
             "failure": "The tent pole snaps. The creature bites you, apologises (somehow) and runs away. Your eyebrows are growing fast.",
+            "critical_failure_effects": {"health": -25, "happiness": -15},
             "critical_failure": "You trip over a guy rope and hit yourself with the tent pole. It bites you, mainly out of pity. You wake up hairy, sore and humiliated.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "money_lost": {"mild_success": "-S"},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "failure_sets": {"form": "werewolf"},
         },
         {
@@ -96,7 +97,7 @@ EVENT = {
             "critical_failure": "'Take me there,' it says, and bites to seal the deal.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "failure_sets": {"form": "werewolf"},
         },
         {

@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "failure_effects": {"health": -30, "happiness": "-S"},
             "deadly": "Drowned in custard, which honestly is how they'd have wanted it",
             "text_variants": [
                 {

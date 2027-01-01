@@ -14,7 +14,8 @@ EVENT = {
             "mild_success": "You shift an inch. The drip lands on the skirting board.",
             "mild_failure": "You tilt so far that people have to look at you sideways. They think it's deliberate.",
             "failure": "You tilt the wrong way, and it goes straight down your neck.",
-            "critical_failure": "The nail gives out. You land on one corner, and then on all the others.",
+            "critical_failure": "The nail gives out. You land face down in the attendant's mop bucket, and by the time he notices, you're an abstract.",
+            "deadly": "Fell off the gallery wall and straight into the mop bucket",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-M"},
@@ -30,7 +31,7 @@ EVENT = {
             "critical_failure": "It doesn't count. It's a painted roof.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "difficulty": "easy",
         },
         {

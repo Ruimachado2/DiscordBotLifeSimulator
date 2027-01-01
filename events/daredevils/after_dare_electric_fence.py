@@ -33,7 +33,7 @@ EVENT = {
             "failure": "A second horse appears in the story.",
             "critical_failure": "The farmer wants to know what you did to his horse.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "conduct": "honest",
         },
@@ -47,7 +47,7 @@ EVENT = {
             "failure": "You lean on the fence to do it. Very electric.",
             "critical_failure": "The whole herd wants one, individually.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "conduct": "kind",
         },
         {

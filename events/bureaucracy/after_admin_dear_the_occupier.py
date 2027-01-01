@@ -68,7 +68,7 @@ EVENT = {
             "failure": "He has you sign for having seen each one.",
             "critical_failure": "He reassigns you to the doorstep while he looks for his card.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
         },
     ],
 }

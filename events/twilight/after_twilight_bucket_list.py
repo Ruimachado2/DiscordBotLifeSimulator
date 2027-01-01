@@ -32,7 +32,7 @@ EVENT = {
             "failure": "You faint in the shop and come round with a leaflet.",
             "critical_failure": "It swells to the size of a plum, and you have to explain it to everybody.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_lost": {
                 "critical_success": "-S",
                 "success": "-S",

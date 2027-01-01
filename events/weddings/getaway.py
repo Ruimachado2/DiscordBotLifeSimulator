@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You lose control on the hill. They're found, eventually, in the duck pond.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "text_variants": [
                 {
                     "conditions": {

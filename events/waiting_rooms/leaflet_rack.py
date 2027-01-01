@@ -89,7 +89,7 @@ EVENT = {
                     "council": "-1",
                 }
             },
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

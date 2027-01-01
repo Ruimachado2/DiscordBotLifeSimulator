@@ -38,6 +38,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Confess it was all made up",

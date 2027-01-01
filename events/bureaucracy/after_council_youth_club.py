@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You go on so long that the paper hats droop.",
             "critical_failure": "You lean on the ping-pong table and the phone book gives way.",
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "standing": {"critical_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
         },

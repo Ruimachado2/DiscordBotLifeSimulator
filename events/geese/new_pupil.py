@@ -35,10 +35,11 @@ EVENT = {
             "mild_success": "You get away with it, though your answers include two honks.",
             "mild_failure": "You copy its name at the top as well.",
             "failure": "Your teacher spots the muddy print you carefully traced.",
+            "critical_failure_effects": {"social": -25},
             "critical_failure": "The goose sees, stands on its chair and denounces you to the whole class at full volume.",
             "conduct": "shifty",
             "effects": {"academics": "+M"},
-            "failure_effects": {"academics": "-M", "stress": "+M"},
+            "failure_effects": {"academics": "-M", "stress": 20},
             "critical_failure_sets": {"rep": {"geese": "-2"}},
         },
         {
@@ -53,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"academics": "+L", "intelligence": "+M"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
         },
     ],
 }

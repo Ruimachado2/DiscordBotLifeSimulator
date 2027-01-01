@@ -64,7 +64,7 @@ EVENT = {
             "failure": "You fall out showing off.",
             "critical_failure": "The hammock dumps you on the table, right in front of them, with great satisfaction.",
             "effects": {"health": "+S", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "conduct": "selfish",
             "standing": {"failure": {"neighbours": "-1"}},
         },

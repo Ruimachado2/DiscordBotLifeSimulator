@@ -19,7 +19,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "failure_effects": {"happiness": -20, "stress": 20},
         },
         {
             "label": "Sit in the front row",
@@ -33,7 +33,7 @@ EVENT = {
             "difficulty": "easy",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Correct them loudly",

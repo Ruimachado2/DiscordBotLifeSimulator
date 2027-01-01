@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "She reads your ticket first, winces, and pulls down a little blind.",
             "money_gained": {"critical_success": "+XS"},
             "effects": {"money": "-XS", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "fair_something_round"}]},
@@ -73,7 +73,7 @@ EVENT = {
             "critical_failure": "You nudge the machine, the alarm goes off, and the whole arcade watches you be told off.",
             "difficulty": "hard",
             "effects": {"money": "+S"},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": 15, "happiness": "-S"},
             "money_lost": {"failure": "-S"},
         },
     ],

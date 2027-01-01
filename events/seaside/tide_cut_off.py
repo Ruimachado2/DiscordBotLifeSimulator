@@ -13,22 +13,20 @@ EVENT = {
             "mild_success": "Wet to the middle and grumbling.",
             "mild_failure": "You lose a shoe to the sea.",
             "failure": "You're knocked flat and come up with a mouthful of bay and no loose change.",
-            "critical_failure": "The current takes you, your shoes and your phone on a long tour.",
+            "critical_failure": "The current takes you, your shoes, your wallet and your phone on a long tour, and brings back only you, somewhat battered.",
+            "critical_failure_effects": {"health": -20},
             "effects": {
                 "fitness": "+S",
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
-                "stress": "+S",
+                "health": -20,
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+XS",
             },
-            "money_lost": {
-                "failure": "-S",
-                "critical_failure": "-M",
-            },
+            "money_lost": {"failure": "-S", "critical_failure": -180},
             "difficulty": "hard",
             "checks": {
                 "fitness": 1,
@@ -72,7 +70,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
                 "stress": "+S",
             },
             "money_gained": {
@@ -90,13 +88,14 @@ EVENT = {
             "mild_success": "You get up, minus the seat of your trousers.",
             "mild_failure": "You reach a ledge and stay there a while.",
             "failure": "You slide back down on your front.",
-            "critical_failure": "You fall from halfway and land right back beside the crab, very hard.",
+            "critical_failure": "You get nearly to the top, grab a tuft of grass and the grass comes too. It's all the way down. The crab moves aside just in time.",
+            "deadly": "Fell off the cliff in full view of an unhelpful crab",
             "effects": {
                 "fitness": "+L",
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-L",
+                "health": -25,
             },
             "difficulty": "hard",
             "checks": {

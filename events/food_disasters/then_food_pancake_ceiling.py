@@ -33,9 +33,10 @@ EVENT = {
             "mild_success": "A fine supper, although the lemon runs out early.",
             "mild_failure": "Everyone expects you to do the cooking. All of it.",
             "failure": "Three more pancakes end up on your ceiling.",
-            "critical_failure": "The frying fat catches and the Golden One looks down on a great deal of smoke.",
+            "critical_failure": "The frying fat catches, the Golden One comes unstuck in the heat and lands flat over your face. You are served, with lemon, at your own wake.",
             "effects": {"happiness": "+M", "social": "+M", "stress": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "deadly": "Overdid the frying at a pancake supper",
         },
         {
             "label": "Keep it to a silent hour",
@@ -47,7 +48,7 @@ EVENT = {
             "failure": "Your neck locks halfway through.",
             "critical_failure": "Someone snores so loudly that the pancake is seen to tremble.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "money_gained": {"critical_success": "+S"},
         },
         {
@@ -61,7 +62,7 @@ EVENT = {
             "critical_failure": "The whole batch prints as a blank beige circle and you pay for the lot.",
             "effects": {"money": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -120},
         },
     ],
 }

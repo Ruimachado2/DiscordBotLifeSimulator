@@ -61,7 +61,7 @@ EVENT = {
             "failure": "She hangs it facing your front window.",
             "critical_failure": "She drops it, blames you, and sends a bill in green ink.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "honest",
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-M"},

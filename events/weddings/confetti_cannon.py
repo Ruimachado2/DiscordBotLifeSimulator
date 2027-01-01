@@ -54,7 +54,7 @@ EVENT = {
             "conduct": "shifty",
             "failure_effects": {
                 "happiness": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {

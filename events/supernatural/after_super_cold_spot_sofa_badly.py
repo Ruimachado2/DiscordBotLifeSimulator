@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You catch a shocking cold.",
             "critical_failure": "You wake at dawn frozen in the shape of someone sitting very firmly.",
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "checks": {"health": 1},
         },
         {

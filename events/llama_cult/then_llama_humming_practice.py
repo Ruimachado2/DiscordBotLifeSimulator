@@ -32,7 +32,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Form a band together",

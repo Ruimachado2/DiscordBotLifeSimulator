@@ -41,7 +41,7 @@ EVENT = {
             "money_lost": {"failure": "-XS"},
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Ask someone younger",

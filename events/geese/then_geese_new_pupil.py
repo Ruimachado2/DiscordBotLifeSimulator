@@ -50,7 +50,7 @@ EVENT = {
             "failure": "Something in them is damp.",
             "critical_failure": "The goose takes it you think it can be bought, and stops speaking to you.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
             "money_lost": {
                 "critical_success": "-S",

@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"happiness": "-M"},
+            "failure_effects": {"happiness": -20},
             "sets": {"cast": {"rival": "-1"}},
             "failure_sets": {"cast": {"rival": "-1"}},
         },

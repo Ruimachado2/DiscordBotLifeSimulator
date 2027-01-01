@@ -47,8 +47,8 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
             "difficulty": "hard",
-            "failure_effects": {"health": "-S"},
-            "money_lost": {"critical_failure": "-S"},
+            "failure_effects": {"health": -15},
+            "money_lost": {"critical_failure": -110},
         },
         {
             "label": "Take it to the surgery",

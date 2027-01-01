@@ -74,7 +74,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "sets": {
                 "cast": {

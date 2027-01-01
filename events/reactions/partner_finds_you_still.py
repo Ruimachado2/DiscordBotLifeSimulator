@@ -33,7 +33,7 @@ EVENT = {
             "critical_failure": "They think of soup. They go home and make soup.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "difficulty": "hard",
         },
         {

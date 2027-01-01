@@ -59,8 +59,8 @@ EVENT = {
                 "fitness": "+XS",
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+S",
+                "health": -15,
+                "stress": 15,
             },
             "text_variants": [
                 {
@@ -78,23 +78,26 @@ EVENT = {
                     "failure": "You flap so hard the pondweed crown comes off. Bareheaded, you're just a person, and they call for more.",
                 },
             ],
+            "critical_failure_effects": {"health": -20, "social": -20},
         },
         {
             "label": "Offer them the pitch",
             "description": "Some fights aren't worth it.",
-            "critical_success": "They're moved by your manners and leave a single golden-looking egg cup, which a collector buys.",
+            "critical_success": "They're moved by your manners and leave a single golden egg cup, which a collector snaps up for far more than any egg cup should fetch.",
             "success": "They accept gravely. The warden gives you a much better pitch.",
             "mild_success": "You move beside the bins. It's peaceful, if fragrant.",
             "mild_failure": "They accept the pitch, and then your chair.",
             "failure": "They take the pitch, the tent and your good socks.",
             "critical_failure": "They assume you come with it, and make you fetch water until Sunday.",
             "difficulty": "easy",
+            "critical_success_effects": {"money": 200},
             "effects": {
                 "stress": "-S",
             },
             "money_gained": {
                 "critical_success": "+S",
             },
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Have a word in honk",

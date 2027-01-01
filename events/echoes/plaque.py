@@ -15,11 +15,12 @@ EVENT = {
             "mild_success": "A man takes your photo, but he only wanted the goose. You're in it, though.",
             "mild_failure": "You pose until your bus comes. Nobody else comes.",
             "failure": "The rope catches you round the ankles. That's in the photograph too.",
-            "critical_failure": "You lean on it. It comes off in your hand, and so does some of the wall. The goose writes something down.",
+            "critical_failure": "You lean on it. The plaque holds; the wall does not. It comes down on top of you, and the goose writes something short.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
             "standing": {"critical_failure": {"geese": "-1"}},
+            "deadly": "Flattened by a commemorative wall",
         },
         {
             "label": "Ask for the wording to be changed",
@@ -50,6 +51,7 @@ EVENT = {
             "effects": {"money": "+M"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"failure": "-S"},
+            "critical_failure_effects": {"happiness": -25},
         },
     ],
 }

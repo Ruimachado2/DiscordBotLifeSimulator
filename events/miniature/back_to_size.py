@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-M"},
             "sets": {"form": "human", "cast": {"scientist": "+1"}},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Stay small a while longer",

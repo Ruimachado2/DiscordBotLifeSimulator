@@ -65,9 +65,7 @@ EVENT = {
                 "money": "-S",
             },
             "difficulty": "hard",
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -230},
             "sets": {
                 "flags": [
                     "-disaster_damp",

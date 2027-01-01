@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "The village crier announces it, with a bell.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "+S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
             "conditions": {"partner": ["dating", "married"]},
             "sets": {"lovers": "+1", "flags": ["lover_thimbledown"]},
         },

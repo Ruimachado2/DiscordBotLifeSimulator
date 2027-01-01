@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You demonstrate an answer. It does not go well. The neighbours call the police about the screaming.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M", "happiness": "-M"},
+            "failure_effects": {"stress": 20, "happiness": "-M"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": 15, "happiness": "-S"},
         },
     ],
 }

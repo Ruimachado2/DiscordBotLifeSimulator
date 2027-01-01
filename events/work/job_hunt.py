@@ -64,11 +64,12 @@ EVENT = {
             "mild_success": "You get the job and the gold coins, plus a faint glow in the dark. Your eyebrows are about half back.",
             "mild_failure": "The trial shift involves a shrink ray. You're the wrong size for a day, and the inventor decides you're 'not a good fit'. Literally.",
             "failure": "Your first task is testing the anti-gravity boots. You spend a week on the ceiling, and the job goes to someone who can reach the floor.",
+            "critical_failure_effects": {"health": -30},
             "critical_failure": "A self-buttering toaster blasts you across the workshop. You wake up in hospital with no eyebrows, no job and toast in your hair.",
             "checks": {"intelligence": 1, "academics": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["has_job"], "income": 13},
         },
         {

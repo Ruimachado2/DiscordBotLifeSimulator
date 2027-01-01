@@ -97,7 +97,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "social": "-XS",
             },
             "money_gained": {

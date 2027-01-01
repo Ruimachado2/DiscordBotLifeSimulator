@@ -61,7 +61,7 @@ EVENT = {
             "failure": "She takes the blankness personally.",
             "critical_failure": "She starts composing 'On the Blank' then and there, aloud.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
         },
     ],

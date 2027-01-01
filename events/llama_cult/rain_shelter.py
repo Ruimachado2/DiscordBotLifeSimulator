@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You run into Bartholomew, who is also wet and blames you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Borrow their umbrella",

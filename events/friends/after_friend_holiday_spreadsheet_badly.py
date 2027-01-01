@@ -36,7 +36,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
             "conduct": "kind",
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -210},
         },
         {
             "label": "Bring round a cake",
@@ -61,8 +61,9 @@ EVENT = {
             "failure": "Request declined, with comments from everyone.",
             "critical_failure": "You guess the password, delete tab five and are removed from the group chat.",
             "effects": {"intelligence": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "checks": {"social": 1},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

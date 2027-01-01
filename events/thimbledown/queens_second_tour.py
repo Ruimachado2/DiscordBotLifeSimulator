@@ -35,7 +35,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "critical_success_sets": {"flags": ["pocket_buttons"]},
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "They eat the picnic, the table and the mayor's lunch for a week.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "critical_success_sets": {"flags": ["pocket_buttons"]},
         },
         {

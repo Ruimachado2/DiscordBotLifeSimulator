@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "text_variants": [
                 {
                     "conditions": {"flags": ["spider_powers"]},
@@ -37,6 +37,7 @@ EVENT = {
                     "failure": "Halfway across the gap your stickiness picks its moment to stop. You land in a rose bush, which has opinions.",
                 },
             ],
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Take it slowly, one wall at a time",
@@ -49,7 +50,7 @@ EVENT = {
             "critical_failure": "The wall at number six is a lot looser than it looks. It comes with you.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Run it",
@@ -59,11 +60,12 @@ EVENT = {
             "mild_success": "You make nine walls before you jump down, panting and pleased.",
             "mild_failure": "You trip over a gnome at wall five. The gnome is fine.",
             "failure": "You miss the gap and land on someone's bin, which collapses beneath you.",
-            "critical_failure": "You run straight off the last wall into a delivery van that was parking. Nobody is cross, just amazed.",
+            "critical_failure": "You run straight off the last wall into the path of a delivery van that was not parking at all. The parcel was for you, which everyone agrees is the worst part.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
+            "deadly": "Ran out of garden wall",
         },
         {
             "label": "Hold the stopwatch instead",

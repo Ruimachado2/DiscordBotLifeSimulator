@@ -38,6 +38,7 @@ EVENT = {
             "conduct": "honest",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-XS"},
+            "critical_failure_effects": {"social": -30, "stress": 25},
         },
         {
             "label": "Claim the prize",

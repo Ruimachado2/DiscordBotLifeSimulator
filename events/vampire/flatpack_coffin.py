@@ -43,11 +43,12 @@ EVENT = {
             "mild_success": "It works, but it rocks like a boat. You get a bit seasick each morning.",
             "mild_failure": "You have one big piece left over. You don't know what it does. You're nervous about it.",
             "failure": "It looks like a coffin, but it's actually a very elaborate shoe rack.",
-            "critical_failure": "Dawn arrives and your coffin still has no lid. You sleep in a skip with an old door on top.",
+            "critical_failure": "Dawn arrives and your coffin still has no lid. You were fast asleep. By breakfast there's only a tidy heap of ash and a spare screw.",
+            "deadly": "Slept through sunrise in a coffin with no lid",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
         },
         {
             "label": "Hire a handyman",
@@ -60,7 +61,7 @@ EVENT = {
             "critical_failure": "Dave is a hunter on his day off. He recognises you at once, and charges double for the stake he 'forgot' in the hinges.",
             "checks": {"social": 1},
             "effects": {"money": "-M", "stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Sleep in the box it came in",
@@ -74,7 +75,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-M", "happiness": "-S"},
+            "failure_effects": {"health": -20, "happiness": "-S"},
         },
     ],
 }

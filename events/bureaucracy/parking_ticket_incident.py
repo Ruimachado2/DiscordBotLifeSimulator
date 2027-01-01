@@ -119,13 +119,13 @@ EVENT = {
                 "and your national anthem (a car horn)."
             ),
             "critical_failure": (
-                "Hatchbackia is invaded, annexed and towed. Your car is now a "
-                "province of Velmoravia and you need a visa to sit in it."
+                "Hatchbackia is invaded, annexed and towed. Your car is now a province of Velmoravia, you need a visa to sit in it and the release fee is enormous."
             ),
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
             "sets": {"rep": {"appliances": "+1"}},
             "failure_sets": {"flags": ["-item_car"]},
+            "money_lost": {"critical_failure": -240},
         },
         {
             "label": "Hide in the bakery",

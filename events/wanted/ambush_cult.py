@@ -35,6 +35,7 @@ EVENT = {
                     "success": "They recognise you as last ritual's volunteer and are more hurt than angry. You carry hay, say sorry to the llama, and you're no longer wanted.",
                 },
             ],
+            "critical_failure_effects": {"money": -190},
         },
         {
             "label": "Hum louder than them",
@@ -47,7 +48,7 @@ EVENT = {
             "critical_failure": "You hum so hard you faint. You wake up wearing a small golden crown. Nobody will explain.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "standing": {"failure": {"neighbours": "-1"}},
             "sets": {"flags": ["-wanted_cult"]},
         },
@@ -100,7 +101,7 @@ EVENT = {
             ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_effects": {"stress": 20, "health": "-XS"},
         },
         {
             "label": "Pull rank as High Acolyte",
@@ -173,7 +174,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+M",
             },
         },

@@ -64,7 +64,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
             "sets": {"rep": {"council": "+1"}},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": -15},
         },
         {
             "label": "Eat the biscuits and abstain",

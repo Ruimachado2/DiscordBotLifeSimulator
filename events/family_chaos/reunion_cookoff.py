@@ -24,7 +24,8 @@ EVENT = {
             "mild_success": "Your dish comes a respectable second, just behind Uncle Derek's potato salad, which is still a bit wet. Derek will mention it at every reunion forever.",
             "mild_failure": "Your dish is mostly cooked, apart from the middle, which is mostly frozen. The judges give you a polite 'participation' sticker.",
             "failure": "Your signature dish sets off every smoke alarm in a three-mile radius. The fire brigade arrive, taste it, and politely ask you to stop.",
-            "critical_failure": "Grandad offers to help with the blowtorch. Your dish, the barbecue and Aunt Gwendolyn's eyebrows are all gone in one bright second.",
+            "critical_failure": "Grandad offers to help with the blowtorch. Your dish, the barbecue, Aunt Gwendolyn's eyebrows and you are all gone in one bright second.",
+            "deadly": "Let Grandad help with the blowtorch",
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_florian_apron"]},

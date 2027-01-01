@@ -33,6 +33,7 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"rep": {"frogs": "+2"}},
             "failure_sets": {"rep": {"frogs": "-1"}, "flags": ["mood_soggy"]},
+            "critical_failure_effects": {"health": -20, "happiness": -15},
         },
         {
             "label": "Go and just listen",
@@ -45,7 +46,7 @@ EVENT = {
             "critical_failure": "It reads you its complaints, then makes you the new complaints officer.",
             "checks": {"stress": -1},
             "effects": {"intelligence": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"rep": {"frogs": "+1"}},
         },
         {

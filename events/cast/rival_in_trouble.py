@@ -90,6 +90,7 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "sets": {"cast": {"rival": "+2"}},
             "failure_sets": {"cast": {"rival": "-1"}},
+            "critical_failure_effects": {"social": -25},
         },
     ],
 }

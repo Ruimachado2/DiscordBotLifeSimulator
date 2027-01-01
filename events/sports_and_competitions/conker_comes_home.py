@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "It beats you so thoroughly that your pockets, shoes and bed are full of shells for a month.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+XS"},
+            "failure_effects": {"health": -15, "stress": "+XS"},
         },
         {
             "label": "Give it to a child",
@@ -61,10 +61,11 @@ EVENT = {
             "mild_success": "The kitchen smells of autumn for weeks.",
             "mild_failure": "It hums louder as it warms, and the neighbours knock.",
             "failure": "It goes off like a cork and takes the oven door with it.",
-            "critical_failure": "It comes out bigger. Much bigger. It would like a word.",
+            "critical_failure": "It comes out bigger. Much bigger. It breaks your oven on the way, which you must replace, and would like a word.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
+            "money_lost": {"critical_failure": -140},
         },
     ],
 }

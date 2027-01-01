@@ -60,10 +60,11 @@ EVENT = {
             "mild_success": "They look let down but understand.",
             "mild_failure": "They say you'll be fine and hand it over anyway.",
             "failure": "You drop it during the handover.",
-            "critical_failure": "You're put on candles instead and set fire to a napkin and your eyebrow.",
+            "critical_failure": "You're put on candles instead and light all ninety-three at once. Your eyebrows go, then your jumper, then you. Everyone sings, thinking it's part of the party.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "honest",
+            "deadly": "Set themselves alight while on candle duty",
         },
     ],
 }

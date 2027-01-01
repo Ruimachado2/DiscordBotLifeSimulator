@@ -64,7 +64,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "standing": {
                 "critical_failure": {"geese": "-1"},
                 "failure": {"geese": "-1"},

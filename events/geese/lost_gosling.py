@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Find its people",
             "description": "Before they find you.",
-            "critical_success": "You deliver it safe to the Assembly. They declare the day a holiday and you its hero.",
+            "critical_success": "You deliver it safe to the Assembly. They declare the day a holiday and you its hero, and you float home happier than you can remember being.",
             "success": "A frantic goose gathers it up, then turns and bows very low to you.",
             "mild_success": "You get it home, after a long walk and many stops.",
             "mild_failure": "It takes all day and it bites you twice.",
@@ -22,6 +22,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"intelligence": 1},
             "sets": {"rep": {"geese": "+2"}},
+            "critical_success_effects": {"happiness": 40},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+M"},
             "critical_failure_sets": {"rep": {"geese": "-2"}},

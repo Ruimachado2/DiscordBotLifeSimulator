@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Confront them in person",
             "description": "Look them in the eye. Over a fence.",
-            "critical_failure": "You step out to confront them and find yourself stuck in a hedge, in front of the whole street. The conversation is held in the hedge.",
+            "critical_failure": "You step out to confront them, fall into a thorny hedge and stick there in front of the whole street. The conversation is held in the hedge, for hours.",
             "failure": "The neighbour hides behind a pot plant and answers every question with 'I just care about the street.' You learn nothing.",
             "mild_failure": "The neighbour apologises in a way that makes you feel guilty for being annoyed. A masterclass.",
             "mild_success": "The neighbour admits they get anxious about bins. You agree on a truce and a slightly smaller bin.",
@@ -55,6 +55,7 @@ EVENT = {
             "critical_success": "The neighbour weeps with relief, hugs you and bakes you a lemon drizzle cake every week from now on.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-S"},
+            "critical_failure_effects": {"health": -20, "social": -25},
         },
         {
             "label": "Ignore the notes completely",

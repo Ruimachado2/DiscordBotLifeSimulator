@@ -40,7 +40,8 @@ EVENT = {
             "mild_success": "You see mostly your own gutter.",
             "mild_failure": "The wind takes your sou'wester.",
             "failure": "You get stuck in the skylight until high water.",
-            "critical_failure": "You slide down the roof and into the water butt.",
+            "critical_failure": "You slide down the roof, miss the water butt by a yard and land on the patio. A very small sailor salutes.",
+            "deadly": "Slid off the roof in a gale, looking for very small aliens",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
@@ -56,7 +57,7 @@ EVENT = {
             "critical_failure": "A fleet of very wet, very small sailors wants a word on your doorstep.",
             "difficulty": "hard",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

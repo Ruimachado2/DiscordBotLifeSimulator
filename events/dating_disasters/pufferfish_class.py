@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"partner": "dating"},
             "deadly": "Ate their own homework at a pufferfish cookery class",
             "critical_success_sets": {"flags": ["mood_in_love"]},

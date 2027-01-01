@@ -66,6 +66,7 @@ EVENT = {
             "critical_failure": "The desk collapses with a bang. You and your pencil case end up on the floor.",
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "+XS", "happiness": "+XS"},
+            "critical_failure_effects": {"health": -15, "happiness": -15},
         },
     ],
 }

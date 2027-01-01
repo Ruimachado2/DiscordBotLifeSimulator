@@ -134,6 +134,7 @@ EVENT = {
             "sets": {"flags": ["election_endorsed"]},
             "followup": {"event": "election_leaflet_war", "in_days": 1},
             "failure_followup": {"event": "election_leaflet_war", "in_days": 1},
+            "critical_failure_effects": {"health": -25, "social": -20},
         },
         {
             "label": "Turn the launch into a gig",
@@ -205,7 +206,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
     ],

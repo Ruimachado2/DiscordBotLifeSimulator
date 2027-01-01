@@ -21,7 +21,7 @@ EVENT = {
             "critical_failure": "The machine leans in very slowly, as if it's been waiting for this its whole life.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Crushed by a vending machine over a packet of crisps",
             "sets": {"rep": {"appliances": "-1"}},
         },
@@ -48,6 +48,7 @@ EVENT = {
             "mild_failure": "The machine eats the letter and asks for 50p more.",
             "failure": "The machine prints out a reply. It's ruder than yours.",
             "critical_failure": "The machine has reported you to the building manager for harassment.",
+            "critical_failure_effects": {"stress": 35},
             "text_variants": [
                 {
                     "conditions": {"rep": {"appliances": {"min": 3}}},

@@ -43,11 +43,10 @@ EVENT = {
             "mild_success": "You hiss, it hisses, you both get bored and go home. Honour is satisfied.",
             "mild_failure": "Your hiss comes out as a squeak. The swan does not dignify it with a reply.",
             "failure": "The swan wins the hiss and then the fight that follows. You limp out of the palace grounds.",
-            "critical_failure": "The swan breaks your arm with one wing, exactly as everyone warned you swans can. You're put in a sling made of a flag.",
+            "critical_failure": "The swan takes a breath and hisses you clean off the palace balcony and into the courtyard, a very long way down, exactly as everyone warned you swans can.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M"},
-            "critical_failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "difficulty": "hard",
             "text_variants": [
                 {
@@ -57,6 +56,7 @@ EVENT = {
                     "success": "You have stood before a crab court. A swan is only bigger. The hissing ends in a draw.",
                 }
             ],
+            "deadly": "Out-hissed by the Flumpanian swan",
         },
         {
             "label": "Remind it you won the election",

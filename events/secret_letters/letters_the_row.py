@@ -71,6 +71,7 @@ EVENT = {
                     "neighbour": "-1",
                 },
             },
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Swap the bundles over",
@@ -124,7 +125,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "failure_sets": {
                 "cast": {

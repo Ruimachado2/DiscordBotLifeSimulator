@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "It reads your offer, snaps shut on a tea towel and trips every fuse.",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -90},
         },
         {
             "label": "Take it to an expert",

@@ -65,9 +65,10 @@ EVENT = {
             "mild_success": "Your lights twinkle and flash a bit. Some passers-by are charmed and one is a bit dizzy.",
             "mild_failure": "Half your lights do not work and you are not sure which half. The display looks like a code in need of cracking.",
             "failure": "You blow a fuse and the whole street goes dark for a minute. Everyone looks at you.",
-            "critical_failure": "The electrics trip the whole street and you are stuck on a ladder in the dark. Your neighbour holds the torch, and says nothing, with great meaning.",
+            "critical_failure": "You plug the last string into the first. You light up brighter than the reindeer, and then the whole street goes dark, and so, for good, do you.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "-S", "happiness": "+M", "social": "+S"},
+            "deadly": "Lit up like a reindeer on a ladder in front of the whole street",
         },
         {
             "label": "Enjoy the show",

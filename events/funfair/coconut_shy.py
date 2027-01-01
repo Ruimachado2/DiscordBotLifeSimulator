@@ -24,11 +24,11 @@ EVENT = {
             "failure": "Something in your shoulder goes ping.",
             "critical_failure": "The ball bounces off the moss and back into the hot tea of a woman who expects it replaced.",
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-XS"},
+            "money_lost": {"critical_failure": -60},
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "-XS", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -107,7 +107,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -70},
         },
     ],
 }

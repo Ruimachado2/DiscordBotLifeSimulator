@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You kick the DJ's deck across the room and are asked to replace a speaker.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"fitness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "critical_success_sets": {"flags": ["mood_viral"]},
             "money_lost": {"critical_failure": "-S"},
             "text_variants": [
@@ -64,12 +64,13 @@ EVENT = {
             "mild_success": "Two people join in, one of them to help you up.",
             "mild_failure": "It looks a lot like you're searching for a contact lens.",
             "failure": "A first aider arrives, assuming the worst.",
+            "critical_failure_effects": {"health": -30},
             "critical_failure": "You put your back out and stay like that for the last dance.",
             "conditions": {"personality": {"outgoing": {"min": 1}}},
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Sway politely",

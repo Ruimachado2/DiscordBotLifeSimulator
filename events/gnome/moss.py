@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "It gets into your cracks and makes them bigger. It's a coat with ambitions.",
             "checks": {"health": 1},
             "effects": {"health": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "difficulty": "easy",
         },
         {
@@ -29,9 +29,10 @@ EVENT = {
             "mild_failure": "They scrub the heron.",
             "failure": "They look at you and say you look 'nice and natural'.",
             "critical_failure": "They use a wire brush, and half your smile goes with it.",
+            "critical_failure_effects": {"happiness": -30},
             "checks": {"social": 1},
             "effects": {"health": "+L"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
         {
             "label": "Talk to it",

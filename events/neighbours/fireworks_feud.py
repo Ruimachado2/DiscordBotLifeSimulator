@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Lit the old rocket from the loft at a tortoise's birthday",
             "money_lost": {"mild_failure": "-M"},
         },
@@ -99,7 +99,7 @@ EVENT = {
             "critical_failure": "The finale goes off indoors. Theirs, happily, and then yours.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Blow the Chief's whistle",

@@ -51,7 +51,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+S",
@@ -73,6 +73,7 @@ EVENT = {
                     "down. They have your name.",
                 }
             ],
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Stare out of the window and seethe",

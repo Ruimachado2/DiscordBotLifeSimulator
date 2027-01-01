@@ -17,7 +17,7 @@ EVENT = {
             "failure": "You award first place to a shop-bought one with the price still underneath.",
             "critical_failure": "You call a cake dry in front of the woman who has won since 1979. The tent goes dark.",
             "effects": {"social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "sets": {"rep": {"neighbours": "+1"}},
@@ -63,6 +63,7 @@ EVENT = {
             "critical_failure": "The committee voids the whole competition and bans you from the tent with a little sign.",
             "effects": {"happiness": "+S"},
             "checks": {"social": 1},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Eat until you're sure",
@@ -89,7 +90,7 @@ EVENT = {
             "failure": "You're sick behind the marquee, and the bakers draw their own conclusions.",
             "critical_failure": "You are wheeled out on the jam trolley, still murmuring about buttercream.",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "checks": {"fitness": 1},
         },
         {

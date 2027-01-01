@@ -94,7 +94,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Jumped a swan's toll barrier without paying",
             "money_lost": {"mild_failure": "-S", "mild_success": "-XS"},
         },

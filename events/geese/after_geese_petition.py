@@ -62,7 +62,7 @@ EVENT = {
             "failure": "There was a test mistake on page two. You missed it.",
             "critical_failure": "It goes to print with 'bread' spelt 'beard', quoting you as its checker.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "shifty",
             "standing": {"failure": {"geese": "-1"}, "critical_failure": {"geese": "-2"}},
         },

@@ -45,7 +45,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-M", "happiness": "-M"},
+            "failure_effects": {"health": -20, "happiness": "-M"},
         },
         {
             "label": "Pull it out yourself",
@@ -56,9 +56,10 @@ EVENT = {
             "mild_failure": "The string snaps and you headbutt the door. The fang stays. Your forehead doesn't.",
             "failure": "You slam the door on your own face. The fang is still wobbly. Your nose is now wobbly too.",
             "critical_failure": "The door comes off its hinges and lands on you. The fang finally drops out when the neighbours lift it off.",
+            "critical_failure_effects": {"health": -25},
             "checks": {"health": 1},
             "effects": {"health": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Learn to live with the click",

@@ -33,6 +33,7 @@ EVENT = {
             "standing": {"critical_success": {"council": "+1"}},
             "sets": {"flags": ["mood_viral"]},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_failure_effects": {"health": -30, "happiness": -20},
         },
         {
             "label": "Adopt the ginger one",
@@ -43,11 +44,12 @@ EVENT = {
             "mild_success": "The ginger cat moves in, but insists on a specific cushion, a specific bowl and your specific chair.",
             "mild_failure": "The ginger cat considers your offer, sniffs you once and walks away. Apparently the smell was the only thing it liked.",
             "failure": "You reach for the ginger cat and it slaps you, firmly. The other thirteen watch in silence.",
-            "critical_failure": "You pick up the ginger cat and all fourteen attack. You go to the clinic covered in little scratches.",
+            "critical_failure": "You pick up the ginger cat and all fourteen climb on at once. You go down under a purring heap and are never got out in time.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S", "money": "-S"},
             "failure_effects": {"happiness": "-S", "health": "-S"},
             "sets": {"pets": "+1"},
+            "deadly": "Buried under fourteen ginger cats",
         },
         {
             "label": "Have a very long shower",

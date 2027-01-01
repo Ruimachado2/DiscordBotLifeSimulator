@@ -36,7 +36,7 @@ EVENT = {
             "failure": "Your secret training is spotted by Keith, who gives advice for two hours.",
             "critical_failure": "You overdo it and watch Sunday from the sofa with your feet up.",
             "effects": {"fitness": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

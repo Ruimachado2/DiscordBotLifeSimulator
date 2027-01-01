@@ -69,7 +69,7 @@ EVENT = {
             "failure": "You lose a shoe to the depths.",
             "critical_failure": "You spend a whole night down there with only the old crisp for company.",
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M", "success": "+XS"},
             "money_lost": {"failure": "-S"},

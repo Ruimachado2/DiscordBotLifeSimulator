@@ -50,6 +50,7 @@ EVENT = {
                 "happiness": "+M",
                 "stress": "-M",
             },
+            "critical_failure_effects": {"happiness": -30, "social": -20},
         },
         {
             "label": "Make it a present",

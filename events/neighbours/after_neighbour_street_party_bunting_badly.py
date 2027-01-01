@@ -63,7 +63,7 @@ EVENT = {
             "failure": "They decide it's your table now and leave it in your hall.",
             "critical_failure": "Both ladders appear at your window.",
             "effects": {"health": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

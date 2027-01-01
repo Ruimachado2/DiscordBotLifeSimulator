@@ -46,11 +46,12 @@ EVENT = {
             "mild_success": "It helps a bit, mainly with people over sixty.",
             "mild_failure": "Nobody gets past the first three seconds.",
             "failure": "Someone adds a cactus to your face again.",
-            "critical_failure": "You gesture too widely and end up on film doing the challenge yourself.",
+            "critical_failure": "You gesture too widely and end up on film doing the challenge yourself, straight into the biggest cactus.",
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Go quiet online",

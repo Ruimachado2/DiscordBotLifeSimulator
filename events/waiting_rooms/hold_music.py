@@ -23,12 +23,11 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -130},
             "checks": {
                 "stress": -1,
             },
+            "critical_failure_effects": {"stress": "=100"},
         },
         {
             "label": "Compose a descant",
@@ -43,7 +42,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_gained": {
                 "critical_success": "+M",
@@ -66,7 +65,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
             "money_gained": {

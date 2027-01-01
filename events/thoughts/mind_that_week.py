@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "There is a video. It has a little jingle now.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

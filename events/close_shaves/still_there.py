@@ -70,7 +70,7 @@ EVENT = {
             "failure": "You eat until you feel ill, and you're still frightened.",
             "critical_failure": "You choke on the cake, briefly. From somewhere there's a polite little cough, as if to say sorry, not yet.",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
     ],
 }

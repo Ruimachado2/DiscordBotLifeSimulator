@@ -29,7 +29,7 @@ EVENT = {
             "failure": "A real dog takes against you.",
             "critical_failure": "Your whiskers fall into the buffet, and you're billed for the sausage rolls.",
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},

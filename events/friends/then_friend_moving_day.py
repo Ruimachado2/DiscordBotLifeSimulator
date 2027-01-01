@@ -60,7 +60,7 @@ EVENT = {
             "failure": "The landlord wants rent for it.",
             "critical_failure": "Your mate sits in it every night, staring up the stairs and texting you.",
             "effects": {"stress": "-M", "social": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "money_lost": {"failure": "-S"},
         },
     ],

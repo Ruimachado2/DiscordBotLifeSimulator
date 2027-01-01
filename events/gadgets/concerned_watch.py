@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "You manage half, and it says half is a start.",
             "mild_failure": "You walk into a lamp post while checking the number.",
             "failure": "A blister, a stitch and it still wants four thousand more.",
-            "critical_failure": "It sends you round the ring road at night, saying 'one more lap' until you weep.",
+            "critical_failure": "It says 'one more lap' two hundred times and you believe it every time. You drop on the hard shoulder. The watch records a personal best.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+L", "health": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
@@ -35,6 +35,7 @@ EVENT = {
                     "failure": "A blister and a stitch. The watch asks whether that 10K was really you.",
                 },
             ],
+            "deadly": "Walked round the ring road until they dropped",
         },
         {
             "label": "Shake your arm",
@@ -48,7 +49,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Take it off",

@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "They drop you getting over the gate and run. You spend the night looking at the inside of a ditch.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Weigh as much as you can",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "They scream and throw you. You travel a surprising distance.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
             "difficulty": "hard",
         },
     ],

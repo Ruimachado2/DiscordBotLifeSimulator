@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "Egg. In your hair. For ever.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+S", "intelligence": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Help with the worksheet",

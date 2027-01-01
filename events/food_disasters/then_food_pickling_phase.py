@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The taste stays with you until bedtime.",
             "critical_failure": "You're poorly all evening and he takes the silence as awe.",
             "effects": {"intelligence": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "conduct": "honest",
         },
         {
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "Vinegar in the eye, yours.",
             "critical_failure": "He storms off with your best preserving pan.",
             "effects": {"intelligence": "+S", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},

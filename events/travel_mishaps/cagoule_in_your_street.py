@@ -51,6 +51,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "checks": {"happiness": 1},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Walk the other way",

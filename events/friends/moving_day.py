@@ -37,7 +37,7 @@ EVENT = {
             ],
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Hoist it up the outside of the building",
@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fell four floors helping a mate with a sofa. The sofa was fine",
             "text_variants": [
                 {

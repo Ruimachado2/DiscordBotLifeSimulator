@@ -34,8 +34,8 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+S"},
-            "failure_effects": {"stress": "+M"},
-            "money_lost": {"failure": "-XS", "critical_failure": "-S"},
+            "failure_effects": {"stress": 20},
+            "money_lost": {"failure": "-XS", "critical_failure": -200},
         },
         {
             "label": "Grow something on platform three",

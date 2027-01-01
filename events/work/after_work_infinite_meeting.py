@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You slip on the flip chart.",
             "critical_failure": "You bring down a tower of tins, and Derek minutes the whole thing while you stack them.",
             "effects": {"fitness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

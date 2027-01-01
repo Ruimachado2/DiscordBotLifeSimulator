@@ -18,11 +18,11 @@ EVENT = {
             "mild_success": "You hold on for ages before the sea wins, but Mayor {mayor} says you were 'very brave about it'.",
             "mild_failure": "A big wave and you're pulled ankle-deep into the sea. The rope burns are impressive.",
             "failure": "The sea gives one tug and you go in up to your neck. You're fished out by a lifeboat crew who've seen it all.",
-            "critical_failure": "The sea pulls you out past the pier. You're returned by a fishing boat with a crab attached to your nose.",
+            "critical_failure": "You've tied the rope round your middle, to be sure. The sea gives one great heave and takes you out past the pier, past the boats and for good. The sea wins again.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "standing": {"mild_success": {"council": "+1"}},
             "failure_sets": {"flags": ["mood_soggy"]},
             "text_variants": [
@@ -40,6 +40,7 @@ EVENT = {
                     "failure": "The sea has clearly heard about you and the wave machine. One tug and you go in up to your neck.",
                 },
             ],
+            "deadly": "Lost a tug of war to the sea",
         },
         {
             "label": "Pull in the middle",
@@ -52,7 +53,7 @@ EVENT = {
             "critical_failure": "You're the only one who doesn't let go. You're towed along the beach for a hundred metres in front of everyone.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Negotiate with the sea",

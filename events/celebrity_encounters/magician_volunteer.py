@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Sawn in half by a magician who'd forgotten the second half of the trick",
         },
         {
@@ -117,7 +117,7 @@ EVENT = {
             "conditions": {"experiences": ["juggling"]},
             "checks": {"fitness": 1},
             "effects": {"money": "+S", "social": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
     ],
 }

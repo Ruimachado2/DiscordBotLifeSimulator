@@ -43,7 +43,7 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
         },
         {

@@ -51,7 +51,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Drank a Methane Shake on Neptune at its proper temperature",
         },
         {
@@ -65,7 +65,7 @@ EVENT = {
             "critical_failure": "Your special request sets off an alarm. A very tall inspector takes your order away for study. You're given a free colouring book instead.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Take the kids' meal for the toy",
@@ -75,7 +75,8 @@ EVENT = {
             "mild_success": "You get a toy and a small burger. The toy is the one everybody gets. It is, nevertheless, a small working moon.",
             "mild_failure": "The toy is a recall. A man in a hat takes it back from you, very politely, and gives you a coupon.",
             "failure": "The toy is a tiny black hole, and you lose your house keys, a shoe and a sense of direction. The staff say that happens a lot.",
-            "critical_failure": "The toy escapes and starts eating the napkin dispenser. The whole floor is evacuated. You are banned from the kids' menu, which is a first.",
+            "critical_failure": "The toy escapes and starts eating the napkin dispenser. The whole floor is evacuated. You pay for the dispenser and are banned from the kids' menu, which is a first.",
+            "money_lost": {"critical_failure": -80},
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S", "stress": "+S"},

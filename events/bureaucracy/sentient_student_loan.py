@@ -58,7 +58,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"stress": "-L", "happiness": "+M"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": 25},
         },
         {
             "label": "Ignore him completely",

@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The tin of peaches fights back.",
             "critical_failure": "Half the street is in bed by nine and they know whose fault it is.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "social": "-S"},
+            "failure_effects": {"health": -15, "social": "-S"},
             "checks": {"intelligence": 1},
             "conduct": "kind",
             "standing": {

@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["mood_electrified"]},
             "failure_sets": {"flags": ["mood_soggy", "mood_electrified"]},
             "deadly": "Flew a kite in a thunderstorm with a key on the string. Benjamin would have been proud",

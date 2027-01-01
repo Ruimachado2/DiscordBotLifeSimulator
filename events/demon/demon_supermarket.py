@@ -23,10 +23,11 @@ EVENT = {
             "mild_success": "He takes the corners too fast, but you get round, and only one pyramid of tins comes down.",
             "mild_failure": "He does wheelies down the cereal aisle. The manager follows you to the tills.",
             "failure": "He crashes into the wine display. The smell lingers, and so does the bill.",
-            "critical_failure": "He rides the trolley out of the door, down the hill and into the canal. You buy the shop a new trolley.",
+            "critical_failure": "He starts off with you in the trolley, out of the door and down the hill at full tilt. He hops off at the canal. You're wedged in by the multipack crisps.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "deadly": "Run into the canal by a demon with a trolley",
         },
         {
             "label": "Pretend he isn't yours",
@@ -69,6 +70,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
             "money_gained": {"mild_success": "+XS", "critical_success": "+S"},
+            "money_lost": {"critical_failure": -160},
         },
         {
             "label": "Go home without the milk",

@@ -20,10 +20,11 @@ EVENT = {
             "mild_success": "It comes out eventually. The floor is a lake, but the room is yours.",
             "mild_failure": "It honks 'five more minutes'. It means another hour.",
             "failure": "The goose turns the tap on harder. Water comes through the ceiling below.",
-            "critical_failure": "The door opens, the goose chases you down the stairs and then goes back to its bath.",
+            "critical_failure": "The door opens, the goose chases you all the way down the stairs, on your back for most of them, and then goes back to its bath.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Wait politely",
@@ -53,7 +54,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"happiness": "+M"},
             "critical_success_sets": {"flags": ["-goose_lodger"]},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

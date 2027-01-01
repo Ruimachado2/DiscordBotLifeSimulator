@@ -26,7 +26,7 @@ EVENT = {
             "money_gained": {"critical_success": "+L"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Ask her to point it elsewhere",

@@ -33,7 +33,7 @@ EVENT = {
             "failure": "Someone says it's the worst alibi ever heard.",
             "critical_failure": "They decide you owe the estate a full set of new washing lines.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "checks": {"social": 1},
             "conduct": "honest",
             "money_lost": {"critical_failure": "-S"},

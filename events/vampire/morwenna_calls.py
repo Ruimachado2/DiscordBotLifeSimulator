@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "You flap into her bicycle basket and she shuts the lid.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Send a polite note saying no",

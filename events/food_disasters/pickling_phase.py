@@ -24,10 +24,11 @@ EVENT = {
             "mild_success": "Four jars are very good, six are fine and one is just vinegar with ambition.",
             "mild_failure": "You taste the leaning jar first. Your face does something it has never done before.",
             "failure": "Nine jars in, your mouth is a furnace of vinegar and you cannot taste anything for two days.",
-            "critical_failure": "You taste the jar nobody remembers making. The stomach cramps last all night and you swear off pickles.",
+            "critical_failure": "You taste the jar nobody remembers making. You go pale, then green, then perfectly preserved. You will keep for years, but not alive.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+XS"},
             "failure_effects": {"health": "-M"},
+            "deadly": "Tasted the jar with no label",
         },
         {
             "label": "Give them away as gifts",
@@ -75,6 +76,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"money": "-S"},
+            "critical_failure_effects": {"money": -110},
         },
     ],
 }

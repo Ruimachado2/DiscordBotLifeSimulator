@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Took the wheel of a mystery coach tour with far too much confidence",
         },
         {

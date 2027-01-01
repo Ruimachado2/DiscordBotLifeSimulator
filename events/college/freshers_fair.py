@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Ironed a shirt halfway up a cliff",
             "critical_success_sets": {"flags": ["mood_viral"]},
         },

@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"health": "-S", "social": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Gave an inspiring speech to the angry mob, who were not inspired",
         },
         {
@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "The tunnel comes out in the middle of the mob's meeting point. You pop up like a mole. Everyone stares. Everyone screams. You get the worst of it.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"health": "-S", "stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": "+M"},
         },
         {
             "label": "Bribe them to go home",
@@ -68,7 +68,7 @@ EVENT = {
             "critical_failure": "The sun rises as the mob reaches your house. You dive into your own coffin through the window and smoulder there for a week.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"health": "-S", "happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Joined the mob hunting the vampire and lost track of time until sunrise",
         },
         {
@@ -83,7 +83,7 @@ EVENT = {
             "critical_failure": "They call a by-election on your lawn. You lose, and then they storm the house.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
         },
         {
             "label": "Send for the household",
@@ -99,7 +99,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": "+M"},
         },
     ],
 }

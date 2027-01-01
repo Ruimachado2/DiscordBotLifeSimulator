@@ -37,9 +37,10 @@ EVENT = {
             "failure": "The cow splits in two during the big number.",
             "critical_failure": "The cow falls into the orchestra and takes you with it.",
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "checks": {"fitness": 1},
             "conduct": "kind",
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Offer to sell programmes",
@@ -53,7 +54,7 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
-            "money_lost": {"mild_failure": "-XS", "critical_failure": "-S"},
+            "money_lost": {"mild_failure": "-XS", "critical_failure": -150},
         },
         {
             "label": "Send flowers instead",

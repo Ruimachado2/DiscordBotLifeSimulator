@@ -62,7 +62,7 @@ EVENT = {
             "failure": "They're hurt and read you the rules of friendship.",
             "critical_failure": "They cry, you cry, and the game is played anyway, twice.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "conduct": "honest",
         },
     ],

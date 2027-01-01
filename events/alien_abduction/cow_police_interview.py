@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "Daisy says one word in English to the sergeant. It's his own first name. He's not sure he wants you charged any more, but he wants you far away from him.",
             "checks": {"health": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
         },
         {
             "label": "Say nothing without a solicitor",
@@ -73,7 +73,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M", "money": "-M"},
+            "failure_effects": {"stress": 20, "money": "-M"},
         },
     ],
 }

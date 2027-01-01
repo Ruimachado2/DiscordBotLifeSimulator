@@ -48,10 +48,12 @@ EVENT = {
             "mild_success": "The neighbour takes your bangs as percussion. It's now a duet with drums.",
             "mild_failure": "The bang knocks your own shelf down. The opera continues, in triumph.",
             "failure": "You punch a hole in the wall. You can see the neighbour now. They wave and keep singing.",
-            "critical_failure": "The wall comes down. You now share a room with an opera singer.",
+            "critical_failure": "The wall comes down. You pay for a new one, and until then you share a room with an opera singer.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-M", "health": "+S"},
             "failure_effects": {"money": "-S"},
+            "critical_failure_effects": {"stress": 30},
+            "money_lost": {"critical_failure": -250},
         },
         {
             "label": "Buy earplugs",

@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You recite it so badly that the solicitor faints and the fortune goes to the parrot.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "intelligence": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Win the parrot's friendship",

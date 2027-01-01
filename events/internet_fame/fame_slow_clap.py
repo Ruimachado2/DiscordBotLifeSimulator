@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "You scrape a parked car, a van and a very expensive bollard. The crowd stops clapping and starts filming differently.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+S", "money": "-S"},
-            "money_lost": {"critical_failure": "-L", "failure": "-S"},
+            "money_lost": {"critical_failure": -250, "failure": "-S"},
         },
         {
             "label": "Ask them to stop clapping",

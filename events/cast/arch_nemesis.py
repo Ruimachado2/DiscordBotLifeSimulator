@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-L"},
-            "failure_effects": {"health": "-L", "happiness": "-M"},
+            "failure_effects": {"health": -25, "happiness": "-M"},
             "sets": {"cast": {"rival": "gone"}, "flags": ["mood_smug"]},
             "failure_sets": {"cast": {"rival": "-1"}},
             "deadly": "Lost a midnight baguette duel with an arch-nemesis",

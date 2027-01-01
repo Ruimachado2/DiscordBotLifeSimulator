@@ -56,7 +56,7 @@ EVENT = {
             "failure": "It wants a tax return. It has a lot of receipts.",
             "critical_failure": "It puts you through to a call centre somewhere past Neptune, on hold.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
         },
     ],
 }

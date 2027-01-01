@@ -63,7 +63,7 @@ EVENT = {
             "failure": "They hold the hearing outside your window.",
             "critical_failure": "They send the colonel to ask if you're unwell, repeatedly.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "standing": {"failure": {"geese": "-1"}, "critical_failure": {"geese": "-1"}},
         },
     ],

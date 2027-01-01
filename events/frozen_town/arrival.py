@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "Your tongue touches the door handle. Never mind how.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "money_gained": {"critical_success": "+S"},
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "You go the length of the high street on your back.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Hold the forever-warm pebble",
@@ -61,7 +61,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

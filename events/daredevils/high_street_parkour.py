@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Leapt from the chippy roof to the post office and came up short",
             "sets": {"personality": {"daring": "+1"}},
         },
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You flip off the bus shelter into the path of the number 12.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Did a backflip off a bus shelter in front of the number 12",
         },
         {

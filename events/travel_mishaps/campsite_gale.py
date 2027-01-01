@@ -26,7 +26,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-S", "mild_success": "-XS"},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Went kite-surfing on a two-man tent in a force nine gale",
             "text_variants": [
                 {

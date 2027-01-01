@@ -22,7 +22,8 @@ EVENT = {
             "critical_failure": "You swallow it and your ears go hot. You spend an hour leaning on a lamppost and breathing through a bread roll.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
+            "critical_failure_effects": {"health": -30, "stress": 25},
         },
         {
             "label": "Lick it, just a bit",
@@ -47,6 +48,7 @@ EVENT = {
             "critical_failure": "Your friend eats it, cries, forgives nobody and tells everyone it was your idea.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Buy a sensible burrito",

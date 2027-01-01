@@ -59,6 +59,7 @@ EVENT = {
             "failure_effects": {"happiness": "-M"},
             "sets": {"flags": ["goddess_favourite"], "rep": {"goddess": "-8"}},
             "failure_sets": {"rep": {"goddess": "-3"}},
+            "critical_failure_effects": {"happiness": -30},
         },
         {
             "label": "Ask her to curse your rival",

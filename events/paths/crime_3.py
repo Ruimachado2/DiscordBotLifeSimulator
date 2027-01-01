@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You win the raffle, live, while robbing it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+XL", "stress": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["path_crime_top"]},
         },
         {

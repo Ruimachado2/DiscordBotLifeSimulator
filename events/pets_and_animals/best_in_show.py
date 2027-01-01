@@ -46,6 +46,7 @@ EVENT = {
             "mild_success": "Your spying works and {pet} wins, but you were spotted leaving the hedge. Everyone in the café now whispers when you walk in.",
             "mild_failure": "You get stuck in the hedge for an hour and miss the whole round. You're not banned, but you've lost all credibility and most of your jumper.",
             "failure": "Duchess's owner catches you in the hedge. You are banned from the show, and the café, for the rest of the day.",
+            "critical_failure_effects": {"social": -30},
             "critical_failure": "You fall out of the hedge onto the judges' table in the middle of Duchess's routine. You're banned from the show, the café and the bunting until Monday.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+S"},

@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+S", "stress": "+S"},
-            "failure_effects": {"health": "-L", "happiness": "-S"},
+            "failure_effects": {"health": -25, "happiness": "-S"},
         },
         {
             "label": "Negotiate peace",
@@ -66,7 +66,7 @@ EVENT = {
             "mild_success": "You and the captain have a nice chat, but it's very hot. You come out relaxed and the colour of a tomato.",
             "mild_failure": "The captain spends the whole time talking about knots. Nautical knots. You leave a bit pink and very bored.",
             "failure": "The pensioners turn the sauna up 'to keep the hostages docile'. You emerge three days later the texture of a raisin.",
-            "critical_failure": "The pensioners lock the sauna and turn it up to full. You emerge a week later as a raisin, and the captain only speaks in steam.",
+            "critical_failure": "The pensioners lock the sauna, turn it up to full and go to bingo for a week. They find one large raisin in your swimming costume.",
             "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Captain"},
             "text_variants": [
                 {
@@ -76,6 +76,7 @@ EVENT = {
             ],
             "checks": {"health": 1},
             "effects": {"stress": "-L", "health": "+S"},
+            "deadly": "Slow-cooked in a cruise ship sauna",
         },
     ],
 }

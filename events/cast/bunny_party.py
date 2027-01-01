@@ -97,7 +97,7 @@ EVENT = {
             "critical_failure": "{bunny} says 'all right' and leaves. Then he knocks. Then he leaves. Then he knocks. All night. Only you hear it.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"cast": {"bunny": "gone"}},
             "failure_sets": {"cast": {"bunny": "-2"}, "gloom": "+1"},
         },

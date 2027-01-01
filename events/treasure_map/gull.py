@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "It turns round and chases you. You end up on the bus with no ticket and no map.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"flags": ["map_piece_south", "treasure_hunter"]},
         },
         {

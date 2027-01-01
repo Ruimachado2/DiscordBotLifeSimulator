@@ -33,7 +33,7 @@ EVENT = {
             "failure": "He writes a song about you. It's ten minutes long.",
             "critical_failure": "His farewell concert, in protest, cracks your front window.",
             "effects": {"stress": "-M", "health": "+S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "money_lost": {"critical_failure": "-S"},
             "standing": {"critical_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
         },

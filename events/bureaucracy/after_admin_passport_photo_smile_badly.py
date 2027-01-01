@@ -67,7 +67,7 @@ EVENT = {
             "failure": "The static lifts your hair into an expression of its own.",
             "critical_failure": "The photo comes out as just the curtain.",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": 15},
             "money_gained": {"critical_success": "+XS"},
             "money_lost": {"mild_failure": "-XS", "failure": "-XS"},
         },

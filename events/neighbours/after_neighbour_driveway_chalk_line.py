@@ -64,7 +64,7 @@ EVENT = {
             "failure": "You turn your ankle demonstrating.",
             "critical_failure": "They add a rule box in which you may never step.",
             "effects": {"happiness": "+M", "fitness": "+XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "standing": {"critical_success": {"neighbours": "+1"}},
         },
     ],

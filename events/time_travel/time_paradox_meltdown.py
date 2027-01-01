@@ -53,7 +53,7 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M", "stress": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Erased from the timeline. Nobody remembers them, which is sad, but also how it works",
         },
         {

@@ -50,7 +50,7 @@ EVENT = {
             "failure": "You tread on a clue.",
             "critical_failure": "You fall in the pond holding the evidence bag, and your shoes are done for.",
             "effects": {"social": "+S", "fitness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "conduct": "kind",
             "money_lost": {"critical_failure": "-S"},

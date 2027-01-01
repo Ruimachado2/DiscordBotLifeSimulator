@@ -45,7 +45,7 @@ EVENT = {
             "failure": "They say it isn't a real worry and leave it there.",
             "critical_failure": "Your worry is left out overnight and grows.",
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Stick up a 'no callers' sign",

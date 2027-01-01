@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},
+            "critical_failure_effects": {"health": -35, "fitness": -20},
         },
         {
             "label": "Offer him a jar of something",
@@ -59,9 +60,10 @@ EVENT = {
             "mild_success": "He takes the jar and asks what's in it. Twice.",
             "mild_failure": "He thinks you're giving him your leftovers. You were.",
             "failure": "The lid sticks. You both wrestle with it in a very long silence.",
-            "critical_failure": "The jar has fermented. It goes off on his doorstep like a small cannon.",
+            "critical_failure": "The jar has fermented. It goes off in your hands on his doorstep like a small cannon, and the lid gets there first. Dennis takes his hat off.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-M"},
+            "deadly": "Taken out by an exploding jar of chutney",
         },
         {
             "label": "Say your marrow days are over",

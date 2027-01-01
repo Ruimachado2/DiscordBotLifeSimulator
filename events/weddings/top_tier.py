@@ -62,7 +62,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
         },
         {
             "label": "Give it straight back",

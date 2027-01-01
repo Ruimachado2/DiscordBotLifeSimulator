@@ -31,7 +31,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-M",
-                "health": "-S",
+                "health": -15,
             },
             "money_gained": {
                 "critical_success": "+S",

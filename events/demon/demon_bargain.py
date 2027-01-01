@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"money": "+L"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "followup": {"event": "demon_small_print", "in_days": 6},
+            "critical_failure_effects": {"happiness": -35},
         },
         {
             "label": "Read the small print, all of it",
@@ -63,7 +64,7 @@ EVENT = {
             "critical_failure": "He 'cleans' the bathroom by summoning a smaller demon to do it. Now there are two of them, briefly.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Rip up the contract",
@@ -76,7 +77,7 @@ EVENT = {
             "critical_failure": "The contract bites you. Pib laughs so hard he falls off the bed.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "sets": {"flags": ["-demon_haunting", "banished_pib"]},
         },
     ],

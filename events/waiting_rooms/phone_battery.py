@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+L"},
             "difficulty": "hard",
-            "failure_effects": {"happiness": "-M"},
+            "failure_effects": {"happiness": -20},
             "text_variants": [
                 {
                     "conditions": {

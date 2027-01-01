@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fell into the vat on a school trip to the cheese factory",
             "money_lost": {"mild_failure": "-S"},
             "text_variants": [
@@ -68,7 +68,7 @@ EVENT = {
             "critical_failure": "You eat the display cheese, which was made of wax in 1962. Clive calls an ambulance.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Sit at the back of the coach",

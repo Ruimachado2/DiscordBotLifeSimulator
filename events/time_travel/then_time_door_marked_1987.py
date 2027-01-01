@@ -34,7 +34,7 @@ EVENT = {
             "failure": "{landlord} confiscates the recorder.",
             "critical_failure": "Your shrieking solo empties the pub and you're asked to pay for the spilt round.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "It plays the same line until you hum.",
             "critical_failure": "It waits all night, one finger hovering, and you lie awake hearing it not play.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

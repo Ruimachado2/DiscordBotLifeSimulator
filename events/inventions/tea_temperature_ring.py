@@ -90,7 +90,7 @@ EVENT = {
             "critical_failure": "You spill the tea on your lap and the ring makes a noise that sounds like laughter.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

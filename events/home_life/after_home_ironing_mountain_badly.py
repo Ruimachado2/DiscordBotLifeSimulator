@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You scorch your favourite top and a finger.",
             "critical_failure": "The iron cord wraps your ankle and the whole board comes down, iron first.",
             "effects": {"happiness": "+M", "fitness": "+XS"},
-            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_effects": {"stress": 20, "health": "-XS"},
             "money_lost": {"critical_failure": "-S"},
         },
         {

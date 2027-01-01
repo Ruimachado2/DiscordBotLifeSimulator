@@ -30,7 +30,7 @@ EVENT = {
             "failure": "Somebody buys you and is upset to be told no.",
             "critical_failure": "A customer paints you while you're holding still, in a nice durable green.",
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": 15, "health": "-XS"},
             "checks": {"health": 1},
             "money_gained": {"critical_success": "+S"},
         },

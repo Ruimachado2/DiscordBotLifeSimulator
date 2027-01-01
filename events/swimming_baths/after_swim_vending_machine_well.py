@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The drum roll ends in a click and nothing.",
             "critical_failure": "The ribbon catches in the machine, and it comes off the wall.",
             "effects": {"social": "+M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "checks": {"social": 1},
         },
         {

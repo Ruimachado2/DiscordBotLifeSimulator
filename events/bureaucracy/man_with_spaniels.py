@@ -25,10 +25,11 @@ EVENT = {
             "mild_success": "You get the slow one.",
             "mild_failure": "You're wound round a lamp post.",
             "failure": "They find the pond. All of them. With you.",
-            "critical_failure": "You're towed the length of the high street on your front.",
+            "critical_failure": "You're towed the length of the high street on your front, then round the corner, down the steps and off the end of the pier. The spaniels have a lovely swim.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
+            "deadly": "Walked at speed by nine spaniels",
         },
         {
             "label": "Give them all a biscuit",

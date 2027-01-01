@@ -34,6 +34,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"social": "+L"},
             "failure_effects": {"stress": "+M"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Find for whoever has brought bread",

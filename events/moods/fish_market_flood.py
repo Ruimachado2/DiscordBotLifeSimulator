@@ -23,11 +23,11 @@ EVENT = {
             "mild_success": "You surf about two metres before the box sinks. Still, people saw. You smell strongly of mackerel.",
             "mild_failure": "The box shoots out from under you and you ride the wave on your back. You come to rest in a crate of haddock.",
             "failure": "You wipe out spectacularly and are carried out of the market under a pile of fish. A seagull lands on your head.",
-            "critical_failure": "You wipe out, swallow some of the wave and end up in the harbour. The lifeboat crew fish you out and ask you not to make a habit of it.",
+            "critical_failure": "You ride the wave magnificently past the whole crowd and straight into the harbour wall. The fish carry on without you.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
             "sets": {"flags": ["mood_smells_of_fish"]},
             "failure_sets": {"flags": ["mood_smells_of_fish", "mood_soggy"]},
             "text_variants": [
@@ -46,6 +46,7 @@ EVENT = {
                     "failure": "You go for the finale pose and are carried out under a pile of fish.",
                 }
             ],
+            "deadly": "Surfed a fish market flood into the harbour wall",
         },
         {
             "label": "Climb the ice counter",
@@ -87,6 +88,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "critical_failure_effects": {"health": -35},
         },
     ],
 }

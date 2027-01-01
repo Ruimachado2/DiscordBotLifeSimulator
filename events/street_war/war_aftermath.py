@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "Both sides agree on only one thing: your treaty is awful. They sign a joint statement. It's about you.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "followup": {"event": "war_peace_party", "in_days": 1},
             "failure_followup": {"event": "war_standoff", "in_days": 1},
         },

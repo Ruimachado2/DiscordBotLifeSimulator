@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Followed a heartbroken sat-nav off the end of a pier",
             "money_lost": {"critical_failure": "-L"},
         },

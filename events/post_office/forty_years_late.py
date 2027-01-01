@@ -20,6 +20,7 @@ EVENT = {
             "mild_success": "She says 'Oh, him,' but she keeps the letter.",
             "mild_failure": "Number 9 is now a young couple who think it's from you.",
             "failure": "It was meant for her sister, and there's been a feud about this for forty years.",
+            "critical_failure_effects": {"health": -18},
             "critical_failure": "Her husband opens the door, reads it over her shoulder and chases you with a slipper.",
             "checks": {
                 "social": 1,

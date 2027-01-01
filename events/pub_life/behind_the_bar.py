@@ -24,7 +24,7 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+M", "success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -140},
             "critical_failure_sets": {"flags": ["mood_soggy"]},
             "text_variants": [
                 {

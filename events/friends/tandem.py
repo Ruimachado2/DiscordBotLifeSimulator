@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You both go into the duck pond in front of a coach party.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Insist on the front",
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "The towrope wraps round a bollard and everyone stops at once.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Suggest a sit down instead",

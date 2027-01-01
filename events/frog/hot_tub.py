@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Move in",
             "description": "Luxury amphibian living.",
-            "critical_failure": "The lid closes. It is a long, hot, dark day.",
+            "critical_failure": "The lid closes and somebody switches on the heat. It is a long, hot, dark day, and you don't see the end of it. Frogs should read the dial.",
             "failure": "The bubbles fire you over the fence.",
             "mild_failure": "It's far too warm. You retreat, slightly poached.",
             "mild_success": "A pleasant soak before the chlorine gets to you.",
@@ -29,6 +29,7 @@ EVENT = {
             "failure_effects": {
                 "health": "-M",
             },
+            "deadly": "Gently poached in a hot tub",
         },
         {
             "label": "Stay in the pond like a sensible frog",

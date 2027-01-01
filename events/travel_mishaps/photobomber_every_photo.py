@@ -50,6 +50,7 @@ EVENT = {
             "critical_failure": "In cropping, you delete the whole folder. You are left with one photo, of him, from the second day.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-XS", "happiness": "+XS"},
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Print one and frame it",

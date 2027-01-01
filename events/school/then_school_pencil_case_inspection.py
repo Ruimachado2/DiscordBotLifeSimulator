@@ -45,7 +45,7 @@ EVENT = {
             "failure": "She can tell. She looks at your pencil case.",
             "critical_failure": "She gives you the painting, to keep, and asks to see it hung.",
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
         },
         {

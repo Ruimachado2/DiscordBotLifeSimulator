@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You snap the end off the tape. He's going to know.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Wrap him in a scarf",
@@ -32,7 +32,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"health": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Tell him your troubles",

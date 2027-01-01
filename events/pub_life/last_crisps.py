@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You go over the table, taking six drinks that you now owe for.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
             "text_variants": [
                 {

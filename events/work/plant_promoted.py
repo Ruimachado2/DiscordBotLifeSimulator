@@ -44,7 +44,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "money": "+M"},
             "sets": {"income": "+3"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Become a plant yourself",

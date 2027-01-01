@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-L", "happiness": "-S"},
+            "failure_effects": {"health": -25, "happiness": "-S"},
             "deadly": "Wrapped up and politely eaten at the Spider Parliament's annual dinner",
         },
         {
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "Your speech starts a spider civil war in the loft. Both sides blame you, and both sides bite.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Explain you're mostly human",
@@ -72,7 +72,7 @@ EVENT = {
             "critical_failure": "You tumble through the hatch, down the stairs and out the front door, still wrapped in silk, into the path of the milk float.",
             "checks": {"health": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
         },
     ],
 }

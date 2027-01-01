@@ -90,9 +90,11 @@ EVENT = {
             "mild_success": "You turn one page too early, but the pianist forgives you.",
             "mild_failure": "You turn two pages at once and the pianist plays something very modern for a minute.",
             "failure": "A page flutters off the piano and you chase it under the vicar's chair.",
-            "critical_failure": "You knock the music stand, which takes the candles, which takes the hymn books. The vicar puts it all out with a flask.",
+            "critical_failure": "You knock the music stand, which takes the candles, which takes the hymn books. The vicar puts it all out with a flask. You pay for the hymn books.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_lost": {"critical_failure": -110},
+            "critical_failure_effects": {"stress": 20},
         },
         {
             "label": "Howl the high notes",

@@ -67,7 +67,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"social": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+XS"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -250},
         },
         {
             "label": "Invite Twelve round",

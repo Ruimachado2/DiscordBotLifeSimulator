@@ -63,10 +63,11 @@ EVENT = {
             "mild_success": "It works, sort of. You smell of chip shops wherever you go.",
             "mild_failure": "You fall asleep in the bath and wake up a bit too pickled. Your fingers are like gherkins.",
             "failure": "The vinegar makes your skin peel. All of it. You're mostly bone for a while.",
-            "critical_failure": "You fall asleep in the bath and dissolve slightly. You have to be fished out with a sieve.",
+            "critical_failure": "You fall asleep in a hot bath and dissolve entirely. Someone pulls the plug before anyone thinks of the sieve.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+M", "stress": "-S"},
             "failure_effects": {"health": "-L"},
+            "deadly": "Dissolved in the bath",
         },
         {
             "label": "Embrace the rot",
@@ -79,8 +80,9 @@ EVENT = {
             "critical_failure": "You leave an arm, both ears and a kneecap on the high street. The council sends a man with a bucket.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
             "standing": {"critical_failure": {"council": "-1"}},
+            "critical_failure_effects": {"social": -40, "happiness": -25},
         },
     ],
 }

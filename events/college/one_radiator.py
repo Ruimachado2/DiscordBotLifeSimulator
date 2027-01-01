@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You're locked in overnight and it's colder than the flat.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

@@ -88,7 +88,7 @@ EVENT = {
                 },
                 "flags": ["mood_humiliated"],
             },
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

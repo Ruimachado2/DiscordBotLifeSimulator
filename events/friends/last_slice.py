@@ -53,7 +53,7 @@ EVENT = {
             "failure": "Everyone throws scissors for six rounds. Somebody storms off with the pizza box.",
             "critical_failure": "You throw rock at a table of paper. The slice goes to someone who doesn't even like pizza.",
             "checks": {"happiness": 1, "social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

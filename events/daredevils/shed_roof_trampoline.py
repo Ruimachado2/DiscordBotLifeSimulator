@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Overshot the trampoline from the shed roof",
             "sets": {"personality": {"daring": "+1"}},
         },
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "The shed collapses with all of you on it.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Fell through a rotten shed roof",
         },
         {
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "You're flattened, and someone films it for the internet.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Tell next door",
