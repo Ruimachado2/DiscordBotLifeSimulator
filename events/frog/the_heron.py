@@ -45,7 +45,7 @@ EVENT = {
             ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Eaten by a heron while explaining they were really a person",
         },
         {
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "The heron carries you halfway to its nest before dropping you in a car park. You're alive, flat and covered in gravel.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Played dead in front of a heron. The heron did not mind",
         },
         {
@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Bravely took on a heron. The heron won",
         },
         {
@@ -89,7 +89,7 @@ EVENT = {
             "critical_failure": "Your croak sounds exactly like a dinner bell to a heron. It takes a leg's worth of convincing to leave.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
         },
         {
             "label": "Call the boot frogs",

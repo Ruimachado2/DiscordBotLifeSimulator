@@ -20,6 +20,7 @@ EVENT = {
             "mild_success": "Someone coughs a bit near the photocopier. You can't prove anything but you feel better.",
             "mild_failure": "Nobody touches it. You eat the mustard sandwich yourself at 3pm with watering eyes.",
             "failure": "The thief swaps your sandwich for a decoy and eats the mustard one on purpose. They leave a thumbs-up note.",
+            "critical_failure_effects": {"stress": 25},
             "critical_failure": "The trap works on the managing director. You are now on a 'conversation' with HR and he still smells of mustard.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S", "social": "-XS"},

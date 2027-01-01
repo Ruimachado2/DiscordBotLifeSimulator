@@ -70,11 +70,12 @@ EVENT = {
             "mild_success": "They hold your place with a chair and a lid.",
             "mild_failure": "They hold the inquiry under your window.",
             "failure": "They find you crouched behind your own bin.",
-            "critical_failure": "In your absence you're found guilty of all lid crimes, back to 1998.",
+            "critical_failure": "In your absence you're found guilty of all lid crimes, back to 1998. Nobody on the street will speak to you.",
             "effects": {"health": "+XS", "stress": "-M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "conduct": "shifty",
             "standing": {"failure": {"neighbours": "-1"}, "critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

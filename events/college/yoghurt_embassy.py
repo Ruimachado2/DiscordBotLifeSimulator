@@ -60,7 +60,7 @@ EVENT = {
                 "happiness": "+XS",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
         },
         {

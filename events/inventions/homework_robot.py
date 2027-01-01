@@ -30,6 +30,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L", "happiness": "+M"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_failure_effects": {"social": -35, "happiness": -20},
         },
         {
             "label": "Enter it in the science fair",
@@ -76,6 +77,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "intelligence": "+S"},
+            "critical_failure_effects": {"stress": 35},
         },
     ],
 }

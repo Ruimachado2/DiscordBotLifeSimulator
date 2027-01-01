@@ -50,6 +50,7 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "sets": {"flags": ["bucket_memoir"]},
             "money_gained": {"critical_success": "+S"},
+            "critical_failure_effects": {"social": "=0"},
         },
         {
             "label": "Make it a bit more exciting",
@@ -98,6 +99,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

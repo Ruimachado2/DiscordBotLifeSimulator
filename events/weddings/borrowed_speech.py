@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "Page two is all about the groom's ex. You read every word before you notice.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"flags": ["mood_humiliated"]},
             "text_variants": [
                 {
@@ -49,11 +49,12 @@ EVENT = {
             "mild_success": "You say 'they're both very tall' with real feeling. It mostly works.",
             "mild_failure": "You run out of things after twenty seconds and toast the chairs.",
             "failure": "You begin crying about something else entirely and cannot stop.",
+            "critical_failure_effects": {"social": -35, "stress": 30},
             "critical_failure": "You announce a baby. There is no baby. There are now a lot of questions.",
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "critical_success_sets": {"flags": ["mood_inspired"]},
             "text_variants": [
                 {

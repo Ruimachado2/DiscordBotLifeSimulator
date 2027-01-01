@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "It's paid. He keeps the photographs.",
             "mild_failure": "He adds a handshake fee.",
             "failure": "You pay, and then he finds page forty-five.",
-            "critical_failure": "He frames your payment and sends you a bill for the frame.",
+            "critical_failure": "He frames your payment, then bills you for the frame, the nail, the wall and his time, until there isn't a penny left.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "conduct": "honest",
@@ -58,8 +58,8 @@ EVENT = {
                 "mild_success": "-M",
                 "mild_failure": "-M",
                 "failure": "-M",
-                "critical_failure": "-L",
             },
+            "critical_failure_effects": {"money": "=0"},
         },
         {
             "label": "Admire his work",

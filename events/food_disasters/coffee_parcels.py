@@ -21,7 +21,7 @@ EVENT = {
             "failure": "Returns are not accepted on ducks. You pay for the lot.",
             "critical_failure": "You post the wrong box and send away your own kettle and best shoes. The ducks remain.",
             "effects": {"stress": "-S"},
-            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": -150},
         },
         {
             "label": "Host the Festival of Spoons",
@@ -48,7 +48,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

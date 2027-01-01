@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You burn the crumpet on camera. The smoke alarm goes off and your neighbours are in the shot.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+M"},
         },
         {
@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "The chef tags a food critic, and then an entire guild of cooks. You hide under a duvet.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Quietly make a better lunch",

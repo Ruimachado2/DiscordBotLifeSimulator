@@ -87,12 +87,10 @@ EVENT = {
                 "money": "+L",
             },
             "failure_effects": {
-                "stress": "+S",
-                "happiness": "-S",
+                "stress": 15,
+                "happiness": -15,
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -90},
             "standing": {
                 "critical_failure": {
                     "appliances": "-2",

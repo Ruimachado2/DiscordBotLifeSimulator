@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Back the rainbow",
             "description": "Loud. Joyful. Slightly alarming.",
-            "critical_failure": "The rainbow bunting is so long it snags a passing lorry and takes a whole fence with it. The street party now has a lorry guest.",
+            "critical_failure": "The rainbow bunting snags a passing lorry and takes a whole fence with it, and you're paying for the fence. The street party now has a lorry guest.",
             "failure": "The colours clash so badly with the houses that a pensioner asks if there has been an accident.",
             "mild_failure": "The rainbow bunting goes up crooked. It is bright, but also a bit of a laundry line.",
             "mild_success": "The rainbow bunting goes up and the street looks cheerful, if a little like a circus that has lost its tent.",
@@ -35,6 +35,7 @@ EVENT = {
             "critical_success": "The rainbow bunting is such a hit that the whole neighbourhood posts pictures of it. Tourists stop to stare.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Suggest a compromise",

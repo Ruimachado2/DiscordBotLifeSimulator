@@ -36,8 +36,9 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"social": "-M", "happiness": "-S"},
+            "failure_effects": {"social": "-M", "happiness": -15},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Sneak back in as someone else",

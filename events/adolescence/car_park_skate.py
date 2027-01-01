@@ -25,7 +25,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"social": "+L", "happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Skateboarded off the top of the multi-storey",
         },
         {
@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "easy",
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Film it instead",

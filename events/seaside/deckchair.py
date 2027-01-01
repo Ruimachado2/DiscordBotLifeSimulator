@@ -19,7 +19,7 @@ EVENT = {
             "failure": "Your fingers are trapped and the beach enjoys every second.",
             "critical_failure": "You end up wearing it, and have to be cut out with help.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {

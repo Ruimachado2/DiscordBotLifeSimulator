@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+L"},
             "difficulty": "hard",
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Run it in the banana suit",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "You faint from banana heat and are fanned awake by a radish.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Hand in your number",

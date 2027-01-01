@@ -41,7 +41,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": [
@@ -77,7 +77,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": [
@@ -175,8 +175,8 @@ EVENT = {
                 "fitness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
-                "health": "-S",
+                "stress": 20,
+                "health": -15,
             },
             "sets": {
                 "flags": [
@@ -192,7 +192,8 @@ EVENT = {
             "mild_success": "Leaves, leaves and one light, a long way in. A light's something.",
             "mild_failure": "You get halfway up. An owl moves along to let you past, and you can't face it.",
             "failure": "You get up, you see nothing, and you come down much faster.",
-            "critical_failure": "You climb the road sign. It says 'GIVE WAY', and it does.",
+            "deadly": "Climbed a road sign that said Give Way",
+            "critical_failure": "You climb the road sign. It says 'GIVE WAY', and it does. It gives way all the way down, with you underneath.",
             "checks": {
                 "fitness": 1,
             },
@@ -202,8 +203,8 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
-                "stress": "+S",
+                "health": -20,
+                "stress": 15,
             },
             "sets": {
                 "flags": [

@@ -83,9 +83,10 @@ EVENT = {
                 "You bounce off a king-size, through a display of pillows, "
                 "and land in the bargain bin. You are now on sale for 40% off."
             ),
-            "critical_failure": "You bounce through the shop window, across the road and onto the roof of a passing bus. Nigel watches you go. You're reduced to clear at the next stop.",
+            "critical_failure": "You bounce through the shop window, over the roofs and very nearly out of sight. You miss every mattress on the way down. Nigel marks you as damaged stock.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "health": "+S", "social": "+S"},
+            "deadly": "Bounced out of a mattress shop and never came down",
         },
         {
             "label": "Unionise the display beds",

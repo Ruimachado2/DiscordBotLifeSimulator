@@ -60,7 +60,7 @@ EVENT = {
             },
             "money_lost": {
                 "failure": "-S",
-                "critical_failure": "-S",
+                "critical_failure": -130,
             },
             "standing": {
                 "critical_success": {
@@ -77,6 +77,7 @@ EVENT = {
             "checks": {
                 "intelligence": 1,
             },
+            "critical_failure_effects": {"social": -20},
         },
         {
             "label": "Find another bench",
@@ -86,12 +87,13 @@ EVENT = {
             "mild_success": "It'll do, though it wobbles.",
             "mild_failure": "The new bench has wet paint.",
             "failure": "The only free bench is next to the bins.",
-            "critical_failure": "You spend the afternoon looking and end up sitting on a wall with a wasp.",
+            "critical_failure": "You give up and sit on an old upturned bucket. It is the wasps' town hall. They take it extremely personally, all nine thousand of them.",
             "effects": {
                 "stress": "-S",
                 "fitness": "+XS",
             },
             "difficulty": "easy",
+            "deadly": "Sat on a wasps' nest looking for a bench",
         },
     ],
 }

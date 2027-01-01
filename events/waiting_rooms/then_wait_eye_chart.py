@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You squint yourself into a headache.",
             "critical_failure": "You squint so fiercely at a stranger that they squint back, for an hour.",
             "effects": {"happiness": "+XS"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "money_gained": {"critical_success": "+S"},
         },
         {

@@ -62,7 +62,7 @@ EVENT = {
             "failure": "Your new hat blows into the sea on its first outing.",
             "critical_failure": "You go out without the cream to prove a point, and come home striped all over.",
             "effects": {"health": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "money_lost": {
                 "critical_success": "-XS",
                 "success": "-XS",

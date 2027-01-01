@@ -99,7 +99,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+S", "intelligence": "+XS", "health": "-M", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Worked themselves to death. Somebody sent a fruit basket",
             "failure_sets": {"gloom": "+2"},
         },

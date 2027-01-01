@@ -46,7 +46,7 @@ EVENT = {
             "failure": "The committee eats the evidence.",
             "critical_failure": "Your model sets off a small second avalanche across the table and onto the chairman.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
         },
         {

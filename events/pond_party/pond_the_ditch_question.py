@@ -30,7 +30,7 @@ EVENT = {
             "description": "Sums, drainage and early nights.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "choice_sets": {"flags": ["pond_puddock"]},
             "critical_success": "You read her ledger and only nod off once. She's so moved that she lets you hold the glasses. You're in her camp.",
             "success": "'Good,' says Mrs Puddock, and writes you down under Assets. You're in her camp.",

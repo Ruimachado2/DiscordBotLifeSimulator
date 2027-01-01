@@ -23,6 +23,7 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"happiness": "-M"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Do theirs instead",

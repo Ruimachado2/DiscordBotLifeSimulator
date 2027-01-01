@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "failure_sets": {"rep": {"council": "-1"}},
             "deadly": "Fell through the ceiling of the Office of Queues while queue-jumping",
         },
@@ -118,7 +118,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "standing": {
                 "critical_failure": {

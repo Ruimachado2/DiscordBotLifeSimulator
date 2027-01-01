@@ -29,7 +29,7 @@ EVENT = {
             "failure": "The snoring is worse than any alarm ever made.",
             "critical_failure": "The shelf of paint tins gives way. Everyone goes home a slightly different colour.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {
                 "critical_success": {"neighbours": "+1"},
                 "success": {"neighbours": "+1"},

@@ -60,7 +60,7 @@ EVENT = {
             "critical_failure": "You put your foot through the floor and pay for it.",
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -150},
             "money_gained": {"critical_success": "+S"},
         },
     ],

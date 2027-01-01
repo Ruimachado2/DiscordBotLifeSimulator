@@ -176,6 +176,10 @@ new recurring oddity an entry there and in `docs/lore.md`.
      `failure_sets`, costs and `deadly`
    - effects use sizes (`"+M"`, `"-S"`), not raw numbers, unless it's a
      deliberate wild card. Bad values are costs and always happen
+   - the game is meant to bite: about 15% of cards have a `deadly` option,
+     and natural 1s often carry plain-number penalties
+     (`"critical_failure_effects": {"stress": 30}`, `=N` only for the worst).
+     Plain numbers are ints (`-110`), never strings; `money_lost` refuses `"=0"`
    - an outcome text with a bill, a fine or something of the character's
      broken or taken needs `money_lost` for that result; one where they
      are paid, tipped or find money needs `money_gained` (or a money reward)

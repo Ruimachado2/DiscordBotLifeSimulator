@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"},
-            "failure_effects": {"health": "-XXL", "happiness": "-S"},
+            "failure_effects": {"health": "-XXL", "happiness": -15},
             "deadly": "Flattened by a runaway wheel of cheese",
             "text_variants": [
                 {

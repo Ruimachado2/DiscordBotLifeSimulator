@@ -37,7 +37,7 @@ EVENT = {
             "mild_failure": "You've used that one before. And the one before that.",
             "failure": "Someone else logs in and orders forty garden gnomes.",
             "critical_failure": "Someone else logs in and orders a jacuzzi.",
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -240},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
         },

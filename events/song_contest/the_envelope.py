@@ -39,9 +39,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Ask what you'd be paid",

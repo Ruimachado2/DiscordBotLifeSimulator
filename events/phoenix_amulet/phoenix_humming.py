@@ -20,10 +20,11 @@ EVENT = {
             "mild_success": "You find a frayed wire and tape it up. The hum goes quieter. That'll do for now.",
             "mild_failure": "You follow the hum into the cupboard under the stairs and bang your head on the meter.",
             "failure": "The hum leads you to the top of the stairs, and then down them, quickly.",
-            "critical_failure": "You find the problem by touching it. It was the boiler. Your eyebrows are gone.",
+            "critical_failure": "You find the problem by touching it. It was the boiler. Your eyebrows are gone, and you're not too good yourself.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"health": "+S", "stress": "-M"},
             "failure_effects": {"health": "-M"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Call a professional",

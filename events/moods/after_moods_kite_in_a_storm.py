@@ -29,7 +29,7 @@ EVENT = {
             "failure": "She stays to see you drink every drop, all four pints.",
             "critical_failure": "There was rather a lot of something in it. You sleep for a day and miss your own dinner.",
             "effects": {"health": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "conduct": "kind",
             "standing": {
                 "critical_success": {"neighbours": "+1"},
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "The fresh air is mostly drizzle.",
             "critical_failure": "He times your sneezes and reports the figures to the council.",
             "effects": {"fitness": "+S", "health": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": "-M", "stress": 15},
             "checks": {"health": 1},
             "standing": {
                 "critical_success": {"neighbours": "+1"},

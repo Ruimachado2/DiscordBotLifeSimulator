@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "You and the gazebo visit the next village without being invited.",
             "effects": {"stress": "-M"},
             "checks": {"fitness": 1},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Hand back the mallet",

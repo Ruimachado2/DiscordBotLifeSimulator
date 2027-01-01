@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "The baby is delivered during a wasp raid and already has opinions about wasps.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+L", "happiness": "+S"},
+            "failure_effects": {"stress": 25, "happiness": "+S"},
             "sets": {"children": "+1", "flags": ["child_thimbledown"]},
             "failure_sets": {"children": "+1", "flags": ["child_thimbledown"]},
         },

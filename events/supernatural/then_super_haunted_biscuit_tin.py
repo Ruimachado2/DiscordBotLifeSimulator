@@ -60,7 +60,7 @@ EVENT = {
             "failure": "You drop it on your toe getting it up.",
             "critical_failure": "The shelf comes down, taking the tin, the jam and your good plate.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

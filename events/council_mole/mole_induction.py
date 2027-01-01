@@ -56,6 +56,7 @@ EVENT = {
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "failure_sets": {"flags": ["mole_suspected"]},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Volunteer for the tea round",
@@ -86,7 +87,7 @@ EVENT = {
             "critical_failure": "You ask if the box is a metaphor. It's sent upstairs, and so is your name.",
             "checks": {"stress": -1},
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "failure_sets": {"flags": ["mole_suspected"]},
         },
         {

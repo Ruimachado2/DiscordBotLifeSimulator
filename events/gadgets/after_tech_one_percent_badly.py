@@ -64,7 +64,7 @@ EVENT = {
             "failure": "You have to buy a new one at station prices.",
             "critical_failure": "The bin lorry driver finds a live one, and you're billed for the sparks.",
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-S"},
         },

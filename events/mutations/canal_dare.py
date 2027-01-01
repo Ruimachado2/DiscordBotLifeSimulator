@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You swallow a mouthful of the canal and are ill for a week. The video gets a lot of views.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["mut_gills"]},
             "deadly": "Swam across the old canal for a dare",
         },
@@ -73,7 +73,7 @@ EVENT = {
             "critical_failure": "You get tangled in forty years of trolleys and have to be fished out by the angling club.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

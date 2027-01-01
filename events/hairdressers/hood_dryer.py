@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You stand up too soon and wear the dryer like a diving helmet.",
             "critical_failure": "You take the dryer's lid with you, and it's apparently an antique.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
         {

@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You grit with what turns out to be sugar, and the ants come in spring.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "conduct": "kind",
         },
         {
@@ -42,11 +42,12 @@ EVENT = {
             "mild_success": "Fun, several bruises.",
             "mild_failure": "Only you take part.",
             "failure": "The postman goes down and blames you.",
-            "critical_failure": "You slide the length of the hill into the council's van.",
+            "critical_failure": "You slide the length of the hill, faster than anybody has ever slid, into the council's van. You win the contest. You don't live to hear it announced.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "standing": {"critical_failure": {"council": "-1"}},
+            "deadly": "Won a street sliding contest by some distance, into a van",
         },
     ],
 }

@@ -76,7 +76,8 @@ EVENT = {
             "mild_success": "They take it on a trial basis.",
             "mild_failure": "The barrow has one wheel. It takes all day.",
             "failure": "The counter's shut for goose lunch. You wheel it home again.",
-            "critical_failure": "It rolls down the hill on its own with you running after it.",
+            "deadly": "Chased their own runaway wardrobe to the bottom of the hill and arrived first",
+            "critical_failure": "It rolls down the hill on its own with you running after it. At the bottom you overtake it, which is the wrong order to arrive in.",
             "checks": {
                 "fitness": 1,
             },

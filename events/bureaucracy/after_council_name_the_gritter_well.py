@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You're cab-sick all the way down the hill.",
             "critical_failure": "You grit the inside of the mayor's open car, and there's a bill.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_lost": {"critical_failure": "-M"},
             "standing": {"critical_failure": {"council": "-1"}},
         },

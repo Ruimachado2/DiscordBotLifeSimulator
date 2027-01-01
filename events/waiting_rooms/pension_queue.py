@@ -47,7 +47,7 @@ EVENT = {
             "failure": "You're told to try again at six.",
             "critical_failure": "You're told that your ailment may well have cleared up by the time they can fit you in. It hasn't.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Run it the salon way",

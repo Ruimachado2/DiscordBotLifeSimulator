@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "The meal deal has a three-day aftertaste. Your thoughts are blue until Friday.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "text_variants": [
@@ -83,7 +83,7 @@ EVENT = {
             "critical_failure": "The special is a dare, and the staff are filming. You're the star of a very small, very loud video.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "intelligence": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": 15},
         },
         {
             "label": "Take a takeaway run to Earth",

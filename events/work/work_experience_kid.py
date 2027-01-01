@@ -42,6 +42,7 @@ EVENT = {
             "mild_success": "He answers half of them, mostly correctly.",
             "mild_failure": 'He signs every message off with "laters".',
             "failure": "He agrees to four deadlines on your behalf, all of them Monday.",
+            "critical_failure_effects": {"social": -25},
             "critical_failure": "He sends your entire draft folder, including the one about your manager.",
             "checks": {"intelligence": -1},
             "effects": {"stress": "-M"},

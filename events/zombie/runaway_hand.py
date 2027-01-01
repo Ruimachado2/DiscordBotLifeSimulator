@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "health": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Chased their own runaway hand across the dual carriageway. The hand made it",
             "money_lost": {"mild_success": "-XS"},
         },
@@ -86,7 +86,7 @@ EVENT = {
             "critical_failure": "The posters bring a zombie hunter to your door, holding your hand. And a cricket bat.",
             "checks": {"social": 1},
             "effects": {"money": "-S", "health": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "text_variants": [
                 {
                     "conditions": {

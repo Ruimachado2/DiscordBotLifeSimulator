@@ -14,10 +14,11 @@ EVENT = {
             "mild_success": "You finish, which is the main thing.",
             "mild_failure": "You lose a shoe in the ford.",
             "failure": "You take a tumble on the hill and slide back down it.",
-            "critical_failure": "You lead the whole field the wrong way into the cows.",
+            "critical_failure": "You lead the whole field the wrong way into the cows, at full sprint. The others stop. You and the cows don't. The school renames the trophy after you and reroutes the race.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+L", "happiness": "+S"},
             "failure_effects": {"health": "-M"},
+            "deadly": "Trampled on the cross-country course",
         },
         {
             "label": "Take the short cut",
@@ -59,6 +60,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S"},
             "conduct": "shifty",
+            "critical_failure_effects": {"social": -20, "stress": 20},
         },
     ],
 }

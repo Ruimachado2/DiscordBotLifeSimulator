@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "You get tangled in the washing line and have to shout for help. Only one person is close enough to hear.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "sets": {"cast": {"ex": "-1"}},
             "failure_sets": {"cast": {"ex": "-1"}},
         },

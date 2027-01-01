@@ -29,6 +29,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-S"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Practise in the car park first",
@@ -78,7 +79,7 @@ EVENT = {
             "critical_failure": "You, the unicycle and four oranges enter the flowerbed at the centre and are not seen until morning.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
     ],
 }

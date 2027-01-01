@@ -65,7 +65,7 @@ EVENT = {
             ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
         },
         {
             "label": "Lie very still on the grass",
@@ -78,7 +78,7 @@ EVENT = {
             "critical_failure": "They take your wallet. You didn't know geese did that.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S", "money": "-S"},
+            "failure_effects": {"health": -15, "money": "-S"},
         },
         {
             "label": "Blow the tuba",
@@ -100,7 +100,7 @@ EVENT = {
             },
             "effects": {"happiness": "+M", "stress": "-S"},
             "difficulty": "hard",
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

@@ -26,6 +26,7 @@ EVENT = {
             "mild_success": "You get on well with most of them, but Colin keeps telling you about his allotment.",
             "mild_failure": "You bring a cheese plate. Cheese is apparently an insult to the pack. Long story.",
             "failure": "You sniff the wrong person in the wrong place. The picnic goes quiet.",
+            "critical_failure_effects": {"social": -25},
             "critical_failure": "You accidentally eat Brenda's prize pork pie. The pack chases you out of the woods.",
             "text_variants": [
                 {
@@ -65,7 +66,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-XL", "social": "-S"},
+            "failure_effects": {"health": -30, "social": "-S"},
             "deadly": "Lost an alpha challenge to a retired dinner lady and her Pomeranian",
         },
         {

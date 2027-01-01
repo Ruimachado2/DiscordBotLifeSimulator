@@ -48,7 +48,7 @@ EVENT = {
             "failure": "They take it as a challenge and you both face ruin by spring.",
             "critical_failure": "You spend far too much and they look worried about you.",
             "effects": {"happiness": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {
                 "critical_success": "-S",
                 "success": "-S",

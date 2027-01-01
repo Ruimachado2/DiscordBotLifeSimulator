@@ -98,7 +98,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "sets": {
                 "rep": {
@@ -160,7 +160,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": ["-signed_rockstar"],

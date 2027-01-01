@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "The application is refused, and while you're out a bailiff leaves a note through your door. It's laminated, which feels personal.",
             "checks": {"intelligence": 1},
             "effects": {"money": "=0", "happiness": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conditions": {"flags": ["-debt_relief_order"]},
             "sets": {"flags": ["debt_relief_order"]},
             "money_gained": {"critical_success": "+S"},

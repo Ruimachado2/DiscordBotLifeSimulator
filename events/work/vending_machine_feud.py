@@ -97,7 +97,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
             "critical_success_effects": {"money": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Flattened by a vending machine over 40p",
         },
     ],

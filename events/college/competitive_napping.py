@@ -51,11 +51,11 @@ EVENT = {
             "mild_success": "You feel a little guilty.",
             "mild_failure": "The secretary keeps knocking.",
             "failure": "They send round a delegation in pyjamas.",
-            "critical_failure": "You're billed for a mattress you never slept on.",
+            "critical_failure": "You're billed for a mattress you never slept on, and the whole term's membership on top.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S"},
             "conduct": "shifty",
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -90},
         },
     ],
 }

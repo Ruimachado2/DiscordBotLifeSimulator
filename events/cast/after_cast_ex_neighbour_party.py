@@ -55,7 +55,7 @@ EVENT = {
             "failure": "You do the old dance by reflex and knock over a table.",
             "critical_failure": "Your ex is there, and the whole room clears to watch.",
             "effects": {"fitness": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"fitness": 1},
         },
     ],

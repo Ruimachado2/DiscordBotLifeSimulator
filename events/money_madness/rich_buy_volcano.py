@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"money": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": -200},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"personality": {"spender": "+1"}},
             "deadly": "Fell into their own volcano at the housewarming",
         },

@@ -36,7 +36,7 @@ EVENT = {
             "failure": "They test you with a password. You guess 'password'.",
             "critical_failure": "You follow a man in a moustache for two miles. He is just a man with a moustache.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"social": 1},
         },
         {
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You scorch the beer mat trying to check your own message.",
             "critical_failure": "Your message somehow reaches the local paper, and the Gentlemen are deeply hurt.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
         },
         {
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "You chew for twenty minutes while someone knocks at the door.",
             "critical_failure": "It goes down the wrong way and you need a lot of back-slapping.",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You can't remember the title.",
             "critical_failure": "You praise another singer's song, and now two fan clubs want you.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "shifty",
         },
         {
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "They ring you live while you're still in bed.",
             "critical_failure": "They send a van with a speaker on top to find you.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

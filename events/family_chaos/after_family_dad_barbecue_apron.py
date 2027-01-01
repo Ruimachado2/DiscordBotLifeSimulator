@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You burn your thumb and the onions.",
             "critical_failure": "A tea towel catches fire and Dad puts it out with the lemonade.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_lost": {"critical_failure": "-S"},
         },
         {

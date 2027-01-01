@@ -65,7 +65,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M", "health": "-M"},
-            "failure_effects": {"health": "-XXL", "happiness": "-S"},
+            "failure_effects": {"health": "-XXL", "happiness": -15},
             "deadly": "Tripped over their own cape mid-rescue. A hero to the end",
             "text_variants": [
                 {

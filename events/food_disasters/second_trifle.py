@@ -67,6 +67,7 @@ EVENT = {
             "critical_failure": "The cousin turns up anyway, with the baby and forty guests.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"stress": 30},
         },
     ],
 }

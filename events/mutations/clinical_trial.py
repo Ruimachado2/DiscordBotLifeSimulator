@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "The blue pill sends you to sleep for three days. You wake up in a different portakabin, and nobody will say why.",
             "checks": {"health": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "money_gained": {"mild_failure": "+XS"},
             "sets": {"flags": ["mut_telepathy"]},
             "text_variants": [
@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"money": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "money_gained": {"mild_failure": "+S"},
             "sets": {"flags": ["mut_random"]},
         },

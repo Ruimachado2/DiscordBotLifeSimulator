@@ -14,7 +14,8 @@ EVENT = {
             "mild_success": "You find them, but then you're both lost, companionably.",
             "mild_failure": "You spend an hour chasing your own echo.",
             "failure": "You walk into a bollard and apologise to it at length.",
-            "critical_failure": "You fall in the canal, and so does your wallet, which stays there.",
+            "critical_failure": "You walk straight into the canal. The fog closes over, politely, and that's the last anybody sees of you.",
+            "deadly": "Walked into the canal in the fog",
             "checks": {
                 "health": 1,
                 "social": 1,
@@ -62,7 +63,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "rep": {

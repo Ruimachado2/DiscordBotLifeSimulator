@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "It serves you notice instead. You spend the night in the hall.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["-goose_lodger"]},
             "money_lost": {"mild_success": "-XS"},
             "money_gained": {"critical_success": "+L"},
@@ -64,7 +64,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"money": "-M", "stress": "+S"},
+            "failure_effects": {"money": "-M", "stress": 15},
             "sets": {"flags": ["-goose_lodger"]},
         },
         {
@@ -119,7 +119,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "standing": {
                 "critical_success": {"geese": "+1"},

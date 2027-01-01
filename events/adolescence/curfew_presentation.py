@@ -33,6 +33,7 @@ EVENT = {
                     "failure": "Your dad opens the file from the last tribunal. It has tabs. You say 'because' a lot.",
                 }
             ],
+            "critical_failure_effects": {"stress": "=100"},
         },
         {
             "label": "Skip the slides and beg",

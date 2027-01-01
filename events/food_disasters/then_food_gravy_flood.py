@@ -32,7 +32,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Admit it was a fluke",

@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "money_lost": {"critical_failure": "-S"},
             "critical_success_sets": {"flags": ["mood_pumped"]},
             "text_variants": [

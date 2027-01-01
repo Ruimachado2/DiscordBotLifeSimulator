@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"intelligence": "+L", "academics": "+L", "health": "-M", "stress": "+M"},
             "failure_effects": {"academics": "-M", "stress": "+S"},
+            "critical_failure_effects": {"health": -20, "stress": "=100"},
         },
         {
             "label": "Make a study schedule",

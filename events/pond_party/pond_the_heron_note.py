@@ -22,7 +22,7 @@ EVENT = {
             "description": "Somebody has to uninvite it.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+M", "fitness": "+XS"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "sets": {"flags": ["pond_heron_sorted"]},
             "critical_success": "You take a tin of sardines and a firm manner. The heron accepts both, gives its word and also a feather.",
             "success": "You explain that Saturday's off. The heron considers this for an hour on one leg, and agrees.",

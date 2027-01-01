@@ -31,6 +31,7 @@ EVENT = {
             "critical_failure": "You sleep right through your alarm, the lullaby following you into the next day. You walk around humming and nobody can tell you why.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"stress": "-M", "health": "+S"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Make a cup of tea",
@@ -77,6 +78,7 @@ EVENT = {
             "critical_failure": "The kettle plugs itself back in with a click and sings louder. You give up and stand in the garden until sunrise.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "money": "-S"},
+            "critical_failure_effects": {"stress": 30, "health": -15},
         },
     ],
 }

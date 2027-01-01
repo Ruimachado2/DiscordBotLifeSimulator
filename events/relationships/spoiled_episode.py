@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "{partner} spoils the ending, the next series and, somehow, the plot of a show you've not started. You sit in silence for an evening.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Watch it yourself, tonight",
@@ -79,7 +79,7 @@ EVENT = {
             "critical_failure": "You say it's fine. At 3am you are found in the kitchen, whispering the theme tune to the fridge.",
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

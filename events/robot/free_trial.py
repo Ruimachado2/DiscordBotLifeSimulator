@@ -22,7 +22,7 @@ EVENT = {
             "effects": {"happiness": "+M", "intelligence": "+M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"form": "robot"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Unstick the page first",

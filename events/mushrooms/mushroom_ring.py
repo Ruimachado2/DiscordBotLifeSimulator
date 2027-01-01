@@ -34,7 +34,7 @@ EVENT = {
             "deadly": "Ate the red mushroom with the white spots",
             "checks": {"health": 1},
             "effects": {"fitness": "+L", "health": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["mood_pumped"]},
         },
         {
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "You're convinced a bench is following you. You go home the long way, several times.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["mood_inspired"]},
             "failure_sets": {"flags": ["mood_paranoid"]},
         },

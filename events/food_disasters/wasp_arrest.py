@@ -46,7 +46,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Stand the guard down",

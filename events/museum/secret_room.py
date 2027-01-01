@@ -33,7 +33,7 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "critical_success_sets": {
                 "personality": {
@@ -115,7 +115,7 @@ EVENT = {
                 "failure": "-S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "text_variants": [
                 {

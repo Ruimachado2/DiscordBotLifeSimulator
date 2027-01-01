@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You knock over the llama statue. Its head comes off. The room goes very quiet, and you are asked to leave by the back door.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["llama_follower"]},
             "text_variants": [
                 {

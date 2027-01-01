@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Caught the bouquet at a clifftop wedding, on the way down",
             "text_variants": [
                 {
@@ -84,6 +84,7 @@ EVENT = {
             "mild_failure": "The wind blows your notes away mid-sentence. You finish with 'and so... yes'.",
             "failure": "The wind drops at exactly the moment you say something rude about the groom.",
             "critical_failure": "The wind snatches your notes and plasters them across the bride's face. She can't see. She walks into the cake.",
+            "critical_failure_effects": {"social": -30},
             "text_variants": [
                 {
                     "conditions": {
@@ -148,7 +149,7 @@ EVENT = {
             },
             "difficulty": "hard",
             "failure_effects": {
-                "happiness": "-S",
+                "happiness": -15,
             },
             "conditions": {
                 "happened": [

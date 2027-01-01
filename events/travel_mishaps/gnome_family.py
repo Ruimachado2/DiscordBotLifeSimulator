@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "They declare your lawn a gnome republic. You need a passport to get the bins out.",
             "effects": {"happiness": "+M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Fill in the sponsorship form",

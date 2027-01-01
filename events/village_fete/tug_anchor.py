@@ -22,7 +22,7 @@ EVENT = {
             "failure": "Your back announces its retirement.",
             "critical_failure": "You're towed face first through the whole mud patch and past the cake tent.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "text_variants": [
@@ -37,6 +37,7 @@ EVENT = {
                     "failure": "Your back announces its retirement, and the Gym Chads rush over to be very sad about it with you.",
                 },
             ],
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Shout the rhythm",
@@ -78,6 +79,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"fitness": 1},
             "failure_effects": {"health": "-S"},
+            "critical_failure_effects": {"health": -25, "stress": 20},
         },
     ],
 }

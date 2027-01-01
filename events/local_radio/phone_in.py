@@ -15,6 +15,7 @@ EVENT = {
             "mild_failure": "You say 'um' for most of your airtime.",
             "failure": "Your neighbours with tall hedges are all listening.",
             "critical_failure": "You swear live on air. The station is silent for a long, long moment.",
+            "critical_failure_effects": {"social": -35},
             "checks": {
                 "social": 1,
             },

@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Run over by their own ride-on mower during the gnome war",
             "money_lost": {"mild_success": "-S"},
         },
@@ -118,7 +118,7 @@ EVENT = {
             "critical_failure": "The gnomes move in. They're in the kitchen now. They've rearranged the cupboards. You can't find anything.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
         },
         {
             "label": "Rev the turbo scooter at them",

@@ -46,7 +46,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-S", "stress": "+S"},
-            "failure_effects": {"stress": "+M", "money": "-S"},
+            "failure_effects": {"stress": 20, "money": "-S"},
         },
         {
             "label": "Let them do it themselves",

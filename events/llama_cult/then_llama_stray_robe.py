@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You tug the last stitch and it bursts all over them.",
             "critical_failure": "They say it was never a cushion kind of robe, and want a new one bought.",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

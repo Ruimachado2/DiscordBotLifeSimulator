@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You act out 'regret' and they think it's a film.",
             "critical_failure": "You flail into the trifle and owe the host a bowl.",
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
         },

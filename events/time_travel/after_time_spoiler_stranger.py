@@ -34,10 +34,10 @@ EVENT = {
             "failure": "Your knowing grin gets you disqualified.",
             "critical_failure": "They work out you know, and you buy a round for the whole pub.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+S"},
-            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-L"},
+            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": -90},
         },
         {
             "label": "Keep it to yourself",

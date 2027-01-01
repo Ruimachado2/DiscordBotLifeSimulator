@@ -14,7 +14,8 @@ EVENT = {
             "mild_success": "Only the minor disasters get in.",
             "mild_failure": "Your flask leaks over your spare socks.",
             "failure": "You're so laden that you get stuck in a doorway.",
-            "critical_failure": "The helmet attracts lightning. A small bolt, but still.",
+            "critical_failure": "The helmet attracts lightning. A very large bolt, exactly as forecast, with your name in it.",
+            "deadly": "Struck by the lightning they'd dressed up for",
             "checks": {
                 "intelligence": 1,
             },
@@ -24,7 +25,7 @@ EVENT = {
             },
             "failure_effects": {
                 "stress": "+S",
-                "health": "-S",
+                "health": -15,
             },
             "money_gained": {
                 "critical_success": "+M",
@@ -62,7 +63,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "social": "-S",
             },
             "text_variants": [
@@ -98,9 +99,7 @@ EVENT = {
             "failure_effects": {
                 "happiness": "-S",
             },
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -100},
         },
     ],
 }

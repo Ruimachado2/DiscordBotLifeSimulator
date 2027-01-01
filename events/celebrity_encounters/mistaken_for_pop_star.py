@@ -40,6 +40,7 @@ EVENT = {
                     "failure": "Grizzle never mentioned trapdoors. You vanish mid-chorus and reappear in the catering tent, holding a sausage roll.",
                 },
             ],
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Mime and let backup do it",
@@ -53,6 +54,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "-S"},
+            "critical_failure_effects": {"stress": 40},
         },
         {
             "label": "Tell the truth",

@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "It grows. By spring, there's a small tree in the garden reciting your Year 9 poetry.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             # The little tree that recites Year 9 poetry joins the cast.
             "critical_failure_sets": {"cast": {"tree": "+2"}},
         },

@@ -28,7 +28,7 @@ EVENT = {
                 "social": 1,
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "conduct": "kind",
         },

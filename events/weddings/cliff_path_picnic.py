@@ -56,7 +56,7 @@ EVENT = {
                 "intelligence": 1,
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "health": "-XS",
             },
         },
@@ -83,7 +83,8 @@ EVENT = {
             "mild_success": "You lose, happily.",
             "mild_failure": "You twist an ankle a little.",
             "failure": "You roll most of the way.",
-            "critical_failure": "You roll all of the way, into a gorse bush.",
+            "deadly": "Rolled down a cliff path, through a gorse bush and on",
+            "critical_failure": "You roll all of the way, through the gorse bush and out the other side, which is the edge. {partner} waits at the bottom of the path, winning.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+S",

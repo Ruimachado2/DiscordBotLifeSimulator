@@ -36,7 +36,7 @@ EVENT = {
             "failure": "He stays a week and starts answering your front door as 'the occupier'.",
             "critical_failure": "Dennis fixes the boiler. The boiler was not broken. It is now, and Dennis has gone back to Hull.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"social": 1},
             "money_lost": {"critical_failure": "-S"},
         },

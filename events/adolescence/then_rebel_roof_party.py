@@ -59,7 +59,7 @@ EVENT = {
             "failure": "You can't face a salty thing and it's only Tuesday.",
             "critical_failure": "You're found asleep in a bowl.",
             "effects": {"happiness": "+S", "stress": "-S", "health": "-XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

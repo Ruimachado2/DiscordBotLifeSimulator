@@ -48,7 +48,7 @@ EVENT = {
             "failure": "The curtain rings are still attached, and jingle.",
             "critical_failure": "Your host recognises her own curtains, donated in a marital dispute.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"happiness": 1},
             "difficulty": "hard",
             "text_variants": [

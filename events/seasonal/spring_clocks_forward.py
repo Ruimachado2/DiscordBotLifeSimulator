@@ -56,7 +56,7 @@ EVENT = {
             "critical_failure": "You walk into a puddle, then a hedge, then a very confident goose. The goose wins.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Go back to bed",

@@ -63,7 +63,7 @@ EVENT = {
             "failure": "One of them asks you to check all their paperwork.",
             "critical_failure": "They follow you home with folders.",
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

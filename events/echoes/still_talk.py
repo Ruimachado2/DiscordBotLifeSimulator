@@ -33,6 +33,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
+            "critical_failure_effects": {"social": -20, "happiness": -25},
         },
         {
             "label": "Put right whatever's still wrong",
@@ -47,7 +48,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": -15},
             "sets": {"rep": {"neighbours": "+2"}},
         },
     ],

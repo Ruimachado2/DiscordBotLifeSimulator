@@ -55,9 +55,10 @@ EVENT = {
             "mild_success": "You get to sleep, after checking the window a few times.",
             "mild_failure": "The bag is back on your mat by morning.",
             "failure": "Your whole house smells of garlic until the weekend.",
-            "critical_failure": "The van parks outside and sounds its horn till dawn.",
+            "critical_failure": "The van parks outside and sounds its horn till dawn, then till the next dawn, then all week. You have not slept at all.",
             "effects": {"stress": "-S", "health": "+S"},
             "failure_effects": {"stress": "+M"},
+            "critical_failure_effects": {"stress": "=100"},
         },
     ],
 }

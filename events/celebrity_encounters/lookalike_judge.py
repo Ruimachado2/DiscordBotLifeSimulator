@@ -91,7 +91,7 @@ EVENT = {
             "critical_failure": "He sits on the judges' table. It was a good table.",
             "conditions": {"happened": [{"event": "sport_big_steve_calls", "outcome": "any"}]},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

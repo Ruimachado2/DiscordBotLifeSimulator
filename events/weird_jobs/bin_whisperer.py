@@ -58,7 +58,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "money": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": -15},
         },
         {
             "label": "Just empty them",
@@ -68,10 +68,11 @@ EVENT = {
             "mild_success": "The bins are emptied but they feel a bit used. Still, the street looks better.",
             "mild_failure": "You get a lid slammed on your fingers. The bin says it's 'not about the rubbish'.",
             "failure": "The bins think you're dismissing their feelings. They refuse to open for a week.",
-            "critical_failure": "One bin swallows your phone in protest. You hear it ringing inside for three days.",
+            "critical_failure": "One bin swallows your phone in protest. You hear it ringing inside for three days, then you have to buy a new one.",
             "checks": {"fitness": 1},
             "difficulty": "easy",
             "effects": {"money": "+S", "fitness": "+S"},
+            "money_lost": {"critical_failure": -120},
         },
     ],
 }

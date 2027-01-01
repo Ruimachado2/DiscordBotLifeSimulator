@@ -26,6 +26,7 @@ EVENT = {
             "mild_failure": "You trip mid-dance and the comments are all about your 'turnip legs'.",
             "failure": "Your dance is called 'the worst thing on the internet' by someone with six million followers.",
             "critical_failure": "Your old cereal-in-pants clip and the new one are edited together. It's shown on national television.",
+            "critical_failure_effects": {"happiness": -30},
             "checks": {"social": 1, "fitness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-M"},
@@ -72,7 +73,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"income": "+2"},
         },
         {

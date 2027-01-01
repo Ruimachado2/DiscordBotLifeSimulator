@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "You now check every windowsill, rooftop and hat for that gull.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["mood_smug"]},
             "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },

@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You say 'duck' by mistake. It follows you home.",
             "effects": {"money": "+S", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"health": "-S", "stress": "+XS"},
+            "failure_effects": {"health": -15, "stress": "+XS"},
         },
         {
             "label": "Ask Gwen what actually happened",

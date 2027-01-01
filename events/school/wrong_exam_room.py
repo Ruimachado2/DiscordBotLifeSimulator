@@ -77,7 +77,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"academics": "+S", "stress": "-S"},
             "difficulty": "hard",
-            "failure_effects": {"stress": "+M", "academics": "-S"},
+            "failure_effects": {"stress": 20, "academics": "-S"},
             "conditions": {
                 "happened": [
                     {"event": "answer_key", "option": "use_the_answer_key", "outcome": "win"}

@@ -95,6 +95,8 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"cast": {"clown": "gone"}},
             "failure_sets": {"cast": {"clown": "-2"}},
+            "money_lost": {"critical_failure": -130},
+            "critical_failure_effects": {"stress": 25},
         },
     ],
 }

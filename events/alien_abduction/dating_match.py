@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Went back to their place, which was a gas giant",
         },
         {
@@ -51,6 +51,7 @@ EVENT = {
             "mild_failure": "They send a photo of the Andromeda galaxy. You don't know which bit they are.",
             "failure": "They send a photo of you, taken from your garden, last night. You unmatch.",
             "critical_failure": "They send a photo of you, taken from inside your wardrobe. They're still there.",
+            "critical_failure_effects": {"stress": 40},
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},

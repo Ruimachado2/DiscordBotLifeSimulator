@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "It heads for the horizon with real purpose.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "deadly": "Carried over the horizon by an inflatable flamingo.",
         },
         {
@@ -51,6 +51,7 @@ EVENT = {
             "mild_failure": "You cannot get through the tea room door.",
             "failure": "A gust takes you sideways into the crazy golf.",
             "critical_failure": "A film of you wedged in a phone box is seen by simply everyone.",
+            "critical_failure_effects": {"happiness": -30},
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

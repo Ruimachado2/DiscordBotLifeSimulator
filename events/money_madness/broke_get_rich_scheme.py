@@ -43,6 +43,7 @@ EVENT = {
                 "of the kebab shop. Trading Standards confiscate your entire "
                 "stock of air."
             ),
+            "critical_failure_effects": {"social": -20, "stress": 25},
             "critical_failure": (
                 "A jar bursts in the summer heat and releases pure bus fumes "
                 "across the market. The fire brigade attend. A pensioner "
@@ -129,6 +130,7 @@ EVENT = {
                 "pensions. They deliver every parcel to the same park bench. "
                 "You are now being sued by a man called Clive."
             ),
+            "critical_failure_effects": {"happiness": -25},
             "critical_failure": (
                 "The pigeons stage a coup, seize your whiteboard and run the "
                 "company themselves. They fire you by dropping a letter on "
@@ -137,7 +139,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "+L", "intelligence": "+S", "stress": "+S"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": 15},
         },
         {
             "label": "Write a book on getting rich",
@@ -194,7 +196,7 @@ EVENT = {
             "conditions": {"happened": [{"event": "money_gherkin_and_tonic"}]},
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

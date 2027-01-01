@@ -83,7 +83,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["heist_has_marrow"]},
             "followup": {"event": "heist_the_getaway", "in_days": 1},
             "failure_followup": {"event": "heist_the_alarm", "in_days": 1},

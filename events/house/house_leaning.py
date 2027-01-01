@@ -25,7 +25,7 @@ EVENT = {
             "mild_success": "It's settling. He charges you to say it will stop.",
             "mild_failure": "He says 'keep an eye on it' and bills you for the eye.",
             "failure": "The report is forty pages and every one says 'oh dear'.",
-            "critical_failure": "The surveyor leans too far while measuring and sues.",
+            "critical_failure": "The surveyor leans too far while measuring, sues and wins every penny you have.",
             "effects": {
                 "money": "-S",
                 "stress": "-M",
@@ -33,9 +33,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
-            "money_lost": {
-                "critical_failure": "-L",
-            },
+            "critical_failure_effects": {"money": "=0"},
         },
         {
             "label": "Prop it up with timber",
@@ -45,7 +43,7 @@ EVENT = {
             "mild_success": "It stops leaning. You climb out of a window for a week.",
             "mild_failure": "It holds, but you can't open the front door.",
             "failure": "The timber bows, creaks and gives up.",
-            "critical_failure": "You prop up the wrong side. Now it leans faster.",
+            "critical_failure": "You prop up the wrong side. The house takes this as permission, leans all the way over and sits down on you.",
             "effects": {
                 "fitness": "+S",
             },
@@ -57,6 +55,7 @@ EVENT = {
                 "intelligence": 1,
                 "fitness": 1,
             },
+            "deadly": "Sat on by their own leaning house",
             "standing": {
                 "critical_success": {
                     "neighbours": "+1",
@@ -75,9 +74,7 @@ EVENT = {
             "effects": {
                 "happiness": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -90},
             "money_gained": {
                 "critical_success": "+M",
             },

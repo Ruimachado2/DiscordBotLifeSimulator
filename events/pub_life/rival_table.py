@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -90},
         },
         {
             "label": "Study the almanac first",
@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Offer to merge teams",

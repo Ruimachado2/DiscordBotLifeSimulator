@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You call her Grandma. The whole sky gasps. The socks are already on their way.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "followup": FERRY,
             "failure_followup": COURT,
         },

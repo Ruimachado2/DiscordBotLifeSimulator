@@ -34,7 +34,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Step aside",

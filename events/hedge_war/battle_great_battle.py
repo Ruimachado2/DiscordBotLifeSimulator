@@ -118,7 +118,8 @@ EVENT = {
             "mild_success": "Half the Committee stops to browse. You press the advantage.",
             "mild_failure": "A few shoes reach the enemy. Odd ones.",
             "failure": "The box bottoms give way on your own step.",
-            "critical_failure": "The jumble rolls back up the hill on a gust and buries you in cardigans.",
+            "deadly": "Buried under an avalanche of jumble-sale cardigans",
+            "critical_failure": "The jumble rolls back up the hill on a gust and buries you in cardigans, nine feet deep, with a box of hardbacks on top. The street digs until teatime and then has its tea.",
             "checks": {
                 "social": 1,
             },
@@ -157,8 +158,8 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+M",
+                "health": -15,
+                "stress": 20,
             },
             "sets": {
                 "flags": [
@@ -184,7 +185,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "social": "-M",
             },
             "sets": {

@@ -33,10 +33,11 @@ EVENT = {
             "mild_success": "Fast enough, with a wobble on the last bend.",
             "mild_failure": "The wax is patchy and you stick halfway, squeaking.",
             "failure": "You spin round and arrive backwards, very surprised.",
-            "critical_failure": "You leave the slide entirely and land in the coconut shy.",
+            "critical_failure": "You leave the slide at the top bend with a fresh mat and no brakes, sail over the coconut shy and meet the church weathercock. It doesn't give.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
             "checks": {"fitness": 1},
+            "deadly": "Fired off the end of a helter-skelter",
         },
         {
             "label": "Coach the others",

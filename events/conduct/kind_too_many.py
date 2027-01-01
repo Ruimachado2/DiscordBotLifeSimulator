@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+L", "health": "-S"},
+            "failure_effects": {"stress": 25, "health": -15},
             "sets": {"rep": {"neighbours": "+2"}},
         },
         {

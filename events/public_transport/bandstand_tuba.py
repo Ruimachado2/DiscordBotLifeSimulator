@@ -38,9 +38,10 @@ EVENT = {
             "mild_success": "Mostly oom, some pah by mistake.",
             "mild_failure": "You lose count and oom into the silence.",
             "failure": "You doze against the tuba.",
-            "critical_failure": "You topple backwards off the bandstand, still playing.",
+            "critical_failure": "You take a huge breath, lean back and topple off the bandstand, and the tuba lands on top of you. It plays one last, muffled oom.",
             "effects": {"social": "+M", "happiness": "+S"},
             "difficulty": "easy",
+            "deadly": "Went oom off the back of the bandstand",
         },
         {
             "label": "Turn the pages instead",

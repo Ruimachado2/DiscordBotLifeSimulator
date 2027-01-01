@@ -33,8 +33,9 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"mild_failure": "-XS", "critical_failure": "-S"},
+            "money_lost": {"mild_failure": "-XS", "critical_failure": -240},
             "sets": {"rep": {"appliances": "+1"}},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Have a quiet word",

@@ -22,7 +22,9 @@ EVENT = {
             "mild_success": "The council says the extension can stay, but must stop growing. It agrees, but keeps peeking over the fence.",
             "mild_failure": "The council says they need a form for a self-growing extension. There isn't one. They'll make one. It'll take a year.",
             "failure": "The council sides with the extension. It's apparently listed. It's grown a blue plaque.",
-            "critical_failure": "The inspector goes into the extension to look around and is never seen again. The council blames you.",
+            "critical_failure": "The inspector goes into the extension to look around and is never seen again. The council blames you and sends you the bill for him.",
+            "critical_failure_effects": {"stress": 35},
+            "money_lost": {"critical_failure": -200},
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -39,7 +41,7 @@ EVENT = {
             "critical_failure": "The extension grows a door into your house and the neighbour walks in for breakfast.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Make friends with the extension",
@@ -90,7 +92,7 @@ EVENT = {
             "checks": {"money": 1},
             "difficulty": "hard",
             "effects": {"money": "-L", "happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

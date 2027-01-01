@@ -47,9 +47,7 @@ EVENT = {
             "effects": {
                 "happiness": "+M",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Ask next door for help",

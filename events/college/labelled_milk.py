@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "The milk is a week out of date, and your stomach files a formal complaint.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-XS"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "text_variants": [
                 {
                     "conditions": {
@@ -102,7 +102,7 @@ EVENT = {
             "critical_failure": "Your label is stuck to the cat from the flat next door, and the owner needs a word.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+M"},
+            "failure_effects": {"social": "-S", "stress": 20},
         },
         {
             "label": "Put the matter to your yoghurts",

@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "He falls, you fall, and the pair of you take out the finishing tape and the headteacher. You are both disqualified.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "-S"},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Stay on the picnic blanket",

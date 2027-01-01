@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "You pull out the plug. Nobody knew there was a plug.",
             "checks": {"health": 1},
             "effects": {"health": "+S", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Cut the ribbon and slip away",

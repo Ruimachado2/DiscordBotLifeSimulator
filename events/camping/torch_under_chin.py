@@ -72,6 +72,7 @@ EVENT = {
             "failure_effects": {
                 "health": "-XS",
             },
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Tell the one about Norman",

@@ -19,8 +19,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-M",
-                "happiness": "-S",
+                "health": -20,
+                "happiness": -15,
             },
             "standing": {
                 "success": {
@@ -51,11 +51,9 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+M",
+                "stress": 20,
             },
-            "money_lost": {
-                "critical_failure": "-L",
-            },
+            "money_lost": {"critical_failure": -160},
             "standing": {
                 "critical_success": {
                     "neighbours": "+1",

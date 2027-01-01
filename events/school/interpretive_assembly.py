@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Pay someone to do it for you",
@@ -82,7 +82,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

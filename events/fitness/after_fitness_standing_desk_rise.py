@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You climb up after it and need the ladder.",
             "critical_failure": "It lowers fast, onto your foot.",
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"social": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},

@@ -51,9 +51,10 @@ EVENT = {
             "failure": "You tear the wrapping, which was the valuable bit.",
             "critical_failure": "It's an egg. It hatches in your pocket and they accuse you of theft.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "difficulty": "hard",
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Refuse politely",

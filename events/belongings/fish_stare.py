@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You stare so long you fall asleep against the glass and wake with a squashed face.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Give it a treat",

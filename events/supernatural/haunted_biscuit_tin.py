@@ -63,6 +63,7 @@ EVENT = {
                     "failure": "'Mind your own business,' it says, 'you gave a pet to a STATUE.'",
                 }
             ],
+            "critical_failure_effects": {"happiness": -25, "stress": 20},
         },
         {
             "label": "Fill it with actual biscuits",

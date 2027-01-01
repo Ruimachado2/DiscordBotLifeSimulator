@@ -53,7 +53,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+L", "money": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "failure_sets": {"rep": {"council": "-2"}},
             "deadly": "Audited by a dragon, crisply",
             "critical_failure_sets": {"rep": {"council": "-3"}},

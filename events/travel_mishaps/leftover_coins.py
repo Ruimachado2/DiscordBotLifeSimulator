@@ -44,7 +44,7 @@ EVENT = {
             "failure": "The coins are lost at the bottom of the bag and never seen again.",
             "critical_failure": "The coins are confiscated at the gate for being 'suspiciously heavy'. You are not allowed to see them again.",
             "checks": {"intelligence": 1},
-            "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
+            "money_lost": {"critical_failure": -60, "failure": "-XS"},
             "effects": {"stress": "-XS", "happiness": "+XS"},
             "text_variants": [
                 {
@@ -66,7 +66,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "hard",
             "effects": {"money": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"failure": "-XS", "mild_failure": "-XS"},
         },
     ],

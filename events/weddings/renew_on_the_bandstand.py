@@ -60,7 +60,9 @@ EVENT = {
             "mild_success": "Lovely, apart from a jogger.",
             "mild_failure": "A cleaner asks you to move.",
             "failure": "You both forget what you meant to say.",
-            "critical_failure": "You drop a ring between the boards and spend the day fishing for it.",
+            "money_lost": {"critical_failure": -100},
+            "critical_failure_effects": {"happiness": -20},
+            "critical_failure": "You drop a ring between the boards, spend the day fishing for it, and end up buying another.",
             "effects": {
                 "happiness": "+M",
                 "stress": "-M",

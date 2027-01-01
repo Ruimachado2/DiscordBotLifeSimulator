@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "Your cough sounds like a challenge. You're seen off into the worst of the downpour.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Hold your coat over the end goose",
@@ -36,7 +36,7 @@ EVENT = {
             "conduct": "kind",
             "sets": {"rep": {"geese": "+2"}},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "critical_failure_sets": {"rep": {"geese": "-2"}},
         },
         {
@@ -62,6 +62,7 @@ EVENT = {
             "mild_success": "You get there, squelching.",
             "mild_failure": "You slip on the second corner.",
             "failure": "You arrive as wet as it's possible to be.",
+            "critical_failure_effects": {"health": -22},
             "critical_failure": "You trip over a late goose coming the other way and you both go into the gutter.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},
@@ -78,7 +79,7 @@ EVENT = {
             "failure": "They honk over the good part.",
             "critical_failure": "You mention a roast dinner you had abroad. Silence, then beaks.",
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "Kevin gives you a form, then another, then a form for the forms. You are now, officially, a registered customer.",
             "checks": {"social": 1},
             "effects": {"social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_galactic_services"]},
@@ -88,6 +88,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"mild_success": "-XS"},
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Ask if anyone here knows Glorp",

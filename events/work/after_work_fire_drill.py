@@ -64,7 +64,7 @@ EVENT = {
             "failure": "The cactus is posted back, angrily, and you sit on it.",
             "critical_failure": "The cactus is somehow promoted, and you're sent on the course twice.",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+S"},
         },

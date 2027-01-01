@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "You trip over the deckchair, and it closes.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "money_lost": {"mild_success": "-XS"},
         },
         {
@@ -64,7 +64,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["-wanted_governor"]},
         },
     ],

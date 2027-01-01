@@ -39,6 +39,7 @@ EVENT = {
                     "failure": "Several people take it very much to heart, and you've already used 'I was hacked'.",
                 },
             ],
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Out-spell it",

@@ -34,11 +34,12 @@ EVENT = {
             "mild_success": "You dodge down an alley too narrow for it. It wedges in, stuck. You get away, wheezing.",
             "mild_failure": "You trip on a kerb. It's right behind you. You get up and keep running, limping. This isn't over.",
             "failure": "You run straight into a dead end and have to climb a fence with the boulder grinding at your heels. It's still coming.",
-            "critical_failure": "You run into a lamp post. The boulder clips you as you stagger away. You're hurt, and it's still coming.",
+            "critical_failure": "You run into a lamp post. The boulder does not stop to ask if you're all right, and leaves you as flat as a leaflet.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": "-M", "stress": 20},
             "failure_followup": {"event": "chase_idol_boulder_2", "in_days": 1},
+            "deadly": "Flattened between a boulder and a lamp post",
         },
         {
             "label": "Hide in a phone box",
@@ -51,7 +52,7 @@ EVENT = {
             "critical_failure": "It rolls the phone box down the hill with you in it. You climb out, dizzy, and it's still behind you.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "failure_followup": {"event": "chase_idol_boulder_2", "in_days": 1},
         },
         {
@@ -66,7 +67,7 @@ EVENT = {
             "critical_failure": "You leave the idol on its stand upside down. The boulder rolls one last lap of honour over your foot. Then it's over.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Swing away with three arms",

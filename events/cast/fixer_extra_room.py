@@ -53,7 +53,8 @@ EVENT = {
             "critical_failure": "You tumble down a slope that isn't on any map and limp home in the dark.",
             "checks": {"fitness": 1},
             "effects": {"health": "+M", "fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
+            "critical_failure_effects": {"health": -30, "stress": 25},
         },
         {
             "label": "Ask her to take it back",
@@ -82,7 +83,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -160},
             "sets": {"cast": {"fixer": "-1"}},
             "failure_sets": {"cast": {"fixer": "-2"}},
         },

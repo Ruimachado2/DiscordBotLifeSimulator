@@ -62,6 +62,7 @@ EVENT = {
             "mild_success": "You keep your job and most of your desk.",
             "mild_failure": "You keep a job, not quite yours, for slightly less.",
             "failure": "Your desk goes, and some of your pay with it.",
+            "critical_failure_effects": {"happiness": -30, "stress": 30},
             "critical_failure": "You cry, then they cry, then the job is gone anyway.",
             "effects": {
                 "stress": "-L",

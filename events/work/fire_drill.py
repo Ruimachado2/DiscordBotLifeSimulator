@@ -43,7 +43,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -83,7 +83,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Abseiled out of a fire drill on a string of lanyards",
         },
     ],

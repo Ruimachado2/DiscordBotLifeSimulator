@@ -19,7 +19,7 @@ EVENT = {
             "critical_failure": "She hoovers the curtains.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Hoovered up by a professional, along with some fluff",
         },
         {
@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "The damp is you. She treats it.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
         },
     ],
 }

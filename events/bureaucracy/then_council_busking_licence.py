@@ -35,7 +35,7 @@ EVENT = {
             "failure": "Somebody's hat goes over the side.",
             "critical_failure": "The gulls take it as a challenge and follow you home.",
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+S"},
         },
         {
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "Your own lips give out.",
             "critical_failure": "One whistles so hard that a window cracks, and you're billed.",
             "effects": {"intelligence": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
             "standing": {"critical_success": {"council": "+1"}},

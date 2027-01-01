@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "You slide down the hill on your back, through a fête.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+M"},
         },
         {

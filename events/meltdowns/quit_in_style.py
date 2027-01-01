@@ -26,6 +26,7 @@ EVENT = {
             "mild_failure": "You quit, but your speech goes wrong halfway and you end up thanking everyone. Awkward, and unemployed.",
             "failure": "You quit by email. It goes to the whole company, including the cleaner. And your mum, somehow.",
             "critical_failure": "You quit by standing on the desk. The desk collapses. You leave unemployed and on a stretcher.",
+            "critical_failure_effects": {"health": -30},
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-XL", "happiness": "+M"},
             "failure_effects": {"social": "-M", "health": "-S"},

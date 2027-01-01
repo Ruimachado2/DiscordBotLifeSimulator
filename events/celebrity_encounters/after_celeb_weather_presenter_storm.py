@@ -43,7 +43,7 @@ EVENT = {
             "failure": "Gale talks over you for the whole four minutes.",
             "critical_failure": "She calls you a storm denier, live.",
             "effects": {"stress": "-M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "honest",
             "money_gained": {"critical_success": "+M"},
         },

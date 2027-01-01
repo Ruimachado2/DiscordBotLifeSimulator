@@ -34,7 +34,7 @@ EVENT = {
             "failure": "They rule that your drive is now a visitors' bay.",
             "critical_failure": "You're found guilty of parking your own house too close to their saucer, and fined.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-M"},
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "They won't take your money, only your time.",
             "critical_failure": "You pay twice, and the second receipt says 'Why?'",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {
                 "success": "-S",

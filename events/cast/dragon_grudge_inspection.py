@@ -84,10 +84,11 @@ EVENT = {
             "mild_success": "He leaves eventually, with your afternoon and most of your patience.",
             "mild_failure": "He has more sandwiches than you thought.",
             "failure": "He stays so long that you can't sleep for the smoke.",
-            "critical_failure": "He dozes off and snores flames. You spend the night beating out small fires.",
+            "critical_failure": "He dozes off and snores. You're in the chair directly opposite. He wakes to a neat pile of ash and asks it for a receipt.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
+            "deadly": "Toasted by a snoring tax inspector",
         },
         {
             "label": "Show him your course certificate",

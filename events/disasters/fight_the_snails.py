@@ -61,6 +61,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "sets": {"flags": ["-disaster_snails"]},
             "failure_sets": {"flags": ["spread_snails"]},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Live with them",

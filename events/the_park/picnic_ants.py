@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "You trip with the whole basket down the bank.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+XS"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": 15},
         },
         {
             "label": "Share with passers-by",

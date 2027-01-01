@@ -21,11 +21,12 @@ EVENT = {
             "mild_success": "It gets there, slightly wedged.",
             "mild_failure": "Something in your back goes 'ping'.",
             "failure": "The sofa slides and pins you to the newel post.",
-            "critical_failure": "The whole sofa comes down the stairs with you underneath it.",
+            "deadly": "Took the bottom end of a sofa on the stairs",
+            "critical_failure": "The whole sofa comes down the stairs with you underneath it. It stops at the bottom, comfortably, and there it stays.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "text_variants": [
                 {
                     "conditions": {
@@ -53,7 +54,7 @@ EVENT = {
             "critical_failure": "You step back to admire the angle and there's no more landing.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+S"},
-            "failure_effects": {"health": "-L", "social": "-S"},
+            "failure_effects": {"health": -25, "social": "-S"},
             "text_variants": [
                 {
                     "conditions": {
@@ -82,7 +83,7 @@ EVENT = {
             "critical_failure": "Limping theatrically, you trip over your own act and really do go down.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-M", "stress": "+M", "health": "-S"},
+            "failure_effects": {"social": "-M", "stress": 20, "health": "-S"},
         },
     ],
 }

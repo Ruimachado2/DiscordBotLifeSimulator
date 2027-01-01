@@ -70,7 +70,7 @@ EVENT = {
             "failure": "Puddlecombe considers this an insult to the goat.",
             "critical_failure": "Bramble takes it as a challenge. You leave the village at speed, with horn marks.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Pretend to be someone else",

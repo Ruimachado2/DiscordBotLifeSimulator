@@ -43,7 +43,7 @@ EVENT = {
             "failure": "He's deeply hurt that you'd bring money into it. He is money.",
             "critical_failure": "He is so offended that he doubles the admin charge on the spot.",
             "effects": {"money": "+L"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"critical_failure": "-M"},
             "difficulty": "hard",
         },

@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The geese decide you ARE the bread. You run.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Return the bread to the crying child",
@@ -74,10 +74,11 @@ EVENT = {
             "mild_success": "One goose follows you to the gate, then turns back. Close one.",
             "mild_failure": "You back into a bin. The noise sets the geese off.",
             "failure": "You trip over backwards. The geese honk with laughter.",
-            "critical_failure": "You back away straight into the pond. The geese take it as a challenge.",
+            "critical_failure": "You back away straight into the deep bit. The geese stand on the edge in a neat line and honk every time you come up, until you don't.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "health": "-XS"},
+            "deadly": "Backed into the park pond by geese",
         },
         {
             "label": "Mention the pitch at Buttercup Meadows",

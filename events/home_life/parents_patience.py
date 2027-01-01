@@ -64,6 +64,7 @@ EVENT = {
             "mild_failure": "You lose the sing-off by one note. The band is very nice about it and carries your boxes to a flatshare, playing all the way.",
             "failure": "You lose the sing-off badly. The band writes a new song about it. It's a hit.",
             "critical_failure": "You hit a note so wrong that the band quits music, your parents pack your bags in silence and the neighbours applaud as you leave for a flatshare.",
+            "critical_failure_effects": {"social": -25},
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},

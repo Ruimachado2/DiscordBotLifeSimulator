@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Outlived by a slightly better copy of themselves",
             "money_gained": {"critical_success": "+S"},
         },

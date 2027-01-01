@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Fell on a neighbour's prize cactus collection rescuing a parcel",
             "text_variants": [
                 {

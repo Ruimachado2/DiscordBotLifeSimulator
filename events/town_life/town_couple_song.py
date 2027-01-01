@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You're spotted in the bush and it spoils the mood.",
             "critical_failure": "You disturb a wasps' nest mid-verse.",
             "effects": {"stress": "-S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Suggest a letter instead",

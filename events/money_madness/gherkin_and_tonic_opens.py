@@ -69,7 +69,7 @@ EVENT = {
             "failure": "It is not a pickle. Trevor isn't sure what it is.",
             "critical_failure": "You're carried out, green, past the queue. Both of them.",
             "effects": {"health": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Ask for your cut",

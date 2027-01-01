@@ -223,7 +223,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "happiness": "-S",
             },
             "sets": {
@@ -234,10 +234,7 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
-            "money_lost": {
-                "critical_failure": "-M",
-                "failure": "-S",
-            },
+            "money_lost": {"critical_failure": -170, "failure": "-S"},
             "money_gained": {
                 "critical_success": "+XL",
                 "success": "+L",

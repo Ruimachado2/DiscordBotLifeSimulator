@@ -61,7 +61,7 @@ EVENT = {
             "failure": "Word spreads that you are a quitter. It stings.",
             "critical_failure": "The Duchess will not leave. She sits outside revving until you apologise to her personally.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

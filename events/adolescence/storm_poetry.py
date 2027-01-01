@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "The poem calls down a downpour so heavy the café floats off down the high street with you still in it.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "text_variants": [
                 {
                     "conditions": {
@@ -83,7 +83,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Washed out to sea by their own sad poetry",
         },
         {

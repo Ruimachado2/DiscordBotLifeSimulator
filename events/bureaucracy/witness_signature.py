@@ -100,7 +100,7 @@ EVENT = {
             "critical_failure": "She witnesses that the till has been sticking ever since you left.",
             "effects": {"stress": "-M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

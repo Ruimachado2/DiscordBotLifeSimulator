@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Chased the weather forecast a bit too literally",
         },

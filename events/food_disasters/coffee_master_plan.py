@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "intelligence": "+M"},
             "failure_effects": {"social": "-S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Sell it as modern art",

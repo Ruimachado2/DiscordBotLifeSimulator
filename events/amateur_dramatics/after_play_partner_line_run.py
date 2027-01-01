@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You nod off and arrive for the last scene with creases on your face.",
             "critical_failure": "You learn the wrong play.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": "-S"},
             "checks": {"intelligence": 1},
         },
         {

@@ -51,7 +51,7 @@ EVENT = {
             "difficulty": "easy",
             "checks": {"fitness": 1},
             "effects": {"stress": "-S"},
-            "money_lost": {"failure": "-XS", "critical_failure": "-S"},
+            "money_lost": {"failure": "-XS", "critical_failure": -110},
             "standing": {"critical_failure": {"neighbours": "-1"}},
             "sets": {"flags": ["map_piece_west", "treasure_hunter"]},
         },

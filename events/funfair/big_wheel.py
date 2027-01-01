@@ -20,7 +20,7 @@ EVENT = {
             "critical_failure": "It rains sideways for two hours and you're the highest thing to rain on.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"flags": ["mood_soggy"]},
             "text_variants": [
                 {
@@ -64,7 +64,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "text_variants": [
                 {
                     "conditions": {

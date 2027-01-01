@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Mown down on the final lap by a ride-on mower called Doris",
             "sets": {"personality": {"daring": "+1"}},
         },

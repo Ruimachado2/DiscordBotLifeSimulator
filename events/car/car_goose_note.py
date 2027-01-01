@@ -54,13 +54,13 @@ EVENT = {
             "mild_success": "You hold the space, eating sandwiches in the car all afternoon.",
             "mild_failure": "You win the space and lose a wing mirror.",
             "failure": "You come back to feathers, dents and something on the handle.",
-            "critical_failure": "The whole flock sits on the roof until the roof gives in.",
+            "critical_failure": "The whole flock sits on the roof until the roof gives in. The repair bill is enormous.",
             "effects": {
                 "happiness": "+M",
                 "stress": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "difficulty": "hard",
             "standing": {
@@ -77,10 +77,7 @@ EVENT = {
                     "geese": "-2",
                 },
             },
-            "money_lost": {
-                "critical_failure": "-M",
-                "mild_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -250, "mild_failure": "-S"},
         },
         {
             "label": "Pop the dent out yourself",

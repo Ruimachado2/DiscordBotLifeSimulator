@@ -34,7 +34,7 @@ EVENT = {
             "failure": "It copies you a beat late, on purpose, all day.",
             "critical_failure": "It pulls a face at a stranger in a shop window, and they think it was you.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
             "conduct": "kind",
         },
         {

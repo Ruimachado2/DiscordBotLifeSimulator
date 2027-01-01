@@ -79,7 +79,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fought a goblin under a bridge over a student loan",
         },
         {
@@ -94,7 +94,7 @@ EVENT = {
             "conditions": {"flags": ["clive_friend"]},
             "checks": {"social": 1},
             "effects": {"money": "+L", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

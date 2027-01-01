@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-L", "happiness": "-S"},
+            "failure_effects": {"health": -25, "happiness": "-S"},
             "sets": {"personality": {"active": "+1"}},
         },
         {
@@ -39,9 +39,10 @@ EVENT = {
             "mild_success": "You let in two, but save a last-minute penalty by falling over at the right moment. The team wins and the fans chant 'BIG STEVE'.",
             "mild_failure": "You let in seven, but one save is so dramatic it makes every highlights reel. Mostly the funny ones.",
             "failure": "You spend the match sitting in the goal eating a sandwich someone threw at you. The final score is 14-0.",
-            "critical_failure": "You trip over the post, bring the net down and get completely tangled in it. The match is abandoned while the groundskeepers cut you free.",
+            "critical_failure": "You swing on the crossbar, because Big Steve would. The whole goal comes down on your head. Forty thousand people hold a minute's silence for Big Steve.",
             "checks": {"stress": -1, "health": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "deadly": "Brought the crossbar down on themselves while pretending to be Big Steve",
         },
         {
             "label": "Fake an injury immediately",

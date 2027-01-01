@@ -32,6 +32,7 @@ EVENT = {
                     "mild_failure": "{partner} says 'you've already said that'. They're not even in the machine.",
                 }
             ],
+            "critical_failure_effects": {"stress": 35, "social": -20},
         },
         {
             "label": "Use it to always catch the bus",
@@ -65,9 +66,10 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"failure": "-S"},
             "effects": {"intelligence": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": 20},
             "critical_success_effects": {"money": 2000},
             "money_gained": {"success": "+S"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Turn it back into a fridge",

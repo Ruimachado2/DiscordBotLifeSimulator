@@ -127,7 +127,7 @@ EVENT = {
             "critical_failure": "You kick a bucket in protest and it goes through the glass of the trophy cabinet. That's yours to pay for.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -120},
         },
     ],
 }

@@ -67,7 +67,7 @@ EVENT = {
             "failure": "You have to lie down in the tea tent.",
             "critical_failure": "You burp on the winning cake during the presentation.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"health": 1},
         },
     ],

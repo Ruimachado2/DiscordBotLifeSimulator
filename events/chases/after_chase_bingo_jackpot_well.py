@@ -29,7 +29,7 @@ EVENT = {
             "failure": "She tells everyone you begged her for the job.",
             "critical_failure": "She takes the tin back and somehow your coat with it.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "conduct": "honest",
             "money_gained": {"critical_success": "+M"},
         },
@@ -47,7 +47,7 @@ EVENT = {
             "checks": {"social": 1},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Challenge her to a call-off",

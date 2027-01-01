@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You pull something important.",
             "critical_failure": "You go through his practice table and owe him a new one.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-S"},
         },

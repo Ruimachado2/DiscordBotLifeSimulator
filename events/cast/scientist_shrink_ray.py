@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "You run into the colander. The ray takes it personally and shrinks you twice.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"form": "miniature"},
         },
     ],

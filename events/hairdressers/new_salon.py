@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "They put your photo in the window. It's captioned 'Traitor' in nice handwriting.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Say it grew like that",
@@ -80,7 +80,7 @@ EVENT = {
             "critical_failure": "You clip their sign with your wing mirror and have to go in after all.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -130},
             "conditions": {"flags": ["item_car"], "experiences": ["driving"]},
         },
     ],

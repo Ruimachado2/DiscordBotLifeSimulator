@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
             "deadly": "Lost a fight with a possessed boiler",
             "sets": {"rep": {"appliances": "-1"}},
         },
@@ -90,7 +90,7 @@ EVENT = {
             "critical_failure": "You hold out so long that the boiler gets lonely and moves into the neighbour's house. It turns out you needed it.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"fitness": "+S", "health": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Let Crumbles talk to it",

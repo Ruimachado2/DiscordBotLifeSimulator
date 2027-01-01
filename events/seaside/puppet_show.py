@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_effects": {"stress": 20, "health": "-XS"},
         },
         {
             "label": "Sink behind your ice cream",

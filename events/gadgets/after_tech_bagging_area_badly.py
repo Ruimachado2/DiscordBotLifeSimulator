@@ -35,9 +35,10 @@ EVENT = {
             "failure": "They only work if you buy twelve.",
             "critical_failure": "The till announces your confession with each coupon and you abandon a full trolley you've paid for.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -90},
+            "critical_failure_effects": {"happiness": -20},
         },
         {
             "label": "Complain at the desk",

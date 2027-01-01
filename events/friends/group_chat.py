@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M", "happiness": "-M"},
             "failure_sets": {"flags": ["-best_friend"]},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Apologise in person",
@@ -53,6 +54,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S", "money": "-XS"},
             "failure_effects": {"social": "-L", "happiness": "-M"},
             "failure_sets": {"flags": ["-best_friend"]},
+            "critical_failure_effects": {"social": -30, "happiness": -25},
         },
         {
             "label": "Throw your phone in a lake",

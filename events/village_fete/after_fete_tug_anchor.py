@@ -36,7 +36,7 @@ EVENT = {
             "failure": "Your back reminds you of last time.",
             "critical_failure": "The rope snaps and you anchor one end of it into the duck pond.",
             "effects": {"fitness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "checks": {"fitness": 1, "health": 1},
         },
         {

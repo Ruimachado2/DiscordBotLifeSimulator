@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Dived off the pier without checking the tide",
             "sets": {"personality": {"daring": "+1"}},
             "failure_sets": {"personality": {"daring": "-1"}},
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You land on the lifeboat, during a launch.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Cannonballed into a lifeboat launch",
         },
         {
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "The crowd boos you all the way down the ladder and all the way back up.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+M"},
         },
         {

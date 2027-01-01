@@ -16,13 +16,13 @@ EVENT = {
             "mild_success": "You get round the block at a stately pace and like it.",
             "mild_failure": "You reverse into the display of walking frames.",
             "failure": "You flatten a neighbour's gnome display and have to pay for a new set.",
-            "critical_failure": "You can't find the brake and finish in the duck pond, waving.",
+            "critical_failure": "You can't find the brake, but you do find the turbo. You leave the end of the pier waving, and the scooter floats rather longer than you do.",
             "effects": {
                 "happiness": "+L",
             },
             "failure_effects": {
                 "stress": "+M",
-                "health": "-S",
+                "health": -15,
             },
             "money_lost": {
                 "failure": "-S",
@@ -38,6 +38,7 @@ EVENT = {
             "checks": {
                 "fitness": 1,
             },
+            "deadly": "Took a mobility scooter off the end of the pier",
         },
         {
             "label": "Haggle for it",
@@ -80,8 +81,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-M",
-                "happiness": "-S",
+                "health": -20,
+                "happiness": -15,
             },
             "standing": {
                 "critical_success": {

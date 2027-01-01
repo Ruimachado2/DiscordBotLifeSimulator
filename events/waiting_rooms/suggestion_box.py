@@ -53,7 +53,7 @@ EVENT = {
                     "appliances": "-1",
                 }
             },
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Peek inside",

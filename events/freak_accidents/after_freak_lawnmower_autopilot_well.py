@@ -29,7 +29,7 @@ EVENT = {
             "failure": "The paint itches and you flee.",
             "critical_failure": "A gull settles on your head, you shriek, and you owe the hire shop for the toga.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"critical_failure": "-S"},

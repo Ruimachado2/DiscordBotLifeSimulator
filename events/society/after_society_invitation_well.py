@@ -41,7 +41,7 @@ EVENT = {
             "failure": "You stay up all night, and at dawn they're all facing you.",
             "critical_failure": "You hear a faint tut from under the floor and can't sleep for days.",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"intelligence": 1},
         },
         {

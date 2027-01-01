@@ -29,7 +29,7 @@ EVENT = {
             ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Suggest a break and a cup of tea",

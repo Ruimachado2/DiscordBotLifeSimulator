@@ -68,7 +68,7 @@ EVENT = {
             "failure": "They bring friends. Your bread does not stretch.",
             "critical_failure": "Fifty geese fill the kitchen, and something made of china does not survive.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"critical_failure": "-S"},
             "standing": {"success": {"geese": "+1"}, "critical_success": {"geese": "+1"}},
         },

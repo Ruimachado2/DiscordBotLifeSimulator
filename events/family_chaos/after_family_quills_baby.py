@@ -65,7 +65,7 @@ EVENT = {
             "failure": "The photographer flinches in every frame.",
             "critical_failure": "The backdrop is shredded and it's added to your bill.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "honest",
             "money_lost": {"critical_failure": "-S"},
         },

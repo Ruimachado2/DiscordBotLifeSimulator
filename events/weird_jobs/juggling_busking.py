@@ -39,12 +39,13 @@ EVENT = {
             "mild_success": "You manage most things. The pensioner gets her handbag back eventually, and tips anyway.",
             "mild_failure": "Somebody hands you a paving slab. You decline, and the mood goes.",
             "failure": "You drop a stranger's phone. The hat goes entirely on the screen repair.",
-            "critical_failure": "Somebody hands you a goose. The goose does not wish to be juggled, and says so for some time.",
+            "critical_failure": "Somebody hands you a goose. The goose does not wish to be juggled, and says so for some time, with its beak.",
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "social": "+M"},
             "failure_effects": {"money": "-S"},
             "standing": {"critical_failure": {"geese": "-1"}},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Teach the local children",
@@ -57,7 +58,7 @@ EVENT = {
             "critical_failure": "They form a unicycle gang and ride off with yours. You get it back on Thursday, sticky.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"failure": "-S"},
         },
         {

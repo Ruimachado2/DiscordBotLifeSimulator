@@ -35,9 +35,10 @@ EVENT = {
             "mild_success": "You remember four of the numbers and win enough for a curry and a pint. Time travel is less lucrative than advertised.",
             "mild_failure": "You remember every number but buy the ticket a minute too late. The shop sells you a scratchcard instead. It wins nothing.",
             "failure": "You jump ahead, memorise the numbers, then get back and realise the microwave also reheated your brain. You can only remember the number 7. You buy forty tickets with 7 on them.",
-            "critical_failure": "You jump too far and come back with the numbers for 2071. You spend a small fortune testing them. None of them win.",
+            "critical_failure": "You turn the dial the wrong way and arrive just in front of a mammoth. It has never seen a lottery slip and isn't interested.",
             "checks": {"intelligence": 1, "money": 1},
             "effects": {"money": "+M", "happiness": "+S"},
+            "deadly": "Trampled by a mammoth after a misread microwave dial",
         },
         {
             "label": "Have a chat with past-you",

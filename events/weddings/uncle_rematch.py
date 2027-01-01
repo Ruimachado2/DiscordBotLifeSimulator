@@ -36,7 +36,7 @@ EVENT = {
                 "fitness": 1,
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "money_lost": {
                 "critical_failure": "-S",

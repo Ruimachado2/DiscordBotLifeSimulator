@@ -33,11 +33,11 @@ EVENT = {
             "mild_success": "It's on, diagonally.",
             "mild_failure": "Round one goes to the duvet.",
             "failure": "You get the duvet into a pillowcase by some error and can't get it out.",
-            "critical_failure": "You wrestle so hard that you knock the lamp off the table and it breaks.",
+            "critical_failure": "You wrestle so hard that you knock the good lamp off the table, and the table off its legs. Both are past saving.",
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"fitness": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -90},
         },
         {
             "label": "Buy a coverless one",

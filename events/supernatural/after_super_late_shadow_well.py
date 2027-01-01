@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You fall asleep and wake up burnt in the shape of everywhere it wasn't.",
             "critical_failure": "It disappears into a bigger shadow and you wait till dusk to get it back.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Not this week",

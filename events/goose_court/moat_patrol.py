@@ -16,10 +16,11 @@ EVENT = {
             "mild_success": "It's a fish. You challenge it anyway, and it gives the right password.",
             "mild_failure": "It's you. You've dropped the lantern in.",
             "failure": "You go in after it. The moat's deeper than it looks, and it looks deep.",
-            "critical_failure": "It's a pike, and it takes the lantern, the sash and a small piece of you.",
+            "critical_failure": "It's a pike, and it takes the lantern, the sash and then the rest of you. The geese award you a small medal and send it down after you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
+            "deadly": "Taken by the moat pike",
         },
         {
             "label": "Wake the whole court",
@@ -46,7 +47,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

@@ -48,7 +48,7 @@ EVENT = {
             "failure": "They sail straight into the bins.",
             "critical_failure": "They career through a neighbour's washing and you're paying for the sheets.",
             "effects": {"happiness": "+S", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"critical_failure": "-S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
         },

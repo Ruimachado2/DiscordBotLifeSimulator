@@ -71,13 +71,14 @@ EVENT = {
                 "happiness": "+S",
             },
             "money_lost": {
-                "critical_failure": "-S",
+                "critical_failure": -70,
             },
             "sets": {
                 "rep": {
                     "neighbours": "+1",
                 },
             },
+            "critical_failure_effects": {"social": -20},
         },
         {
             "label": "Make a generous donation",

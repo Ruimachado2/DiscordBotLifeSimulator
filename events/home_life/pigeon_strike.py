@@ -23,6 +23,7 @@ EVENT = {
             "label": "March with the pigeons",
             "description": "You signed the card.",
             "critical_failure": "The march turns into a flock and the flock turns on you. You walk home wearing all of it.",
+            "critical_failure_effects": {"happiness": -25},
             "failure": "You are the only one who can't fly over the police tape. You're moved along, loudly.",
             "mild_failure": "You march alone for the first half. The pigeons had stopped for chips.",
             "mild_success": "A small, dignified march. The bakery agrees to one lid off on Sundays.",

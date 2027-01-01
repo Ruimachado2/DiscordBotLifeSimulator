@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Track down her hidden pie hoard",
             "description": "Legend says it's in the old mill.",
-            "critical_success": "You find the hoard. The pies are fossils now, but the tin they're in is worth a fortune to a collector.",
+            "critical_success": "You find the hoard. The pies are fossils now, but the tin they're in is worth a fortune, and a collector pays every penny of it.",
             "success": "You find an old tin of coins under the mill floor, labelled 'PIE MONEY'. Peg would be proud.",
             "mild_success": "You find one ancient pie. You don't eat it. You put it on the mantelpiece as a family heirloom.",
             "mild_failure": "You dig all day and find a bicycle and a lot of mud.",
@@ -41,8 +41,9 @@ EVENT = {
             "critical_failure": "You find the hoard, try one of Peg's two-hundred-year-old pies, and finally understand why she was so feared.",
             "checks": {"intelligence": 1, "fitness": 1},
             "difficulty": "hard",
+            "critical_success_effects": {"money": 1200},
             "effects": {"money": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Ate one of their ancestor's two-hundred-year-old stolen pies",
         },
         {

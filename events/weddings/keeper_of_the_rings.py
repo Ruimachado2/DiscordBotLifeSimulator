@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+S", "happiness": "+M"},
-            "failure_effects": {"happiness": "-M"},
+            "failure_effects": {"happiness": -20},
             "failure_sets": {"flags": ["mood_paranoid"]},
             "text_variants": [
                 {
@@ -61,7 +61,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"fitness": "+XS", "social": "+S"},
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -240},
         },
     ],
 }

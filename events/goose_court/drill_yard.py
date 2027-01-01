@@ -20,6 +20,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+L"},
             "failure_effects": {"stress": "+S", "health": "-S"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Play the drum",

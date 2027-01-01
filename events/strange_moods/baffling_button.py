@@ -62,7 +62,7 @@ EVENT = {
                 "intelligence": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
         {

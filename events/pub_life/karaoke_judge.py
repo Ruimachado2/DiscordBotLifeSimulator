@@ -14,9 +14,10 @@ EVENT = {
             "mild_success": "It's edible.",
             "mild_failure": "The middle is frozen.",
             "failure": "You spend the night regretting it.",
-            "critical_failure": "Something in it is still cooking, and so are you.",
+            "critical_failure": "Something in it is still cooking, and it carries on inside you. You give it nought out of ten, puff out a little smoke and keel over.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-M"},
+            "deadly": "Ate the Ambition and judged it honestly",
         },
         {
             "label": "Offer honest feedback",

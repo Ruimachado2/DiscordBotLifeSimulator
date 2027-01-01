@@ -19,7 +19,8 @@ EVENT = {
             "mild_success": "You pass, after one very frosty drive home.",
             "mild_failure": "You stall on a junction and they go very quiet.",
             "failure": "You don't speak until supper.",
-            "critical_failure": "The borrowed car ends up in a hedge and {partner} on the verge, facing away.",
+            "critical_failure": "The borrowed car ends up through a hedge and into a greenhouse, and {partner} on the verge, facing away. You're paying for the lot.",
+            "money_lost": {"critical_failure": -220},
             "sets": {
                 "experiences": ["driving"],
             },
@@ -55,7 +56,7 @@ EVENT = {
             },
             "difficulty": "easy",
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {

@@ -30,7 +30,7 @@ EVENT = {
             "failure": "It rains sideways and your boots float away.",
             "critical_failure": "You put the tent up on an ants' nest, then the tent catches the breeze with you in it.",
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"fitness": 1},
         },
         {

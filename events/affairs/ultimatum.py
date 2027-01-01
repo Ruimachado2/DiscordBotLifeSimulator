@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"stress": "-M"},
-            "failure_effects": {"happiness": "-M", "stress": "+S"},
+            "failure_effects": {"happiness": -20, "stress": 15},
             "failure_sets": {"lovers": "-1"},
             "followup": {"event": "affair_ultimatum", "in_days": 5},
             "critical_failure_sets": {"flags": ["mood_heartbroken"]},

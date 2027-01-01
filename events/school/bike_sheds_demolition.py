@@ -38,8 +38,9 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "sets": {"rep": {"appliances": "+2"}},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "difficulty": "hard",
+            "critical_failure_effects": {"social": -25, "stress": 20},
         },
         {
             "label": "Take the robot in at home",

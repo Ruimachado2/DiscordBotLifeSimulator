@@ -61,7 +61,7 @@ EVENT = {
             "failure": "He delivers the meeting to your door.",
             "critical_failure": "He waits outside with a pie, and the neighbours start asking what you did to him.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
         },
     ],
 }

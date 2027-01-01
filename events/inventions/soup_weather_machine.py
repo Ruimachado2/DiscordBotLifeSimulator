@@ -24,11 +24,12 @@ EVENT = {
             "mild_success": "It rains soup, but only lukewarm and only on your street. The neighbours are polite about it.",
             "mild_failure": "It rains cold soup. On washing day.",
             "failure": "It rains soup for a week. The drains block. The council finds the dustbin with your name on it.",
-            "critical_failure": "It snows croutons. Hard ones. Several greenhouses are lost.",
+            "critical_failure": "It snows croutons. Hard ones. You step outside to take a bow and one the size of a paving slab arrives from a great height. There is a minute's silence, with soup.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": 15},
             "failure_sets": {"rep": {"council": "-1"}},
+            "deadly": "Struck by a crouton from the heavens",
         },
         {
             "label": "Turn it to SUN",
@@ -42,7 +43,7 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "money_lost": {"failure": "-M"},
             "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "text_variants": [
                 {
                     "conditions": {"pets": {"min": 1}},
@@ -59,7 +60,7 @@ EVENT = {
             "mild_success": "One wedding, mostly sunny, apart from a brief soup shower during the vows.",
             "mild_failure": "The bride wanted a light breeze. She got a gale. The veil is still in a tree.",
             "failure": "The machine slips to SOUP during the photographs. You're sued by the bride's mother.",
-            "critical_failure": "A blizzard buries the whole wedding party. They're dug out on day three. Nobody pays.",
+            "critical_failure": "A blizzard buries the whole wedding party. They're dug out on day three. Nobody pays you, and you pay for the new dress and the cake.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L", "stress": "+S"},
             "failure_effects": {"money": "-M"},
@@ -70,6 +71,8 @@ EVENT = {
                     "failure": "The bride's mother asks what the weather was at your wedding. {partner} says 'soup', and you're sued.",
                 }
             ],
+            "critical_failure_effects": {"social": -30},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Unplug it and leave the weather alone",
@@ -95,6 +98,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_sets": {"flags": ["mood_soggy"]},
+            "critical_failure_effects": {"happiness": -25, "health": -15},
         },
     ],
 }

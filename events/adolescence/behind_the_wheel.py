@@ -38,9 +38,11 @@ EVENT = {
             "mild_success": "You learn to drive, but your parent now grips the door handle whenever you're near a car, even a parked one.",
             "mild_failure": "You clip a wheelie bin on the first lesson. Your parent decides you'll practise 'next year, maybe'.",
             "failure": "You scrape the family car against a pillar. Nobody speaks at dinner.",
-            "critical_failure": "You reverse the family car into the family greenhouse. The tomatoes are lost. Lessons are cancelled indefinitely.",
+            "critical_failure": "You reverse the family car into the family greenhouse. The tomatoes are lost. Lessons are cancelled indefinitely. You're paying for the glass.",
             "checks": {"stress": -1, "social": 1},
             "effects": {"happiness": "+S", "social": "+XS", "stress": "+S"},
+            "money_lost": {"critical_failure": -150},
+            "critical_failure_effects": {"stress": 20},
         },
         {
             "label": "Teach yourself in a car park",
@@ -70,6 +72,7 @@ EVENT = {
                     "failure": "You stall forty times. The trolley with the wobbly wheel watches from the trolley park. You give up for the year.",
                 }
             ],
+            "critical_failure_effects": {"social": -25, "stress": 25},
         },
         {
             "label": "Don't bother",

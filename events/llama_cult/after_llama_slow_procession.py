@@ -44,7 +44,7 @@ EVENT = {
             "failure": "You drop down right beside the back half of the procession.",
             "critical_failure": "You get stuck astride the fence while thirty people hum encouragement.",
             "effects": {"fitness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

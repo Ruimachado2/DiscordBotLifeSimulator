@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "They really do need a plumber. You've been told all about it, and now you've made an appointment.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "hard",
         },
         {

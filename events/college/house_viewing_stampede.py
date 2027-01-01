@@ -49,10 +49,11 @@ EVENT = {
             "mild_success": "You find a room that's fine. A bit damp, but fine.",
             "mild_failure": "Every listing is a cupboard, and one is described as a 'cosy storage solution'.",
             "failure": "You email six landlords. Four don't reply and two reply in capital letters.",
-            "critical_failure": "You nearly pay a holding fee to a landlord who turns out not to exist. His website vanishes and you spend the evening shaking.",
+            "critical_failure": "You pay a holding fee to a landlord who turns out not to exist. His website vanishes and you spend the evening shaking.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Team up with the queue",

@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "The table collapses at your place.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {
                 "critical_success": {"neighbours": "+1"},
                 "success": {"neighbours": "+1"},

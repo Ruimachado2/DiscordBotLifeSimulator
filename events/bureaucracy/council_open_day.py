@@ -20,9 +20,11 @@ EVENT = {
             "mild_success": "You get the chair for four seconds. The photograph is mostly elbow.",
             "mild_failure": "You get to the front at closing time and are allowed to touch an arm of it.",
             "failure": "A pensioner cuts in and nobody dares say a thing.",
-            "critical_failure": "You sit down, something creaks, and the chair that has served forty mayors serves no more.",
+            "critical_failure": "You sit down, something creaks, and the chair that has served forty mayors serves no more. You are billed for an antique.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
+            "critical_failure_effects": {"social": -20},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Take the tour",
@@ -39,13 +41,14 @@ EVENT = {
         {
             "label": "Try the tombola",
             "description": "Free tickets, by some oversight.",
-            "critical_success": "You win the star prize, an envelope of real money and a mug with Mayor {mayor} on it.",
+            "critical_success": "You win the star prize, a thick envelope of real money and a mug with Mayor {mayor} on it.",
             "success": "You win a hamper, mostly jam, with a fiver tucked in the lid.",
             "mild_success": "You win a single bath cube.",
             "mild_failure": "You win the chance to help stack the chairs.",
             "failure": "You win last year's civic calendar.",
             "critical_failure": "You win a goose. It isn't pleased about being a prize.",
             "money_gained": {"critical_success": "+L", "success": "+XS"},
+            "critical_success_effects": {"money": 250},
             "effects": {"happiness": "+S"},
             "standing": {"critical_failure": {"geese": "-1"}},
         },
@@ -87,6 +90,7 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "critical_failure_effects": {"social": -35},
         },
     ],
 }

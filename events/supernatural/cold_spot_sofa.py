@@ -29,6 +29,7 @@ EVENT = {
             "critical_failure": "You sit down and the whole evening is cold. By ten you've a runny nose and a sense of having been politely sat on by something.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "health": "-XS"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Offer it a cushion",

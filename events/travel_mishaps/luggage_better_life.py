@@ -49,6 +49,7 @@ EVENT = {
             ],
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+L", "money": "-M"},
+            "critical_failure_effects": {"money": -180, "stress": 25},
         },
         {
             "label": "Unfollow it",
@@ -93,6 +94,7 @@ EVENT = {
             "critical_failure": "It reads your message out on a live stream to millions. They laugh.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "critical_failure_effects": {"happiness": -30},
         },
     ],
 }

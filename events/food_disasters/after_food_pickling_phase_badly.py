@@ -61,7 +61,7 @@ EVENT = {
             "failure": "You spend a long night regretting your choices.",
             "critical_failure": "You're ill for days, and your insides are visible through your vest.",
             "effects": {"health": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "checks": {"health": 1},
         },
     ],

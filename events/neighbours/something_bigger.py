@@ -26,11 +26,12 @@ EVENT = {
             "mild_success": "They take the toast and move it to eight o'clock.",
             "mild_failure": "They're gluten-free. It's taken as another broom.",
             "failure": "You step on to the floor. You're at the other end of the flat before you can say 'toast'.",
-            "critical_failure": "You step on to the floor. You go through the kitchen, over the balcony and into a hedge, still holding the plate.",
+            "critical_failure": "You step on to the floor. It's been polished to glass. You go through the kitchen and clean over the balcony, and that's the end of you. The toast lands butter side up.",
             "checks": {"social": 1},
             "effects": {"stress": "-L", "social": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "sets": {"rep": {"neighbours": "+1"}},
+            "deadly": "Polished off a balcony while holding a plate of toast",
         },
         {
             "label": "Learn the trumpet",
@@ -44,7 +45,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": -15},
         },
         {
             "label": "Write to the council",

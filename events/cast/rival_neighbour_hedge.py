@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"stress": "-L", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["-rival_neighbour"], "cast": {"rival": "+2"}},
             "failure_sets": {"cast": {"rival": "-1"}},
         },
@@ -68,7 +68,7 @@ EVENT = {
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1},
             "effects": {"stress": "-M", "money": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "critical_success_sets": {"flags": ["-rival_neighbour"]},
         },
         {

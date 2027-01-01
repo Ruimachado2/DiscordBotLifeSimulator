@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "health": "-S"},
-            "failure_effects": {"health": "-XL", "social": "-S"},
+            "failure_effects": {"health": -30, "social": "-S"},
             "deadly": "Ate the hottest chilli wing in the world. The chilli won",
         },
         {

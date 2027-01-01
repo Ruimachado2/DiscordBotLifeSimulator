@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": -15},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "money_get_rich_scheme"}]},

@@ -15,10 +15,11 @@ EVENT = {
             "mild_success": "It holds, but it feels a bit too eager. You go up the stairs quickly.",
             "mild_failure": "You skip over it out of habit and trip. It does not apologise.",
             "failure": "You step on it and are, for a moment, in the stairs of your grandmother's house. Then you're back, with a bruise.",
-            "critical_failure": "The stair is not there when you put your weight on it. You land on the floor and it is, again, thirteen stairs.",
+            "critical_failure": "The stair is not there when you put your weight on it. Neither is the floor. You fall for a surprisingly long time for a two-storey house.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-XS"},
+            "deadly": "Trusted the fourteenth stair",
         },
         {
             "label": "Count them out loud",

@@ -62,7 +62,7 @@ EVENT = {
             "failure": "It prints your excuse at the size of a door.",
             "critical_failure": "It prints the novel anyway, one page a minute, all night.",
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

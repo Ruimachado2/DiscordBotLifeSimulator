@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "You keep up for two songs, then float.",
             "mild_failure": "Your knees file a formal complaint.",
             "failure": "You're splashed, lapped and corrected by everyone's nan at once.",
-            "critical_failure": "You pull something deep and important doing the Jolly Frog.",
+            "critical_failure": "You keep up with Brenda through the Jolly Frog, the Angry Frog and the forbidden Frog. Something goes pop. You float off, smiling, and Brenda counts you out.",
             "checks": {
                 "fitness": 1,
             },
@@ -29,7 +29,7 @@ EVENT = {
                 "health": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "critical_success_sets": {
                 "flags": ["mood_pumped"],
@@ -62,6 +62,7 @@ EVENT = {
                     "failure": "The sea was easier. You're splashed, lapped and corrected by everyone's nan at once.",
                 },
             ],
+            "deadly": "Did the Jolly Frog a little too hard",
         },
         {
             "label": "Gossip at the back",
@@ -86,6 +87,7 @@ EVENT = {
                     "neighbours": "-1",
                 },
             },
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Do your own moves",

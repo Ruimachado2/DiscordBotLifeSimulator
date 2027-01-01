@@ -36,7 +36,7 @@ EVENT = {
             "failure": "The appeal is rejected on the grounds that you 'definitely will do it'.",
             "critical_failure": "The appeal is rejected and you receive a second, larger fine for 'wasting the time of Trevor-9'.",
             "checks": {"intelligence": 1, "social": 1},
-            "money_lost": {"critical_failure": "-M", "mild_success": "-XS"},
+            "money_lost": {"critical_failure": -180, "mild_success": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {
@@ -74,11 +74,12 @@ EVENT = {
             "mild_success": "The appeal arrives slightly soggy. They knock the fine down.",
             "mild_failure": "You send it to last Tuesday by mistake and get the ticket again.",
             "failure": "Trevor-9 comes back through the microwave. He fits, just about.",
-            "critical_failure": "The microwave sends back a car you have never seen before, clamped, in your name.",
+            "critical_failure": "The microwave sends back a car you have never seen before, clamped, in your name. The release fee is in 2090 prices.",
             "effects": {"money": "+M", "intelligence": "+S"},
             "checks": {"intelligence": 1},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -220},
+            "critical_failure_effects": {"stress": 25},
         },
     ],
 }

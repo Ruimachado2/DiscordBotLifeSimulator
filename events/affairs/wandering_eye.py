@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "failure_effects": {"happiness": -20, "stress": 20},
             "sets": {"flags": ["open_relationship"]},
         },
         {
@@ -78,7 +78,7 @@ EVENT = {
             "critical_failure": "{partner} marches into the café and has a 'word'. You are both banned. You had a loyalty card with nine stamps.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+XS"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

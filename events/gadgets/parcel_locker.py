@@ -58,7 +58,7 @@ EVENT = {
             "mild_failure": "You bend your own key and nothing else.",
             "failure": "The locker shrieks for security, and security is a large man called Phil.",
             "critical_failure": "The door comes off and you're sent an invoice for a whole new locker.",
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -150},
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-S"},

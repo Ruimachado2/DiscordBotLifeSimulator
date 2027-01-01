@@ -31,7 +31,7 @@ EVENT = {
             "failure": "Your apology is judged to be showing off, and the hum gets louder.",
             "critical_failure": "They forgive you so thoroughly that they stay the night to prove it.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
         },
         {

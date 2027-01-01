@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You help the wrong person with the wrong thing.",
             "critical_failure": "You put your back out trying to lift what the other you lifted.",
             "effects": {"social": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"fitness": 1},
             "conduct": "kind",
         },

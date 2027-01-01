@@ -43,6 +43,7 @@ EVENT = {
             "mild_failure": "You almost reach the door, but the Count asks if you'd like 'just a nibble' and doesn't wait for an answer. You're a vampire now. At least you had the soup.",
             "failure": "Dessert arrives early. It is you. You wake up pale, thirsty and allergic to garlic bread.",
             "critical_failure": "You fall asleep in the cheese course and wake up undead in a coffin, wearing a name badge that says 'Dessert (Former)'. Garlic bread now makes you scream.",
+            "critical_failure_effects": {"stress": 35},
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+XS"},
             "failure_sets": {"form": "vampire"},

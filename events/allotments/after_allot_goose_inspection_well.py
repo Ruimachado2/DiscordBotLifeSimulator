@@ -47,7 +47,7 @@ EVENT = {
             "failure": "Forty geese arrive to hear the appeal and trample the beans.",
             "critical_failure": "Your plot is regraded as 'bread store', and they act on it.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "standing": {"failure": {"geese": "-1"}, "critical_failure": {"geese": "-2"}},
         },

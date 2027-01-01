@@ -43,7 +43,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {"failure": {"neighbours": "-1"}},
             "critical_success_effects": {"money": 4000},
             "critical_failure_effects": {"money": "=0"},
@@ -93,7 +93,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "intelligence": "+S", "social": "+S"},
             "critical_success_effects": {"money": 2500},
-            "critical_failure_effects": {"stress": "=100"},
+            "critical_failure_effects": {"stress": "=100", "happiness": -20},
         },
         {
             "label": "Show it to {friend}",

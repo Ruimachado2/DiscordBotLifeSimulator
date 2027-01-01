@@ -47,7 +47,7 @@ EVENT = {
             "failure": "You get heated about the man with the stopwatch.",
             "critical_failure": "The talk ends in a chant, and the chant has a rude rhyme for your name.",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
         },
         {

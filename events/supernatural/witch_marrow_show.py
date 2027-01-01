@@ -27,10 +27,11 @@ EVENT = {
             "mild_success": "Third place. 'Third,' she says, fondly, and pats it.",
             "mild_failure": "The judge prods it and she turns him briefly into a newt. You're both asked to wait outside.",
             "failure": "It loses to a turnip in the marrow class. She blames your watering.",
-            "critical_failure": "It bursts on the judges' table. Nobody is spared, least of all the vicar.",
+            "critical_failure": "It bursts on the judges' table with the force of a small quarry. You were standing beside it, smiling supportively. The vicar survives behind a Victoria sponge. You do not.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "deadly": "Too close to the prize marrow",
         },
         {
             "label": "Polish it first",

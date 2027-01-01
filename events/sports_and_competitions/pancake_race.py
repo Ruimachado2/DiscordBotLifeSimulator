@@ -29,8 +29,9 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
             "standing": {"critical_success": {"council": "+1"}},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Jog and flip with care",

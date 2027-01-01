@@ -86,7 +86,7 @@ EVENT = {
             "critical_failure": "You read a horror novel and scare yourself so badly that an eyeball pops out. You find it under the sofa a week later.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

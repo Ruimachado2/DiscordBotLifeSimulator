@@ -42,7 +42,7 @@ EVENT = {
             "critical_failure": "He takes your mime of 'bill please' as a marriage proposal and fetches his sister.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Say the one phrase you know, very loudly",
@@ -56,6 +56,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Leave and find a sandwich shop",

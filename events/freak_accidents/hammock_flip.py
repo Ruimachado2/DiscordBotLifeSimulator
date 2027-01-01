@@ -27,7 +27,7 @@ EVENT = {
             "critical_failure": "You fall out head first into the rhubarb. The rhubarb wins by a distance.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"stress": "-S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
@@ -66,6 +66,7 @@ EVENT = {
             "mild_failure": "You discover a muscle you had never met. It does not enjoy the introduction.",
             "failure": "You stretch the wrong way and the hammock folds shut like a taco. You stay put for a while, mortified.",
             "critical_failure": "A branch gives a gentle crack and you come down with the whole tree swing. The tree takes this personally.",
+            "critical_failure_effects": {"health": -30},
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"health": "-S"},

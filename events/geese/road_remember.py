@@ -53,7 +53,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-M"},
             "standing": {"success": {"geese": "-1"}, "critical_success": {"geese": "-2"}},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Wait indoors, head bowed",

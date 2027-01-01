@@ -42,9 +42,7 @@ EVENT = {
                     "song_costume_ready",
                 ],
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -110},
         },
         {
             "label": "A gown of moulted goose feathers",
@@ -101,7 +99,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": [

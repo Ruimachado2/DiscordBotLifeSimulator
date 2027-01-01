@@ -80,7 +80,7 @@ EVENT = {
             "critical_failure": "You shred it. The pieces crawl together on the kitchen table and spell 'TOMORROW'. You go tomorrow.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "failure_sets": {"flags": ["manor_heir"]},
             "failure_followup": {"event": "manor_first_night", "in_days": 1},
         },

@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You slip on something a duck left and finish limping.",
             "critical_failure": "The swan runs behind you the whole way, and it does not tire.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

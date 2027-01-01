@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Give it a week off",

@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "Mr Pickles takes offence at your firm handshake and bites your finger, then your tie, then your CV, page by page, keeping eye contact throughout.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Squawk back at him",

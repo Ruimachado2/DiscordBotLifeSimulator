@@ -19,7 +19,7 @@ EVENT = {
             "critical_failure": "You use the good socket. It was the fridge's socket. Every light in the house goes out.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "difficulty": "easy",
         },
         {

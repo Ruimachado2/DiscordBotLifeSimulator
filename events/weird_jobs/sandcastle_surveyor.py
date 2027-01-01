@@ -45,9 +45,10 @@ EVENT = {
             "mild_success": "The tower is a bit lopsided, but you both love it.",
             "mild_failure": "You dig too deep and the hole fills with water. The tower leans like it has had a long day.",
             "failure": "Your side collapses and takes half of Wilf's with it. He has some choice words.",
-            "critical_failure": "You are buried to the knees in a collapse and Wilf has to fetch his dad with a spade.",
+            "critical_failure": "The great tower goes, with you under it. By the time Wilf has fetched his dad with a spade, you're past digging up. Wilf puts a flag on top.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+M", "fitness": "+XS", "social": "+S"},
+            "deadly": "Buried under a structurally unsound sandcastle",
         },
         {
             "label": "Take a long lunch",

@@ -65,7 +65,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-M",
-                "stress": "+S",
+                "stress": 15,
             },
             "critical_failure_sets": {
                 "rep": {

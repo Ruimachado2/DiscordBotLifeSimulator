@@ -121,7 +121,7 @@ EVENT = {
                 "social": "+L",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {

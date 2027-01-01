@@ -65,10 +65,11 @@ EVENT = {
             "mild_success": "The interview goes fine and the job's yours. Crumbles is quietly hurt you didn't need it, but it makes you celebration toast anyway.",
             "mild_failure": "You stumble on a couple of questions and don't get it. Crumbles says 'I could have helped' in a very small voice.",
             "failure": "You freeze on the first question. When you get home, Crumbles has already made you a comfort crumpet.",
-            "critical_failure": "You go to the wrong building and interview for a job as a lion keeper. You don't get it. You do get a lion bite.",
+            "critical_failure": "You go to the wrong building and interview for a job as a lion keeper. You don't get it. You do get a very large lion bite.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "sets": {"flags": ["has_job"], "income": "+2"},
+            "critical_failure_effects": {"health": -35},
         },
     ],
 }

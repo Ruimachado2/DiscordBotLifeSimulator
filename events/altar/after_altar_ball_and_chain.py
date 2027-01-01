@@ -32,7 +32,7 @@ EVENT = {
             "effects": {"fitness": "+M", "money": "+S"},
             "failure_effects": {"stress": "+M", "health": "-S"},
             "checks": {"fitness": 1},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Offer piggybacks",
@@ -44,7 +44,7 @@ EVENT = {
             "failure": "You're stuck carrying the mayor's secretary all afternoon.",
             "critical_failure": "One leg goes faster than the other and you spin into the duck pond.",
             "effects": {"money": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
             "checks": {"health": 1},
         },
         {

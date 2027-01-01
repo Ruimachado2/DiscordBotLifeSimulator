@@ -83,6 +83,7 @@ EVENT = {
                     "failure": "Your best material dates from your Saturday job, and half of it is about their family.",
                 },
             ],
+            "critical_failure_effects": {"social": -40},
         },
     ],
 }

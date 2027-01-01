@@ -30,6 +30,7 @@ EVENT = {
             "effects": {"happiness": "+L", "fitness": "+M"},
             "checks": {"fitness": 1},
             "failure_effects": {"health": "-M"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Manage from the touchline",

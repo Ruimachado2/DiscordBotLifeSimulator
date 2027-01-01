@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"health": "-S", "social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Inhaled the Garlic Festival's prize-winning garlic bread and simply crumbled",
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             ],
             "checks": {"intelligence": 1},
             "effects": {"health": "-S", "stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": "-L", "stress": 20},
         },
         {
             "label": "Hide in your coffin all weekend",
@@ -64,7 +64,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"health": "-S", "stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Become the Garlic Queen",
@@ -78,7 +78,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"health": "-S", "social": "+L", "happiness": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Crowned Garlic Queen, then dissolved on stage during the acceptance speech",
         },
         {
@@ -93,7 +93,7 @@ EVENT = {
             "critical_failure": "{hench} is crowned Garlic Queen and parades past your window all afternoon.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
         },
     ],
 }

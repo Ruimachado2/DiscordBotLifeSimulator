@@ -61,7 +61,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "stress": "-M"},
-            "failure_effects": {"money": "-L", "stress": "+M"},
+            "failure_effects": {"money": "-L", "stress": 20},
         },
         {
             "label": "Ignore the letter",
@@ -74,7 +74,7 @@ EVENT = {
             "critical_failure": "Bailiffs arrive at noon and open the curtains to 'value the room'. You spend the day in the airing cupboard.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"money": "-M", "health": "-S"},
+            "failure_effects": {"money": "-M", "health": -15},
         },
         {
             "label": "Show them your death certificate",

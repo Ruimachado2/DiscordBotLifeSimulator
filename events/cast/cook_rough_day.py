@@ -100,7 +100,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -60},
             "sets": {"cast": {"cook": "+2"}},
             "failure_sets": {"cast": {"cook": "-1"}},
         },

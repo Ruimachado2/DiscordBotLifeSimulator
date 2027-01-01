@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You haggle so badly you end up buying a dusty spoon for the price of the amulet. No amulet.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "-L"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["item_phoenix_amulet"]},
         },
         {
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "She grabs your wrist, and you feel the life drain out of you a little. 'That's for trying,' she says.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": "+M"},
             "sets": {"flags": ["item_phoenix_amulet"]},
         },
         {

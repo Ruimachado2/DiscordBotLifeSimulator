@@ -26,7 +26,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"mild_failure": "-S"},
             "effects": {"happiness": "+XL", "stress": "-L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Assumed the time loop would reset. It did not.",
         },
         {

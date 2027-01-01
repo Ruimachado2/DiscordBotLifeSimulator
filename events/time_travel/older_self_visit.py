@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "Older-you trips you up with the walking stick, on purpose, and wins.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Do the bucket list together",

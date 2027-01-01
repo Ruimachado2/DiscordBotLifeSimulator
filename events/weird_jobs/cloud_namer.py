@@ -76,7 +76,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fell off a weather mast trying to name a cumulus",
         },
         {

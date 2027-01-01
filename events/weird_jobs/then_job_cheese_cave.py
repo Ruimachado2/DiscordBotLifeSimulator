@@ -34,10 +34,11 @@ EVENT = {
             "failure": "You nod off and roll into the gorgonzola.",
             "critical_failure": "The camp bed folds up with you in it and takes down a whole shelf, which you pay for.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "checks": {"health": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Teach Gwen the song",

@@ -33,10 +33,10 @@ EVENT = {
             "failure": "You trap your own foot.",
             "critical_failure": "The piano goes down all the flights at once, and they want a contribution.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -190},
         },
         {
             "label": "Advise from a chair",

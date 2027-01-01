@@ -55,6 +55,7 @@ EVENT = {
             "mild_failure": "It has a spare. Nobody knew.",
             "failure": "It finds you, and the lead, in the shed.",
             "critical_failure": "The owner catches you with the lead and tells the street you're a thief.",
+            "critical_failure_effects": {"social": -35},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "conduct": "shifty",

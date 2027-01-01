@@ -33,7 +33,7 @@ EVENT = {
             "critical_failure": "Mutiny. You are pelted with floats by everyone's nan.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Turn it into a gentle float",

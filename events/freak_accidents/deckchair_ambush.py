@@ -31,10 +31,11 @@ EVENT = {
             "mild_success": "It's chair-shaped, roughly. You sit in it at a slant, but you're sitting.",
             "mild_failure": "The chair folds up with your fingers in it. You sit on the sand instead, sucking your thumb.",
             "failure": "The chair folds up with you in it and has to be prised open by the lifeguard.",
-            "critical_failure": "The chair snaps shut like a crocodile and the tide comes in while you're trapped in it.",
+            "critical_failure": "The chair snaps shut like a crocodile and the tide comes in. When it goes out again there's only the deckchair, looking pleased.",
+            "deadly": "Swallowed by a deckchair just before high tide",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-L", "social": "-S"},
+            "failure_effects": {"health": -25, "social": "-S"},
         },
         {
             "label": "Ask the crowd for help",

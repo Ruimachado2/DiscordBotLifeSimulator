@@ -68,6 +68,7 @@ EVENT = {
             "mild_success": "You sell a handful of tickets before the real attraction's owner notices. You split the money and part as frenemies.",
             "mild_failure": "The ghost refuses to perform for paying customers. You spend the evening making 'woo' noises behind a curtain yourself.",
             "failure": "Your customers demand refunds when the ghost turns out to be shy. One of them throws a pumpkin at you. It is a big pumpkin.",
+            "money_lost": {"critical_failure": -150},
             "critical_failure": "The ghost is furious at being exploited and haunts your wallet. Every coin you touch turns ice cold. Your customers sue for 'emotional chills'.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},

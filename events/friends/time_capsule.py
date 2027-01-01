@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "You hit a much older time capsule, which contains a very rude letter about you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+S"},
         },
     ],

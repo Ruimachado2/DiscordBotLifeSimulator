@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {"flags": ["gym_regular"]},

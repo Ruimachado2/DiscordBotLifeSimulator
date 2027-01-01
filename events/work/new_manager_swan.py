@@ -24,7 +24,8 @@ EVENT = {
             "mild_success": "It backs down a little, and so do you.",
             "mild_failure": "A draw. You're both told off.",
             "failure": "It breaks your stapler and your spirit.",
-            "critical_failure": "You lose, in front of everyone, in the atrium.",
+            "deadly": "Challenged a swan to a fight in the office atrium",
+            "critical_failure": "You lose, in front of everyone, in the atrium. It's the sort of losing you don't get up from. The swan asks for your desk to be cleared by four.",
             "effects": {
                 "job_performance": "+L",
                 "happiness": "+S",
@@ -34,7 +35,7 @@ EVENT = {
                 "failure": "-S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "checks": {
                 "fitness": 1,

@@ -21,6 +21,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Go to reception",

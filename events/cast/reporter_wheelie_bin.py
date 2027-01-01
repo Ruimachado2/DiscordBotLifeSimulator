@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "It's collection day. You give the rest of your interview from the lorry.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"cast": {"reporter": "+1"}},
         },
         {

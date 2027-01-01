@@ -54,8 +54,8 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
             "money_gained": {"success": "+S", "critical_success": "+M"},
-            "money_lost": {"critical_failure": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": -160},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Watch someone else lose",

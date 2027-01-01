@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The parcel shelf collapses.",
             "critical_failure": "The parcel shelf collapses on a parcel marked very fragile.",
             "effects": {"happiness": "+S", "intelligence": "+XS"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
         {

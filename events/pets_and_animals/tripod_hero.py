@@ -25,15 +25,17 @@ EVENT = {
         {
             "label": "Follow him",
             "description": "Boots on.",
-            "critical_success": "He leads you to a rusty tin of old coins under an oak. The museum pays handsomely, and Tripod gets his name on a little card.",
+            "critical_success": "He leads you to a rusty tin of old coins under an oak. The museum pays a very handsome sum, and Tripod gets his name on a little card.",
             "success": "He's found a lost wallet. The owner is so pleased there's a reward, and a biscuit for the hero.",
             "mild_success": "It's one good boot. He's thrilled, so you are too.",
             "mild_failure": "It's a very old pasty. He won't be parted from it.",
             "failure": "He leads you through every bramble in the county and forgets what he was doing.",
-            "critical_failure": "It's a wasps' nest. He is much faster on three legs than you are on two.",
+            "deadly": "Followed a three-legged dog into a wasps' nest",
+            "critical_failure": "It's a wasps' nest. Tripod is much faster on three legs than you are on two. Tripod gets home for tea. You don't.",
             "checks": {
                 "fitness": 1,
             },
+            "critical_success_effects": {"money": 800},
             "effects": {
                 "happiness": "+M",
                 "money": "+S",

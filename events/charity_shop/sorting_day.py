@@ -13,14 +13,14 @@ EVENT = {
             "mild_success": "You get through half.",
             "mild_failure": "You sort one sack into the same sack.",
             "failure": "Your back gives up at sack nine.",
-            "critical_failure": "The mountain collapses on you and takes a shelf of china with it.",
+            "critical_failure": "The mountain of bags collapses on you, followed by the shelf of china. They find you on Thursday and very nearly price you at two pounds.",
             "effects": {
                 "fitness": "+M",
                 "social": "+S",
             },
             "failure_effects": {
-                "health": "-L",
-                "stress": "+S",
+                "health": -25,
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+L",
@@ -34,6 +34,7 @@ EVENT = {
             "checks": {
                 "fitness": 1,
             },
+            "deadly": "Buried by the donation mountain",
         },
         {
             "label": "Set up a system",

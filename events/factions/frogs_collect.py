@@ -42,7 +42,7 @@ EVENT = {
             "failure": "The small print says it is binding on your grandchildren.",
             "critical_failure": "You accidentally sign it again.",
             "effects": {"intelligence": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
         },
         {

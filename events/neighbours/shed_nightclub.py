@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Stage-dived off a shed into a bottomless compost heap",
         },
         {

@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You wake to find your own name on the clipboard, under 'to be moved'.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
         {

@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You untangle everything, plug in, and the whole lot blows a fuse. The house goes dark and you sit in it, holding a very clean string of useless lights.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Buy a new set",
@@ -44,7 +44,9 @@ EVENT = {
             "mild_success": "The tree looks bright on one side and like a plug socket on the other. People are kind about it.",
             "mild_failure": "Half the lights flicker and click. The tree sounds like an anxious cricket.",
             "failure": "The weight of the knot pulls the whole tree sideways. It leans on the sofa for a week like a tired friend.",
-            "critical_failure": "The knot gets hot, the tree gets warm and a smoke alarm gets very, very involved. You decorate with a wet blanket.",
+            "money_lost": {"critical_failure": -80},
+            "critical_failure_effects": {"stress": 35},
+            "critical_failure": "The knot gets hot, the tree gets warm and a smoke alarm gets very, very involved. You decorate with a wet blanket, and replace the carpet.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "social": "+XS"},
             "failure_effects": {"stress": "+S"},
@@ -82,7 +84,7 @@ EVENT = {
             },
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

@@ -54,10 +54,11 @@ EVENT = {
             "mild_success": "You get halfway up before it gets too wobbly. Still a decent view of the lint.",
             "mild_failure": "The hanger bends under your weight and slowly lowers you to the ground. Embarrassing, but safe.",
             "failure": "You slip and slide all the way down the hanger, burning your hands on the wire.",
-            "critical_failure": "The hanger springs back like a catapult and flings you into the woods. You land hard in a pile of scarves.",
+            "critical_failure": "The hanger springs back like a catapult and flings you over the woods, over the lint hills and on to a very hard button the size of a bandstand. The socks hold a small service.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "deadly": "Catapulted by a coat hanger",
         },
         {
             "label": "Make camp and rest",

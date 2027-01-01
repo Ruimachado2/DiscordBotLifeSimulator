@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "The local paper prints a photo under the words 'Can You Help This Resident?'",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"happiness": "-M"},
+            "failure_effects": {"happiness": -20},
             "difficulty": "hard",
         },
         {

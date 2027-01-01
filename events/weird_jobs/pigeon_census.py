@@ -53,6 +53,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Make the numbers up",

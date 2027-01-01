@@ -63,7 +63,7 @@ EVENT = {
                 "intelligence": "+XS",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "failure_sets": {
                 "rep": {

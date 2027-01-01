@@ -60,10 +60,11 @@ EVENT = {
             "mild_success": "You come up for air at the right moments, mostly. One lap you forget, and people notice, but they're polite about it.",
             "mild_failure": "Your gills flap every time you come up, like little curtains. The muttering gets louder.",
             "failure": "You overdo the gasping and a lifeguard 'rescues' you. You are carried out of the pool, perfectly fine and very embarrassed.",
-            "critical_failure": "You hold your breath out of habit, forget you don't need to, and faint. You wake up in the shallow end surrounded by pensioners.",
+            "critical_failure": "You hold your breath out of habit, forget to use your gills and forget to use anything else. You faint in the shallow end and nobody likes to disturb you. Too late, somebody does.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "deadly": "Forgot which way of breathing was on",
         },
         {
             "label": "Run a 'breathe like a fish' class instead",

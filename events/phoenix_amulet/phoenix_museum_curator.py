@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "The curator offers 'exposure'. You shut the door so hard the knocker falls off. You keep the amulet.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+XL", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["-item_phoenix_amulet"]},
         },
         {

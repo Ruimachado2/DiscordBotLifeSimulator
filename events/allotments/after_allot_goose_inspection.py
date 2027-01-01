@@ -75,7 +75,7 @@ EVENT = {
             "failure": "You spend a cold night behind the bean canes.",
             "critical_failure": "There are forty geese around your hiding place, and they've brought a picnic.",
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "checks": {"fitness": 1},
             "standing": {"failure": {"geese": "-1"}, "critical_failure": {"geese": "-2"}},
         },

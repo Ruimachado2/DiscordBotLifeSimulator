@@ -34,7 +34,7 @@ EVENT = {
             "effects": {"health": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -180},
             "standing": {
                 "critical_success": {"gym_chads": "+1"},
                 "critical_failure": {"gym_chads": "-1"},
@@ -64,7 +64,7 @@ EVENT = {
             "failure": "It turns a colour that neither of you can name.",
             "critical_failure": "It bubbles over, runs under the door and has to be mopped up by a team.",
             "effects": {"money": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
         },
     ],

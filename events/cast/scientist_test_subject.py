@@ -19,7 +19,7 @@ EVENT = {
             "critical_failure": "You are violently ill, something new grows anyway and {scientist} has lost the antidote.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "sets": {"flags": ["mut_random"], "cast": {"scientist": "+2"}},
             "failure_sets": {"flags": ["mut_random"], "cast": {"scientist": "+1"}},
         },

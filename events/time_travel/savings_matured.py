@@ -38,6 +38,7 @@ EVENT = {
                 "failure": "+XS",
             },
             "money_lost": {"critical_failure": "-XS"},
+            "critical_failure_effects": {"happiness": -30},
         },
         {
             "label": "Split it with the cashier",

@@ -67,7 +67,7 @@ EVENT = {
             "failure": "The bin lorry comes back.",
             "critical_failure": "Somebody splashes the chief guest and nobody speaks to anybody for a week.",
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_lost": {
                 "critical_success": "-S",

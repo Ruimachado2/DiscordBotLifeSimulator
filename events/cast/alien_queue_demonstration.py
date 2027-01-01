@@ -82,7 +82,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "sets": {
                 "cast": {

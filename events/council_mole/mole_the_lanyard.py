@@ -78,7 +78,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["mole_lanyard"]},
             "failure_sets": {"flags": ["mole_suspected"]},
         },

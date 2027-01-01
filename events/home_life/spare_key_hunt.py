@@ -56,7 +56,7 @@ EVENT = {
             "critical_failure": "You slip off the sill and land in the hydrangea. A neighbour calls out to ask if you are all right.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Ring a friend with a key",
@@ -104,7 +104,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "conditions": {"flags": ["goose_lodger"]},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {"critical_success": {"geese": "+1"}},
         },
     ],

@@ -45,7 +45,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
             "text_variants": [
@@ -77,7 +77,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
         },
         {

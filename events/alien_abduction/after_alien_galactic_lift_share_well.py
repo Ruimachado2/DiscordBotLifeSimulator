@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You spend the whole trip folding and unfolding the chart.",
             "critical_failure": "The driver drops you at the wrong end of the county and you walk home.",
             "effects": {"happiness": "+L", "intelligence": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
         },
         {
             "label": "Recommend the bus",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "They park the saucer in the bus lane and give your name.",
             "critical_failure": "The bus company invoices you for a saucer-shaped dent.",
             "effects": {"intelligence": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
     ],

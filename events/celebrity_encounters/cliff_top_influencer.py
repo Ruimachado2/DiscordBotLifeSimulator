@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Stepped back for a better selfie angle",
         },

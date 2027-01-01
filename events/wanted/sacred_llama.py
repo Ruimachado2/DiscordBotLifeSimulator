@@ -62,7 +62,7 @@ EVENT = {
             "failure": "You sing the wrong words very loudly. Everyone stops and stares.",
             "critical_failure": "You accidentally sign up for a twelve-week llama retreat. The deposit was non-refundable.",
             "checks": {"social": 1, "happiness": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -130},
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["llama_follower"]},

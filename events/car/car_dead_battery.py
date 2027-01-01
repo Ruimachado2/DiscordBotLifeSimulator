@@ -44,7 +44,7 @@ EVENT = {
             "mild_success": "It catches on the third go. Your back has opinions.",
             "mild_failure": "It starts, briefly, and stops at the lights.",
             "failure": "You push it to the bottom of the hill. It's still dead, and now it's at the bottom of a hill.",
-            "critical_failure": "It rolls off without you and stops against a bollard. The bollard is fine.",
+            "critical_failure": "It rolls off, swings round at the bottom of the hill and comes back for you. It starts first time.",
             "effects": {
                 "fitness": "+S",
             },
@@ -58,6 +58,7 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "deadly": "Run over by their own car while bump starting it",
         },
         {
             "label": "Buy a new battery",

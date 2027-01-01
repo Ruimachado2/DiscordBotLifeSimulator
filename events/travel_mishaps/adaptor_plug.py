@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "text_variants": [
                 {
                     "conditions": {"flags": ["mood_electrified"]},
@@ -76,10 +76,11 @@ EVENT = {
             "mild_success": "The lobby socket works, but you have to sit by the potted plant.",
             "mild_failure": "The socket works until the cleaner unplugs it for the hoover.",
             "failure": "The porter tells you the lobby is for guests only, and you are a guest, but he does not believe you.",
-            "critical_failure": "You fall asleep on the sofa and wake up with the phone stolen. It had two per cent left, so it was a small loss.",
+            "critical_failure": "You fall asleep on the sofa and wake up with the phone stolen. It had two per cent left, and the new one costs a great deal more than that.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"money": "-XS"},
+            "critical_failure_effects": {"money": -220},
         },
     ],
 }

@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The coat comes apart in the school hall in front of the whole PTA.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Say they need a real grown-up",

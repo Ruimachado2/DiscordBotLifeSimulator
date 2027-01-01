@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"stress": -1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Accidentally summoned something bigger than a tax accountant",
         },
         {

@@ -20,11 +20,12 @@ EVENT = {
             "mild_success": "It dulls to a mutter you can live with.",
             "mild_failure": "You can't sleep and you snap at a lamp post.",
             "failure": "Your face swells like a proving loaf and you can't eat for days.",
+            "critical_failure_effects": {"health": -35, "stress": 25},
             "critical_failure": "It turns into a raging infection. You're very ill indeed before anyone sorts it.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-XL", "stress": "+L"},
+            "failure_effects": {"health": -30, "stress": 25},
         },
         {
             "label": "Queue at the emergency clinic",
@@ -64,7 +65,7 @@ EVENT = {
             "critical_failure": "The door opens towards you at full speed.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-L", "happiness": "-S"},
+            "failure_effects": {"health": -25, "happiness": "-S"},
         },
         {
             "label": "Ask the tank fish to put in a word",
@@ -81,7 +82,7 @@ EVENT = {
                 ]
             },
             "effects": {"health": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Hold Mr Frost's mug to it",

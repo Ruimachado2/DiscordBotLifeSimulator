@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Tried to steer a bouncy castle and steered it into the sky",
         },
         {
@@ -73,7 +73,8 @@ EVENT = {
             "mild_success": "The vicar catches it and is towed along until help arrives. You both get down.",
             "mild_failure": "The vicar catches the rope and falls in the trifle. You come down eventually.",
             "failure": "You miss the vicar and lasso the raffle table.",
-            "critical_failure": "You lasso the vicar, who now floats with you.",
+            "critical_failure": "You lasso the vicar, who now floats with you, saying words that are repeated at every coffee morning since.",
+            "critical_failure_effects": {"social": -30},
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},

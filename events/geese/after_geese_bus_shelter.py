@@ -31,7 +31,7 @@ EVENT = {
             "failure": "They take a vote on whether your offer is sincere while you all get wet.",
             "critical_failure": "They move in, move you out and put up a sign.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "conduct": "kind",
             "standing": {
                 "critical_success": {"geese": "+2"},

@@ -100,7 +100,7 @@ EVENT = {
                 ]
             },
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

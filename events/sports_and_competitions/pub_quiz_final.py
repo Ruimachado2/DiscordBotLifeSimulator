@@ -83,7 +83,7 @@ EVENT = {
             "conditions": {"flags": ["mut_telepathy"]},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "critical_failure": "You announce the landlord's thought instead of the answer. It was about Mr Pemberton. The final is abandoned.",
             "failure": "He is thinking about his tea. You confidently answer 'shepherd's pie'.",
             "mild_failure": "All you get from him is the theme tune to an old soap. You guess, wrongly.",

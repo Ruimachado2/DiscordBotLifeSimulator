@@ -36,9 +36,7 @@ EVENT = {
                 "critical_success": "+M",
                 "success": "+S",
             },
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -90},
         },
         {
             "label": "Ask to see some identification",
@@ -74,7 +72,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "sets": {
                 "flags": ["mood_inspired"],

@@ -35,7 +35,7 @@ EVENT = {
             "critical_failure": "You've accidentally applied to be the Green Counter. You start on Monday, until somebody notices.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["stamp_green"]},
         },
         {
@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["stamp_green"]},
         },
     ],

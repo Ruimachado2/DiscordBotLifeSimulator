@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "They'd already taken it. They charge you for standing near it.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "health": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "easy",
         },
         {

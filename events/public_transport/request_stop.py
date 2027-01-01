@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "The bus passes you eleven times and the driver waves on each.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+L", "stress": "-S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
     ],
 }

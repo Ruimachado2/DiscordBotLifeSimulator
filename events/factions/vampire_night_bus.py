@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "You 'sleep' past your stop and end up at the castle. He's very surprised to see you.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"rep": {"vampires": "-1"}},
         },
         {

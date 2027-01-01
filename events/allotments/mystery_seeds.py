@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "critical_failure_sets": {"flags": ["mut_random"]},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Wait for Wednesday",

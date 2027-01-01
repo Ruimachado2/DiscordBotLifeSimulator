@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Trampled in a scrum, refereed by a goose",
         },
         {
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "The referee takes a dislike to you and chases you off the pitch, across the car park and halfway home.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Argue with the goose",
@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "The referee summons the rest of the flock from the duck pond. You're chased into the clubhouse and barricade yourself in the kitchen. The flock will remember this.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
             "critical_failure_sets": {"flags": ["wanted_geese"]},
         },

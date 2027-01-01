@@ -91,6 +91,7 @@ EVENT = {
             "mild_failure": "Desmond says the rules cover this: you play from the sofa, on speaker.",
             "failure": "Your aunt is a nurse. She sees through it immediately and makes you play two pieces.",
             "critical_failure": "A real ambulance comes. The paramedics see the game, sit down and join in.",
+            "critical_failure_effects": {"social": -25},
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},

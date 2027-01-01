@@ -37,7 +37,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Kited off a cliff on a caravan awning",
         },
         {
@@ -85,7 +85,7 @@ EVENT = {
             "critical_failure": "The wind takes your trousers and {partner}'s dignity. You return to the caravan together, in silence, in your pants.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "critical_success_sets": {"flags": ["mood_in_love"]},
             "money_lost": {"critical_failure": "-XS"},
         },

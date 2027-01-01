@@ -32,6 +32,7 @@ EVENT = {
             "mild_success": "He opens it in three hours.",
             "mild_failure": "He breaks a toothpick and weeps.",
             "failure": "He locks something else by accident.",
+            "critical_failure_effects": {"stress": 25},
             "critical_failure": "He padlocks your front door, very securely, and loses the key.",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

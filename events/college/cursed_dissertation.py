@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "happiness": "+M", "academics": "+L"},
-            "failure_effects": {"stress": "+M", "academics": "-M"},
+            "failure_effects": {"stress": 20, "academics": "-M"},
         },
         {
             "label": "Delete it and start again",
@@ -40,10 +40,11 @@ EVENT = {
             "mild_success": "It's fine. A duck sneaks into chapter four anyway, but only briefly.",
             "mild_failure": "You run out of time and hand in something that is mostly the title page.",
             "failure": "The laptop refuses to delete it. It's grown attached.",
-            "critical_failure": "The laptop deletes everything else instead: your photos, your music and your will to live.",
+            "critical_failure": "The laptop deletes everything else instead: your photos, your music and every essay you've ever written.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "stress": "+M", "academics": "+M"},
             "failure_effects": {"happiness": "-S", "academics": "-S"},
+            "critical_failure_effects": {"happiness": -35, "stress": 30},
         },
         {
             "label": "Ask the laptop what it wants",

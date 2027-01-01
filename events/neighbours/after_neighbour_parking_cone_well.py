@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The summit splits into two factions by colour of cone.",
             "critical_failure": "Somebody cones you in. You're found at teatime.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "standing": {"critical_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
         },
         {

@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You drop one down the drain by the step.",
             "critical_failure": "The peacock has followed you, and eats them again.",
             "effects": {"social": "+M", "stress": "-M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "checks": {"social": 1},
             "conduct": "kind",
         },

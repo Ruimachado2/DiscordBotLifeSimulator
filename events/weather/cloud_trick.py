@@ -41,10 +41,7 @@ EVENT = {
                 "success": "+S",
                 "critical_success": "+L",
             },
-            "money_lost": {
-                "failure": "-S",
-                "critical_failure": "-L",
-            },
+            "money_lost": {"failure": "-S", "critical_failure": -200},
         },
         {
             "label": "Water the allotments",

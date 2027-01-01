@@ -48,7 +48,7 @@ EVENT = {
             "failure": "The front half and you fall out.",
             "critical_failure": "The cow splits in two over the orchestra.",
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M", "success": "+XS"},
         },

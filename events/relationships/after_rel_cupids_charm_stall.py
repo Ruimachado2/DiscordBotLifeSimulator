@@ -31,7 +31,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "kind",
-            "money_lost": {"failure": "-XS", "critical_failure": "-M"},
+            "money_lost": {"failure": "-XS", "critical_failure": -110},
         },
         {
             "label": "Fill it with your own jam",
@@ -43,7 +43,7 @@ EVENT = {
             "failure": "The saucepan is ruined and so is the afternoon.",
             "critical_failure": "Your jam fuses the jar, the spoon and the pan into one historic object.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-S", "critical_failure": "-S"},
         },

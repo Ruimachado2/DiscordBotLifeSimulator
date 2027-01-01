@@ -41,7 +41,7 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "money": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"flags": ["mood_smug"], "experiences": ["driving"]},
             "deadly": "Took the handbrake turn a bit too literally on a driving test",
             "money_lost": {"failure": "-L"},

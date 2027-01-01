@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The Baroness overhears the goose stories and offers {hench} danger money on top. Less loyal.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["hench_loyalty_up"]},
             "failure_sets": {"flags": ["hench_loyalty_down"]},
         },

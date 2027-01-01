@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You do your back reaching into the gutter.",
             "critical_failure": "You hand her a piece of your own boiler by mistake, and find out that evening.",
             "effects": {"fitness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+M"},

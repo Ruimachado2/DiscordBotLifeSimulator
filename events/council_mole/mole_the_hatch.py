@@ -72,6 +72,7 @@ EVENT = {
                 "critical_failure": {"neighbours": "-2"},
                 "failure": {"neighbours": "-1"},
             },
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Let him in on it",

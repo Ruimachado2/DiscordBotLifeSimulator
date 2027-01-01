@@ -26,12 +26,13 @@ EVENT = {
         {
             "label": "Hold the blowtorch",
             "description": "For science",
-            "critical_success": "The biscuit tin holds. She signs it with a flourish and a collector offers a fortune for the scorched lid.",
+            "critical_success": "The biscuit tin holds. She signs it with a flourish and a collector pays a fortune for the scorched lid.",
             "success": "It holds. You get a beautiful signature.",
             "mild_success": "It mostly holds. The signature is a bit toasted.",
             "mild_failure": "The tin pings off into the canal.",
             "failure": "You singe a sleeve.",
             "critical_failure": "The lock-up fills with smoke and the bowling alley sends you the bill.",
+            "critical_success_effects": {"money": 800},
             "effects": {"happiness": "+L", "intelligence": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"intelligence": 1},
@@ -63,6 +64,7 @@ EVENT = {
             "critical_failure": "You sit on the launch button and go nine feet up, then down through the workbench.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "critical_failure_effects": {"health": -35},
         },
     ],
 }

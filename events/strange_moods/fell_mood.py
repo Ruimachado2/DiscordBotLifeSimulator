@@ -44,7 +44,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["fell_hair"]},
             "failure_sets": {"flags": ["fell_hair", "fey_wrong_material"]},
             "choice_sets": {"flags": ["in_strange_mood"]},

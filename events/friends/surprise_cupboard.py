@@ -69,7 +69,7 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Rode a party goat into the path of an ice-cream van",
         },
     ],

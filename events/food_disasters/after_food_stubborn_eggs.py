@@ -62,7 +62,7 @@ EVENT = {
             "failure": "They didn't remember, and now they do.",
             "critical_failure": "A wasp moves into the hat.",
             "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"social": "-XS", "stress": "+S"},
+            "failure_effects": {"social": "-XS", "stress": 15},
             "checks": {"social": 1},
             "conduct": "honest",
         },

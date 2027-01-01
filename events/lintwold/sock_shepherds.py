@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "The socks mostly go where you want. One stripy one keeps escaping. You grow fond of it.",
             "mild_failure": "The socks stampede. You're trampled by a hundred soft feet, which is less bad than it sounds, but still bad.",
             "failure": "You lose half the flock in a lint drift. The shepherd doesn't say anything. He doesn't have to.",
-            "critical_failure": "A herd of wild football socks charges you. They smell terrible. You're flattened and very muddy.",
+            "critical_failure": "A herd of wild football socks charges you. You go under, studs and all, and the smell finishes the job. The shepherd takes off his hat, then thinks better of holding it near his nose.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -39,6 +39,7 @@ EVENT = {
                     "failure": "The flock hasn't forgiven you for going home. Half of them walk into a lint drift on purpose.",
                 }
             ],
+            "deadly": "Trampled by wild football socks",
         },
         {
             "label": "Look for your own lost socks",

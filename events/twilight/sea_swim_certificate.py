@@ -22,7 +22,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-S",
-                "stress": "+S",
+                "stress": 15,
             },
             "money_lost": {
                 "critical_failure": "-L",

@@ -82,7 +82,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"place": "home", "flags": ["left_goose_court"]},
             "standing": {"success": {"geese": "-2"}, "mild_success": {"geese": "-1"}},
             "failure_followup": {"event": "goose_court_royal_audience", "in_days": 2},

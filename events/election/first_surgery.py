@@ -93,6 +93,7 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
+            "critical_failure_effects": {"happiness": -20},
         },
         {
             "label": "Form a committee",

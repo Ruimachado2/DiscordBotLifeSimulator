@@ -61,7 +61,7 @@ EVENT = {
             "failure": "The old mat is so hurt that you hear it sniffing in the bin.",
             "critical_failure": "The two mats get on, and hold long apologetic conversations across the hall all night.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": 15, "happiness": "-S"},
             "money_lost": {
                 "critical_success": "-XS",
                 "success": "-XS",

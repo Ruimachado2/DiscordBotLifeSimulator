@@ -54,6 +54,7 @@ EVENT = {
             "mild_failure": "Their lecture about your lecture is longer.",
             "failure": "They produce a clipboard of their own.",
             "critical_failure": "The whole street hears the row and takes their side.",
+            "critical_failure_effects": {"social": -30},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},

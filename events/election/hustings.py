@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You fall into a pothole on the way to the lectern. It was inside the hall. Nobody knew it was there either.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
             "text_variants": [
@@ -42,6 +42,7 @@ EVENT = {
                     "failure": "All you can remember is Sir Reginald's view on hats, so you give it. At length.",
                 },
             ],
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Debate the goat head-on",
@@ -55,7 +56,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"rep": {"council": "+1"}},
             "failure_sets": {"flags": ["election_scandal"]},
             "followup": {"event": "election_scandal", "in_days": 1},

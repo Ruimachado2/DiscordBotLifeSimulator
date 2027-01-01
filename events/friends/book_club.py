@@ -72,7 +72,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "failure_sets": {"flags": ["mood_hungover"]},
             "deadly": "Drank uncle's homemade wine at book club. The label did say NO",
         },

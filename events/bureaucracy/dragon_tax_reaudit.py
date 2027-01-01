@@ -62,7 +62,7 @@ EVENT = {
             "checks": {"health": 1},
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_effects": {"health": -20, "stress": "+M"},
         },
         {
             "label": "Offer him something for his stomach",

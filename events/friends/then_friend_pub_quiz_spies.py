@@ -60,7 +60,7 @@ EVENT = {
             "failure": "They leave it under your mat regardless.",
             "critical_failure": "They decide you know too much and follow you to the shops, badly.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

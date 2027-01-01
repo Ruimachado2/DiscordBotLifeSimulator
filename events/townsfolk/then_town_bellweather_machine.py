@@ -44,7 +44,7 @@ EVENT = {
             "failure": "It flies off into the hydrangeas.",
             "critical_failure": "It spins up, takes off and goes through a window you now owe for.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
         },

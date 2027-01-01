@@ -33,7 +33,7 @@ EVENT = {
             "conduct": "kind",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Pretend you haven't seen",

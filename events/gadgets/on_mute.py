@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "sets": {"flags": ["mood_smug"]},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Turn your camera off",

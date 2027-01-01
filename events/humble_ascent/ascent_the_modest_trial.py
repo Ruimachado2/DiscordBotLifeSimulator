@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["ascent_unremarkable"]},
             "failure_sets": {"flags": ["ascent_showy"]},
             "critical_success": "It is so dull that one elder falls asleep looking at it. There is no higher mark.",

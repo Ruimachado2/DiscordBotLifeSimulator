@@ -44,6 +44,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Let the arm decide",

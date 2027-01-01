@@ -47,7 +47,7 @@ EVENT = {
             "failure": "Your rhyme for 'spoon' causes a silence.",
             "critical_failure": "He takes your poem as criticism and writes a long reply about you, aloud.",
             "effects": {"happiness": "+S", "intelligence": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-XS"},
+            "failure_effects": {"stress": 15, "social": "-XS"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
         },

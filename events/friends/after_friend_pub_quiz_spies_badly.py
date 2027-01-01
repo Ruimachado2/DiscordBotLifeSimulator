@@ -36,7 +36,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -150},
         },
         {
             "label": "Send a decoy",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "The dummy blows over and hits a jogger.",
             "critical_failure": "The shop wants its dummy, and you pay for its missing arm.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S", "social": "-XS"},
+            "failure_effects": {"stress": 15, "social": "-XS"},
             "checks": {"intelligence": 1},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+S"},

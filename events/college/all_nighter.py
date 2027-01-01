@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "academics": "+M", "happiness": "+M", "stress": "+M"},
-            "failure_effects": {"health": "-XL", "academics": "-S"},
+            "failure_effects": {"health": -30, "academics": "-S"},
             "deadly": "Drank eleven energy drinks and vibrated into another dimension",
         },
         {

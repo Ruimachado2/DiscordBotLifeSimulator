@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The voice never stops apologising long enough to describe the fault.",
             "critical_failure": "You give the wrong advice and a paddling pool goes into orbit.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_lost": {"critical_failure": "-S"},
         },

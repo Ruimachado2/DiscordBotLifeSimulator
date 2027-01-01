@@ -31,7 +31,7 @@ EVENT = {
             "failure": "You spin slowly for twenty minutes, facing the biscuits.",
             "critical_failure": "The beam creaks, everyone looks at you and you are refunded nothing.",
             "effects": {"fitness": "+M", "health": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-S"},
         },

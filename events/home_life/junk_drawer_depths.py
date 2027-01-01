@@ -82,6 +82,7 @@ EVENT = {
             "mild_failure": "The drawer stays slightly open, like a sulking mouth, for the rest of the week.",
             "failure": "You catch your finger in it, then spend the evening reading the takeaway menu from 2009 out of spite.",
             "critical_failure": "The drawer jams, then bursts open as you walk past. The tape measure goes for your shins. You are not sure who won.",
+            "critical_failure_effects": {"health": -20},
             "checks": {"health": 1},
             "effects": {"stress": "-S", "happiness": "+XS"},
         },

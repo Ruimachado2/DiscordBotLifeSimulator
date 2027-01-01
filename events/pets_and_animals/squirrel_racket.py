@@ -40,6 +40,7 @@ EVENT = {
             "mild_success": "The pigeons help, but now they want bread every day. One racket for another.",
             "mild_failure": "The pigeons and squirrels go to war in your garden. Your lawn is the battlefield.",
             "failure": "The pigeons sell you out to the squirrels. Both gangs now want paying.",
+            "critical_failure_effects": {"stress": 30},
             "critical_failure": "A full-scale bird and rodent war breaks out on your roof. You have to move out until it's over.",
             "checks": {"social": 1, "intelligence": 1},
             "money_lost": {"failure": "-S"},
@@ -71,7 +72,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fell out of an oak tree trying to reason with a squirrel crime boss",
         },
         {

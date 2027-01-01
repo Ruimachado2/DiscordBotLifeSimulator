@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Did the Cactus Challenge. The cactus did not",
             "sets": {"flags": ["mood_viral"]},
         },

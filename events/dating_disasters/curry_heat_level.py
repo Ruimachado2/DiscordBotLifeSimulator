@@ -43,11 +43,12 @@ EVENT = {
             "mild_success": "You finish about half, and call that a draw.",
             "mild_failure": "You tap out after four forkfuls, and make a face you will remember.",
             "failure": "You weep openly, and the waiter pats your shoulder.",
-            "critical_failure": "You need to lie on the floor of the toilets for a bit, and your date comes to check on you.",
+            "deadly": "Ordered the hottest curry on the menu to impress a date",
+            "critical_failure": "You take one mouthful, turn the colour of the napkin holder and go off like a kettle. The chef comes out, removes his hat and says it has happened only twice before.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
             "text_variants": [
                 {
                     "conditions": {"experiences": ["travelled"]},
@@ -96,7 +97,7 @@ EVENT = {
             "conditions": {"experiences": ["travelled"]},
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

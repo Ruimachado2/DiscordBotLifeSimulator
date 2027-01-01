@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "stress": "-M"},
             "money_lost": {"failure": "-S", "critical_failure": "-L"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Open it to paying visitors",

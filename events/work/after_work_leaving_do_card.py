@@ -34,9 +34,9 @@ EVENT = {
             "failure": "You're put in charge of the lock.",
             "critical_failure": "You open the wrong gate and drain the canal. Maureen is thrilled, but the bill is yours.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": 15, "health": "-XS"},
             "money_gained": {"critical_success": "+M"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -180},
         },
         {
             "label": "Ask her for money advice",

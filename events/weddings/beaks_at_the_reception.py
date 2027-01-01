@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"social": "+L"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": -15},
             "text_variants": [
                 {
                     "conditions": {
@@ -118,7 +118,7 @@ EVENT = {
                 "social": 1,
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "conditions": {
                 "happened": [
@@ -151,7 +151,7 @@ EVENT = {
             },
             "effects": {"social": "+M", "happiness": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

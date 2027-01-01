@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Rated the abduction one star and was asked to leave the spaceship mid-flight",
         },
         {

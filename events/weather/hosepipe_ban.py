@@ -30,7 +30,7 @@ EVENT = {
                 "happiness": "+L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_lost": {
                 "failure": "-S",
@@ -158,7 +158,7 @@ EVENT = {
             "critical_failure": "You're found with a hose, a sash and no frogs. It makes the next poster.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
             "standing": {"critical_failure": {"council": "-1"}},
         },

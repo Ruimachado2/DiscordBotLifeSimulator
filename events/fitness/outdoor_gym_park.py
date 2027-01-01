@@ -26,10 +26,11 @@ EVENT = {
             "mild_success": "You do most of the machines. The last one is for something you can't identify.",
             "mild_failure": "The pull-down machine pulls you down. You stay there for a while.",
             "failure": "You trap your finger in the leg press. It's fine, but it's embarrassing.",
-            "critical_failure": "The Air Walker throws you off and into a flower bed. The pensioner asks if you're all right and then asks to go again.",
+            "critical_failure": "The Air Walker picks up speed and you can't get off. It throws you clean over the bowling green and into the war memorial. The pensioner asks to go next.",
+            "deadly": "Launched into orbit by the Air Walker in the park",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {"flags": ["gym_regular"]},
@@ -49,7 +50,7 @@ EVENT = {
             "critical_failure": "You take the diagram too literally and get stuck in a pose for ten minutes.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"fitness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Chat to the pensioner",

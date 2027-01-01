@@ -54,7 +54,7 @@ EVENT = {
             "failure": "The popcorn bag is still in the bin with your name on a sticky note you forgot about.",
             "critical_failure": "The machine is replaced at great expense and you are asked to sign the paperwork. You do it in a small, shaky hand.",
             "checks": {"intelligence": 1, "social": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -160},
             "effects": {"stress": "-S", "social": "-S"},
         },
         {

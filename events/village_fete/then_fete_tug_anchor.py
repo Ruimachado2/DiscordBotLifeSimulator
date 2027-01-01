@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The oven gives up halfway.",
             "critical_failure": "The pie dish breaks, the gravy takes the table and the treaty wobbles.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"money": "-M", "stress": "+M"},
+            "failure_effects": {"money": "-M", "stress": 20},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
         },

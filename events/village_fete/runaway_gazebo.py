@@ -22,7 +22,7 @@ EVENT = {
             "failure": "It takes you over the hedge and into a cowpat of great depth.",
             "critical_failure": "You and the gazebo are last seen heading east.",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "deadly": "Held on to the gazebo. Gazebo had plans.",
@@ -86,7 +86,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
             "difficulty": "easy",

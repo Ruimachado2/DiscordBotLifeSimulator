@@ -59,7 +59,7 @@ EVENT = {
             "failure": "The buffet was an experiment. You were not told which bit.",
             "critical_failure": "You eat the rival's exhibit. It was three weeks old and had been on the floor twice.",
             "effects": {"happiness": "+M", "health": "+XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fired from a cannon at the village fête and landed in the next county",
             "sets": {"personality": {"daring": "+1"}},
             "text_variants": [
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "You jump straight into the path of the cannon's next customer. You both land in the sponges. You both get a medal. You both need stitches.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Report the cannon to the council",

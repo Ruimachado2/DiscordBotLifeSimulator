@@ -42,7 +42,8 @@ EVENT = {
             "critical_failure": "The swan bites you, then the phone, then you again. The call costs a fortune and {partner} only heard honking.",
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+L", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
+            "critical_failure_effects": {"money": -80, "stress": 20},
         },
         {
             "label": "Pretend you're having a great time",

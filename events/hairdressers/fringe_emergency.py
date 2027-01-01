@@ -78,7 +78,7 @@ EVENT = {
             "critical_failure": "You follow the wrong pair of shoes home and have a long, awkward tea with their owner.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

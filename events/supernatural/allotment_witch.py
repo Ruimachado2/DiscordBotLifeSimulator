@@ -21,11 +21,12 @@ EVENT = {
             "mild_success": "It's a draw. The judges are too frightened to pick, so you share the rosette.",
             "mild_failure": "Your marrow is decent but hers is the size of a sofa. You keep your plot on a technicality.",
             "failure": "Her marrow wins and yours gets eaten by something with far too many legs. She lets you keep the plot, so there's somebody to beat next year.",
-            "critical_failure": "Your marrow explodes on the judging table. The contest is declared void, and the vicar is still finding bits of it at Christmas.",
+            "critical_failure": "Your marrow swells, creaks and explodes on the judging table. You were leaning in to admire it. The contest is declared void and the vicar is still finding bits of it at Christmas.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "sets": {"cast": {"witch": "+1"}},
             "failure_sets": {"cast": {"witch": "-1"}},
+            "deadly": "Caught in a competitive marrow explosion",
         },
         {
             "label": "Buy her magic fertiliser",

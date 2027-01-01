@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The note was written on the back of your own old shopping list, which only raises questions.",
             "critical_failure": "You accuse the wrong person live on air and have to send flowers.",
             "effects": {"intelligence": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
         },

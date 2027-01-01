@@ -32,6 +32,7 @@ EVENT = {
             "label": "Do the pose",
             "description": "You've still got it.",
             "critical_failure": "Something in your back goes, mid-pose, in front of their friends.",
+            "critical_failure_effects": {"health": -35},
             "failure": "The trousers don't survive.",
             "mild_failure": "They leave the room without a word.",
             "mild_success": "A groan, but a fond one.",

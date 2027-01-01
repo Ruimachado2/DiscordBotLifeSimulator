@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The gritter passes and fills your shoes.",
             "critical_failure": "You slip as you shout and slide all the way to the depot gates.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"social": 1},
         },
         {

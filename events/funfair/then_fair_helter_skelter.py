@@ -36,7 +36,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "health": "-S"},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+S", "success": "+S"},
-            "money_lost": {"mild_failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"mild_failure": "-S", "critical_failure": -120},
         },
         {
             "label": "Design the certificate",

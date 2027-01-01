@@ -54,7 +54,7 @@ EVENT = {
             "failure": "He plays back a recording of you snoring in the front row.",
             "critical_failure": "He says that's going in an email, and copies in four hundred people.",
             "effects": {"stress": "-M", "academics": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
         },
         {

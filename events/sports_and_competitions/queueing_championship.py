@@ -22,15 +22,17 @@ EVENT = {
                 }
             ],
             "description": "Nine hours. No snacks. No eye contact.",
-            "critical_success": "You queue so perfectly that the queue behind you forms a second, smaller queue just to watch. Gold medal, standing ovation, standing in line to collect it.",
+            "critical_success": "You queue so perfectly that the queue behind you forms a second, smaller queue just to watch. Gold medal, standing ovation and a joy so pure you stand in line to collect it.",
             "success": "You stand still for nine hours with flawless dignity. The judges award you silver and a commemorative ticket stub.",
             "mild_success": "You place respectably, though you shifted your weight twice and a judge wrote 'fidgety' in your file forever.",
             "mild_failure": "You sigh audibly in hour six. The whole queue turns round. You are not disqualified, but you are judged.",
             "failure": "You ask someone if this is the queue. It is the queue. Everyone knows it is the queue. You are asked to leave.",
             "critical_failure": "You accidentally push in. The crowd gasps. Three pensioners faint. Your name is read aloud at the closing ceremony as a cautionary tale.",
             "checks": {"stress": -1, "health": 1},
+            "critical_success_effects": {"happiness": 40},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "critical_failure_effects": {"social": -40},
         },
         {
             "label": "Enter freestyle tutting",
@@ -59,6 +61,7 @@ EVENT = {
                     "failure": "You break into a live report halfway through. The judges confer and then tut at you in unison.",
                 },
             ],
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Sell tea down the line",

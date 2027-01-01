@@ -36,7 +36,7 @@ EVENT = {
             "failure": "They go soft faster than you can cook. The smell is green.",
             "critical_failure": "The shelf in the hall gives way under the big one and takes the meter cupboard with it.",
             "effects": {"money": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"health": 1},
             "money_lost": {"critical_failure": "-S"},
         },

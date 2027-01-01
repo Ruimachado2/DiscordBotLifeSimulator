@@ -25,7 +25,8 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M"},
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
+            "critical_failure_effects": {"health": -35},
         },
         {
             "label": "Talk Wilf down the ladder",
@@ -35,11 +36,12 @@ EVENT = {
             "mild_success": "Down, after an hour.",
             "mild_failure": "Wilf goes back up to check something.",
             "failure": "The baths close with you both up there.",
-            "critical_failure": "Wilf falls on you.",
+            "critical_failure": "Wilf decides to come down the quick way, with his eyes shut. You're at the bottom with your arms out. Wilf is completely fine and very sorry.",
             "conduct": "kind",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "deadly": "Flattened by Cousin Wilf",
         },
         {
             "label": "Shout that it's not that high",

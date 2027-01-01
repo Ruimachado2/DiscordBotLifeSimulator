@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "You win every other prize on the table and have to carry it home in a wheelbarrow. No arrow, and no money.",
             "checks": {"money": 1},
             "effects": {"money": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"flags": ["item_cupids_charm"]},
         },
         {
@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "She turns out to be the vicar's mother. The vicar would like a word. No arrow.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": 15},
             "sets": {"flags": ["item_cupids_charm"]},
         },
         {

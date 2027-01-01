@@ -53,6 +53,7 @@ EVENT = {
             "mild_success": "You find nothing but get a good workout. Your legs hurt in a satisfying way.",
             "mild_failure": "The stairs keep going. And going. You emerge on the roof forty minutes later, sweaty and confused.",
             "failure": "The stairs loop back to the ground floor every time. You spend your lunch break walking in a circle.",
+            "critical_failure_effects": {"stress": 30},
             "critical_failure": "You walk the stairs all afternoon and come out in a different building, in a different town, next to a goat.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "health": "+S"},

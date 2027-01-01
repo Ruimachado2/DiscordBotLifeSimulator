@@ -33,7 +33,7 @@ EVENT = {
             "critical_failure": "It follows a passing bus for three miles and you never see it again. You are very wet.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Pitch it to a shop",
@@ -47,6 +47,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"money": "-M"},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Fix the propellers",
@@ -56,10 +57,11 @@ EVENT = {
             "mild_success": "It is quieter but now only follows you on the left side.",
             "mild_failure": "It is more stable but has begun to hum a tune. A rude one.",
             "failure": "It hovers perfectly, upside down, collecting rain for you to keep.",
-            "critical_failure": "You switch it on without the casing. The propellers take most of a shelf and a small curtain.",
+            "critical_failure": "You switch it on without the casing. The umbrella lifts you, the chair and a small curtain straight out of the window and lets go somewhere above the church. It comes home alone.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"money": "-S"},
+            "deadly": "Chopped off balance by a keen umbrella",
         },
         {
             "label": "Use a normal umbrella",

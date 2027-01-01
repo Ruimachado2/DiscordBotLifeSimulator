@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "They walk out, and take the washing-up liquid.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Say you're off the bench",
@@ -55,6 +55,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-XS"},
+            "critical_failure_effects": {"stress": 35},
         },
     ],
 }

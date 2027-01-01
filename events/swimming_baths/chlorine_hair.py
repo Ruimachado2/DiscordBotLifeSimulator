@@ -44,6 +44,7 @@ EVENT = {
                     "frogs": "+1",
                 },
             },
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Scrub it with ketchup",
@@ -79,7 +80,7 @@ EVENT = {
                 "stress": "-XS",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
     ],

@@ -79,10 +79,11 @@ EVENT = {
             "mild_success": "The footage is shaky but you hear the rider screaming joyfully the whole way down.",
             "mild_failure": "You film the first floor and then your phone dies. The rider does the rest unrecorded and is furious.",
             "failure": "You film mostly your own thumb. The rider calls it art and does not mean it kindly.",
-            "critical_failure": "You drop the phone down the stairwell. It lands in a puddle and a pigeon sits on it.",
+            "critical_failure": "You drop the phone down the stairwell. It lands in a puddle and a pigeon sits on it. You have to buy them a new one.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -150},
+            "critical_failure_effects": {"happiness": -15},
         },
     ],
 }

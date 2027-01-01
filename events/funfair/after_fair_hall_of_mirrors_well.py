@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You're stuck in the coffin till closing.",
             "critical_failure": "You frighten the owner, who drops the takings and holds you to blame.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": 15, "health": "-XS"},
             "checks": {"social": 1},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+S"},

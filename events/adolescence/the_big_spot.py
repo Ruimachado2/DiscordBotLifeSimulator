@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "Your whole nose swells up and you go to the disco looking like a strawberry.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"},
+            "failure_effects": {"health": -15, "happiness": "-S"},
         },
         {
             "label": "Stay at home",

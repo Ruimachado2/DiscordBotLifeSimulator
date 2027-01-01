@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Took one left turn too many off a viaduct",
         },
         {

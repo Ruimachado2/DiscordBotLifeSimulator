@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M"},
             "sets": {"income": "+3"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "failure_sets": {"income": "-2"},
         },
         {
@@ -78,7 +78,7 @@ EVENT = {
             "performance_lost": {"failure": "-S", "critical_failure": "-S"},
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Confront Crumbles before you leave",

@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You mispronounce the king's title.",
             "critical_failure": "Your teeth slip on the word 'innocent' and it sounds like something else entirely.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "conduct": "honest",
             "money_gained": {"critical_success": "+XS"},

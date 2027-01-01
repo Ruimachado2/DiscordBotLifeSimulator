@@ -111,7 +111,7 @@ EVENT = {
         {
             "label": "Work three tills at once",
             "description": "One hand each. The moth has gone quite pale.",
-            "critical_failure": "Your hands give each other's change. The mall runs out of money.",
+            "critical_failure": "Your hands give each other's change. The mall runs out of money. Yours goes in to make up the difference.",
             "failure": "All three tills start singing.",
             "mild_failure": "You manage two, and the third eats a customer's hat.",
             "mild_success": "A busy shift and a decent wage.",
@@ -129,6 +129,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "money_lost": {"critical_failure": -120},
         },
         {
             "label": "Take every night shift",

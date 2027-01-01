@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "health": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fell off a gasometer fighting a man dressed entirely in beige",
         },
         {

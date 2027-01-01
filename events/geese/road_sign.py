@@ -47,7 +47,7 @@ EVENT = {
             "conduct": "kind",
             "money_gained": {"critical_success": "+M"},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Say you're not qualified",

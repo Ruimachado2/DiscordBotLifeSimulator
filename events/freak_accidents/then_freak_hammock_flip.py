@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You swing gently into her spider plant.",
             "critical_failure": "Both of you end up in the same sling until the cleaner arrives.",
             "effects": {"health": "+M", "fitness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"fitness": 1},
         },
         {

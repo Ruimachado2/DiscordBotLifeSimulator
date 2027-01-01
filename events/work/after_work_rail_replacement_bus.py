@@ -65,7 +65,7 @@ EVENT = {
             "failure": "You twist your ankle where nobody can see.",
             "critical_failure": "They find you eating a pasty on a bench at noon and it goes in the newsletter.",
             "effects": {"stress": "-M", "fitness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
     ],

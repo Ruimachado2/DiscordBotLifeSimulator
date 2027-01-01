@@ -34,7 +34,7 @@ EVENT = {
             "failure": "They offer to send a second watch.",
             "critical_failure": "They sign you up for daily encouragement by phone call.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "conduct": "honest",
             "money_gained": {"critical_success": "+M", "success": "+S"},
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You pull a calf with nobody to warn you.",
             "critical_failure": "You run into a hedge while looking at your bare wrist.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "Your blank form is taken as consent to everything and you're charged for a year's coaching.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -180},
         },
     ],
 }

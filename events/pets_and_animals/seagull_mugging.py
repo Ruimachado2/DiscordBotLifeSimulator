@@ -43,7 +43,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Carried off the end of the pier by forty seagulls over a portion of chips",
         },
         {
@@ -67,6 +67,7 @@ EVENT = {
             "mild_success": "They agree to work for you, but only at the weekend and only near the sea.",
             "mild_failure": "They take the chips as a deposit and never turn up for work.",
             "failure": "The gulls unionise and send you an invoice for the chips you didn't give them.",
+            "critical_failure_effects": {"happiness": -20},
             "critical_failure": "The gulls take over your house as a base of operations. You have to knock to get in.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S", "money": "-S"},

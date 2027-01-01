@@ -24,11 +24,11 @@ EVENT = {
             "mild_success": "Twelve bowls before the timer. You don't win, but everyone's in awe.",
             "mild_failure": "Bowl nine. You have to lie down on the kitchen floor.",
             "failure": "Bowl eleven. You spend the evening very unwell.",
-            "critical_failure": "Bowl thirteen. You see things. Small chocolatey things.",
+            "critical_failure": "Bowl thirteen goes down. Bowl fourteen is raised. You swell like a soaked bran flake and keel over into it, spoon aloft. The other contestants finish in respectful silence.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "+S", "social": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "text_variants": [
                 {
                     "conditions": {
@@ -45,6 +45,7 @@ EVENT = {
                     "failure": "Bowl eleven. Somewhere deep down, the pepper wakes up. You spend the evening very unwell.",
                 },
             ],
+            "deadly": "Defeated by the fourteenth bowl",
         },
         {
             "label": "Pace yourself",
@@ -57,7 +58,8 @@ EVENT = {
             "critical_failure": "You fall asleep face down in bowl six.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
+            "critical_failure_effects": {"health": -15, "social": -15},
         },
         {
             "label": "Eat one bowl and call it brunch",

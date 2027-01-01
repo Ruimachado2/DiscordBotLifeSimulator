@@ -24,10 +24,11 @@ EVENT = {
             "mild_success": "You get to the bottom in one piece, a bit rattled and smelling of old soap. The crowd claps politely.",
             "mild_failure": "The bath spins halfway down and you finish the run facing backwards, apologising to a leek.",
             "failure": "You hit step nineteen, the bath tips and you slide the rest of the way on your back. Your coat does not survive.",
-            "critical_failure": "The bath bounces off the shed, loops the greenhouse and drops you in the water butt. Norman writes it up as a new event.",
+            "critical_failure": "The bath misses the bend, clears the hedge and keeps going until it meets the water tower. You meet it first. Norman retires the event in your honour.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "health": "-S", "social": "+S"},
             "money_lost": {"failure": "-S"},
+            "deadly": "Took a bath at forty miles an hour",
         },
         {
             "label": "Add a sail",
@@ -52,6 +53,7 @@ EVENT = {
             "critical_failure": "You are so busy timing that you miss the bath coming back up the steps on a rope Norman forgot to untie. It misses you narrowly and flattens the thermos table.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "-S"},
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Take a flask and cheer",

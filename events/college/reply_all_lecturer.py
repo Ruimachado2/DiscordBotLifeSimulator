@@ -28,6 +28,7 @@ EVENT = {
             "critical_failure": "The recall goes to the wrong list. Now the whole university has seen it.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "+XS"},
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Apologise to everyone",

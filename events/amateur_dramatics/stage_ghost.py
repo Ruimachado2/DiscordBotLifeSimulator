@@ -45,7 +45,7 @@ EVENT = {
             "mild_success": "Nobody there, but you bang your head in a thorough way.",
             "mild_failure": "The ladder is taken away.",
             "failure": "Someone, somewhere very close, asks you to mind the mints.",
-            "critical_failure": "You miss a rung and arrive on stage from above, unscripted.",
+            "critical_failure": "You miss a rung and arrive on stage from above, unscripted, through the trapdoor and into the cellar full of spare thrones. It gets the only standing ovation of the run.",
             "checks": {
                 "intelligence": 1,
             },
@@ -53,7 +53,7 @@ EVENT = {
                 "intelligence": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "money_gained": {
                 "critical_success": "+S",
@@ -72,6 +72,7 @@ EVENT = {
                     "success": "Nobody there. You've sat up with an otter; you take a mint and wait it out quite calmly.",
                 }
             ],
+            "deadly": "Made an entrance from the lighting rig",
         },
         {
             "label": "Leave mints and go",
@@ -86,7 +87,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "critical_failure_sets": {
                 "flags": [

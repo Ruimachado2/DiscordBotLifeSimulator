@@ -25,11 +25,12 @@ EVENT = {
             "mild_success": "You sell {clown} for £1. A tiny profit, and you spend the whole way home looking over your shoulder. Something tells you this isn't over.",
             "mild_failure": "Nobody buys it, but someone swaps it for a mug. {clown} is back on your mantelpiece by morning, wearing the mug, and looking hurt.",
             "failure": "You sell {clown}, go home, and find it already sitting in your armchair with its feet up. It has also acquired a tiny receipt for your £2.",
-            "critical_failure": "You sell {clown}, and the buyer sells it straight back to you for £5. You don't remember agreeing. Its new hat says 'SUCKER'.",
+            "critical_failure": "You sell {clown}, and the buyer sells it straight back to you for your whole week's shopping money. You don't remember agreeing. Its new hat says 'SUCKER'.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+XS", "stress": "-M"},
             "sets": {"cast": {"clown": "-2"}},
             "failure_sets": {"cast": {"clown": "-1"}},
+            "money_lost": {"critical_failure": -120},
         },
         {
             "label": "Hire an exorcist",
@@ -73,6 +74,7 @@ EVENT = {
             "sets": {"cast": {"clown": "+1"}},
             "failure_sets": {"cast": {"clown": "-2"}},
             "money_gained": {"success": "+XS"},
+            "critical_failure_effects": {"stress": 40, "happiness": -25},
         },
     ],
 }

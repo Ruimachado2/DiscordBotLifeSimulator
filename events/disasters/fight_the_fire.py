@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "You get far too close. The fire spreads, and you need a long lie-down in hospital.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"stress": "-L", "happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "standing": {"critical_success": {"neighbours": "+1"}},
             "sets": {"flags": ["-disaster_fire"]},
             "failure_sets": {"flags": ["spread_fire"]},

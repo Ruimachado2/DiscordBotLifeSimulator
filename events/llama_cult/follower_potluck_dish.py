@@ -49,7 +49,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": 15},
         },
         {
             "label": "Say you won't be bringing anything, ever",

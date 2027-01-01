@@ -22,7 +22,7 @@ EVENT = {
             "failure": "Every time you look away, the figure has moved.",
             "critical_failure": "The finished picture shows you sweeping up a jigsaw. Then you drop it.",
             "effects": {"money": "-XS", "intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1, "stress": -1},
             "money_gained": {"critical_success": "+M"},
             "failure_sets": {"flags": ["mood_paranoid"]},

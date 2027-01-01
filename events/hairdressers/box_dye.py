@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M"},
-            "money_lost": {"critical_failure": "-XS"},
+            "money_lost": {"critical_failure": -90},
         },
         {
             "label": "Guess the timing",

@@ -14,10 +14,11 @@ EVENT = {
             "mild_success": "You reach the top and manage a few crumbs.",
             "mild_failure": "You get halfway, slide down and settle for a crumb off the floor.",
             "failure": "The cloth slips. You, the sugar bowl and the biscuit all come down together.",
-            "critical_failure": "You fall into the butter dish and spend the afternoon trying to get out.",
+            "critical_failure": "You fall into the butter dish as the sun comes through the window. It melts. You sink slowly, golden and very small.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
+            "deadly": "Drowned in the butter dish",
         },
         {
             "label": "Build a catapult",
@@ -117,7 +118,7 @@ EVENT = {
                 "fitness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
     ],

@@ -22,10 +22,11 @@ EVENT = {
             "mild_failure": "You jump, and spend the whole voyage peeling potatoes. You did see three countries through the porthole.",
             "failure": "You jump, and miss. She fishes you out with a hook, and takes you along anyway. You get to see most of the world in someone else's trousers.",
             "critical_failure": "You jump, and knock the captain in. You have to sail it yourself. You do see a lot of the world, much of it twice, and at some speed.",
+            "critical_failure_effects": {"health": -20},
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "choice_sets": {"personality": {"daring": "+1"}, "experiences": ["travelled"]},
         },
         {

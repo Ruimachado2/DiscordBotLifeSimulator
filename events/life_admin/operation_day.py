@@ -29,11 +29,12 @@ EVENT = {
                 "health": "+L",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "checks": {
                 "health": 1,
             },
+            "critical_failure_effects": {"stress": 30},
         },
         {
             "label": "Chat to the surgeon",
@@ -49,7 +50,7 @@ EVENT = {
                 "health": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "checks": {
                 "social": 1,
@@ -68,7 +69,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
                 "happiness": "-S",
             },
             "difficulty": "hard",

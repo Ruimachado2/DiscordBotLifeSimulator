@@ -63,7 +63,7 @@ EVENT = {
             "effects": {"social": "+L"},
             "failure_effects": {"social": "-M"},
             "checks": {"social": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -60},
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},

@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You give a tip about the wrong day.",
             "critical_failure": "You give such bad advice that you immediately remember following it.",
             "effects": {"intelligence": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
         },
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "Past-you takes it as sarcasm.",
             "critical_failure": "You and past-you fall out about tone, in both directions, until a neighbour thumps the ceiling.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
         },
         {

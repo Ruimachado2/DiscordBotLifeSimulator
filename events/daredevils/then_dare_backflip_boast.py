@@ -33,7 +33,7 @@ EVENT = {
             "failure": "Your wig leaves you before the fall does.",
             "critical_failure": "You take the set with you, and it's filmed, naturally.",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "The neighbours complain, the police come, and only you get the fine.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M", "money": "-M"},
+            "failure_effects": {"health": -20, "money": "-M"},
             "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {

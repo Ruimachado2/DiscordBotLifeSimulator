@@ -34,6 +34,7 @@ EVENT = {
                 "stress": "+M",
                 "money": "-S",
             },
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Put a hat over Gary",

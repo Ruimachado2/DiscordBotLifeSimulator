@@ -64,7 +64,7 @@ EVENT = {
             "failure": "Your advice fails and the customer wants a refund.",
             "critical_failure": "The post office calls it unlicensed eyebrow consultancy and fines you.",
             "effects": {"intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },

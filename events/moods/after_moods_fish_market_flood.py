@@ -33,6 +33,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M", "mild_success": "+XS"},
             "money_lost": {"critical_failure": "-S"},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Coach the fishmongers",
@@ -59,6 +60,7 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_gained": {"critical_success": "+S"},
+            "critical_failure_effects": {"health": -30},
         },
     ],
 }

@@ -45,7 +45,7 @@ EVENT = {
             "failure": "Something clicks. He reaches for the whistle.",
             "critical_failure": "You pull something and four chads arrive with a wardrobe door.",
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

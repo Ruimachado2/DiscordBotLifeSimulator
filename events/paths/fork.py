@@ -85,7 +85,7 @@ EVENT = {
             "failure": "The doors seem to have been fire exits. You set one off.",
             "critical_failure": "One of the doors follows you home and stands in the hall all week.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+S"},
         },
     ],

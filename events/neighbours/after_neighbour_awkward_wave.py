@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You shout a wrong answer very loudly.",
             "critical_failure": "Your phone rings mid-round and the whole team is disqualified.",
             "effects": {"social": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
         },

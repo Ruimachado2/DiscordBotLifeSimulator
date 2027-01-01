@@ -41,7 +41,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
         },
         {
             "label": "Send the envelope back empty",

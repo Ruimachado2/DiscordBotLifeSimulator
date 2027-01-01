@@ -31,11 +31,12 @@ EVENT = {
             "mild_success": "You make a small profit. The jar takes most of the credit and some of the coins.",
             "mild_failure": "The jar's tip was a company that makes umbrellas for fish. You lose a little and the jar sulks.",
             "failure": "The jar puts everything into 'Moon Gravel Ltd'. Moon Gravel Ltd is a man called Tony and a bucket.",
+            "money_lost": {"critical_failure": -200},
             "critical_failure": "The jar loses everything and has a breakdown. It's now just a jar, but it sighs every time you walk past.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+S"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": 15},
         },
         {
             "label": "Spend it on chips",

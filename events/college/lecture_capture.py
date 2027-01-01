@@ -71,6 +71,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Watch them all",

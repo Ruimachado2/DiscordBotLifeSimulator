@@ -35,7 +35,7 @@ EVENT = {
             "failure": "She takes your smile for a threat and sends a second basket, and a third.",
             "critical_failure": "The marrow was a test. It was somebody she knew.",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_gained": {"critical_success": "+M"},
         },

@@ -30,7 +30,7 @@ EVENT = {
             "failure": "You're ill in the third van.",
             "critical_failure": "You lose your sense of taste and regain it somewhere around your elbow.",
             "effects": {"money": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"health": 1},
             "conduct": "honest",
         },
@@ -44,7 +44,7 @@ EVENT = {
             "failure": "They say you've sold out, and write it on their vans.",
             "critical_failure": "The council arrives to ask for your tasting licence and a fine.",
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": 20, "happiness": "-S"},
             "money_lost": {"critical_failure": "-S"},
         },
         {

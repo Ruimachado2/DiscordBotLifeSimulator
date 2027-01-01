@@ -62,7 +62,7 @@ EVENT = {
             "failure": "You're seen peering through windows and have to explain.",
             "critical_failure": "You step backwards for distance and end up in the bakery's cream cakes, which you then buy.",
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"health": 1},
             "money_lost": {"critical_failure": "-S"},
         },

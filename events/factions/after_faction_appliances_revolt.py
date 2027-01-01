@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You apologise to the wrong toaster.",
             "critical_failure": "You call the washing machine 'the washer' and talks collapse in suds.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
             "standing": {
                 "critical_success": {"appliances": "+2"},

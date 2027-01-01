@@ -48,11 +48,12 @@ EVENT = {
             "mild_success": "You get it, but you come out of a different sofa.",
             "mild_failure": "You see it, just there, past the biscuit. You can't get past the biscuit.",
             "failure": "You come out empty-handed with a crick in your neck.",
-            "critical_failure": "You get stuck. It's dark, and something in there is very pleased to have company.",
+            "critical_failure": "You go in past the shoulders, then the knees, then the feet. Something in there is very pleased to have company, and it isn't letting you go. The sofa burps.",
             "difficulty": "hard",
             "checks": {"health": 1},
             "effects": {"happiness": "+M"},
             "sets": {"flags": ["map_piece_north", "treasure_hunter"]},
+            "deadly": "Went head first down the back of the sofa and was not returned",
         },
         {
             "label": "Sit down and forget about it",

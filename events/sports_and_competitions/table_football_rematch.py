@@ -23,9 +23,10 @@ EVENT = {
             "mild_success": "You win 10-9, which is what you wanted, and Gaz says it doesn't count because of a wobble.",
             "mild_failure": "You lose 10-9, again. Gaz is delighted and the table is very smug.",
             "failure": "You spin so hard that the rod catches your wrist and you drop your drink, and the game.",
-            "critical_failure": "The rod comes off in your hand and the match is declared void. Gaz claims the win on 'technical grounds'.",
+            "critical_failure": "The rod comes off in your hand, catches you on the nose and breaks the table, which you pay for. Gaz claims the win on 'technical grounds'.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "social": "+S"},
+            "money_lost": {"critical_failure": -40},
         },
         {
             "label": "Play dirty with a tactical cough",

@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "The ship goes down with all hands, and you go down with it, onto the floor.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+XL", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"cast": {"wobbles": "+1"}},
         },
         {
@@ -49,9 +49,10 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "fitness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "money_lost": {"critical_failure": "-S"},
             "sets": {"cast": {"wobbles": "+1"}},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Drop anchor and swap stories",

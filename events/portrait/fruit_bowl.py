@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "It squirts. It has a two-hundred-year-old aim.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
             "difficulty": "hard",
         },
     ],

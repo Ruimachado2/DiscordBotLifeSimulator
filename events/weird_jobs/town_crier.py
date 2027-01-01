@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M"},
             "conduct": "selfish",
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Sing it",

@@ -59,10 +59,10 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"place": "home", "flags": ["escaped_1987"]},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -100},
             "failure_followup": {"event": "y1987_cupboard_hums", "in_days": 2},
         },
         {

@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "He slips the rope and attends a wedding.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Read him the list",

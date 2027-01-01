@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You lose so fast that the crowd wonders if you were ever any good.",
             "critical_failure": "You move twice by mistake, and every beak in the garden sees.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-XS"},
+            "failure_effects": {"stress": 15, "social": "-XS"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
             "standing": {

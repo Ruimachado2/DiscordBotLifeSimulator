@@ -34,7 +34,7 @@ EVENT = {
             "failure": "A real owl takes against the competition.",
             "critical_failure": "An owl sits on your head for the whole afternoon and won't be moved.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},
         },

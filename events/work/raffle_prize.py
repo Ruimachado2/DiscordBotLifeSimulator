@@ -15,11 +15,12 @@ EVENT = {
             "mild_success": "There is grumbling, but nobody asks for their money back.",
             "mild_failure": "There is a silence long enough to hear the crumb drop.",
             "failure": "They assume you ate it, and your confession only confirms it.",
+            "critical_failure_effects": {"social": -20},
             "critical_failure": "You are made to refund everyone out of your own pocket while they watch.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "conduct": "honest",
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -60},
         },
         {
             "label": "Make a new hamper",

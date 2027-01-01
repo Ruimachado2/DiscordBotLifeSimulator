@@ -49,7 +49,7 @@ EVENT = {
             "failure": "He calls it unhelpful in the minutes.",
             "critical_failure": "Your demonstration of looking up ends with you over a bollard.",
             "effects": {"stress": "-S", "intelligence": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
             "conduct": "honest",
             "standing": {

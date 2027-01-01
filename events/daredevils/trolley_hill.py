@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Took the Gallows Lane bend in a shopping trolley",
             "sets": {"personality": {"daring": "+1"}},
             "failure_sets": {"personality": {"daring": "-1"}},

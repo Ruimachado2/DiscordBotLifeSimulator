@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "It goes down badly and you sleep on the sofa.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": 15, "happiness": "-S"},
         },
         {
             "label": "Practise on a houseplant",

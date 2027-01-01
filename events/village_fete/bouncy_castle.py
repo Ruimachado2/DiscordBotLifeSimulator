@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "A lovely bounce, cut short by a stern six-year-old.",
             "mild_failure": "You bounce once, badly, and land on your dignity.",
             "failure": "You bounce clean off the side and into the hay bales.",
-            "critical_failure": "The castle deflates around you and has to be cut open. The chips man wants a new one.",
+            "critical_failure": "You take one mighty bounce just as a large man lands on the other end. You go up, over the tea tent, over the church and out of sight. The landing is not on the programme.",
             "effects": {"happiness": "+L"},
             "failure_effects": {"health": "-M"},
             "checks": {"fitness": 1},
@@ -35,6 +35,7 @@ EVENT = {
                     "failure": "The trampoline gave you big ideas. The castle has walls, briefly, and then you're in the hay bales.",
                 }
             ],
+            "deadly": "Bounced clean over the church",
         },
         {
             "label": "Guard it until he's back",
@@ -62,7 +63,8 @@ EVENT = {
             "effects": {"stress": "-M"},
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -100},
+            "critical_failure_effects": {"happiness": -20},
         },
     ],
 }

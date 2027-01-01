@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Put a traffic cone on top of a crane and the wind took them both",
             "sets": {"personality": {"daring": "+1"}},
         },
@@ -86,7 +86,7 @@ EVENT = {
             "critical_failure": "You circle the crane four times, unable to stop, waving.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
         },
     ],
 }

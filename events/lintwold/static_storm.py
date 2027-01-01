@@ -33,7 +33,7 @@ EVENT = {
             "critical_failure": "The bolt of static hits you full on. You're blasted across a valley, smoking, and wake up a long time later.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "difficulty": "hard",
             "deadly": "Struck by static in Lintwold. Found years later in a wardrobe, very fluffy.",
         },
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "The jar explodes with a bang heard across Lintwold. You're dazed, singed and very unpopular with the moths.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"flags": ["mood_electrified"]},
         },
         {
@@ -71,7 +71,7 @@ EVENT = {
             "critical_failure": "The humming you follow this time is not the hermit.",
             "effects": {"happiness": "+M", "stress": "-M"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
         },
     ],
 }

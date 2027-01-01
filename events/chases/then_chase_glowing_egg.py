@@ -40,9 +40,10 @@ EVENT = {
             "mild_success": "It takes all evening at chick pace.",
             "mild_failure": "It keeps following you back.",
             "failure": "It rains and you carry it inside your jumper.",
-            "critical_failure": "Bertha thinks you stole it and pursues you across a field.",
+            "critical_failure": "Bertha thinks you stole it, chases you across three fields and settles the matter by sitting on you until spring.",
+            "deadly": "Sat on by a hen for doing a good deed",
             "effects": {"fitness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+S"},
         },
         {

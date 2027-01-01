@@ -31,7 +31,7 @@ EVENT = {
             "failure": "A recording reaches the local radio.",
             "critical_failure": "You strain your throat, and they love it more than ever.",
             "effects": {"happiness": "+S", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
         },
         {
             "label": "Sell them signed milk bottles",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "You're chased twice round the block.",
             "critical_failure": "You go over the fence into a compost bin, and they film it.",
             "effects": {"fitness": "+S", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
             "checks": {"fitness": 1},
         },
     ],

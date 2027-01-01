@@ -42,7 +42,7 @@ EVENT = {
             "failure": "You bump into the dentist at the bus stop, who looks at your mouth and sighs.",
             "critical_failure": "You're caught, and booked in for every check-up going, all at once.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
             "money_gained": {"critical_success": "+S"},
             "difficulty": "hard",
         },

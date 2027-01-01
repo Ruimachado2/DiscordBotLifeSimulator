@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "The cold middle is a lot colder than you thought, and you are not feeling well afterwards.",
             "checks": {"health": 1},
             "effects": {"happiness": "+XS", "stress": "-XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Give up and make toast",

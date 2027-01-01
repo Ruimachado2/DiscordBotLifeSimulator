@@ -35,7 +35,7 @@ EVENT = {
             "failure": "It calls for assistance over the loudspeaker.",
             "critical_failure": "It declares your whole self unexpected, and charges you by weight.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},

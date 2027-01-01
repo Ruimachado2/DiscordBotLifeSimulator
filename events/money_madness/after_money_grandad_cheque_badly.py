@@ -47,7 +47,7 @@ EVENT = {
             "failure": "He thinks you're after his clock.",
             "critical_failure": "You sit on his glasses and pay for new ones.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "money_lost": {"critical_failure": "-S"},

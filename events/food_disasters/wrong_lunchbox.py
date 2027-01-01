@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "It is a very hot curry from a very serious cook. You spend the afternoon in a haze of tears and hiccups.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+XS"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Hunt down the owner",

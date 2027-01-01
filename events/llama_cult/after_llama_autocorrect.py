@@ -60,7 +60,7 @@ EVENT = {
             "failure": "He thinks you're angry, and apologises to you for an hour.",
             "critical_failure": "Your phone starts saying 'llama' again, just once a day, at the worst moment.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "standing": {"critical_failure": {"cult": "-1"}},
         },
     ],

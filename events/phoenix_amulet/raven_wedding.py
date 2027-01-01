@@ -30,6 +30,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"social": "-S", "stress": "+XS"},
+            "critical_failure_effects": {"social": -30, "happiness": -20},
         },
         {
             "label": "Own up before the vows",

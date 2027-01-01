@@ -73,8 +73,9 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M"},
             "critical_success_sets": {"flags": ["-toaster_grudge"]},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"mild_failure": "-S"},
+            "critical_failure_effects": {"stress": "=90"},
         },
     ],
 }

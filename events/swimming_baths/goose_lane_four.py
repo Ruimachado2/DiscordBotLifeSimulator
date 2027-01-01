@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "standing": {"critical_failure": {"geese": "-1"}, "critical_success": {"geese": "+1"}},
         },
         {
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "The man with the torch actually finds one.",
             "difficulty": "easy",
             "effects": {"stress": "-XS"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "standing": {"critical_success": {"geese": "+1"}},
         },
     ],

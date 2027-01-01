@@ -41,6 +41,7 @@ EVENT = {
             "failure_effects": {"social": "-M", "stress": "+S"},
             "standing": {"failure": {"neighbours": "-1"}, "mild_failure": {"neighbours": "-1"}},
             "sets": {"rep": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Take it all to the launderette",

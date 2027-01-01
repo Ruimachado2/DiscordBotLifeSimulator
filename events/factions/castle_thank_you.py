@@ -42,7 +42,7 @@ EVENT = {
             "failure": "It was not for drinking. It was for polishing coffins.",
             "critical_failure": "You wake up on the castle floor wearing his spare cape.",
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "checks": {"health": 1},
         },
         {
@@ -55,7 +55,7 @@ EVENT = {
             "failure": "He stands there till sunrise threatens, looking wounded.",
             "critical_failure": "He takes it as a map to your bedroom window.",
             "effects": {"money": "+S", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Don't answer the door",

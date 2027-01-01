@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The ghost gets excited and the speed creeps up and up.",
             "critical_failure": "The treadmill takes off at full tilt and fires you into a rack of foam rollers.",
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"fitness": 1},
         },
         {
@@ -47,7 +47,7 @@ EVENT = {
             "failure": "It takes offence and displays your weight in large figures.",
             "critical_failure": "The display locks on your plan's one spelling mistake and the whole gym reads it.",
             "effects": {"intelligence": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
         },
         {

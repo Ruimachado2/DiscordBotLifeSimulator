@@ -48,21 +48,18 @@ EVENT = {
                 "live entirely on jam."
             ),
             "critical_failure": (
-                "The cheese race starts a cheese avalanche that flattens the "
-                "village hall. The village now marks the day as 'the "
-                "Rolling'."
+                "The cheese race starts a cheese avalanche. You are at the bottom of the hill, in the chain of office, waving. The village now marks the day as 'the Rolling' and leaves crackers."
             ),
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+L"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "deadly": "Flattened by the ceremonial cheese",
         },
         {
             "label": "Fix the village finances",
             "description": "The budget is a shoebox of buttons.",
             "critical_success": (
-                "Under the buttons you also find a rare stamp and a gold coin "
-                "in the duck pond. Little Puddlecombe becomes the richest "
-                "village in the county."
+                "Under the buttons you also find a rare stamp and a heap of gold coins in the duck pond. Little Puddlecombe becomes the richest village in the county and votes its accidental mayor an enormous thank-you payment."
             ),
             "success": (
                 "You discover the village is secretly sitting on a fortune "
@@ -88,6 +85,7 @@ EVENT = {
                 "goat. Bramble eats the paperwork, then the buttons."
             ),
             "checks": {"intelligence": 1},
+            "critical_success_effects": {"money": 2000},
             "effects": {"intelligence": "+M", "money": "+S", "stress": "+S"},
             "sets": {"rep": {"council": "+2"}},
         },

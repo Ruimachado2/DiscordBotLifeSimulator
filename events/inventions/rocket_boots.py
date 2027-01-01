@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Rocket boots, no brakes, one church spire",
             "text_variants": [

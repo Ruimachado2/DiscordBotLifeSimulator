@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "Reginald misses the conker and finds your knuckles.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Bake yours in the oven first",
@@ -39,7 +39,8 @@ EVENT = {
             "mild_success": "You win, but they sniff it for a long time.",
             "mild_failure": "It's overdone and cracks.",
             "failure": "They smell it at once and are deeply wounded.",
-            "critical_failure": "Your conker explodes. The sunglasses will never be the same.",
+            "deadly": "Felled by the shrapnel of an over-baked conker",
+            "critical_failure": "Your conker explodes in the oven just as you open the door to check it. It goes clean past your sunglasses. Reginald is declared the winner by default.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+XS"},

@@ -49,7 +49,8 @@ EVENT = {
             "mild_success": "You come third and {child} says it's basically first.",
             "mild_failure": "Your shoe comes off.",
             "failure": "You pull something audible.",
-            "critical_failure": "You take down the whole field and the egg-and-spoon table.",
+            "critical_failure": "You take down the whole field and the egg-and-spoon table, and leave on a door carried by two dads.",
+            "critical_failure_effects": {"health": -30, "social": -20},
             "effects": {
                 "happiness": "+L",
                 "fitness": "+S",
@@ -59,7 +60,7 @@ EVENT = {
                 "fitness": 1,
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "happiness": "-S",
             },
         },

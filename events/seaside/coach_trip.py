@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "The tide takes an interest in where you parked, and a garage takes an interest in your wallet.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -230},
         },
         {
             "label": "Sleep the whole way",

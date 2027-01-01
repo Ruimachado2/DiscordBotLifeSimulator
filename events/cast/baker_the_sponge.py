@@ -50,7 +50,7 @@ EVENT = {
         {
             "label": "Carry one end",
             "description": "Bend your knees. Don't breathe on the icing.",
-            "critical_success": "You bring it in without a crumb lost. The judges stand up. {baker} gives you the rosette and the prize money's little brother.",
+            "critical_success": "You bring it in without a crumb lost. The judges stand up. {baker} gives you the rosette and insists you keep the prize money.",
             "success": "It arrives whole, to applause, and you get a slab to take home.",
             "mild_success": "It arrives with a slight lean.",
             "mild_failure": "You walk into a bollard, and there's a face print in the side.",
@@ -59,12 +59,13 @@ EVENT = {
             "checks": {
                 "fitness": 1,
             },
+            "critical_success_effects": {"money": 200},
             "effects": {
                 "fitness": "+S",
                 "social": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
             "money_gained": {
@@ -102,7 +103,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_lost": {
                 "critical_failure": "-M",

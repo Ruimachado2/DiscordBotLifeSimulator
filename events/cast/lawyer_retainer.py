@@ -82,7 +82,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -140},
             "sets": {"cast": {"lawyer": "+1"}},
             "failure_sets": {"cast": {"lawyer": "-2"}},
         },

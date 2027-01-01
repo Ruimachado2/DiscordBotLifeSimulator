@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "money_gained": {"critical_success": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Broker a peace",

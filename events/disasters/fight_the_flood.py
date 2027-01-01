@@ -34,7 +34,7 @@ EVENT = {
                     "conditions": {
                         "form": "vampire",
                     },
-                    "critical_failure": "The water is running, so you can't cross it. You're marooned on the kitchen table with a bucket while it rises round you.",
+                    "critical_failure": "The water is running, so you can't cross it, until you fall in. Vampires and running water don't mix. You're gone before the bucket stops bobbing.",
                     "failure": "Running water, in your own hallway. You can't cross it to reach the back door, so you bail from one side. It's spreading.",
                     "success": "You can't cross running water, so you bail until it stops running and then stroll across. The flood is over.",
                 },
@@ -70,13 +70,14 @@ EVENT = {
             "mild_success": "You bail until you drop. The water's mostly gone. Good enough: the flood is over.",
             "mild_failure": "You bail it out of the window. It comes back in through the door.",
             "failure": "You bail for hours. The water rises faster. It's spreading.",
-            "critical_failure": "You slip and the bucket goes through the window. The water rises, and so does your temperature.",
+            "critical_failure": "You slip, the bucket lands on your head and down you go into the hallway, which is deeper than it ought to be. The duck has the house to itself.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "stress": "-M"},
             "failure_effects": {"health": "-M"},
             "sets": {"flags": ["-disaster_flood"]},
             "failure_sets": {"flags": ["spread_flood"]},
             "money_lost": {"critical_failure": "-S"},
+            "deadly": "Bailed their own hallway and went down with the slippers",
         },
         {
             "label": "Embrace the lake life",
@@ -140,7 +141,7 @@ EVENT = {
             "mild_failure": "You save one wellington. Not a pair. The water keeps rising.",
             "mild_success": "You bring up the photo albums and find the leak on the way. The flood is over.",
             "success": "You swim from room to room, rescue everything you love and turn off the stopcock underwater. The flood is over.",
-            "critical_success": "You rescue the lot, fix the pipe and find an earring you lost years ago. You've never been so at home at home. The flood is over.",
+            "critical_success": "You rescue the lot, fix the pipe and find an earring you lost years ago. All that swimming leaves you fitter and healthier than you've felt in years. The flood is over.",
             "conditions": {
                 "flags": ["mut_gills"],
             },
@@ -148,6 +149,7 @@ EVENT = {
             "checks": {
                 "fitness": 1,
             },
+            "critical_success_effects": {"health": 40},
             "effects": {
                 "happiness": "+M",
                 "stress": "-M",

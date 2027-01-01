@@ -20,11 +20,12 @@ EVENT = {
             "mild_success": "You clear it and only lose one slipper.",
             "mild_failure": "The ladder lurches and you bang your elbow getting off.",
             "failure": "The string gives way and you come down on the patio.",
-            "critical_failure": "You fall from the very top. The ambulance crew know the ladder by name.",
+            "deadly": "Went up the ladder one rung further than the ladder had",
+            "critical_failure": "You go up past the top rung in search of the gutter and fall the whole way. The ambulance crew know the ladder by name. They won't need to come for you again.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-XL", "stress": "+S"},
+            "failure_effects": {"health": -30, "stress": 15},
             "text_variants": [
                 {
                     "conditions": {

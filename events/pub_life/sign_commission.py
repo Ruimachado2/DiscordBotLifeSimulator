@@ -29,12 +29,13 @@ EVENT = {
         {
             "label": "Paint him a heroic badger",
             "description": "Bigger animal, bigger sign.",
-            "critical_success": "A masterpiece. Two villages queue to see it and he pays in cash, twice.",
+            "critical_success": "A masterpiece. Two villages queue to see it and he pays you in cash, twice, and both times generously.",
             "success": "A handsome badger and a handsome fee.",
             "mild_success": "It's a fair badger. He pays a fair amount.",
             "mild_failure": "It's a skunk, if anything.",
             "failure": "He says it has no heroism and won't pay for the paint.",
             "critical_failure": "It looks exactly like him, and not in a good way. You pay to have it covered.",
+            "critical_success_effects": {"money": 600},
             "effects": {
                 "happiness": "+M",
                 "money": "+M",
@@ -43,9 +44,7 @@ EVENT = {
                 "intelligence": 1,
             },
             "difficulty": "hard",
-            "money_lost": {
-                "critical_failure": "-S",
-            },
+            "money_lost": {"critical_failure": -80},
         },
         {
             "label": "Stay loyal to the Ferret",

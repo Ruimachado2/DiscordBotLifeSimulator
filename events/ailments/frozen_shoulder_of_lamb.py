@@ -18,8 +18,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-L",
-                "stress": "+S",
+                "health": -25,
+                "stress": 15,
             },
             "difficulty": "hard",
             "checks": {
@@ -34,6 +34,7 @@ EVENT = {
             "mild_success": "You can look mostly both ways.",
             "mild_failure": "The bottle cools before it does any good.",
             "failure": "The bottle leaks down your back.",
+            "critical_failure_effects": {"health": -22},
             "critical_failure": "The bottle bursts, scalding and soaking at once.",
             "effects": {
                 "health": "+S",

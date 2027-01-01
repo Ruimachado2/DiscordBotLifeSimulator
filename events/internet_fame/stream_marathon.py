@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "+M", "social": "+L", "stress": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Streamed for 9 days straight; chat noticed on day 11",
         },
         {

@@ -34,7 +34,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Test-flew Grandad's jetpack. The kettle boiled at two hundred feet",
         },
         {
@@ -66,6 +66,7 @@ EVENT = {
             "mild_failure": "Grandad's knees won't fit the straps. He's offended you even suggested it.",
             "failure": "Grandad takes off and lands in next door's pond. He's fine, but very damp and very cross with you.",
             "critical_failure": "Grandad flies off and doesn't come back until teatime, from Wales, in a taxi you have to pay for.",
+            "money_lost": {"critical_failure": -130},
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"money": "-S"},

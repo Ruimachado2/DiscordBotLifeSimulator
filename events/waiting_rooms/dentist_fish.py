@@ -22,9 +22,9 @@ EVENT = {
             "critical_failure": "You tap the tank. It tips, and you meet the fish properly.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "critical_failure_sets": {"flags": ["mood_smells_of_fish"]},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -160},
             "text_variants": [
                 {
                     "conditions": {"flags": ["mood_smells_of_fish"]},
@@ -45,6 +45,7 @@ EVENT = {
                     "failure": "One crumb, it turns out, buys nothing. You press your face to the glass as the dentist comes out.",
                 },
             ],
+            "critical_failure_effects": {"stress": 20},
         },
         {
             "label": "Confess to it",

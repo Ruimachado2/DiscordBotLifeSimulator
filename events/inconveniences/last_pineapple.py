@@ -53,7 +53,8 @@ EVENT = {
         {
             "label": "Point and shout 'Free samples!'",
             "description": "Then grab it.",
-            "critical_failure": "She doesn't even look. You walk into the tinned peaches. All of them. She never forgets your face.",
+            "deadly": "Walked into a tower of tinned peaches while pointing the other way",
+            "critical_failure": "She doesn't even look. You walk into the tinned peaches. All of them. The tower is nine feet high and you are under the whole of it. She takes the pineapple and a tin.",
             "failure": "She has heard that one since before you were born. She takes the pineapple, slowly, staring.",
             "mild_failure": "She looks, but takes the pineapple with her. She knows what you did.",
             "mild_success": "You get the pineapple. Halfway to the till you hear her say your number plate out loud.",

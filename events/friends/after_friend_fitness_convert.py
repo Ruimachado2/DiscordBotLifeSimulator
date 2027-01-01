@@ -48,7 +48,7 @@ EVENT = {
             "failure": "A stitch at kilometre one, and a long walk.",
             "critical_failure": "You go the wrong way and they spend their race looking for you.",
             "effects": {"fitness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

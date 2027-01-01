@@ -37,7 +37,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+XL", "health": "-L"},
+            "failure_effects": {"stress": 30, "health": -25},
         },
         {
             "label": "Sleep in the shed",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The shelf of paint tins comes down on you at four in the morning.",
             "checks": {"health": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": "+M"},
             "text_variants": [
                 {
                     "conditions": {
@@ -82,7 +82,7 @@ EVENT = {
                 ]
             },
             "effects": {"stress": "-M", "health": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Read the letter you saved",

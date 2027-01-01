@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "It books a fortnight for two, on your money, and takes the handbag.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Be honest about the jumper",

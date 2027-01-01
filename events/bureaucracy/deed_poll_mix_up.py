@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "The doctor merges your records with another Gerald in the next village. You get a very strange letter.",
             "checks": {"health": 1, "social": 1},
             "effects": {"stress": "-S", "health": "+XS"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Do nothing and see what happens",

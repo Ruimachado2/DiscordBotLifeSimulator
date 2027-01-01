@@ -18,7 +18,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "fitness": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Mistaken for a toy by a neighbour's cat",
         },
         {
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "The cat falls asleep on top of you until nightfall.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": -15, "stress": "+M"},
         },
         {
             "label": "Make friends with it",
@@ -124,7 +124,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
     ],

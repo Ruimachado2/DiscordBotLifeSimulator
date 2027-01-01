@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "You check the loft ladder. That was the thing.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+XS"},
+            "failure_effects": {"health": -15, "stress": "+XS"},
             "money_lost": {"mild_failure": "-S"},
         },
         {
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "It was the boiler. All of the boiler.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "money_lost": {"critical_failure": "-M"},
         },
         {

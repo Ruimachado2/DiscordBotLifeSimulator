@@ -47,7 +47,7 @@ EVENT = {
             "failure": "The watch announces your heart rate to the street.",
             "critical_failure": "You trip over your own feet and the watch rings for help, loudly.",
             "effects": {"fitness": "+M", "health": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

@@ -54,10 +54,11 @@ EVENT = {
             "mild_success": "Everyone gathers a bit. The bloke at number 9 gathers rather a lot and won't make eye contact.",
             "mild_failure": "The street argues about how to share it. While you argue, the wind takes the lot.",
             "failure": "A full-scale street brawl breaks out over a single fifty. You're hit with a garden gnome.",
+            "critical_failure_effects": {"social": -35},
             "critical_failure": "The neighbours blame you for everything, including the tornado. You're not invited to the street party.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+M"},
-            "failure_effects": {"health": "-S", "social": "-S"},
+            "failure_effects": {"health": -15, "social": "-S"},
             "standing": {"critical_failure": {"neighbours": "-2"}},
             "sets": {"rep": {"neighbours": "+1"}},
             "text_variants": [
@@ -84,7 +85,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Swept up in a twister of twenty-pound notes",
         },
         {

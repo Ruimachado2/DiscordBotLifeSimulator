@@ -62,7 +62,7 @@ EVENT = {
             "failure": "The runner-up wants a word.",
             "critical_failure": "You pick the tinned one, and the whole town knows it.",
             "effects": {"social": "+M"},
-            "failure_effects": {"health": "-XS", "stress": "+S"},
+            "failure_effects": {"health": "-XS", "stress": 15},
             "conduct": "honest",
         },
     ],

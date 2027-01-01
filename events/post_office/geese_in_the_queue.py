@@ -20,6 +20,7 @@ EVENT = {
             "mild_success": "You help them with the postcode and no more.",
             "mild_failure": "You've insured the parcel to yourself.",
             "failure": "You honk something about their mother. Every beak turns.",
+            "critical_failure_effects": {"stress": 30},
             "critical_failure": "You start a diplomatic incident and are followed home at a stately pace.",
             "difficulty": "hard",
             "checks": {
@@ -33,7 +34,7 @@ EVENT = {
                 "critical_success": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "health": "-XS",
             },
             "text_variants": [

@@ -35,7 +35,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"money": "+XL", "happiness": "+L", "stress": "-M"},
             "critical_success_effects": {"money": 100},
-            "failure_effects": {"money": "-M", "stress": "+L", "social": "-S"},
+            "failure_effects": {"money": "-M", "stress": 25, "social": "-S"},
             "sets": {
                 "flags": [
                     "heist_pulled_off",
@@ -73,7 +73,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+XL", "happiness": "+L", "stress": "-M"},
             "critical_success_effects": {"money": 100},
-            "failure_effects": {"money": "-M", "stress": "+L", "social": "-S"},
+            "failure_effects": {"money": "-M", "stress": 25, "social": "-S"},
             "sets": {
                 "flags": [
                     "heist_pulled_off",
@@ -154,7 +154,7 @@ EVENT = {
             "conditions": {"flags": ["heist_big_cut"]},
             "effects": {"money": "+XL", "happiness": "+L", "stress": "-M"},
             "critical_success_effects": {"money": 150},
-            "failure_effects": {"money": "-M", "stress": "+L", "social": "-S"},
+            "failure_effects": {"money": "-M", "stress": 25, "social": "-S"},
             "sets": {
                 "flags": [
                     "heist_pulled_off",

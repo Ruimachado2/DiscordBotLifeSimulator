@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "choice_sets": {"flags": ["mut_random"]},
         },
         {
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "You knock, and the whole library knocks back. The librarian asks you to leave. A small voice behind the boiler says 'lovely manners, though'.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "choice_sets": {"rep": {"goddess": "+3"}},
         },
         {

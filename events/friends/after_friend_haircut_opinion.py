@@ -69,7 +69,7 @@ EVENT = {
             "failure": "Yours unravels in the soup.",
             "critical_failure": "The pub mistakes you for a tea cosy delivery, and keeps the hats.",
             "effects": {"happiness": "+S", "intelligence": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S", "success": "+XS"},
         },

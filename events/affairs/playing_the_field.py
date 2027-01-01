@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "+M"},
-            "failure_effects": {"happiness": "-M", "social": "-S"},
+            "failure_effects": {"happiness": -20, "social": "-S"},
             "sets": {"partner": "dating", "lovers": "+1"},
         },
         {
@@ -48,6 +48,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "+S"},
             "failure_effects": {"happiness": "-M"},
             "sets": {"partner": "dating", "lovers": "+1", "flags": ["open_relationship"]},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Pick just one",

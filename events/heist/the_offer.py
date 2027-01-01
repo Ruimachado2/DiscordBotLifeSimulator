@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"happiness": "-S"},
+            "failure_effects": {"happiness": -15},
             "critical_failure_effects": {"money": "-S"},
             "sets": {"flags": ["heist_crew", "heist_big_cut"]},
         },

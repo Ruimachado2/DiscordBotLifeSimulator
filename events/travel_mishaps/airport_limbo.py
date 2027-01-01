@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"happiness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Boarded the flight to nowhere from Gate 99",
         },
         {

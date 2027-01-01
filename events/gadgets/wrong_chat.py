@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-M", "stress": "+M"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_failure_effects": {"social": -30, "stress": 20},
         },
         {
             "label": "Stand by every word",
@@ -41,6 +42,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L"},
             "failure_effects": {"social": "-L"},
+            "critical_failure_effects": {"social": -35},
         },
         {
             "label": "Claim you were hacked",

@@ -112,7 +112,7 @@ EVENT = {
             "mild_success": "You wave the wrong wand, but something comes out of the hat, and it's the volunteer.",
             "mild_failure": "It's really him. He's so flattered to be thought an alien that he saws your chair in half.",
             "failure": "It's really him. He pulls your watch out of an egg to cheer himself up. It's stopped.",
-            "critical_failure": "It's really him. He makes the evidence vanish, then your front door.",
+            "critical_failure": "It's really him. He makes the evidence vanish, then your front door. A new one isn't cheap.",
             "answer": "magician",
             "effects": {"happiness": "+M", "social": "+S", "money": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
@@ -122,6 +122,7 @@ EVENT = {
             },
             "failure_sets": {"flags": ["-impostor_about"]},
             "standing": {"failure": {"neighbours": "-1"}, "critical_failure": {"neighbours": "-1"}},
+            "money_lost": {"critical_failure": -170},
         },
         {
             "label": "Let them stay",

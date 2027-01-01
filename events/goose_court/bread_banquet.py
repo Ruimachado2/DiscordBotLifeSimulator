@@ -42,11 +42,12 @@ EVENT = {
             "mild_success": "It gets about halfway, and that's further than bread usually goes.",
             "mild_failure": "A duke intercepts it.",
             "failure": "It's thought to be a protest, and three other tables join in.",
-            "critical_failure": "You throw it. It's traditional in parks. Here it's a declaration of war.",
+            "critical_failure": "You throw it. It's traditional in parks. Here it's a declaration of war, and you are the whole of the other army. It is over before pudding.",
             "conduct": "kind",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "deadly": "Started a bread war and lost it at once",
         },
     ],
 }

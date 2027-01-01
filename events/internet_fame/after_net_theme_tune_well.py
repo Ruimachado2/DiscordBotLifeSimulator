@@ -33,10 +33,11 @@ EVENT = {
             "mild_success": "Episode one is strong. The rest is mainly waiting for the bus.",
             "mild_failure": "You act so hard that people ask if you're unwell.",
             "failure": "The bus comes early and ruins the big scene, three days running.",
-            "critical_failure": "Your dramatic slow-motion collision with a bin ends in real bruises.",
+            "critical_failure": "Your dramatic slow-motion collision with a bin is very real, and so is the plaster cast.",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
             "money_gained": {"critical_success": "+M", "success": "+S"},
+            "critical_failure_effects": {"health": -30},
         },
         {
             "label": "Keep it real",

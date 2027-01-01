@@ -72,9 +72,10 @@ EVENT = {
             "mild_success": "Most of it burns. You keep the stamp, which is probably fine.",
             "mild_failure": "You burn it on the hob and set off the smoke alarm, which brings the neighbour round to ask what was so secret.",
             "failure": "The postcard is laminated. You are now standing in the garden with a lighter, looking extremely suspicious.",
+            "critical_failure_effects": {"stress": 30},
             "critical_failure": "The curtains go up with it. Gary's words 'Burn this' are not a defence your insurer accepts.",
             "effects": {"stress": "-M"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -220},
         },
         {
             "label": "Keep it on the fridge",

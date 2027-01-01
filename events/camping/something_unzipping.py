@@ -29,8 +29,8 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-S",
-                "stress": "+S",
+                "health": -15,
+                "stress": 15,
             },
             "deadly": "Went out in their socks to investigate a zip and lost an argument with a badger.",
             "text_variants": [
@@ -60,7 +60,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_gained": {
                 "critical_success": "+XS",

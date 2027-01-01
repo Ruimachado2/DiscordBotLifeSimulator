@@ -48,7 +48,7 @@ EVENT = {
             "failure": "It thinks you're being sarcastic. Were you?",
             "critical_failure": "It grows to the size of the house to receive your praise properly, and you can't find the light.",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "kind",
         },
         {

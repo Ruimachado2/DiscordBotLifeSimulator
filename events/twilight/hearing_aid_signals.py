@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "They swap the batteries and you hear nothing but the receptionist's phone calls for a week.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Answer the taxi call",

@@ -39,11 +39,11 @@ EVENT = {
             "mild_success": "He does one card trick, forgets why he came and leaves.",
             "mild_failure": "He won't stop doing tricks. The badger hides under the bath.",
             "failure": "He saws your coffee table in half 'to show good faith' and can't put it back.",
-            "critical_failure": "He makes your front door vanish and says it'll turn up.",
+            "critical_failure": "He makes your front door vanish and says it'll turn up. It doesn't, and you pay for a new one.",
             "effects": {"money": "+M", "social": "+S"},
             "checks": {"social": 1},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -130},
         },
         {
             "label": "Let them sort it out",

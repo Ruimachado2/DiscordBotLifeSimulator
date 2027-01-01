@@ -61,13 +61,14 @@ EVENT = {
             "mild_success": "You get near enough to see a lot of bottle caps.",
             "mild_failure": "The branch creaks and you retreat.",
             "failure": "You slide down the trunk, stomach first.",
-            "critical_failure": "You fall out of the tree into the neighbour's cold frame.",
+            "deadly": "Fell from a magpie's tree into a neighbour's cold frame",
+            "critical_failure": "The branch snaps just as you reach the nest, and you go head first through the neighbour's cold frame. The magpie goes through your pockets before the ambulance arrives, far too late.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-L",
+                "health": -25,
             },
             "money_gained": {
                 "critical_success": "+M",

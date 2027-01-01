@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The name sticks harder, and now there's a theme tune.",
             "critical_failure": "A lost coach party follows your vest for most of the afternoon.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Throw a ground-floor party",

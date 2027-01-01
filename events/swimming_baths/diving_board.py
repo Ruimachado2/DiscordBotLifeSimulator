@@ -29,7 +29,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
             "critical_success_sets": {
                 "flags": ["mood_smug"],

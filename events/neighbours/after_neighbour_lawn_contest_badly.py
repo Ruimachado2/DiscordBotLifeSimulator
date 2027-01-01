@@ -45,11 +45,12 @@ EVENT = {
             "mild_success": "You miss a few. They wave from the roses.",
             "mild_failure": "They're quicker than you'd think.",
             "failure": "You put your back out bending.",
-            "critical_failure": "You slip on one and cartwheel into the judge.",
+            "critical_failure": "You slip on one, cartwheel into the judge and land on your wrist. He lands on the snails.",
             "effects": {"fitness": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "health": "-S"},
             "checks": {"fitness": 1},
             "conduct": "kind",
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Report Norris",

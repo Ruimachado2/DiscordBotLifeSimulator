@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "Just short of the record, but you beat the octopus.",
             "mild_failure": "You slide off the first log six times.",
             "failure": "You're stuck in the gap between two inflatables, legs waving.",
-            "critical_failure": "You bounce clean off the octopus and take out the whole queue.",
+            "critical_failure": "You bounce so hard off the octopus that you leave through the skylight. The town sees you pass over the chip shop. The landing is not on anything inflatable.",
             "checks": {
                 "fitness": 1,
             },
@@ -24,8 +24,8 @@ EVENT = {
                 "fitness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
-                "happiness": "-S",
+                "health": -15,
+                "happiness": -15,
             },
             "text_variants": [
                 {
@@ -42,6 +42,7 @@ EVENT = {
                     "failure": "Your arms are still on the sponsored swim. You're stuck in the gap between two inflatables, legs waving.",
                 },
             ],
+            "deadly": "Fired through the skylight by an inflatable octopus",
         },
         {
             "label": "Lie on the octopus",

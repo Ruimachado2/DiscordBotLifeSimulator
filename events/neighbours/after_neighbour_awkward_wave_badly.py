@@ -35,7 +35,7 @@ EVENT = {
             "failure": "Your rehearsed line comes out backwards.",
             "critical_failure": "You bring up last time, in detail, and they miss the bus to escape.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-XS", "stress": "+M"},
+            "failure_effects": {"social": "-XS", "stress": 20},
         },
         {
             "label": "Pretend to take a call",

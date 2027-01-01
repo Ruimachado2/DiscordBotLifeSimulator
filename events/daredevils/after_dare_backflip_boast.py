@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You strain your neck and have to look sideways at people all week.",
             "critical_failure": "You land on the instructor. Somebody films that as well.",
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

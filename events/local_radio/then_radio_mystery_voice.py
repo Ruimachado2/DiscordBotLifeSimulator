@@ -64,7 +64,7 @@ EVENT = {
             "failure": "They get somebody to impersonate you.",
             "critical_failure": "They make 'who refused us?' the new competition.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "money_gained": {"critical_success": "+XS"},
         },
     ],

@@ -29,7 +29,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_lost": {
                 "mild_failure": "-XS",
@@ -52,6 +52,7 @@ EVENT = {
                     "reads the penalty out in honks.",
                 }
             ],
+            "critical_failure_effects": {"happiness": -20},
         },
         {
             "label": "Admit it and apologise",

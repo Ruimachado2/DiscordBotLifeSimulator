@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "critical_failure_effects": {"happiness": -30},
         },
         {
             "label": "Ignore the egg and sprint",
@@ -34,7 +35,7 @@ EVENT = {
             "critical_failure": "You fall face-first into the long-jump sand pit, egg and all. You're found by the caretaker at lunchtime.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "failure_sets": {"flags": ["mood_humiliated"]},
             "text_variants": [
                 {

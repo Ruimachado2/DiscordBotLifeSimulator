@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "followup": {"event": "dare_backflip_encore", "in_days": 3},
             "deadly": "Did a backflip they had never done before",
         },
@@ -45,7 +45,8 @@ EVENT = {
             "critical_failure": "You roll out of the patio doors and into the pond.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"health": "-M", "social": "-S"},
+            "failure_effects": {"health": -20, "social": "-S"},
+            "critical_failure_effects": {"health": -20, "social": -15},
         },
         {
             "label": "Admit you made it up",
@@ -60,6 +61,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-M"},
+            "critical_failure_effects": {"social": -30},
         },
         {
             "label": "Fake an urgent phone call",
@@ -74,6 +76,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"happiness": -20, "stress": 20},
         },
     ],
 }

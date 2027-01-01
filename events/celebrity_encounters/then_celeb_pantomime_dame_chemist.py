@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You're too stiff to bend.",
             "critical_failure": "The cow splits again, on the line about splitting.",
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M"},
         },

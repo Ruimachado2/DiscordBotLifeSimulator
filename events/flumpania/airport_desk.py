@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "The crate is dropped onto the runway from a great height. You're bruised, covered in mash and still in Flumpania.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "sets": {"place": "home"},
         },
         {

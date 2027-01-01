@@ -19,9 +19,10 @@ EVENT = {
             "mild_success": "Gwen accepts the apology but says she is keeping the swan story to herself.",
             "mild_failure": "You are so sincere that Gwen asks if you are all right. You are not sure.",
             "failure": "You cry halfway through. Gwen ends up comforting you.",
-            "critical_failure": "You apologise so well that Gwen thinks you are the guilty one. She hits you with a cushion.",
+            "critical_failure": "You apologise so well that Gwen thinks you are the guilty one. She hits you with a cushion, which has a teapot in it.",
             "checks": {"social": 1},
             "effects": {"money": "+S", "social": "+S", "stress": "+XS"},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Write a beautiful letter",

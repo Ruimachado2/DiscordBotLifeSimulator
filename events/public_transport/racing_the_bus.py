@@ -27,10 +27,11 @@ EVENT = {
             "mild_success": "It's slow, but it counts.",
             "mild_failure": "The wheel sticks.",
             "failure": "You bend the handlebars.",
-            "critical_failure": "You end up in the duck pond with the scooter and owe for a new one.",
+            "critical_failure": "You hit top speed, then the kerb, then the pond wall, then the pond. The driver raises the other eyebrow, and you never come up.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+L"},
             "money_lost": {"failure": "-XS", "critical_failure": "-M"},
+            "deadly": "Lost a race with a bus on a child's scooter",
         },
         {
             "label": "Stroll, and catch the next one",

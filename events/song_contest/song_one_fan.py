@@ -46,6 +46,7 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Ask what they liked about it",

@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "The boiler hears you.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "honest",
         },
         {

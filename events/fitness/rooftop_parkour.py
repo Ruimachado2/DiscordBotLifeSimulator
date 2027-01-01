@@ -43,6 +43,7 @@ EVENT = {
             "mild_failure": "You roll and keep rolling, into the road, where a bus waits patiently for you to finish.",
             "failure": "You vault a bollard and catch your foot. You land on your chin in front of everyone.",
             "critical_failure": "You do a backflip off a bench for the first time and land on your own head. The crew calls your mum for you.",
+            "critical_failure_effects": {"health": -35},
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-M"},
@@ -58,7 +59,7 @@ EVENT = {
             "critical_failure": "You drop your phone off level six. It lands on the security guard's car. He has your number now.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "money_lost": {"critical_failure": "-L"},
+            "money_lost": {"critical_failure": -220},
         },
         {
             "label": "Go home and do push-ups",

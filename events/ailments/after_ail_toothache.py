@@ -31,7 +31,7 @@ EVENT = {
             "failure": "The dentist laughs so much at the string that he has to sit down, and then it's closing time.",
             "critical_failure": "The drill, the bill and the lecture all arrive together.",
             "effects": {"health": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "money_lost": {"success": "-S", "mild_success": "-S", "critical_failure": "-M"},
         },
         {
@@ -44,7 +44,7 @@ EVENT = {
             "failure": "The jar was chutney. The tooth is furious.",
             "critical_failure": "The paste turns your tongue green and the ache simply moves next door.",
             "effects": {"health": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Live on soup and patience",

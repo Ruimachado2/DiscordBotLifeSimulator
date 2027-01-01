@@ -49,7 +49,7 @@ EVENT = {
             "failure": "It won't come off until teatime.",
             "critical_failure": "You do a length backwards at speed and flatten an aqua class.",
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
         {

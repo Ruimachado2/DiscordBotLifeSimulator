@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Pecked to death by a very small dinosaur from the shed",
             "money_lost": {"mild_failure": "-XS"},
             "money_gained": {"critical_success": "+XL"},

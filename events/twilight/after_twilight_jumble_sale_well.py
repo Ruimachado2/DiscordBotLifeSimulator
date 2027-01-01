@@ -32,7 +32,7 @@ EVENT = {
             "failure": "You overdo it shifting boxes.",
             "critical_failure": "You force the wrong lock and break a perfectly good cabinet.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_gained": {"critical_success": "+L"},
             "money_lost": {"critical_failure": "-S"},
         },
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "You fret about it all night.",
             "critical_failure": "You become convinced you buried something, and dig up the whole lawn.",
             "effects": {"intelligence": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": "+M", "health": -15},
             "checks": {"intelligence": 1},
         },
         {

@@ -20,7 +20,8 @@ EVENT = {
             "critical_failure": "You go down, and over, and arrive at the foot of the throne by way of eleven steps.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
+            "critical_failure_effects": {"health": -20},
         },
         {
             "label": "Look him in the eye",
@@ -34,7 +35,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Honk",

@@ -87,9 +87,10 @@ EVENT = {
             "mild_success": "The new wardrobe works, but the door only opens at one precise angle. At least it doesn't comment on your trousers.",
             "mild_failure": "The new wardrobe is fine, but the ghost now haunts the instruction booklet. Every time you open it, it sighs at diagram four.",
             "failure": 'You spend six hours building it and it collapses into a pile of boards. Then the boards start sighing "oh, darling, no". The ghost has followed you.',
-            "critical_failure": "The new wardrobe collapses on top of you. When you dig yourself out, both wardrobes are discussing your outfits. They agree.",
+            "critical_failure": "The new wardrobe topples on top of you, and the old one climbs on top of that to make its point. That is the end of you. Both wardrobes agree it wasn't your colour anyway.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"stress": "-L", "happiness": "+S", "money": "-L"},
+            "deadly": "Flat-packed by a jealous wardrobe",
         },
     ],
 }

@@ -72,7 +72,7 @@ EVENT = {
             "critical_failure": "You can't look at anything white for a week.",
             "checks": {"health": 1},
             "effects": {"health": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

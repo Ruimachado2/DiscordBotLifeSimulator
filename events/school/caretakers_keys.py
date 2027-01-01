@@ -32,6 +32,7 @@ EVENT = {
             "effects": {"happiness": "+L", "intelligence": "+S"},
             "conduct": "shifty",
             "failure_effects": {"stress": "+M"},
+            "critical_failure_effects": {"social": -25, "happiness": -15},
         },
         {
             "label": "Visit the roof",
@@ -41,10 +42,11 @@ EVENT = {
             "mild_success": "You get as far as the hatch.",
             "mild_failure": "The wind takes your homework off the edge.",
             "failure": "You graze both knees on the ladder.",
-            "critical_failure": "The hatch slams, and you have to wave at the entire school until the fire brigade arrives.",
+            "critical_failure": "The hatch slams behind you. You wave at the entire school for help, a gust catches your blazer like a sail, and off you go. Double maths is cancelled.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S"},
+            "deadly": "Blown off the school roof",
         },
         {
             "label": "Leave them where they are",

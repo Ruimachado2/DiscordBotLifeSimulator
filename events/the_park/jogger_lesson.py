@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "He follows your instructions exactly, into the boating lake, and sends you the dry cleaning bill.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},
         },

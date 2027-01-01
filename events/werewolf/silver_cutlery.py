@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "health": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Picked up the posh silver fish knife. Briefly, magnificently, regretted it",
         },
         {

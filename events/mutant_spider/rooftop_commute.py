@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M", "health": "-S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Web-swung into the side of a double-decker that was advertising travel insurance",
             "text_variants": [
                 {
@@ -90,7 +90,7 @@ EVENT = {
             "critical_failure": "The lorry is going to the coast. You spend a night on a ferry and arrive in another country with no passport and very sticky hands.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+M"},
-            "failure_effects": {"health": "-L", "stress": "+S"},
+            "failure_effects": {"health": -25, "stress": "+S"},
             "deadly": "Rode the roof of a lorry under a bridge marked 'Low Bridge' in very large letters",
             "money_lost": {"mild_failure": "-XS"},
         },

@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "You catch a real cold. You'd forgotten those.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Write to Timothy",

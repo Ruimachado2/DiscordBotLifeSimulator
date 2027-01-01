@@ -90,7 +90,7 @@ EVENT = {
                 ]
             },
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"experiences": ["ran_a_10k"]},
         },
     ],

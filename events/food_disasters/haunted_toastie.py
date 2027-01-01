@@ -49,7 +49,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"stress": "-M", "happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Pressed flat by a possessed toastie maker",
         },
         {

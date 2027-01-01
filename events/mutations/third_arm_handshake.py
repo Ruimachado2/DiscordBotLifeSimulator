@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "Your third arm reaches out from under the jumper and takes the last biscuit off the chairwoman's plate. Everyone saw.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
         },
         {
             "label": "Make the tea for everyone, three cups at a time",

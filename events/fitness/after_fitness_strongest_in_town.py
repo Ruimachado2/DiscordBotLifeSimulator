@@ -33,7 +33,7 @@ EVENT = {
             "failure": "It slides back down and takes the pie with it.",
             "critical_failure": "A leg comes off, along with some of their wallpaper, and you feel obliged to pay.",
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": 15},
             "checks": {"fitness": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},

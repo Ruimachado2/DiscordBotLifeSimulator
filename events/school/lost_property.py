@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
             "deadly": "Lost forever in the lost property cupboard",
         },
         {

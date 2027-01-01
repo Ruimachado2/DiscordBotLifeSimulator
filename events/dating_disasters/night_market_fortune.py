@@ -52,7 +52,7 @@ EVENT = {
                 "social": 1,
             },
             "failure_effects": {
-                "happiness": "-S",
+                "happiness": -15,
             },
         },
         {

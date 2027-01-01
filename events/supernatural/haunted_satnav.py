@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You follow him into a river that was filled in before your great-great-grandmother was born. It wasn't filled in very well.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Took the haunted sat nav's shortcut through 1874",
         },
         {
@@ -78,6 +78,7 @@ EVENT = {
             "failure": "You post it off, and it's back on your doormat the next morning, already giving directions.",
             "critical_failure": 'You sell it, and Mr Pembleton moves into your phone instead. Your alarm now shouts "Rise, you idle scoundrel!"',
             "checks": {"social": 1, "money": 1},
+            "critical_success_effects": {"money": 600},
             "effects": {"money": "+S", "stress": "-S"},
         },
         {

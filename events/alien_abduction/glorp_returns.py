@@ -81,7 +81,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+XL", "intelligence": "+S"},
-            "failure_effects": {"health": "-L", "job_performance": "-M"},
+            "failure_effects": {"health": -25, "job_performance": "-M"},
             "deadly": "Went for a quick lap of the Moon with an old school friend",
         },
         {

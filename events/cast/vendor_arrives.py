@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "The steam sets the van dripping like a thaw. {vendor} drives off with his wipers going and doesn't wave.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+M"},
             "sets": {"cast": {"vendor": "+2"}},
             "failure_sets": {"cast": {"vendor": "-1"}},

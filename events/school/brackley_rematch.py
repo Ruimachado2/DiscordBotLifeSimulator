@@ -30,7 +30,7 @@ EVENT = {
             "critical_failure": "He throws the one he has been saving since you left school. You are later found in a hedge, still holding the headband.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Offer him a cup of tea instead",

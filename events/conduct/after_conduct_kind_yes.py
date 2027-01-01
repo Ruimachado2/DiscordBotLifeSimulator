@@ -56,7 +56,7 @@ EVENT = {
             "failure": "You're now uncle to four.",
             "critical_failure": "Two tortoises and a piano arrive together.",
             "effects": {"social": "+M", "money": "+S"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": 25},
             "conduct": "kind",
         },
     ],

@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "Half turned. It seems content with that for now.",
             "mild_failure": "You go in up to the knee and the knee stays fragrant all day.",
             "failure": "The heap belches on you. The bus driver will not let you aboard.",
-            "critical_failure": "You fall in whole. People can smell you from the next street, lovingly.",
+            "critical_failure": "You fall in whole. The heap hiccups once, closes over your head and settles down to do what heaps do. Next year's rhubarb is magnificent.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "money_gained": {"critical_success": "+S"},
@@ -44,6 +44,7 @@ EVENT = {
                     "mild_success": "Half turned. Something courgette-shaped looks up at you, and you stop there.",
                 }
             ],
+            "deadly": "Swallowed whole by a warm compost heap",
         },
         {
             "label": "Cook a potato in it",

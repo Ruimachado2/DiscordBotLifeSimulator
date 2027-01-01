@@ -101,10 +101,11 @@ EVENT = {
             "mild_success": "You adjust, slowly, and learn the exact place of every shoe.",
             "mild_failure": "You stub your toe on the same shoe four times in one evening.",
             "failure": "You meet a coat on the stairs in the dark and scream for longer than you would like.",
-            "critical_failure": "You step on something small, round and loud on the stairs, and fall most of the way down.",
+            "critical_failure": "You step on something small, round and loud on the stairs, and fall the whole way down. Something goes crunch, and it isn't the something.",
+            "critical_failure_effects": {"health": -30},
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Buy a bulb on a stick",

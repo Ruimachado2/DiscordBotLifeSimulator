@@ -31,7 +31,7 @@ EVENT = {
             "failure": "The big pair of scissors gets the tablecloth.",
             "critical_failure": "You mention lobster thermidor by accident, live on local radio.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"failure": "-XS"},
         },

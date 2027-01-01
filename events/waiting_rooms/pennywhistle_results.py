@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "Pennywhistle recognises you as the impostor and chases you down the path.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "money_gained": {"critical_success": "+S"},
         },
         {
@@ -57,7 +57,7 @@ EVENT = {
             "failure": "Your own post now comes to Pennywhistle.",
             "critical_failure": "You post it with your own bank letter by mistake.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "difficulty": "easy",
         },
     ],

@@ -100,7 +100,7 @@ EVENT = {
             "critical_failure": "The collectors chase you across three fields with a net. You leave half your fur on a barbed wire fence.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-M", "health": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
         },
     ],
 }

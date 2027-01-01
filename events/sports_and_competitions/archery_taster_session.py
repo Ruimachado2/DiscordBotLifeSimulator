@@ -42,9 +42,10 @@ EVENT = {
             "mild_success": "Her tips are good, but she tells them with a lot of stories, so you take half of them in.",
             "mild_failure": "She spends the lesson explaining her knees. You learn a lot about knees, and not much about bows.",
             "failure": "Her advice is so precise you freeze, thinking about thumbs, and cannot shoot at all.",
-            "critical_failure": "Maureen demonstrates the perfect shot, perfectly, and her arrow lands in your hat. You were wearing it.",
+            "critical_failure": "Maureen demonstrates the perfect shot, perfectly, and you have wandered into the middle of it. She says 'nock' very quietly, one last time.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "deadly": "Stood where Maureen was demonstrating",
         },
         {
             "label": "Take a heroic pose and shoot",

@@ -61,11 +61,12 @@ EVENT = {
             "mild_success": "The neighbours stare, but you feel a bit better.",
             "mild_failure": "A pigeon lands on your head in reply.",
             "failure": "It starts raining only on you.",
-            "critical_failure": "A small, very precise lightning bolt sets your hat on fire.",
+            "critical_failure": "A small, very precise lightning bolt sets your hat on fire, with you carefully included. Grizelda says she was aiming for the hat, and doesn't say sorry.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
             "failure_sets": {"rep": {"goddess": "-1"}},
+            "deadly": "Zapped by a very precise lightning bolt",
         },
         {
             "label": "Ignore it all",

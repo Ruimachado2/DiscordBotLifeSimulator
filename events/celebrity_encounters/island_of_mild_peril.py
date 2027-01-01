@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "stress": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "critical_success_effects": {"money": 1500},
             "deadly": "Voted off a desert island by a seagull with a grudge",
         },

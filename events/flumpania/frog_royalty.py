@@ -63,8 +63,8 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "stress": "+S",
-                "happiness": "-S",
+                "stress": 15,
+                "happiness": -15,
             },
         },
         {

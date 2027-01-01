@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "The drain tells you something you didn't need to know about a friend. You can't unhear it, and the washing up is very awkward.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Pour in drain cleaner",
@@ -71,6 +72,7 @@ EVENT = {
             "critical_failure": "The drain loves the worst jumper you own. You are now stuck with it, and the whole street knows.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+            "critical_failure_effects": {"social": -20, "happiness": -15},
         },
         {
             "label": "Croak down it",
@@ -87,6 +89,7 @@ EVENT = {
             "checks": {
                 "happiness": 1,
             },
+            "critical_success_effects": {"money": 300},
             "effects": {
                 "happiness": "+M",
                 "money": "+XS",

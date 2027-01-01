@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "Some useful tea towels.",
             "mild_failure": "Forty-one lids and no pots.",
             "failure": "Damp old catalogues and a smell that moves in.",
-            "critical_failure": "Inside is a wasp nest, resting.",
+            "critical_failure": "Inside is a wasp nest, resting. It stops resting. There are far more of them than one box should hold, and you had already sealed the door to keep your bargain private.",
             "effects": {
                 "happiness": "+M",
                 "money": "-XS",
@@ -27,6 +27,7 @@ EVENT = {
                 "critical_success": "+L",
                 "success": "+S",
             },
+            "deadly": "Bought a box of wasps",
         },
         {
             "label": "Shake it and listen",
@@ -68,7 +69,7 @@ EVENT = {
             },
             "failure_effects": {
                 "social": "-M",
-                "stress": "+S",
+                "stress": 15,
             },
             "money_gained": {
                 "critical_success": "+M",

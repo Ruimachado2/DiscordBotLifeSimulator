@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "They don't go round.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Found by the lawnmower, in several places",
         },
         {
@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "You lean the wrong way.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
         {
             "label": "Wish for rain",
@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "It hails. You get chipped, and they mow it anyway.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
     ],
 }

@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "You land badly, very badly, in front of forty pensioners.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "stress": "-L"},
-            "failure_effects": {"health": "-L", "money": "-M"},
+            "failure_effects": {"health": -25, "money": "-M"},
             "sets": {"flags": ["escaped_a_chase"]},
             "deadly": "Jumped over a mobility scooter and didn't land it",
         },

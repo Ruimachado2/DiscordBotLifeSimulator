@@ -75,7 +75,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-L", "happiness": "-M"},
+            "failure_effects": {"health": -25, "happiness": -20},
             "sets": {"partner": "dating"},
             "deadly": "Lost a duel of honour to a goose",
             "failure_sets": {"flags": ["wanted_geese"]},

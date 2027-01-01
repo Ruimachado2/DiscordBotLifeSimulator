@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "The eagle throws you clean into the away end. Their fans crowd-surf you back. Both sets of fans boo you, which is a first for the stadium.",
             "checks": {"health": 1},
             "effects": {"social": "+L", "happiness": "+M", "stress": "-S"},
+            "critical_failure_effects": {"health": -35},
         },
         {
             "label": "Secretly coach the team",

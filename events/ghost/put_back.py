@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You deliver the perfect reply to the wrong house. A stranger is devastated.",
             "checks": {"social": 1},
             "effects": {"happiness": "+XL", "stress": "-S"},
-            "failure_effects": {"happiness": "-S"},
+            "failure_effects": {"happiness": -15},
             "difficulty": "hard",
             "sets": {"form": "human"},
         },

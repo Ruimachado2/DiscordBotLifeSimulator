@@ -38,7 +38,7 @@ EVENT = {
                 "critical_success": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
         {

@@ -51,7 +51,7 @@ EVENT = {
             "failure": "One shakes itself dry all over you.",
             "critical_failure": "Your soapy water floods the pavement and the neighbours come out to watch you slip.",
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Stay indoors till they go",

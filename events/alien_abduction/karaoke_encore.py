@@ -60,6 +60,7 @@ EVENT = {
             "mild_failure": "The aliens plug it back in from space.",
             "failure": "The aliens are furious and steal the pub sign. Now nobody can find the pub.",
             "critical_failure": "The aliens beam you up and make you sing on their ship, for three days, on a loop.",
+            "critical_failure_effects": {"health": -25},
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},

@@ -22,7 +22,7 @@ EVENT = {
             "description": "Learn from the best. In full view of the neighbours.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "critical_failure": "Pat's training involves a weighted hoop from a tractor tyre. You go down like a skittle.",
             "failure": "You pull something on the fourth minute. Pat carries on round you.",
             "mild_failure": "You can't hoop and listen to her 1998 story at once, and the story wins.",

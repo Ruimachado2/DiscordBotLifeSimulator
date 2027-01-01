@@ -69,7 +69,7 @@ EVENT = {
             "failure": "You catch its cold, somehow.",
             "critical_failure": "It takes this as an invitation and talks every night again, louder than before.",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S", "health": "-S"},
+            "failure_effects": {"stress": "+S", "health": -15},
         },
     ],
 }

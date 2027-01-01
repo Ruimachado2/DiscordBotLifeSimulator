@@ -37,9 +37,10 @@ EVENT = {
             "mild_success": "You and he argue about the width of the landing for an hour and settle on a number nobody likes.",
             "mild_failure": "You measure in feet and he measures in metres. Neither of you will give way.",
             "failure": "Your tape measure snaps back and takes out a lamp. The council bills you for the 'lighting uplift'.",
-            "critical_failure": "You discover your home is two feet larger than the paperwork says, and say so out loud, in front of him.",
+            "critical_failure": "You discover your home is two feet larger than the paperwork says, and say so out loud, in front of him. He works out the back payment on the spot, and takes it.",
             "checks": {"intelligence": 1, "stress": 1},
             "effects": {"stress": "+S", "money": "-S"},
+            "money_lost": {"critical_failure": -100},
         },
         {
             "label": "Offer him a biscuit",

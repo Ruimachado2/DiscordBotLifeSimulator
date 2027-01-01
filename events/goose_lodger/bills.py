@@ -43,7 +43,8 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"money": "+M"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": 15},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Send everything back",
@@ -69,7 +70,7 @@ EVENT = {
             "critical_failure": "You laugh at the wrong moment. The goose doesn't speak to you, and orders more channels.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S", "money": "-XS"},
+            "failure_effects": {"stress": 15, "money": "-XS"},
         },
     ],
 }

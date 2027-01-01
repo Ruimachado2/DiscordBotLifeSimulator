@@ -23,7 +23,7 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "deadly": "Went overboard during the key change",
         },
         {

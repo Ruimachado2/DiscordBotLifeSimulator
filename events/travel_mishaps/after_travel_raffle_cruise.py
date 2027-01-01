@@ -68,7 +68,7 @@ EVENT = {
             "failure": "The picture seems to get closer. You take it down, hungry.",
             "critical_failure": "You raid the cupboards at midnight and eat a week's food in front of it.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
         },
     ],

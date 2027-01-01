@@ -37,6 +37,7 @@ EVENT = {
             "mild_success": "You keep the gate. They've got the wall, but you've got the gate.",
             "mild_failure": "You hold them for a bit, then there's a bin on your foot.",
             "failure": "Fourteen bins beat one person. The front garden is theirs.",
+            "critical_failure_effects": {"health": -18},
             "critical_failure": "The gate comes off. You ride it backwards into the flowerbed.",
             "checks": {
                 "fitness": 1,

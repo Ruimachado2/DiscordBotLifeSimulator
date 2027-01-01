@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"income": "+2"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Give him your sandwich",
@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Pecked to death by an overachieving intern",
             "money_lost": {"mild_success": "-XS"},
         },
@@ -86,6 +86,7 @@ EVENT = {
             "mild_success": "He bows, then eyes the crown. He files your paperwork meanwhile.",
             "mild_failure": "He bows. So does the car park full of geese outside, loudly, all day.",
             "failure": "He wants to know how you got it. So do his relatives.",
+            "critical_failure_effects": {"stress": 40},
             "critical_failure": "He honks once. Forty geese answer. The office is evacuated.",
             "checks": {
                 "social": 1,

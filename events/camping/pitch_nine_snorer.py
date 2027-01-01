@@ -40,7 +40,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
             "text_variants": [
                 {

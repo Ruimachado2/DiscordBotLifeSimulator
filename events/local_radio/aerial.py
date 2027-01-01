@@ -24,7 +24,7 @@ EVENT = {
                 "fitness": "+S",
             },
             "failure_effects": {
-                "health": "-L",
+                "health": -25,
             },
             "money_lost": {
                 "failure": "-S",
@@ -79,6 +79,7 @@ EVENT = {
             "mild_failure": "You make it worse.",
             "failure": "You pick up the shipping forecast in your fillings.",
             "critical_failure": "You can't stop receiving. You've known the cricket score ever since.",
+            "critical_failure_effects": {"stress": 30},
             "effects": {
                 "happiness": "+S",
             },

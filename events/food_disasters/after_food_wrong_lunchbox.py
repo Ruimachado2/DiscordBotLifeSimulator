@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You say it needs something, and can't say what.",
             "critical_failure": "You're ill on the judging day and they blame your advice.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
             "conduct": "honest",
             "money_gained": {"critical_success": "+S"},

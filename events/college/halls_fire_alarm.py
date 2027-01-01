@@ -55,11 +55,12 @@ EVENT = {
             "mild_success": "You get as far as the stairs.",
             "mild_failure": "The warden is on the stairs.",
             "failure": "You're fined for being inside during an alarm.",
-            "critical_failure": "There really was a tiny fire. You're carried out in your pants, and then fined.",
+            "critical_failure": "There really was a fire. You pull the duvet over your head and that's the last anyone sees of you. The toast gets a formal warning.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
             "conduct": "shifty",
             "money_lost": {"failure": "-XS", "critical_failure": "-S"},
+            "deadly": "Went back to bed during a fire about toast",
         },
     ],
 }

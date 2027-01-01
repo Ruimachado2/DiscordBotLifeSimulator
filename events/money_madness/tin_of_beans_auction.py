@@ -19,13 +19,14 @@ EVENT = {
         {
             "label": "List it at auction",
             "description": "Let the market decide.",
-            "critical_success": "A bidding war breaks out and the tin sells for the price of a small sofa. The winner sends you a thank-you card with a bean on it.",
+            "critical_success": "A bidding war breaks out and the tin sells for the price of a very large sofa. The winner sends you a thank-you card with a bean on it.",
             "success": "The tin sells for a solid sum. You celebrate with a toast, and no beans.",
             "mild_success": "It sells for a bit more than a normal tin. A bit.",
             "mild_failure": "Nobody bids until the last second, when a man offers three pounds.",
             "failure": "The listing is removed for 'suspicious beans'. You get a warning email.",
             "critical_failure": "The tin is declared a fake and you are banned from the forum. Somebody posts a picture of you with the caption 'Bean Merchant'.",
             "checks": {"intelligence": 1, "money": 1},
+            "critical_success_effects": {"money": 900},
             "effects": {"money": "+M", "stress": "+XS"},
         },
         {

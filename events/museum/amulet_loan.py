@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "Probably a horse. Possibly a big uncle.",
             "mild_failure": "You drop it down the back of a radiator for an hour.",
             "failure": "You chip it with a ruler. There is a form.",
-            "critical_failure": "It bites you. The handling desk says it's never done that before.",
+            "critical_failure": "You poke the tooth. It bites, and then it swallows, which nobody thought a single tooth could do. The handling desk adds a line to the label about you.",
             "checks": {
                 "intelligence": 1,
             },
@@ -65,6 +65,7 @@ EVENT = {
                     "mild_failure": "You begin a proper study of it and drop it down the back of a radiator for an hour.",
                 }
             ],
+            "deadly": "Bitten by a museum exhibit",
         },
         {
             "label": "Put it back politely",

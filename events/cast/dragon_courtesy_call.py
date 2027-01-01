@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "He sneezes into the sugar bowl and sets the tablecloth alight. He calls it poor hospitality.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "sets": {"cast": {"dragon": "+2"}},
             "failure_sets": {"cast": {"dragon": "-1"}},
         },

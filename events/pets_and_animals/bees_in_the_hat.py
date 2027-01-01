@@ -36,14 +36,15 @@ EVENT = {
             "mild_success": "You get the box mostly full and only two stings.",
             "mild_failure": "They like your sleeve better than the box.",
             "failure": "You're stung in several memorable places.",
+            "critical_failure_effects": {"health": -18},
             "critical_failure": "They chase you the length of the high street and into the baker's.",
             "effects": {
                 "intelligence": "+M",
                 "happiness": "+M",
             },
             "failure_effects": {
-                "health": "-L",
-                "stress": "+S",
+                "health": -25,
+                "stress": 15,
             },
             "difficulty": "hard",
             "checks": {
@@ -64,7 +65,7 @@ EVENT = {
             },
             "failure_effects": {
                 "stress": "+M",
-                "health": "-S",
+                "health": -15,
             },
             "checks": {
                 "social": 1,
@@ -78,12 +79,13 @@ EVENT = {
             "mild_success": "They leave after three days.",
             "mild_failure": "The back door sticks.",
             "failure": "You climb out of a window and tear something.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "They find the back door too.",
             "effects": {
                 "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
                 "health": "-XS",
             },
             "difficulty": "easy",

@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"social": 1, "job_performance": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "performance_lost": {"failure": "-S", "critical_failure": "-M"},
             "sets": {"income": "+3", "cast": {"boss": "+1"}},
             "critical_success_sets": {"income": "+2"},

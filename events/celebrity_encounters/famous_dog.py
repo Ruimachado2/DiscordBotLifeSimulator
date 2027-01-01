@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"money": "-M", "stress": "+M"},
+            "failure_effects": {"money": "-M", "stress": 20},
             "failure_sets": {"flags": ["mood_humiliated"]},
             "critical_success_sets": {"pets": "+1"},
         },

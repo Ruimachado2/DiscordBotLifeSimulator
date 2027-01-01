@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "She gets carried away. 'It was all connected,' she says. You're a robot, and you'd only wanted a knee.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"flags": ["-inj_any"], "cast": {"fixer": "+1"}},
             "critical_failure_sets": {"form": "robot"},
         },

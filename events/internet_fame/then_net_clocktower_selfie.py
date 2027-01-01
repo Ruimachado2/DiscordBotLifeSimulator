@@ -33,7 +33,7 @@ EVENT = {
             "failure": "It tells the other ducks, who have views.",
             "critical_failure": "You are mobbed at the bus stop and drop your fare down a drain.",
             "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "kind",
             "money_lost": {
                 "critical_success": "-XS",

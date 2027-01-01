@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "You chip a tooth on something in the bag.",
             "money_gained": {"critical_success": "+M"},
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

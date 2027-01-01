@@ -19,7 +19,7 @@ EVENT = {
             "conduct": "honest",
             "checks": {"health": 1},
             "effects": {"money": "-XS", "health": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Join the queue",
@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "Somebody's in your place. Nobody's moved. You can't explain it.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "intelligence": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
         {
             "label": "Slide down the high street",
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "You meet every bollard.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
         },
     ],
 }

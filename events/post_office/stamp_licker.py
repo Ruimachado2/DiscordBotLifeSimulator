@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You can't find the address under the tape.",
             "critical_failure": "You're posted, partly.",
             "effects": {"stress": "-S", "social": "+XS", "money": "-XS"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Ask the clerk to help",

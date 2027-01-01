@@ -29,7 +29,7 @@ EVENT = {
             "failure": "You slip on the very thing you came to mop.",
             "critical_failure": "You push the bucket down the escalator and are billed for the pretzel stand.",
             "effects": {"social": "+S", "happiness": "+S", "money": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-M"},

@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": -180},
             "text_variants": [
                 {
                     "conditions": {

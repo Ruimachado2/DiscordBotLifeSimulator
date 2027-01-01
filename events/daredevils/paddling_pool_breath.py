@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You come up so fast you hit your head on the garden hose and the pool tips over. Everyone is soaked, including the dolphin.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "text_variants": [
                 {
                     "conditions": {"flags": ["mut_gills"]},
@@ -40,10 +40,11 @@ EVENT = {
             "mild_success": "You improve a bit. The bath is now slightly less full.",
             "mild_failure": "You practise so long the neighbours think you've fallen asleep in there.",
             "failure": "You get bored, drift into a nap and wake up cold and wrinkly.",
-            "critical_failure": "You flood the bathroom. The ceiling below develops a very expressive stain.",
+            "critical_failure": "You flood the bathroom. The ceiling below comes down, and the plasterer wants paying.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "fitness": "+S"},
             "failure_effects": {"money": "-S"},
+            "money_lost": {"critical_failure": -200},
         },
         {
             "label": "Cheat with a snorkel",
@@ -58,6 +59,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "+XS"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_effects": {"social": -20, "happiness": -15},
         },
         {
             "label": "Sit on the edge with a lemonade",

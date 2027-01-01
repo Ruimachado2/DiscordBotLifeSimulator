@@ -25,10 +25,11 @@ EVENT = {
             "mild_success": "You measure it at eleven centimetres deep, which seems about right.",
             "mild_failure": "The ruler floats away. You keep the notes, but they are damp.",
             "failure": "You step in the deep bit, which is exactly what the report was warning about. Your sock is now a sponge.",
-            "critical_failure": "You fall into the puddle in front of a school trip. They write you a three-splash review.",
+            "critical_failure": "You fall into the puddle, which is waist deep, and crack your knee in front of a school trip. They write you a three-splash review.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"money": "+S", "happiness": "+S"},
             "standing": {"critical_success": {"council": "+2"}},
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Jump in it",

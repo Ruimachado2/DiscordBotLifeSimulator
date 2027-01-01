@@ -29,7 +29,7 @@ EVENT = {
             "failure": "Their lawyer has photos of you hanging on to the railing.",
             "critical_failure": "You lose the argument and are billed for one purple elbow patch.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"critical_failure": "-M"},
@@ -48,7 +48,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -250},
         },
         {
             "label": "Ignore the letter",

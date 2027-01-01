@@ -51,7 +51,7 @@ EVENT = {
             "failure": "The man says you're the real swindler, convincingly.",
             "critical_failure": "His customer is his mother, and she has a very heavy handbag.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": "-S"},
             "conduct": "kind",
             "standing": {"critical_success": {"council": "+2"}, "success": {"neighbours": "+1"}},
         },

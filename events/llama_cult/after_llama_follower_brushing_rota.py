@@ -65,7 +65,7 @@ EVENT = {
             "failure": "Your modesty is judged to be showing off.",
             "critical_failure": "They make you Deputy Keeper, Second Deputy and Tea.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "checks": {"social": 1},
             "standing": {"critical_success": {"cult": "+1"}, "critical_failure": {"cult": "-1"}},
         },

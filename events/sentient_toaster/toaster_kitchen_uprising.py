@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "The microwave reaches zero. There is a bang. When the smoke clears, you're on the lawn with your hair standing up and no memory of the last hour.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["-toaster_grudge"]},
             "money_lost": {"mild_failure": "-S"},
         },

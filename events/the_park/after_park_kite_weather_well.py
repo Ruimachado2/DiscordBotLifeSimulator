@@ -33,12 +33,13 @@ EVENT = {
             "mild_success": "It stays up for a respectable minute.",
             "mild_failure": "It nosedives into the tea table.",
             "failure": "You're dragged the length of the field on your stomach.",
-            "critical_failure": "You're lifted clean over the hedge and come down in the allotments, on someone's marrows.",
+            "critical_failure": "The mackerel takes you up and up over the allotments and doesn't stop. The last anyone sees is two shoes and a tail going into a very large cloud.",
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},
+            "deadly": "Lost at altitude, attached to a mackerel",
         },
         {
             "label": "Judge the contest",
@@ -52,6 +53,7 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
             "checks": {"social": 1},
+            "critical_failure_effects": {"health": -20, "social": -30},
         },
         {
             "label": "Just watch with a flask",
@@ -63,7 +65,8 @@ EVENT = {
             "failure": "Your flask blows over and you catch a chill.",
             "critical_failure": "A runaway pike kite wraps you up like a parcel.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
+            "critical_failure_effects": {"stress": 25},
         },
     ],
 }

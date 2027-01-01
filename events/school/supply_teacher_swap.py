@@ -64,7 +64,7 @@ EVENT = {
             "critical_failure": "She sends the wrong child to the head, the wrong child gets the praise, and you get the letter home.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Pretend to be the teacher's helper",

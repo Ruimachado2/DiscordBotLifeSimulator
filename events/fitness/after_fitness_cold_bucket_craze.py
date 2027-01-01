@@ -50,7 +50,7 @@ EVENT = {
             "failure": "A witness has photos of you holding it.",
             "critical_failure": "The bucket is cleared and you're found guilty of slander against it.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "checks": {"social": 1},
             "conduct": "shifty",
         },

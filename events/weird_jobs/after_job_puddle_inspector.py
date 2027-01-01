@@ -55,7 +55,7 @@ EVENT = {
             "failure": "You fall in puddle number one.",
             "critical_failure": "You find the big one by the chemist has grown, and it takes your ruler, shoe and dignity.",
             "effects": {"intelligence": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+M", "health": "-S"},
+            "failure_effects": {"stress": 20, "health": "-S"},
             "checks": {"fitness": 1},
             "conduct": "honest",
             "money_gained": {"critical_success": "+M"},

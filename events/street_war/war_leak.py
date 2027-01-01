@@ -77,6 +77,7 @@ EVENT = {
             "failure_sets": {"flags": ["war_culprit"], "rep": {"neighbours": "-1"}},
             "followup": {"event": "war_arms_race", "in_days": 1},
             "failure_followup": {"event": "war_arms_race", "in_days": 1},
+            "critical_failure_effects": {"social": -40},
         },
         {
             "label": "Say it was a team effort",
@@ -90,7 +91,7 @@ EVENT = {
             "critical_failure": "You name Mr Pemberton, who did once say 'not bad' about a pigeon. He's livid.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+M", "social": "-M"},
+            "failure_effects": {"stress": 20, "social": "-M"},
             "failure_sets": {"flags": ["war_culprit"], "rep": {"neighbours": "-2"}},
             "followup": {"event": "war_arms_race", "in_days": 1},
             "failure_followup": {"event": "war_arms_race", "in_days": 1},

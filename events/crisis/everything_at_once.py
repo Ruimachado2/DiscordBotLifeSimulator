@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+L", "happiness": "-M"},
+            "failure_effects": {"stress": 25, "happiness": "-M"},
             "critical_success_effects": {"stress": "=0", "intelligence": 15},
             "critical_failure_effects": {"stress": "=100"},
         },
@@ -177,6 +177,7 @@ EVENT = {
         {
             "label": "Send {hench} to the audit",
             "description": "They're paid to take the hit.",
+            "critical_failure_effects": {"stress": 35},
             "critical_failure": "{hench} confesses to everything, including several things that happened before they were born.",
             "failure": "{hench} takes the wrong box of receipts, mostly yours from the chip shop.",
             "mild_failure": "{hench} gets through it, but agrees to a second audit on your behalf.",

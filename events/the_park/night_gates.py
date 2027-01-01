@@ -23,7 +23,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "money_lost": {"mild_failure": "-XS"},
             "deadly": "Discovered that park railings are pointed for a reason",
         },
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "You wake with a bandstand-shaped back and a goose using you as a pillow.",
             "checks": {"health": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "failure_sets": {"flags": ["mood_paranoid"]},
         },
         {

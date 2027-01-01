@@ -65,6 +65,7 @@ EVENT = {
             "failure_effects": {
                 "happiness": "-S",
             },
+            "critical_failure_effects": {"health": -25},
         },
         {
             "label": "Admire the brass plate and walk on",

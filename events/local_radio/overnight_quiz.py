@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Ring with the answer",
             "description": "Do the sum carefully.",
-            "critical_success": "Right, and the only caller. You win the entire prize cupboard, which has a proper sum of money in it.",
+            "critical_success": "Right, and the only caller. You win the entire prize cupboard, which has a very proper sum of money in it.",
             "success": "Eighty. Correct. A tin of shortbread is yours.",
             "mild_success": "Right answer, but you've woken yourself up completely.",
             "mild_failure": "You say a hundred and sixty. There's a pause.",
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {
                 "intelligence": 1,
             },
+            "critical_success_effects": {"money": 350},
             "effects": {
                 "happiness": "+M",
                 "intelligence": "+XS",
@@ -64,7 +65,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
         },
         {
@@ -84,7 +85,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
             },
         },
     ],

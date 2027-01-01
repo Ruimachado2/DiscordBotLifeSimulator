@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
-            "critical_failure_effects": {"health": "-S"},
+            "critical_failure_effects": {"health": -30},
             "sets": {"place": "home", "flags": ["escaped_lintwold", "-lintwold_map"]},
         },
         {
@@ -91,7 +91,8 @@ EVENT = {
             "critical_failure": "You stay and get so cosy you fall asleep in a lint drift. You wake up cold, half buried and full of regret.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
+            "critical_failure_effects": {"health": -25, "happiness": -20},
         },
         {
             "label": "Ride home on the sock flock",

@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Crashed a hearse on a driving lesson, which saved a lot of time",
         },
         {
@@ -38,7 +38,8 @@ EVENT = {
             "mild_success": "You hit a trolley, but only one, and it was already a bit bent.",
             "mild_failure": "You do six laps looking for a space. People think it's a very slow, very sad parade.",
             "failure": "You reverse into the trolley shelter. It folds up like a deckchair.",
-            "critical_failure": "You drive through the automatic doors and into the frozen food aisle. Dad pays for the peas.",
+            "critical_failure": "You drive through the automatic doors and into the frozen food aisle. Dad pays for the doors and hands you the bill for the freezers.",
+            "money_lost": {"critical_failure": -150},
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S"},

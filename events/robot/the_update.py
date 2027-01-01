@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "You open a menu that opens a menu that turns off your legs.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "hard",
         },
         {
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "You go so far out of range that your legs lose contact with your head.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

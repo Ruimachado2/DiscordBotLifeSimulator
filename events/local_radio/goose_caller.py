@@ -26,7 +26,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "critical_failure_sets": {
                 "flags": ["mood_paranoid"],

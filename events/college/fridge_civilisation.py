@@ -56,7 +56,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "health": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Ate the king of the fridge civilisation",
         },
         {
@@ -70,7 +70,7 @@ EVENT = {
             "critical_failure": "The mini fridge breaks on day one and your room smells of warm cheese until summer.",
             "checks": {"money": 1},
             "effects": {"stress": "-M", "happiness": "+S", "money": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
     ],
 }

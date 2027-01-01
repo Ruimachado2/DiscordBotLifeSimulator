@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You step on a plug while being mysterious.",
             "critical_failure": "The barefoot photo starts a whole new set of theories.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

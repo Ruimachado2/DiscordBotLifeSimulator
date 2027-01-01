@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You're found partly responsible.",
             "critical_failure": "You're named in the report as a warning to future queue organisers.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "honest",
             "money_gained": {"critical_success": "+L", "success": "+S"},
         },
@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"social": 1},
             "conduct": "shifty",
             "money_gained": {"critical_success": "+M"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -140},
         },
         {
             "label": "Propose a better system",

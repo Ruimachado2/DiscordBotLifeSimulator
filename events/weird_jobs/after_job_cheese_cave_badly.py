@@ -34,7 +34,7 @@ EVENT = {
             "failure": "Your stomach hums all night.",
             "critical_failure": "You're ill for two days and can still hear it.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "checks": {"health": 1},
             "money_gained": {"critical_success": "+L"},
         },

@@ -30,7 +30,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+L"},
             "effects": {"stress": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
         {
             "label": "Hum along",
@@ -60,7 +60,7 @@ EVENT = {
             "money_lost": {"failure": "-M", "critical_failure": "-M"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
             "effects": {"stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
     ],
 }

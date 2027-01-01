@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "They put down the scissors for good, mid-fix, and go to find themselves.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "difficulty": "hard",
         },
         {

@@ -26,10 +26,11 @@ EVENT = {
             "mild_success": "You reach the sea at dusk and see roughly half of it.",
             "mild_failure": "The minibus reaches a car park near the sea and refuses to go further.",
             "failure": "You end up at a furniture warehouse called The Sea.",
-            "critical_failure": "The tide comes in round the wheels. The coastguard brings everyone home, very cross.",
+            "critical_failure": "All of it means all of it. The minibus carries on past the sand, past the paddlers and out beyond the last buoy, with you at the wheel insisting it's nearly there.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+XS"},
+            "deadly": "Drove a minibus into the sea",
         },
         {
             "label": "A mystery tour",

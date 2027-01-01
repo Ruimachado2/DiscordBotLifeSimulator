@@ -56,7 +56,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "failure_effects": {"health": -30, "happiness": -15},
             "deadly": "Lost a duel at dawn to a goose",
         },
         {

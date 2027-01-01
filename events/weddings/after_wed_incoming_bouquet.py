@@ -64,7 +64,7 @@ EVENT = {
             "failure": "You take a cabbage to the nose.",
             "critical_failure": "A practice bouquet goes through the window.",
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
         },
     ],

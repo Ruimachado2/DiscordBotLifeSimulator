@@ -21,7 +21,7 @@ EVENT = {
             "failure": "The upside-down one falls through the glass shelf.",
             "critical_failure": "The council declares it a public disturbance and tapes off the pavement.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "money_gained": {"critical_success": "+M"},

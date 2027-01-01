@@ -69,6 +69,7 @@ EVENT = {
                     "failure": "Halfway down the street you remember Bartleby and his tiny tie, and your arm won't knock.",
                 },
             ],
+            "critical_failure_effects": {"social": -25, "happiness": -20},
         },
         {
             "label": "Write to the paper about it",
@@ -83,6 +84,7 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "failure_sets": {"rep": {"council": "-1"}},
+            "critical_failure_effects": {"social": -30, "stress": 25},
         },
         {
             "label": "Ignore it",

@@ -20,7 +20,7 @@ EVENT = {
             "critical_failure": "The gang knocks you flat and sits on you until you pass out from the fumes. You wake up hours later, very confused.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-M"},
+            "failure_effects": {"health": -20},
             "deadly": "Rolled flat by the Mothball Bandits in Lintwold. Smelled of wardrobes for ever after.",
         },
         {

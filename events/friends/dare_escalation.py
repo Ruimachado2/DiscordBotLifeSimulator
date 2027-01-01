@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "failure_sets": {"flags": ["mood_soggy"]},
             "deadly": "Taken by the legendary canal pike on a dare",
         },

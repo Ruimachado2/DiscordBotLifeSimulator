@@ -19,10 +19,11 @@ EVENT = {
             "mild_success": "You get a good scream from one rider. The rest are eating candyfloss and don't look up.",
             "mild_failure": "Your voice cracks halfway through. It comes out as 'bwoop'. A child pats you on the head.",
             "failure": "You jump out too early, trip on your sheet and roll under the carriage. The riders think it's part of the ride. You don't.",
-            "critical_failure": "You scare a pensioner so badly she hits you with her handbag. It has a brick in it, for exactly this reason.",
+            "critical_failure": "You scare a pensioner so badly that she swings her handbag. It has a brick in it, for exactly this reason. You join the ghost train on a permanent contract.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+S", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
+            "deadly": "Handbagged by a pensioner carrying a brick",
         },
         {
             "label": "Team up with the real ghost",

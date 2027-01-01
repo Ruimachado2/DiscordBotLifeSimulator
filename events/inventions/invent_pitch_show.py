@@ -63,13 +63,14 @@ EVENT = {
         {
             "label": "Pitch a completely new idea",
             "description": "Panic and improvise.",
-            "critical_success": "You pitch 'socks for spoons' and 'spoons for socks'. A bidding war breaks out. The episode wins an award and the investors are still confused.",
+            "critical_success": "You pitch 'socks for spoons' and 'spoons for socks'. A bidding war breaks out and you leave with an enormous investment, much of it yours to keep. The episode wins an award and the investors are still confused.",
             "success": 'You panic and pitch "socks for spoons". There\'s a long silence. Then all five investors shout "I\'m in!" at the same time. Nobody knows why it worked.',
             "mild_success": "You pitch 'a pocket for your pocket'. One investor is mildly interested and offers you a small sum never to mention it again.",
             "mild_failure": "You pitch 'a hat for hats', then put the Umbrella Hat on top of another hat to demonstrate. It does not help.",
             "failure": 'You panic and pitch "a very sad duck", then realise you don\'t have a sad duck or any idea what you meant. The presenter gently guides you off the stage while the audience watches in total silence.',
             "critical_failure": "You pitch 'a duck that tells the time'. A live duck is brought on set. It bites Baroness Prudence. The duck becomes famous. You do not.",
             "checks": {"social": 1, "stress": -1},
+            "critical_success_effects": {"money": 4000},
             "effects": {"money": "+S", "happiness": "+M"},
         },
         {

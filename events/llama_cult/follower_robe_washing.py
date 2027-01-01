@@ -44,7 +44,7 @@ EVENT = {
             "critical_failure": "You break the machine and pay for the repair.",
             "effects": {"money": "-S", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"mild_failure": "-XS", "critical_failure": "-M"},
+            "money_lost": {"mild_failure": "-XS", "critical_failure": -170},
         },
         {
             "label": "Leave the tub and leave the flock",

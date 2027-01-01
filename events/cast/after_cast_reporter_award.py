@@ -50,14 +50,15 @@ EVENT = {
         {
             "label": "Sell it to the library",
             "description": "Local history, with vinegar.",
-            "critical_success": "Mrs Quill pays well for it and files it where he'll never get it back.",
+            "critical_success": "Mrs Quill pays you very well for it, out of a tin marked 'Gary', and files it where he'll never get it back.",
             "success": "A modest fee, and a whisper of thanks.",
             "mild_success": "A very small fee, for a very small paper.",
             "mild_failure": "Grease on library premises earns you a look.",
             "failure": "It's refused, and follows you home smelling of cod.",
             "critical_failure": "He borrows it that afternoon and writes about your greed.",
+            "critical_success_effects": {"money": 300},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
         },
     ],
 }

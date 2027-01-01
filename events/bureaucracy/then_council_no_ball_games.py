@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The socks get wet and weigh a ton.",
             "critical_failure": "The whole team limps and votes for a new captain.",
             "effects": {"fitness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "checks": {"fitness": 1},
         },
         {

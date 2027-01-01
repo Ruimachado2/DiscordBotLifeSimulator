@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "The chain cuts the saw. The blacksmith charges you for the saw.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "fitness": "+S", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "sets": {"flags": ["-ball_and_chain"]},
             "money_gained": {"mild_failure": "+M"},
         },

@@ -27,7 +27,7 @@ EVENT = {
             "failure": "It's a mothball. He's very apologetic.",
             "critical_failure": "It's so strong that your voice goes and doesn't come back till supper.",
             "effects": {"health": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Ask about the cough",

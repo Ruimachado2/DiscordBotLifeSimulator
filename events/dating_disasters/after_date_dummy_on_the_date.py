@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You're beaten by someone with no stomach.",
             "critical_failure": "The fight gets out of hand and the café charges you for the ceiling.",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"health": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-M"},

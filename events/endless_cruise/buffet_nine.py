@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You were doing so well until the trifle spoke to you.",
             "checks": {"health": 1},
             "effects": {"health": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Take on the trifle",
@@ -28,11 +28,12 @@ EVENT = {
             "mild_success": "You make a dent. The lifeguard throws you a biscuit.",
             "mild_failure": "You get into difficulties around the custard.",
             "failure": "You're pulled out by the ankles, and made to lie on your side.",
-            "critical_failure": "You go under. They have to drain it. You're banned from jelly for the rest of the voyage.",
+            "critical_failure": "You go under. They drain it, layer by layer, and find only your spoon. You are remembered in the custard.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_gained": {"critical_success": "+S"},
+            "deadly": "Went under in the Buffet Nine trifle",
         },
         {
             "label": "Help the jockey escape",

@@ -92,7 +92,7 @@ EVENT = {
             "mild_success": "Quiet, but a long way from the tap.",
             "mild_failure": "It's far because it's next to the septic tank.",
             "failure": "Halfway there your tent collapses in full view of {neighbour}.",
-            "critical_failure": "The far field has a bull in it, and the bull has opinions about tents.",
+            "critical_failure": "The far field has a bull in it, and the bull has opinions about tents. Its opinion of yours is delivered at full gallop, with you zipped inside. {neighbour}'s awning is unharmed.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-S",
@@ -100,6 +100,7 @@ EVENT = {
             "failure_effects": {
                 "health": "-XS",
             },
+            "deadly": "Argued with a bull from inside a tent",
         },
     ],
 }

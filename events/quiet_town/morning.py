@@ -67,6 +67,7 @@ EVENT = {
             "effects": {"health": "+S"},
             "followup": {"event": "quiet_town_afternoon", "in_days": 1},
             "failure_followup": {"event": "quiet_town_afternoon", "in_days": 1},
+            "critical_failure_effects": {"stress": 40},
         },
     ],
 }

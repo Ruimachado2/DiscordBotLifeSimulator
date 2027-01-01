@@ -79,6 +79,7 @@ EVENT = {
                     "failure": "The egg you freed reports you to the judges. You are disqualified and given a strongly worded sheet of paper.",
                 }
             ],
+            "critical_failure_effects": {"health": -20},
         },
     ],
 }

@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You trip into number six.",
             "critical_failure": "You fill a drain cover shut and the flooding is put down to you.",
             "effects": {"fitness": "+S", "social": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "conduct": "kind",
             "money_gained": {"critical_success": "+M", "success": "+XS"},

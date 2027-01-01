@@ -24,7 +24,7 @@ EVENT = {
                 "intelligence": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": 15,
             },
             "checks": {
                 "intelligence": 1,
@@ -74,19 +74,18 @@ EVENT = {
             "mild_success": "A tidy repair and no more hold music.",
             "mild_failure": "It's usable, if you hold it right.",
             "failure": "It stays broken. You pretend it's art.",
-            "critical_failure": "You break it more, and something next to it.",
+            "critical_failure": "You break it more, and something next to it, which is worth a great deal more.",
             "effects": {
                 "happiness": "+S",
             },
             "failure_effects": {
                 "happiness": "-S",
             },
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -180},
             "checks": {
                 "intelligence": 1,
             },
+            "critical_failure_effects": {"stress": 25},
         },
     ],
 }

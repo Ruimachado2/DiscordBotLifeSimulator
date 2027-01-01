@@ -68,6 +68,7 @@ EVENT = {
             "standing": {"mild_failure": {"geese": "-1"}},
             "sets": {"rep": {"frogs": "+1"}},
             "failure_sets": {"rep": {"council": "-1"}},
+            "critical_failure_effects": {"happiness": -25},
         },
         {
             "label": "Point at the sign",

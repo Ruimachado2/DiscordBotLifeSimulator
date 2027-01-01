@@ -24,11 +24,12 @@ EVENT = {
             "mild_success": "You go up nicely and come down in a pond. The ducks give you a four.",
             "mild_failure": "It goes 'pop'. You slide out slowly, feet first, holding a flag that says 'BANG'.",
             "failure": "You go up. You come down on the moustache man's own caravan, through the roof, in the bath.",
-            "critical_failure": "You go up at an angle that he later calls 'interesting'. They find your shoes first. You're in plaster until the leaves turn.",
+            "critical_failure": "You go up at an angle that he later calls 'interesting'. They find your shoes. They never find anything else.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "fitness": "+S"},
-            "failure_effects": {"health": "-L", "stress": "+M"},
+            "failure_effects": {"health": -25, "stress": 20},
+            "deadly": "Fired from a cannon for an encore and only the shoes came back",
         },
         {
             "label": "Run the business side",
@@ -41,7 +42,7 @@ EVENT = {
             "critical_failure": "You hold the sponges in the wrong field. The moustache is never found. He grows a new one, but it isn't the same, and he sends you the bill.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-S"},
         },
         {

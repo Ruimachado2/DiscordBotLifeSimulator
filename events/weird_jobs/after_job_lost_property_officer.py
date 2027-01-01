@@ -33,7 +33,7 @@ EVENT = {
             "failure": "It's not their item. Now there are two cross people, and you pay both to go away.",
             "critical_failure": "The whole queue from that day turns out, each missing something, and each wanting to be paid for it.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "conduct": "honest",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"mild_failure": "-S", "failure": "-S", "critical_failure": "-M"},

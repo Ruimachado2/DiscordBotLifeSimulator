@@ -35,7 +35,7 @@ EVENT = {
             "failure": "It sets like concrete in the pan.",
             "critical_failure": "The pan boils over and takes the hob, the tea towels and your dignity.",
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-M"},

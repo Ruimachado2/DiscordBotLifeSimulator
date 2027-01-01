@@ -65,6 +65,7 @@ EVENT = {
             "mild_success": "A policeman leans on your pumpkin for an hour, chatting. Then he leaves, and so do you.",
             "mild_failure": "Your stomach rumbles louder than the alarm. A torch swings round. You're caught.",
             "failure": "You hide behind a marrow. It's a normal marrow. It hides nothing. You're caught.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "The giant pumpkin rolls off its stand with you inside it, all the way to the police station. You're caught.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
@@ -139,7 +140,7 @@ EVENT = {
             "difficulty": "hard",
             "conditions": {"flags": ["-heist_suspected"]},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"money": "-M", "stress": "+L", "social": "-S"},
+            "failure_effects": {"money": "-M", "stress": 25, "social": "-S"},
             "sets": {"flags": ["heist_has_marrow"]},
             "followup": {"event": "heist_the_getaway", "in_days": 1},
             "failure_sets": {

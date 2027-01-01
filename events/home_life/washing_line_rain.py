@@ -71,11 +71,11 @@ EVENT = {
             "mild_success": "Most of it works. A few things come out the size of a doll's clothes, but you can give them away.",
             "mild_failure": "The dryer is already full of last week's laundry. You wrestle with a mountain of socks.",
             "failure": "A favourite jumper shrinks to the size of a hand puppet. You put it on your hand and look sadly at it.",
-            "critical_failure": "The dryer gives up with a sad little sigh and a smell of burning. You are now without a dryer.",
+            "critical_failure": "The dryer gives up with a sad little sigh, then catches fire and takes the clean washing and the worktop with it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-XS", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -170},
         },
     ],
 }

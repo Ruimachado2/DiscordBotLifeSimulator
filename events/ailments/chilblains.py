@@ -57,16 +57,15 @@ EVENT = {
             "mild_success": "It helps while you're doing it.",
             "mild_failure": "Somebody bangs on the wall and asks you to stop.",
             "failure": "You stamp on a plug.",
+            "critical_failure_effects": {"health": -20},
             "critical_failure": "You go through a floorboard up to the knee.",
             "effects": {
                 "fitness": "+M",
             },
             "failure_effects": {
-                "health": "-M",
+                "health": -20,
             },
-            "money_lost": {
-                "critical_failure": "-M",
-            },
+            "money_lost": {"critical_failure": -80},
             "difficulty": "hard",
             "checks": {
                 "fitness": 1,
@@ -85,7 +84,7 @@ EVENT = {
                 "stress": "-S",
             },
             "failure_effects": {
-                "health": "-S",
+                "health": -15,
                 "stress": "+S",
             },
             "money_gained": {

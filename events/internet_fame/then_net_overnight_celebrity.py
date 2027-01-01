@@ -58,7 +58,7 @@ EVENT = {
             "failure": "You sink to the knees and leave a boot behind.",
             "critical_failure": "You are lost till teatime and the club sends a search party.",
             "effects": {"fitness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
             "money_lost": {"failure": "-S"},
         },

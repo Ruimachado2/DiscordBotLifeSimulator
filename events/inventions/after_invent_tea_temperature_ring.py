@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You scald yourself again without it.",
             "critical_failure": "It sets off the loud sad noise at three in the morning and you break the drawer getting to it.",
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
             "money_lost": {"critical_failure": "-XS"},
         },
     ],

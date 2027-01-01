@@ -50,7 +50,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": 15},
             "sets": {"flags": ["mood_pumped"]},
         },
         {

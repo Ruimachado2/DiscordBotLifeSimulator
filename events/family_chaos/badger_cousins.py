@@ -43,7 +43,7 @@ EVENT = {
             "critical_failure": "The sett collapses a little. You're now the cousin who broke the sett.",
             "effects": {"happiness": "+M", "fitness": "+S"},
             "checks": {"fitness": 1},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Explain you're mostly human",

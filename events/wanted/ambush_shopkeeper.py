@@ -54,7 +54,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "sets": {"flags": ["-wanted_shopkeeper", "item_shopkeepers_stick"]},
             "deadly": "Fought a shopkeeper for his stick, and lost",
         },
@@ -108,7 +108,7 @@ EVENT = {
                 "stress": "-M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "sets": {
                 "flags": ["-wanted_shopkeeper"],
@@ -142,7 +142,7 @@ EVENT = {
                 "stress": "-L",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
                 "social": "-S",
             },
         },

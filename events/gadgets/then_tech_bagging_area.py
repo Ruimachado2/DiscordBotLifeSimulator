@@ -53,7 +53,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -130},
         },
         {
             "label": "Tell it to have a proper rest",

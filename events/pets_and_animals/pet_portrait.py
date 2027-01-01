@@ -76,7 +76,7 @@ EVENT = {
             "failure": "{pet} knocks the paint over and then licks some. It's a stressful afternoon of googling.",
             "critical_failure": "{pet} paints you instead. The portrait is mean, accurate and hangs on the wall for years.",
             "checks": {"happiness": 1, "social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "effects": {"happiness": "+L", "money": "+XS"},
             "money_lost": {"mild_failure": "-S"},
         },

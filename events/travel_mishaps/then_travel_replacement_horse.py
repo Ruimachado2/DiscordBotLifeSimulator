@@ -60,7 +60,7 @@ EVENT = {
             "failure": "The petition is against you, on the other side.",
             "critical_failure": "The horse waits outside your door until you feel you must go.",
             "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+M"},
+            "failure_effects": {"social": "-S", "stress": 20},
         },
     ],
 }

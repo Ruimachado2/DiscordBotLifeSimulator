@@ -41,7 +41,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"health": "-S", "happiness": "+M", "stress": "-M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Staked on their own doorstep by the Vampire Hunters' Guild, mid-flap",
         },
         {
@@ -63,7 +63,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"health": "-S", "social": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-XL", "happiness": "-M"},
+            "failure_effects": {"health": -30, "happiness": "-M"},
             "deadly": "Invited the vampire hunters in for tea. They brought the stake",
         },
         {

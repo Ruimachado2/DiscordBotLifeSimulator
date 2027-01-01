@@ -24,9 +24,10 @@ EVENT = {
             "mild_success": "You look amazing but can't sit down. You stand all day, and a tourist drops a few coins at your feet, thinking you're a statue.",
             "mild_failure": "You reach a café but can't fit in a chair. You eat your sandwich standing up while everyone watches.",
             "failure": "You cannot bend your arms or fit through doors. You spend the afternoon wedged in a revolving door while tourists take photos.",
-            "critical_failure": "You overheat in the waistcoats and faint on a bridge. The fire brigade rescues you with a ladder and a pair of shears.",
+            "critical_failure": "You overheat in all the waistcoats, faint on a bridge and go over the side. So much wool drinks up half the river, and you go down with it.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M", "money": "+XS"},
+            "deadly": "Overheated in eleven borrowed waistcoats",
         },
         {
             "label": "Follow 'THE PLAN'",

@@ -26,6 +26,7 @@ EVENT = {
             "mild_failure": "The mower comes back, but it now only turns left. Mowing the lawn takes all afternoon and goes round in a circle.",
             "failure": "The mower comes back running on something that is definitely not petrol. It leaves a trail of tiny stars across the lawn and you need a new fuel can.",
             "critical_failure": "The mower comes back wearing a little saddle, entirely refusing to be a mower any more. It trots off across the garden and you have to buy a replacement.",
+            "money_lost": {"critical_failure": -160},
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "money": "-S"},
         },

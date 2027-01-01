@@ -46,10 +46,11 @@ EVENT = {
             "mild_success": "It manages a low wall.",
             "mild_failure": "It falls off you.",
             "failure": "You demonstrate and fall off the shed.",
-            "critical_failure": "You both go off the roof, on a Tuesday, and for one awful moment you think it's starting again.",
+            "critical_failure": "You both go off the roof. One of you can fly. On Wednesday it turns out the loop really is over.",
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"health": "-M", "stress": "+S"},
             "checks": {"fitness": 1},
+            "deadly": "Fell off a roof teaching a pigeon to stay on it",
         },
         {
             "label": "Shoo it away",

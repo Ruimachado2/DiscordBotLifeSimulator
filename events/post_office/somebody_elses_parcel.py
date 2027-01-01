@@ -63,7 +63,7 @@ EVENT = {
                 "intelligence": "+XS",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": 20,
             },
             "money_gained": {
                 "critical_success": "+M",

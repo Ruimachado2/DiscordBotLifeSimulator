@@ -29,7 +29,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Bungee-jumped on knotted washing lines",
             "sets": {"personality": {"daring": "+1"}},
         },

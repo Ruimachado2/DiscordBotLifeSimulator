@@ -24,6 +24,7 @@ EVENT = {
             "mild_success": "You agree a deal, but {pet} insists on reading the small print. Twice.",
             "mild_failure": "Talks break down over the biscuit question. {pet} sulks under the table.",
             "failure": "{pet} walks out of talks and calls a general strike. Nobody in the street gets their slippers fetched.",
+            "critical_failure_effects": {"happiness": -25},
             "critical_failure": "{pet} hires a cat as their negotiator. You lose everything, including the sofa.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -40,7 +41,7 @@ EVENT = {
             "critical_failure": "You're bankrupted by treats. {pet} takes over the household budget.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M", "money": "-S"},
-            "money_lost": {"critical_failure": "-L"},
+            "money_lost": {"critical_failure": -180},
         },
         {
             "label": "Cross the picket line",

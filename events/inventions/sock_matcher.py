@@ -19,10 +19,11 @@ EVENT = {
             "mild_success": "It matches most of them, though some pairs are suspiciously not the same colour. 'Close enough' becomes your motto.",
             "mild_failure": "It matches a sock with a glove and says 'close enough' on its little screen.",
             "failure": "The machine swallows eleven socks and produces a single, very tight scarf.",
-            "critical_failure": "The hairdryer catches. You save the machine but lose every sock you own and quite a bit of smoke-damaged washing.",
+            "critical_failure": "The hairdryer catches. You dash back for the one matching pair, and the whole washing pile goes up with you in the middle of it. The socks are never matched again.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S"},
+            "deadly": "Lost in the great sock fire",
         },
         {
             "label": "Patent it",
@@ -63,6 +64,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-XS"},
+            "critical_failure_effects": {"health": -25},
         },
     ],
 }

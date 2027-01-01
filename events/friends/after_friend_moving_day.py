@@ -46,10 +46,11 @@ EVENT = {
             "mild_success": "You make it in three rests and one small sit-down in the chair.",
             "mild_failure": "You get to the third floor and can't remember which way is forward.",
             "failure": "Your knees vote against it halfway. You and the chair slide back together.",
-            "critical_failure": "The chair lands on you in the stairwell and you have to be rescued with a broom.",
+            "critical_failure": "The chair wins on the second landing. It rides you down all the flights and settles on top of you at the bottom, very comfortably.",
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"fitness": 1},
+            "deadly": "Carried an armchair downstairs on their head",
         },
         {
             "label": "Send your apologies",

@@ -50,7 +50,7 @@ EVENT = {
             "difficulty": "easy",
             "checks": {"social": 1},
             "effects": {"money": "-M", "stress": "-M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "standing": {
                 "mild_success": {"geese": "+1"},
                 "success": {"geese": "+1"},
@@ -58,6 +58,7 @@ EVENT = {
             },
             "sets": {"flags": ["-wanted_geese"]},
             "failure_sets": {"flags": ["-wanted_geese"]},
+            "critical_failure_effects": {"money": -90},
         },
         {
             "label": "Challenge the scarred goose to single combat",
@@ -80,7 +81,7 @@ EVENT = {
             "difficulty": "hard",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-L"},
+            "failure_effects": {"health": -25},
             "standing": {
                 "mild_success": {"geese": "+1"},
                 "success": {"geese": "+1"},
@@ -115,7 +116,7 @@ EVENT = {
             "critical_failure": "Your honk calls in a second flock from the next town.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "social": "-S"},
+            "failure_effects": {"health": -15, "social": "-S"},
             "standing": {
                 "critical_failure": {"geese": "-1"},
                 "failure": {"geese": "-1"},
@@ -206,7 +207,7 @@ EVENT = {
             },
             "failure_effects": {
                 "health": "-S",
-                "stress": "+M",
+                "stress": 20,
             },
             "standing": {"critical_failure": {"geese": "-2"}},
         },

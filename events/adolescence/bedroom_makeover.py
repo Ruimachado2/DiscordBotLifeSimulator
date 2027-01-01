@@ -21,11 +21,11 @@ EVENT = {
             "mild_success": "The walls are black, the ceiling is greyish, and the window is mostly a window. It's fine, if you squint.",
             "mild_failure": "You run out of paint in the middle of the third wall. The room is now striped, which is a different look.",
             "failure": "The paint is gloss and still wet at bedtime. Your pillow now has a permanent black bit.",
-            "critical_failure": "You knock the tin over the carpet. It looks like a very large, very dark cat has lived there for years.",
+            "critical_failure": "You knock the tin over the carpet. It looks like a very large, very dark cat has lived there for years. Mum sends you the bill for a new one.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+XS"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -90},
             "text_variants": [
                 {
                     "conditions": {

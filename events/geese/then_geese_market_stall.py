@@ -59,7 +59,7 @@ EVENT = {
             "failure": "You throw your front door key with it.",
             "critical_failure": "The coin is back on your pillow by morning, wet.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "money_gained": {"critical_success": "+S"},
         },
     ],

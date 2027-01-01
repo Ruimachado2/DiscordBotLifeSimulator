@@ -21,10 +21,10 @@ EVENT = {
             "failure": "You hold firm so long she reports you for rudeness.",
             "critical_failure": "She leaves with the lamp, two vases and your stool, for ten pence, and you make up the difference.",
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": -60},
             "critical_success_sets": {"flags": ["mood_smug"]},
             "text_variants": [
                 {

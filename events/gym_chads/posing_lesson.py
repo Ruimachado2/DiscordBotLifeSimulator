@@ -56,6 +56,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "fitness": "+XS", "money": "-XS"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
+            "critical_failure_effects": {"health": -15, "stress": 20},
         },
         {
             "label": "Ask for a gentler lesson",

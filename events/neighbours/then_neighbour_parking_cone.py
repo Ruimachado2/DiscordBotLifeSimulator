@@ -47,7 +47,7 @@ EVENT = {
             "failure": "It blows into his, and now you share one.",
             "critical_failure": "Yours takes off down the road and dents a parked van.",
             "effects": {"happiness": "+S", "fitness": "+XS"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
             "standing": {"critical_failure": {"neighbours": "-1"}},
         },

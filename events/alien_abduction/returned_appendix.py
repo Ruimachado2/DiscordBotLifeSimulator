@@ -20,7 +20,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"health": "+L", "happiness": "+S"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Fitted a returned appendix using flat-pack instructions",
         },
         {
@@ -31,7 +31,8 @@ EVENT = {
             "mild_success": "The doctor says you never had an appendix. Then she sees the scar. Then she goes very quiet.",
             "mild_failure": "The doctor keeps you waiting for four hours, then asks if it's a pickled egg.",
             "failure": "The doctor faints. You wait in a room with a jar and an unconscious doctor.",
-            "critical_failure": 'The doctor is an alien too. She takes the appendix, and your tonsils, "for safekeeping".',
+            "critical_failure": 'The doctor is an alien too. She takes the appendix, your tonsils and, after some thought, a kidney, "for safekeeping". You feel it.',
+            "critical_failure_effects": {"health": -35},
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "stress": "-S"},

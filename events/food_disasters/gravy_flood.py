@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "standing": {"critical_success": {"neighbours": "+1"}},
             "deadly": "Surfed a wave of gravy out of the front door and into a bin lorry",
         },

@@ -69,6 +69,7 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Put up posters",

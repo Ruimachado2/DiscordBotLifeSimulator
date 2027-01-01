@@ -29,7 +29,7 @@ EVENT = {
             "failure": "Her manager says one napkin is an accident and two is a plot.",
             "critical_failure": "You're both written up, on proper forms, in triplicate.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
             "conduct": "shifty",
             "standing": {
                 "critical_success": {"council": "+1"},
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "You read for hours and end up approving your own retirement by mistake.",
             "critical_failure": "You discover she owes the office three days.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"intelligence": 1},
             "conduct": "kind",
             "standing": {"critical_success": {"council": "+1"}, "success": {"council": "+1"}},

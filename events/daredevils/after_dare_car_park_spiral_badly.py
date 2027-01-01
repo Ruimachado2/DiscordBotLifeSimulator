@@ -62,7 +62,7 @@ EVENT = {
             "failure": "They tell everyone you're the worst cameraman alive.",
             "critical_failure": "They do it again in daylight and point at you when caught.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": 15, "social": "-S"},
             "conduct": "kind",
         },
     ],

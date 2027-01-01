@@ -51,6 +51,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "critical_failure_effects": {"health": -30},
         },
     ],
 }

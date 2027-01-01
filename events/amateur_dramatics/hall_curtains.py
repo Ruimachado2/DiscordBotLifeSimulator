@@ -47,7 +47,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "difficulty": "hard",
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": 15},
         },
         {
             "label": "Call them a lighting effect",
@@ -76,6 +76,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S"},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+            "critical_failure_effects": {"social": -30},
         },
     ],
 }

@@ -53,8 +53,8 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+S"},
-            "money_lost": {"failure": "-XS", "critical_failure": "-M"},
+            "failure_effects": {"stress": 15},
+            "money_lost": {"failure": "-XS", "critical_failure": -120},
             "text_variants": [
                 {
                     "conditions": {

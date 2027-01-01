@@ -31,7 +31,7 @@ EVENT = {
             "failure": "You lose a flask in a hedge.",
             "critical_failure": "A heron takes your sandwiches and you fall in the reeds.",
             "effects": {"stress": "-M", "happiness": "+M"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
         },
         {
             "label": "Join a club",

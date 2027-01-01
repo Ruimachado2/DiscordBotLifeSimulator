@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": -30},
             "deadly": "Tea-trayed down the town hall stairs into a suit of armour",
             "sets": {"flags": ["mood_pumped"]},
         },
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "The caretaker arrives just as you crash into Mayor {mayor}'s portrait. Your mum is phoned.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "standing": {
                 "critical_failure": {"council": "-1"},
                 "critical_success": {"council": "+1"},
@@ -75,7 +75,7 @@ EVENT = {
             "critical_failure": "You slip at the top, without a tray, down all forty steps and through the front doors into a snowdrift. The video is everywhere.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": -20, "stress": "+S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {

@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+M"},
+            "critical_failure_effects": {"stress": 35},
         },
         {
             "label": "Pretend nobody's home",
@@ -68,7 +69,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": 20, "social": "-S"},
             "failure_sets": {"cast": {"neighbour": "-2"}},
         },
         {

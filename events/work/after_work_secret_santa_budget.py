@@ -72,7 +72,7 @@ EVENT = {
             "failure": "She enjoys criticising, and obliges.",
             "critical_failure": "She enjoys very long walks in sleet, starting now.",
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": 20},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+S"},
         },

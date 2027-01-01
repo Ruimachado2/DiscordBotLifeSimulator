@@ -31,7 +31,7 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+S", "mild_success": "+XS"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"critical_failure": -110},
         },
         {
             "label": "Have a staring match with the child",

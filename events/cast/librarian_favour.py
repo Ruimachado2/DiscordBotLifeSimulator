@@ -67,7 +67,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_effects": {"stress": 20, "health": "-XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
             "sets": {"cast": {"librarian": "+2"}},
             "failure_sets": {"cast": {"librarian": "-1"}},

@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "The sideways bicycle throws you into the hedge to a rousing chorus.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+L"},
-            "failure_effects": {"health": "-S"},
+            "failure_effects": {"health": -15},
             "sets": {"flags": ["mood_pumped"]},
         },
         {
@@ -29,12 +29,13 @@ EVENT = {
             "mild_success": "You fix one squeak and uncover a second.",
             "mild_failure": "You get oil all over your best top.",
             "failure": "The machine much preferred squeaking and jams out of spite.",
-            "critical_failure": "You oil it so well that it spins for three days and they have to close the park.",
+            "critical_failure": "You oil it, hop on to test it and the pedals reach a speed never before seen in a park. You leave it somewhere near the top, heading for the bandstand roof.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+S"},
             "money_lost": {"mild_failure": "-XS"},
             "sets": {"rep": {"appliances": "+1"}},
             "failure_sets": {"rep": {"appliances": "-1"}},
+            "deadly": "Spun to bits on an over-oiled cross trainer",
         },
         {
             "label": "Sit on one and eat crisps",

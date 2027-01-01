@@ -38,9 +38,10 @@ EVENT = {
             "mild_success": "It takes six taps and a dent in the lid, but it opens.",
             "mild_failure": "You dent the spoon and not the lid. The jar stays smug.",
             "failure": "The spoon bounces off and hits the window. Something outside yelps.",
-            "critical_failure": "You hit the jar too hard, the lid pings off and the juice goes everywhere. The kitchen smells of vinegar for a week.",
+            "critical_failure": "You hit the jar too hard. The lid pings off the wall, the kettle and the ceiling, then finds you right between the eyes. The onions outlive you.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "health": "-XS"},
+            "deadly": "Struck down by a flying jam-jar lid",
         },
         {
             "label": "Ask a stronger person to help",

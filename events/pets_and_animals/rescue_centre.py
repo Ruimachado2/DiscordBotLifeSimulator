@@ -99,10 +99,11 @@ EVENT = {
             "mild_success": "You make friends with the staff, though the dogs mostly ignore you. One small terrier follows you everywhere, which is something.",
             "mild_failure": "A very large dog sits on you and refuses to get up. You lie there for twenty minutes with a bruise and a new respect for weight.",
             "failure": "Twelve dogs see a squirrel at once. You travel quite far, mostly on your front.",
+            "critical_failure_effects": {"health": -18},
             "critical_failure": "All twelve dogs spot the same squirrel and drag you through a pond, a hedge and a wedding. You get home scraped, soaked and in several photographs.",
             "checks": {"health": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": -15, "stress": "+S"},
         },
     ],
 }
