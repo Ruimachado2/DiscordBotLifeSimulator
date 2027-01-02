@@ -280,7 +280,8 @@ and `.pre-commit-config.yaml`. Each commit runs Ruff (lint with fixes,
 then format), the card checker, the unit tests, the games check, an "engine/ doesn't
 import Discord or game/" check and mypy. GitHub Actions (`.github/workflows/checks.yml`)
 runs the same hooks on every push and pull request, plus a seeded
-playtest, so it must stay green.
+playtest, so it must stay green. Dependabot (`.github/dependabot.yml`)
+updates only the GitHub Actions, monthly. Python packages are updated by hand.
 
 ```
 .venv/Scripts/pre-commit.exe install              # once per clone

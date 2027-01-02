@@ -1,0 +1,15 @@
+# Once a month, Dependabot opens one pull request that moves the GitHub
+# Actions in .github/workflows/ to their newer versions.
+# Python packages are left out on purpose: Ruff, mypy and pytest are pinned
+# in two files that have to change together.
+
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    # All the updates together, not one pull request for each.
+    groups:
+      actions:
+        patterns: ["*"]
