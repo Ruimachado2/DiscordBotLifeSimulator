@@ -18,7 +18,7 @@ EVENT = {
             "label": "Delete it, fast",
             "description": "Thumbs, don't fail me.",
             "critical_success": "Gone before a single tick turns blue. You've never moved so quickly, and Derek was only posting a photo of a cloud.",
-            "success": "Deleted in time. Derek asks what it said and you say 'nothing' with conviction.",
+            "success": "Deleted in time. Derek asks what it said and you say 'nothing' very firmly.",
             "mild_success": "Deleted, but one person saw. They'll keep quiet for now.",
             "mild_failure": "You delete it for yourself only.",
             "failure": "Three people have already taken screenshots.",

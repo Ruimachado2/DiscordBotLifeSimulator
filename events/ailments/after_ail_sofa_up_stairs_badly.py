@@ -29,7 +29,7 @@ EVENT = {
             "description": "Point with great confidence",
             "critical_success": "Every turn is perfect. The driver is so pleased that a spare box of biscuits comes your way.",
             "success": "You point, they go, and it's right. Healing has begun.",
-            "mild_success": "You get there by saying 'the chip shop side'.",
+            "mild_success": "You only get there by saying 'the side with the chip shop'.",
             "mild_failure": "They're back in ten minutes, having met the sea.",
             "failure": "You send the lorry up a lane it cannot possibly turn round in.",
             "critical_failure": "The driver follows your directions into your own front wall.",

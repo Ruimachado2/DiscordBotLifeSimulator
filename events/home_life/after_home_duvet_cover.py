@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Duvet's Revenge",
-    "description": "The blanket was a sorry swap, and you know it. A few nights later the duvet is still on the floor beside its empty cover, **looking smugger than ever**. Tonight it's going to be colder.",
+    "description": "The blanket was a poor replacement, and you know it. A few nights later the duvet is still on the floor beside its empty cover, **looking smugger than ever**. Tonight it's going to be colder.",
     "options": [
         {
             "label": "Have the rematch",
@@ -42,10 +42,10 @@ EVENT = {
         {
             "label": "Buy a coverless one",
             "description": "Surrender, with money",
-            "critical_success": "It's a cloud. It's on sale. You sleep like a dormouse all week.",
+            "critical_success": "It's a cloud. It's on sale. You sleep very deeply all week.",
             "success": "Warm, simple and no corners.",
             "mild_success": "It's fine, though slightly crackly.",
-            "mild_failure": "It's a single. You are not.",
+            "mild_failure": "It's a single duvet. It is far too small for you.",
             "failure": "It sheds feathers everywhere.",
             "critical_failure": "It arrives vacuum packed, bursts open and knocks over the bedside table.",
             "effects": {"health": "+M", "stress": "-S"},
@@ -61,7 +61,7 @@ EVENT = {
         },
         {
             "label": "Sleep on top of it",
-            "description": "Uncovered and unashamed",
+            "description": "No cover and no shame",
             "critical_success": "It's the comfiest nest you've ever made. You wake glowing and tell nobody.",
             "success": "Surprisingly cosy. The duvet seems confused.",
             "mild_success": "Warm on one side.",

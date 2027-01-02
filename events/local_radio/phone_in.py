@@ -9,9 +9,9 @@ EVENT = {
         {
             "label": "Give a passionate speech",
             "description": "Down with tall hedges.",
-            "critical_success": "Your speech is so stirring that hedges are trimmed across the county. The station plays it at New Year.",
+            "critical_success": "Your speech is so moving that people cut their hedges all over the county. The station plays it at New Year.",
             "success": "The host says it's the best call since the pigeon. Listeners ring in to agree.",
-            "mild_success": "A strong start, though you lose your thread around privet.",
+            "mild_success": "A strong start, though you forget what you were saying when you get to one kind of hedge.",
             "mild_failure": "You say 'um' for most of your airtime.",
             "failure": "Your neighbours with tall hedges are all listening.",
             "critical_failure": "You swear live on air. The station is silent for a long, long moment.",
@@ -50,7 +50,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You bring the same fire you brought to the greengrocer's apostrophe. Listeners ring in to agree.",
+                    "success": "You speak with the same strong feeling you had about the greengrocer's apostrophe. Listeners ring in to agree.",
                     "failure": "A caller points out that you're the apostrophe person, and your neighbours with tall hedges are all listening.",
                 },
                 {
@@ -75,7 +75,7 @@ EVENT = {
             "success": "You make a moving case. The host changes his mind on air.",
             "mild_success": "A fair point, ruined slightly by your kettle boiling.",
             "mild_failure": "You're cut off for the travel news.",
-            "failure": "A caller called Maureen takes you apart, leaf by leaf.",
+            "failure": "A caller called Maureen destroys your argument, piece by piece.",
             "critical_failure": "Maureen follows it up in person, at your door, with clippings.",
             "checks": {
                 "intelligence": 1,

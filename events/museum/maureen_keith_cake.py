@@ -8,7 +8,7 @@
 EVENT = {
     "id": "mus_maureen_keith_cake",
     "title": "Maureen and Keith Bake",
-    "description": "To thank you for the rota, Maureen and Keith have each baked you a cake. Separately. Both are waiting by the till to see which you try first.",
+    "description": "To thank you for organising who works when, Maureen and Keith have each baked you a cake. Separately. Both are waiting by the till to see which you try first.",
     "after": {
         "event": "mus_rota_war",
         "option": "broker_a_peace",
@@ -37,7 +37,7 @@ EVENT = {
             "success": "A dead heat, delivered with a straight face.",
             "mild_success": "A dead heat that neither quite believes.",
             "mild_failure": "You give one an eight and the other a 'lovely'.",
-            "failure": "The rota is torn up over your comments on the icing.",
+            "failure": "They tear up the work timetable because of what you said about the icing.",
             "critical_failure": "Both cakes are thrown. Neither at the other.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},

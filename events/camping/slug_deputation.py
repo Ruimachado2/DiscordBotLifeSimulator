@@ -8,7 +8,7 @@
 EVENT = {
     "id": "camp_slug_deputation",
     "title": "The Slugs Would Like a Word",
-    "description": "A very slow delegation has reached your door. It's the slugs. They've heard about the arrangement you made with the frogs and they feel nobody consulted them.",
+    "description": "A very slow group of visitors has reached your door. It's the slugs. They've heard about your deal with the frogs, and they say nobody asked them.",
     "after": {
         "event": "camp_boot_treaty",
         "option": "ask_for_something_in_return",
@@ -20,7 +20,7 @@ EVENT = {
         {
             "label": "Hear them out",
             "description": "Pull up a chair. This will take a while.",
-            "critical_success": "You broker a peace so fair that the frogs send a humbug and the slugs leave your lettuces for life.",
+            "critical_success": "You make a peace so fair that the frogs send a sweet and the slugs leave your lettuces alone for life.",
             "success": "A compost heap is agreed. Both sides are satisfied.",
             "mild_success": "They agree to most of it and keep the doorstep.",
             "mild_failure": "You nod off during the second sentence.",
@@ -33,12 +33,12 @@ EVENT = {
         {
             "label": "Show them the paperwork",
             "description": "A treaty is a treaty.",
-            "critical_success": "They read every word and concede. It takes all night, and it's strangely soothing.",
+            "critical_success": "They read every word and give in. It takes all night, and it's strangely relaxing.",
             "success": "They can't argue with a wet footprint. They turn round.",
             "mild_success": "They turn round at about the pace you'd expect.",
             "mild_failure": "They ask which frog signed.",
             "failure": "They eat the paperwork.",
-            "critical_failure": "They find a loophole and move into your boots.",
+            "critical_failure": "They find a gap in the rules and move into your boots.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},

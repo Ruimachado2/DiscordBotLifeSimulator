@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Work a shift on the van",
             "description": "Become respectable together",
-            "critical_success": "You serve so well that she pays you, signs as 'catering director' and the office swoons.",
+            "critical_success": "You serve so well that she pays you, signs as 'catering director' and the office is very impressed.",
             "success": "A warm afternoon, a few coins and a signature that passes.",
             "mild_success": "The signature's fine. You smell of leek.",
             "mild_failure": "You burn the lentil.",
@@ -54,8 +54,8 @@ EVENT = {
         },
         {
             "label": "Ask the doormat man",
-            "description": "Novelty is a profession",
-            "critical_success": "He turns out to hold three degrees and a seat on the chamber of trade. He signs with a flourish.",
+            "description": "Selling silly things is a real job",
+            "critical_success": "It turns out he has three degrees and a seat on the local business council. He signs with a big swirl.",
             "success": "He signs, and the office takes it. Who knew?",
             "mild_success": "He signs, and throws in a doormat that says GO AWAY.",
             "mild_failure": "He signs with a little paw print stamp.",

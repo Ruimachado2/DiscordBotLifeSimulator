@@ -25,7 +25,7 @@ EVENT = {
     "options": [
         {
             "label": "Fill them all in",
-            "description": "Back every dream, however daft.",
+            "description": "Support every dream, however silly.",
             "critical_success": "The kettle is accepted by a choir, the toaster by an art college, and they're so happy your breakfasts are perfect.",
             "success": "Lots of paperwork, lots of grateful humming.",
             "mild_success": "The blender gets a place on a waiting list. It's thrilled.",
@@ -43,13 +43,13 @@ EVENT = {
         },
         {
             "label": "Give the realism speech",
-            "description": "Sit them down and manage expectations.",
+            "description": "Sit them down and explain what is really possible.",
             "critical_success": "You put it so tenderly that they all decide home is where they shine. The toast has never been better.",
             "success": "They take it well and get back to work.",
             "mild_success": "The kettle agrees. The blender says nothing.",
             "mild_failure": "The toaster turns its back and browns only one side.",
             "failure": "They accuse you of crushing their spirits, loudly, at 6am.",
-            "critical_failure": "The whole kitchen goes on strike and you live on takeaways.",
+            "critical_failure": "The whole kitchen goes on strike and you live on takeaway food.",
             "effects": {"stress": "-S", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"social": 1},

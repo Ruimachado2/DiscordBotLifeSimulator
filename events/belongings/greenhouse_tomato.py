@@ -38,7 +38,7 @@ EVENT = {
             "description": "See what happens.",
             "critical_success": "It ripens into something magnificent and gives you a season's worth of seeds.",
             "success": "It grows happily and you enjoy watching.",
-            "mild_success": "It stops, having made its point.",
+            "mild_success": "It stops growing. It has shown you what it can do.",
             "mild_failure": "It goes a bit soft.",
             "failure": "It splits and the wasps move in.",
             "critical_failure": "It rolls off in the night and takes out two panes and your bean canes.",

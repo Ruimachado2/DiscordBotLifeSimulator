@@ -23,7 +23,7 @@ EVENT = {
             "description": "With good manners and a mop.",
             "critical_success": "They surrender at once and pay for every drink as ransom.",
             "success": "The Ferret holds. Songs are sung about you, badly.",
-            "mild_success": "Honours are even and the carpet loses.",
+            "mild_success": "It ends in a draw, and the carpet is the only loser.",
             "mild_failure": "They get as far as the crisps.",
             "failure": "They take your hat.",
             "critical_failure": "They take the dartboard, and you pay to get it back.",

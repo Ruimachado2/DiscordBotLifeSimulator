@@ -8,8 +8,8 @@
 EVENT = {
     "id": "election_first_surgery",
     "faction": "council",
-    "title": "Councillor's Surgery",
-    "description": "Your first surgery as a councillor, in the library, behind a folding table. There is a queue. At the front is a woman with a photograph of a pothole. Behind her, chewing the queue barrier, is former Councillor Bramble.",
+    "title": "Bring Me Your Problems",
+    "description": "Your first day of hearing people's problems as a councillor, in the library, behind a folding table. There is a queue. At the front is a woman with a photograph of a pothole. Behind her, chewing the queue barrier, is former Councillor Bramble.",
     "stages": [
         "adult",
         "senior",
@@ -73,9 +73,9 @@ EVENT = {
             "description": "With a bag of tarmac and a spoon.",
             "critical_success": "It is the finest repair the town has ever seen. People drive over it for pleasure, and you are unbeatable now.",
             "success": "The pothole is filled. The woman shakes your hand for a full minute.",
-            "mild_success": "It's filled, a bit proud of the road. She says it'll do.",
+            "mild_success": "It's filled, a bit higher than the road. She says it'll do.",
             "mild_failure": "It's the wrong pothole.",
-            "failure": "It rains, and your repair leaves for the drain.",
+            "failure": "It rains, and your repair washes away down the drain.",
             "critical_failure": "You tarmac your own shoe to the high street.",
             "checks": {
                 "health": 1,
@@ -98,7 +98,7 @@ EVENT = {
         {
             "label": "Form a committee",
             "description": "The council way.",
-            "critical_success": "The committee actually works. The council is so astonished that it raises your allowance.",
+            "critical_success": "The committee actually works. The council is so astonished that it raises your pay.",
             "success": "A sensible committee with sensible biscuits. The council approves.",
             "mild_success": "The committee agrees to meet again about meeting.",
             "mild_failure": "Nobody turns up but the goat.",
@@ -127,7 +127,7 @@ EVENT = {
             "success": "Bramble stares at you until you understand. Somehow you do.",
             "mild_success": "He gives you one look, which covers about half of it.",
             "mild_failure": "He eats the photograph.",
-            "failure": "He declines to hand over, constitutionally.",
+            "failure": "He refuses to tell you anything. It's against the rules, apparently.",
             "critical_failure": "He announces, with one bleat, that he is standing again.",
             "checks": {
                 "social": 1,
@@ -168,7 +168,7 @@ EVENT = {
         },
         {
             "label": "Recruit the gazebo team",
-            "description": "You know people who peg things.",
+            "description": "You know people who can put up a gazebo.",
             "conditions": {
                 "happened": [
                     {"event": "fete_runaway_gazebo", "option": "grab_a_leg", "outcome": "win"}

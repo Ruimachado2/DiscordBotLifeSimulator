@@ -15,7 +15,7 @@ EVENT = {
         ],
     },
     "title": "A Builder for the Damp",
-    "description": "The damp patch has grown a second chin.",
+    "description": "The damp patch on the wall is growing bigger and bigger.",
     "options": [
         {
             "label": "Get the builder in for the damp",
@@ -52,7 +52,7 @@ EVENT = {
             "mild_success": "Fixed, though not prettily.",
             "mild_failure": "A brave attempt. No change for the better.",
             "failure": "It's now worse, and on your clothes.",
-            "critical_failure": "You make a hole you could post a sofa through.",
+            "critical_failure": "You make a hole so big you could push a sofa through it.",
             "effects": {
                 "fitness": "+S",
             },

@@ -22,7 +22,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Tailored Offers",
+    "title": "Offers Just for You",
     "description": "The self-checkout heard every word of your confession, and it seems it passed them on. The shop's loyalty scheme has started sending you **offers just for you**, such as half price on 'guilt biscuits'.",
     "options": [
         {
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Complain at the desk",
             "description": "Demand they forget what you said.",
-            "critical_success": "The manager is mortified, deletes everything and gives you a generous voucher.",
+            "critical_success": "The manager is very embarrassed, deletes everything and gives you a generous voucher.",
             "success": "An apology and a clean slate.",
             "mild_success": "They promise to delete most of it.",
             "mild_failure": "The assistant asks you to repeat what needs deleting.",

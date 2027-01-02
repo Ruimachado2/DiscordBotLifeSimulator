@@ -26,7 +26,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You once agreed milk terms through a letterbox. A label war is nothing. Your flatmate surrenders and buys you a cake labelled 'SORRY'.",
+                    "success": "You once made a deal about milk through a letterbox. A label war is nothing. Your flatmate surrenders and buys you a cake labelled 'SORRY'.",
                     "failure": "You try the tone that worked through the letterbox. Your flatmate labels it 'TONE'. Then everything else.",
                 },
             ],
@@ -34,7 +34,7 @@ EVENT = {
             "critical_success": "You label everything so beautifully that your flatmate is moved to tears and declares you an artist. The flat is peaceful and very well organised.",
             "success": "Your labels are funnier than theirs. Your flatmate laughs, surrenders and buys you a cake labelled 'SORRY'.",
             "mild_success": "Your labels win, just. The flatmate puts a little label on their own door: 'DEFEATED'.",
-            "mild_failure": "Your flatmate has a better label maker. Theirs does fonts. You are outgunned.",
+            "mild_failure": "Your flatmate has a better label maker. Theirs does fancy letters. You can't compete.",
             "failure": "The flat is now 90% labels. Even the labels have labels. Nobody can find the toilet.",
             "critical_failure": "The labels catch fire from an overheated label maker. The firefighters arrive and label the flat 'DO NOT ENTER'.",
             "checks": {"intelligence": 1, "happiness": 1},
@@ -47,7 +47,7 @@ EVENT = {
             "critical_success": "The meeting is a triumph. You agree on everything and your flatmate labels the biscuits 'OURS'. It's beautiful.",
             "success": "You talk it through calmly. The labels come down, apart from one on the milk, which is fair.",
             "mild_success": "You agree on fewer labels. The flatmate keeps a few 'for emotional reasons'.",
-            "mild_failure": "Your flatmate brings minutes, a laminated agenda and a gavel. It's their meeting now.",
+            "mild_failure": "Your flatmate brings notes, a laminated plan and a little wooden hammer. It's their meeting now.",
             "failure": "The meeting goes on for five hours. Somebody labels you 'LATE FOR WORK'.",
             "critical_failure": "The meeting ends with your flatmate labelling the whole of the sofa 'NOT YOURS'. You sit on the floor.",
             "text_variants": [

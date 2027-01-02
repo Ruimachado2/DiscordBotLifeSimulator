@@ -16,11 +16,11 @@ EVENT = {
     },
     "once": True,
     "title": "Ferret Against Badger",
-    "description": "Your badger is up in the next village, and the landlord of the Ferret has been to see it. She has come back very quiet. 'It's bigger than my ferret,' she says.",
+    "description": "Your badger painting now hangs outside a pub in the next village, and the landlord of the Ferret has been to see it. She has come back very quiet. 'It's bigger than my ferret,' she says.",
     "options": [
         {
             "label": "Give the ferret a crown",
-            "description": "Restore the balance.",
+            "description": "Make the two signs equal again.",
             "critical_success": "The ferret is now so grand that she pays you on the spot and tops it up.",
             "success": "She is satisfied. The ferret looks insufferable.",
             "mild_success": "The crown looks a bit like a pork pie.",
@@ -52,7 +52,7 @@ EVENT = {
             "description": "Leave art out of it.",
             "critical_success": "The match is the event of the year and you're made referee, with a fee.",
             "success": "A fine evening. Both signs stay up.",
-            "mild_success": "It's a draw, so nothing is settled.",
+            "mild_success": "It's a draw, so nothing is decided.",
             "mild_failure": "You're asked to set up the skittles all night.",
             "failure": "A ball goes through a window.",
             "critical_failure": "The losing side wants its badger repainted as a loser, by you, for nothing.",

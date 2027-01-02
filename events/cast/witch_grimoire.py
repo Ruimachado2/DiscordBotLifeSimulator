@@ -5,19 +5,15 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"form": "human", "cast": {"witch": "met"}, "flags": ["-witch_powers"]},
     "weight": 3,
-    "title": "Forty Winks",
+    "title": "A Quick Nap",
     "description": (
-        "{witch} has fallen asleep in a deckchair, snoring like a drain. Her "
-        "spell book is open on her lap, her wand has rolled into the grass and "
-        "her hat is over one eye.\n\n"
-        "Nobody else is about. You have never seen her nap before, and you may "
-        "never see it again."
+        "{witch} has fallen asleep in a deckchair, snoring very loudly. Her spell book is open on her lap, her wand has rolled into the grass and her hat has slipped over one eye.\n\nNobody else is here. You have never seen her sleep before, and you may never see it again."
     ),
     "options": [
         {
             "label": "Read the spell book",
             "description": "Just the one page. Or all of them.",
-            "critical_success": "You read the whole book without moving your lips. The words climb off the page and settle in behind your eyes. {witch} wakes with no magic at all, and you have the lot.",
+            "critical_success": "You read the whole book without moving your lips. The words jump off the page and settle inside your head. {witch} wakes with no magic at all, and you have all of it.",
             "success": "You learn a recipe for perfect gravy and slip away before she stirs.",
             "mild_success": "You get as far as the contents page. 'Warts, various' is surprisingly interesting.",
             "mild_failure": "The book snaps shut on your nose. She snorts but sleeps on.",
@@ -33,10 +29,10 @@ EVENT = {
         },
         {
             "label": "Borrow her wand",
-            "description": "Borrow is such a flexible word.",
+            "description": "'Borrow' can mean many things.",
             "critical_success": "The wand takes one look at you and decides it has been wasted on her. All her magic runs up your arm and stays there.",
             "success": "You wave it about, turn a dandelion purple and put it back exactly where it was.",
-            "mild_success": "It gives one small, friendly spark. You put it down while you're ahead.",
+            "mild_success": "It gives one small, friendly spark. You put it down before anything goes wrong.",
             "mild_failure": "The wand bites. You didn't know they could.",
             "failure": "You drop it on her foot. She is awake now, and not pleased.",
             "critical_failure": "The wand goes off in your face. Ribbit.",
@@ -50,12 +46,12 @@ EVENT = {
         },
         {
             "label": "Try on the hat",
-            "description": "It's practically asking you to.",
+            "description": "It looks like it wants you to.",
             "critical_success": "The hat fits perfectly and refuses to go back. So does the magic. {witch} wakes up as an ordinary woman with flat hair.",
             "success": "It suits you. You admire yourself in a puddle and put it back.",
             "mild_success": "It's too big and smells of soup, but you feel briefly important.",
             "mild_failure": "There's a toad in the hat. There was always a toad in the hat.",
-            "failure": "The hat shrieks for its owner. You leave at speed.",
+            "failure": "The hat screams for its owner. You run away fast.",
             "critical_failure": "The hat decides you'd look better green, and arranges it.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
@@ -67,13 +63,13 @@ EVENT = {
         {
             "label": "Put a blanket over her",
             "conduct": "kind",
-            "description": "Let sleeping witches lie.",
+            "description": "Don't wake a sleeping witch.",
             "critical_success": "She wakes, sees the blanket and goes very quiet. Nobody has done that for her in two hundred years.",
             "success": "She wakes up warm and in a lovely mood, which is rare enough to be newsworthy.",
-            "mild_success": "She sleeps on. You feel pleasantly virtuous.",
+            "mild_success": "She sleeps on. You feel pleased with how good you are.",
             "mild_failure": "The blanket tickles. She sneezes and your shoelaces turn to liquorice.",
             "failure": "She wakes with a shout, convinced you're a burglar with a blanket.",
-            "critical_failure": "She wakes mid-dream about parking and lets fly. You're a frog under a blanket.",
+            "critical_failure": "She wakes in the middle of a dream about parking and fires a spell. You're a frog under a blanket.",
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},

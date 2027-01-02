@@ -39,7 +39,7 @@ EVENT = {
         },
         {
             "label": "Ask to be on the plaque too",
-            "description": "If you can't beat them.",
+            "description": "Why not join them?",
             "critical_success": "They add your name in smaller letters and save you the dry end for ever.",
             "success": "You're listed as a tolerated passenger.",
             "mild_success": "You're added in chalk.",

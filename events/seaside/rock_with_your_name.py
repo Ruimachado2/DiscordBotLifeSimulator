@@ -3,12 +3,12 @@
 EVENT = {
     "id": "sea_stick_of_rock",
     "title": "Letters Right Through",
-    "description": "The rock shop will put any word you like through the middle of a stick. The maker is waiting, sleeves rolled, and there's a queue.",
+    "description": "The rock shop will put any word you like through the middle of a stick of sweet seaside rock. The maker is waiting, sleeves rolled, and there's a queue.",
     "options": [
         {
             "label": "Your own name",
             "description": "{name}, all the way through.",
-            "critical_success": "It's so beautiful that he puts one in the window and pays you a royalty.",
+            "critical_success": "It's so beautiful that he puts one in the window and pays you every time he sells a copy.",
             "success": "Every letter crisp. You can't bear to eat it.",
             "mild_success": "One letter is a bit wobbly.",
             "mild_failure": "It's spelt slightly wrong.",
@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "A rude word",
             "description": "A mild one.",
-            "critical_success": "He laughs so much that he gives you a box for free and a commission on the copies.",
+            "critical_success": "He laughs so much that he gives you a box for free and some of the money from the copies.",
             "success": "The whole queue giggles.",
             "mild_success": "He does 'BOTHER' instead.",
             "mild_failure": "He gives you a long look and makes one that says 'MANNERS'.",

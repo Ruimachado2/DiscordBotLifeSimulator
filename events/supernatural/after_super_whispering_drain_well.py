@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "A Poorly Drain",
-    "description": "The drain has been very good about keeping its voice down since you asked, so when it gurgles **feebly** in broad daylight, you notice. The water isn't going anywhere.\n\n'Don't fuss,' it says, in a small, bunged-up voice.",
+    "description": "The drain has been very good about keeping its voice down since you asked, so when it gurgles **feebly** in broad daylight, you notice. The water isn't going anywhere.\n\n'Don't fuss,' it says, in a small, blocked-nose voice.",
     "options": [
         {
             "label": "Unblock it yourself",
@@ -46,7 +46,7 @@ EVENT = {
             "critical_success": "The plumber has seen chatty drains before, fixes it in minutes and won't take a penny.",
             "success": "A fair price, and a drain restored.",
             "mild_success": "It's fixed, though the plumber was given some fashion advice and charged extra.",
-            "mild_failure": "The drain clams up and the plumber finds nothing.",
+            "mild_failure": "The drain goes silent and the plumber finds nothing.",
             "failure": "The plumber and the drain fall out. You pay for both.",
             "critical_failure": "The drain tells the plumber everything it knows about you.",
             "effects": {"stress": "-M"},
@@ -63,7 +63,7 @@ EVENT = {
             "label": "Keep it company",
             "description": "Sit by the sink and chat.",
             "critical_success": "You talk till late about everything, and by morning it's cured. It says your jumper is perfect.",
-            "success": "It perks up, and you've had a nice time.",
+            "success": "It cheers up, and you've had a nice time.",
             "mild_success": "It cheers up a bit, but stays blocked until evening.",
             "mild_failure": "It wants to discuss the jumper.",
             "failure": "You catch its cold, somehow.",

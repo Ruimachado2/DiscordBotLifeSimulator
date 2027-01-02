@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Take on the list",
             "description": "Cat, gutter, lid of the jam.",
-            "critical_success": "You're done by lunch, ceiling and all. She presses her savings tin on you and won't hear no.",
+            "critical_success": "You are finished by lunch, ceiling and all. She pushes her tin of savings at you and will not let you say no.",
             "success": "Every job done, with cake between each.",
             "mild_success": "Most of the list. The jam lid defeats you.",
             "mild_failure": "The cat doesn't want rescuing.",
@@ -66,7 +66,7 @@ EVENT = {
                     "failure": "You mention how Derek would have done it, and she keeps calling you by the wrong name on purpose.",
                 },
             ],
-            "description": "One hero's portion.",
+            "description": "A portion fit for a hero.",
             "critical_success": "It's the best cake you've ever had, and she writes the recipe down for you, something she has never done.",
             "success": "Two slices and a very good story about a bus conductor.",
             "mild_success": "A nice slice and a long look at some photographs.",

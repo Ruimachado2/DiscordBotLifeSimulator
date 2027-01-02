@@ -26,10 +26,10 @@ EVENT = {
     "options": [
         {
             "label": "Cut the nan",
-            "description": "Be ruthless once more.",
+            "description": "Be hard-hearted once more.",
             "critical_success": "The nan turns out to be nobody's. The group hails your courage and puts you in charge of snacks and music for ever.",
             "success": "A clean cut and a happier playlist.",
-            "mild_success": "It's gone, though one friend looks wistful.",
+            "mild_success": "It's gone, though one friend looks a bit sad.",
             "mild_failure": "A friend says that was actually their nan.",
             "failure": "The nan reappears at the start.",
             "critical_failure": "Every song is replaced with the nan.",
@@ -51,13 +51,13 @@ EVENT = {
         },
         {
             "label": "Find out who added her",
-            "description": "Turn detective.",
+            "description": "Play detective.",
             "critical_success": "You trace it to the quietest friend, who bursts into happy tears, and you all sing along.",
             "success": "The mystery is solved and everyone's charmed.",
             "mild_success": "You narrow it to two.",
             "mild_failure": "Each suspect blames you.",
             "failure": "You accuse someone very firmly and wrongly.",
-            "critical_failure": "Your inquiry splits the group into two playlists.",
+            "critical_failure": "Your questions split the group into two playlists.",
             "effects": {"intelligence": "+S", "social": "+M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "checks": {"intelligence": 1},

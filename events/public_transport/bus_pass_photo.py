@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "You look a bit keen.",
             "mild_failure": "One eye is shut.",
             "failure": "It catches you mid-sneeze.",
-            "critical_failure": "Your pass is refused as not looking like any human person.",
+            "critical_failure": "Your pass is refused because the photo doesn't look like any human.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+S", "money": "-XS"},
             "money_gained": {"critical_success": "+M"},

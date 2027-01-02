@@ -6,11 +6,7 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Library Fine from 1994",
     "description": (
-        "The university library has written to you about an overdue book: "
-        "'Moss: A Very Long History', borrowed in 1994. You weren't born in "
-        "1994. The library doesn't care.\n\n"
-        "The fine is now in the thousands. Two librarians in long coats are "
-        "waiting outside your door. One is holding a date stamp like a weapon."
+        "The university library has written to you about a late book: 'Moss: A Very Long History', borrowed in 1994. You weren't born in 1994. The library doesn't care.\n\nThe fine is now in the thousands. Two librarians in long coats are waiting outside your door. One is holding a date stamp like a weapon."
     ),
     "options": [
         {
@@ -39,7 +35,7 @@ EVENT = {
                     },
                     "success": "One of the librarians is the patient one from 3 a.m. at the printer. She vouches for you and the fine vanishes.",
                     "mild_success": "The librarian from the printer corner remembers you, and only adds a small fee for arguing.",
-                    "failure": "The librarian from the printer corner remembers you too. She has been very patient. She is now finished.",
+                    "failure": "The librarian from the printer corner remembers you too. She has been very patient. She is not patient any more.",
                 },
             ],
         },
@@ -60,11 +56,11 @@ EVENT = {
         {
             "label": "Pay the fine",
             "description": "Just make it go away.",
-            "critical_success": "The librarians are so shocked anyone has paid that they refund you and name a reading room after you.",
-            "success": "Paid. The librarians nod and melt back into the shadows.",
+            "critical_success": "The librarians are so shocked anyone has paid that they give you the money back and name a reading room after you.",
+            "success": "Paid. The librarians nod and disappear back into the shadows.",
             "mild_success": "You pay, but they also want the book back. The search continues.",
             "mild_failure": "You pay, and a second letter arrives about 'Moss: Part Two'.",
-            "failure": "Your payment bounces because the amount has gone up while you were typing.",
+            "failure": "Your payment fails because the amount has gone up while you were typing.",
             "critical_failure": "You pay the fine, and the library mistakes it for a donation. Now you're on their fundraising list forever.",
             "checks": {"money": 1},
             "difficulty": "easy",
@@ -73,14 +69,15 @@ EVENT = {
             "money_gained": {"critical_success": "+M"},
         },
         {
-            "label": "Go on the run",
+            "label": "Run away and hide",
+            "key": "go_on_the_run",
             "description": "Grow a beard. Change your name. Never read again.",
-            "critical_success": "You escape so cleverly that the librarians put up a 'Wanted' poster that makes you look rather dashing. They never stop looking, though.",
+            "critical_success": "You escape so cleverly that the librarians put up a 'Wanted' poster that makes you look rather handsome. They never stop looking, though.",
             "success": "You lie low for a week. The librarians lose interest and go after someone with a DVD. They write your name in the little book, in pencil, for later.",
             "mild_success": "They lose your trail, but now you're nervous every time someone says 'shh'.",
             "mild_failure": "They find you in the canteen. They're very quiet about it, which is worse.",
             "failure": "They catch you with the date stamp. You now have 'OVERDUE' on your forehead.",
-            "critical_failure": "They chase you through the stacks and you hide in the moss section. The moss closes over you.",
+            "critical_failure": "They chase you between the shelves and you hide in the moss section. The moss closes over you.",
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},

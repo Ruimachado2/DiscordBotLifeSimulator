@@ -46,7 +46,7 @@ EVENT = {
             "mild_success": "It waits its turn, with a visible sigh.",
             "mild_failure": "It mouths your words before you say them.",
             "failure": "A queue forms to watch you tell off a window.",
-            "critical_failure": "It turns its back on you and will not be coaxed round.",
+            "critical_failure": "It turns its back on you and nothing will make it turn round.",
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"social": 1},

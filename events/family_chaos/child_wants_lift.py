@@ -65,7 +65,8 @@ EVENT = {
             "conduct": "kind",
         },
         {
-            "label": "Borrow a tandem",
+            "label": "Borrow a two-seat bike",
+            "key": "borrow_a_tandem",
             "description": "Practical-ish.",
             "critical_success": "You arrive dry, early and famous.",
             "success": "It becomes your special thing.",
@@ -86,8 +87,8 @@ EVENT = {
         },
         {
             "label": "Charm another parent",
-            "description": "They have a people carrier.",
-            "critical_success": "You're added to a rota that lasts for years.",
+            "description": "They have a big family car.",
+            "critical_success": "You're added to a lift-sharing list that lasts for years.",
             "success": "A lift is arranged.",
             "mild_success": "A lift, with a long chat about parking.",
             "mild_failure": "Their car is full.",

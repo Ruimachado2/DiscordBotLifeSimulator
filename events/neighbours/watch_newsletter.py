@@ -5,9 +5,7 @@ EVENT = {
     "stages": ["adult", "senior"],
     "title": "The Watch Newsletter",
     "description": (
-        "The Neighbourhood Watch newsletter has come through the letterbox. It is four pages long, typed, and stapled twice. "
-        "Page one is about a suspicious van. Page two is about a different suspicious van. Page three is about you.\n\n"
-        "'Number 17 was seen putting their bin out at 7.52pm. We would encourage all residents to be more punctual.'"
+        "The newsletter from the street's crime watch group has come through the letterbox. It is four pages long and typed. Page one is about a suspicious van. Page two is about a different suspicious van. Page three is about you.\n\n'Number 17 was seen putting their bin out at 7.52pm. We would encourage all residents to be more punctual.'"
     ),
     "options": [
         {
@@ -53,8 +51,8 @@ EVENT = {
                     "failure": "The next issue has a whole column about 'honesty', illustrated with a barcode.",
                 },
             ],
-            "description": "Politely, firmly and with a lot of adjectives.",
-            "critical_success": "Your letter is printed in full on the front page, and the editor asks you to join the committee. It turns out the committee is delighted to have you.",
+            "description": "Politely, firmly and with lots of describing words.",
+            "critical_success": "Your letter is printed in full on the front page, and the editor asks you to join the group that runs the newsletter. It turns out they are delighted to have you.",
             "success": "Your reply is printed and the committee sends a very nice apology, with a small gift of biscuits.",
             "mild_success": "Your letter is printed in a smaller font, below an advert for a window cleaner. It is a fair outcome.",
             "mild_failure": "Your reply is acknowledged with a card that says 'noted'. The word is underlined twice.",
@@ -66,12 +64,12 @@ EVENT = {
         {
             "label": "Go to the next meeting",
             "description": "In the village hall, with a plastic cup of squash.",
-            "critical_success": "You are a hit. The committee elects you Deputy Treasurer by acclamation and nobody mentions the bin again.",
-            "success": "You sit through the agenda, speak up once and are applauded. A kind woman gives you a Victoria sponge.",
+            "critical_success": "You are a great success. Everyone votes at once to make you Deputy Treasurer, and nobody mentions the bin again.",
+            "success": "You sit through the meeting, speak up once and everyone claps. A kind woman gives you a sponge cake.",
             "mild_success": "The meeting is long and mostly about the suspicious vans. You leave with a leaflet and a mild headache.",
-            "mild_failure": "The minutes of the last meeting take forty minutes to read. You doze and are noted as 'disengaged'.",
+            "mild_failure": "Reading out the notes from the last meeting takes forty minutes. You fall asleep, and they write down that you were 'not interested'.",
             "failure": "You are given the job of delivering the next newsletter. It is a lot of letterboxes.",
-            "critical_failure": "You are elected Chair by mistake. The next three years stretch out before you like an agenda.",
+            "critical_failure": "You are made the leader of the group by mistake. Three long years of meetings lie ahead of you.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "+S"},
         },
@@ -90,13 +88,13 @@ EVENT = {
         {
             "label": "Use it to line a cat tray",
             "key": "use_it_to_line_the_cat_tray",
-            "description": "You're minding next door's cat. The newsletter's final resting place.",
+            "description": "You're looking after next door's cat. The newsletter can go in its toilet tray.",
             "critical_success": "The cat uses it with huge dignity. You feel it is the highest purpose that newsletter will ever serve.",
             "success": "It is very absorbent, and you feel a small, wicked joy. The cat seems to approve.",
             "mild_success": "You use page three only. It feels sensible and slightly mean.",
-            "mild_failure": "You are spotted taking the tray out to the bin. The committee secretary is walking past with a clipboard.",
+            "mild_failure": "You are seen taking the cat's tray out to the bin. The group's secretary is walking past with a clipboard.",
             "failure": "The cat sits on page one and gives the front-page van a long and thoughtful look.",
-            "critical_failure": "Your cat-tray habits are reported in the next issue, under 'Matters of Concern'. It has a photo.",
+            "critical_failure": "What you did with the newsletter is reported in the next one, under 'Worrying Things'. It has a photo.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "social": "-XS"},
         },

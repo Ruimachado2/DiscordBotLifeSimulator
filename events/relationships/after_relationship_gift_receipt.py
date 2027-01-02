@@ -23,7 +23,7 @@ EVENT = {
     ],
     "conditions": {"partner": ["dating", "married"]},
     "title": "A Nose for the Occasion",
-    "description": "Word of you in **the reindeer jumper with the light-up nose** has got round, and you're in demand. The carol singers have lost their lantern, and their leader is looking thoughtfully at your chest.",
+    "description": "Everyone has heard about you in **the reindeer jumper with the light-up nose**, and now people want you. The carol singers have lost their lantern, and their leader is looking thoughtfully at your chest.",
     "options": [
         {
             "label": "Lead the carols",
@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "You light the way, mostly for yourself.",
             "mild_failure": "The nose flashes in time with nothing.",
             "failure": "The battery dies in the darkest bit of the lane.",
-            "critical_failure": "The nose shorts out mid-descant and you sing the rest slightly smoking.",
+            "critical_failure": "The nose breaks with a spark while you're hitting a high note, and you sing the rest slightly smoking.",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+S", "health": "-XS"},
             "money_gained": {"critical_success": "+S"},

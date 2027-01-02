@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Buy something instead",
-            "description": "Support them quietly",
+            "description": "Help them quietly",
             "critical_success": "You choose the ugliest saucer with such humility that they give it you free, with a slice of plain cake.",
             "success": "You pay a few coins for a chipped mug and all is forgiven.",
             "mild_success": "You buy a lidless teapot. She looks only slightly pained.",

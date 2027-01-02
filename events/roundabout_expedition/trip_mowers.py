@@ -13,7 +13,7 @@
 EVENT = {
     "id": "trip_mowers",
     "title": "The 1983 Mowing Team",
-    "description": "There's a small shed with a council crest on the door. Outside it, three men in overalls are sitting on upturned buckets. Their mower has a tree growing through it.\n\n'Morning,' says the oldest. 'You'll be the relief.'\n\nThey've been on their tea break since 1983. Nobody has come to tell them it's over, and they aren't about to break the rules.",
+    "description": "There's a small shed with a council crest on the door. Outside it, three men in overalls are sitting on upside-down buckets. Their mower has a tree growing through it.\n\n'Morning,' says the oldest. 'You've come to take over from us.'\n\nThey've been on their tea break since 1983. Nobody has come to tell them it's over, and they aren't about to break the rules.",
     "followup_only": True,
     "faction": "council",
     "after": {
@@ -55,7 +55,7 @@ EVENT = {
                     "trip_sandwiches",
                 ],
             },
-            "critical_success": "They weep, and one of them recites the filling. You're given a key. It doesn't fit anything. You're to have it all the same.",
+            "critical_success": "They weep, and one of them says the name of the filling as if it's a poem. You're given a key. It doesn't fit anything. You're to have it all the same.",
             "success": "They wrap one up for later, and take you to the path, and tell you to wipe your feet.",
             "mild_success": "They chew for a while. 'It's that way,' says the oldest. 'Mind the edges.'",
             "mild_failure": "They eat the lot and nod off. You try to guess the path, and don't.",
@@ -136,13 +136,14 @@ EVENT = {
             },
         },
         {
-            "label": "Sign the relief form",
-            "description": "You're the relief. It says so here.",
+            "label": "Sign to take over",
+            "key": "sign_the_relief_form",
+            "description": "You're taking over. It says so here.",
             "conduct": "shifty",
             "critical_success": "They shake your hand and ask whether they can stay on as volunteers. You sign for that too. The path was behind the shed all along.",
             "success": "They're delighted. They hand over the shed, the path and forty years of notes about grass.",
             "mild_success": "They salute, put down their mugs and point at the path. They don't actually leave.",
-            "mild_failure": "You've signed in the box marked 'mower'. They'll need that back before you can go anywhere, and you miss the light.",
+            "mild_failure": "You've signed in the box marked 'mower'. They'll need that back before you can go anywhere, and by then it's too dark.",
             "failure": "They check your signature against a list. It's a short list. You're asked to leave by the way you came.",
             "critical_failure": "You sign it, and are now the 1983 mowing team. It takes you a day and a night to resign, in triplicate, by which time you're back at the kerb.",
             "checks": {
@@ -165,11 +166,11 @@ EVENT = {
         },
         {
             "label": "Just walk past, whistling",
-            "description": "You're on a schedule. So were they.",
+            "description": "You're in a hurry. So were they, once.",
             "critical_success": "They think you're an inspector, and stand up very straight. The youngest runs ahead to open the gate.",
             "success": "You're past before they've put down their mugs. The path goes on, and it's mown.",
             "mild_success": "They let you go by. 'New people,' says one, and shakes his head.",
-            "mild_failure": "They all start whistling too, in a round. You lose the tune, and then the path.",
+            "mild_failure": "They all start whistling too, one after another, like a song. You lose the tune, and then the path.",
             "failure": "'Oi,' says the oldest. It's a very strong 'oi'. You've run back to the road before you can stop.",
             "critical_failure": "You whistle the one tune that means 'back to work'. There's a scuffle, and when it's over you're facing the wrong way.",
             "checks": {

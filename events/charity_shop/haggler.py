@@ -8,17 +8,18 @@
 EVENT = {
     "id": "thrift_haggler",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The Woman Who Haggles",
-    "description": "You're minding the charity shop when a small woman in a plastic rain hat offers you ten pence for a fifteen-pound lamp. She has brought a flask. She has time.",
+    "title": "The Woman Who Argues Prices",
+    "description": "You're looking after the charity shop when a small woman in a plastic rain hat offers you ten pence for a fifteen-pound lamp. She has brought a flask. She has lots of time.",
     "options": [
         {
-            "label": "Hold your ground",
-            "description": "It's for the hospice, madam.",
-            "critical_success": "She gives the hospice double out of sheer respect and tells the whole town you're a force of nature.",
-            "success": "Fifteen pounds, in full. She nods as if a great match has ended.",
+            "label": "Don't lower the price",
+            "key": "hold_your_ground",
+            "description": "The money goes to the hospice, madam.",
+            "critical_success": "She gives the hospice double, out of pure respect, and tells the whole town you're very strong-willed.",
+            "success": "Fifteen pounds, the full price. She nods as if a great match has ended.",
             "mild_success": "You settle on twelve pounds and a mint.",
             "mild_failure": "After an hour you take eight and feel personally defeated.",
-            "failure": "You hold firm so long she reports you for rudeness.",
+            "failure": "You refuse to move for so long that she complains you're rude.",
             "critical_failure": "She leaves with the lamp, two vases and your stool, for ten pence, and you make up the difference.",
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": 20},
@@ -37,16 +38,17 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've beaten that sticking till, so a rain hat holds no fear. Fifteen pounds, in full.",
+                    "success": "You've beaten that sticking till, so a woman in a rain hat doesn't scare you. Fifteen pounds, the full price.",
                 }
             ],
         },
         {
-            "label": "Out-haggle her",
+            "label": "Argue back harder",
+            "key": "out_haggle_her",
             "description": "Start at forty pounds.",
             "critical_success": "You end at fifty and she buys you lunch to learn how you did it.",
             "success": "She comes down to fifteen believing she's won. Flawless.",
-            "mild_success": "You meet in the middle and both claim victory.",
+            "mild_success": "You meet in the middle and you both say you won.",
             "mild_failure": "You get muddled and start arguing for her price, though you stop just in time.",
             "failure": "She's been doing this since before you were born, and it shows.",
             "critical_failure": "You end by paying her to take the lamp away.",

@@ -59,7 +59,7 @@ EVENT = {
             "critical_success": "It gives one last bubble, settles quietly and leaves the pan shining.",
             "success": "You tip it on the compost, and the roses have never looked better.",
             "mild_success": "It goes, but the lid still twitches now and then.",
-            "mild_failure": "It clings to the pan like a limpet.",
+            "mild_failure": "It sticks to the pan and will not let go.",
             "failure": "You feel oddly guilty all day.",
             "critical_failure": "It hisses, spits and takes the finish off the pan, which needs replacing.",
             "effects": {"stress": "-M"},

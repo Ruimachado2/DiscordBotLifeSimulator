@@ -10,8 +10,7 @@ EVENT = {
     "stages": ["adult", "senior"],
     "title": "The Vacuum With a Map",
     "description": (
-        "A robot vacuum has followed you home. It speaks like a fussy cleaner, has already "
-        "drawn a map of your ankles and says it has never seen skirting like it."
+        "A robot vacuum has followed you home. It speaks like a fussy cleaner, has already drawn a map of your ankles and says it has never seen skirting boards like yours."
     ),
     "options": [
         {
@@ -56,7 +55,7 @@ EVENT = {
         {
             "label": "Show it the door",
             "description": "Politely.",
-            "critical_success": "It leaves you a reference, glowing, and a tin of its best polish.",
+            "critical_success": "It leaves you a wonderful letter of praise and a tin of its best polish.",
             "success": "It goes, sniffing. The crumbs are yours again.",
             "mild_success": "It goes, but only as far as the step.",
             "mild_failure": "It comes back in through the cat flap of a house that has no cat flap.",

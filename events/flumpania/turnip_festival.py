@@ -15,7 +15,7 @@ EVENT = {
             "success": "Your carving of a goat takes second place. The goat it's modelled on is furious, but the judges love it.",
             "mild_success": "Your turnip owl gets an honourable mention and a ribbon. The ribbon is also a turnip.",
             "mild_failure": "Your carving is meant to be a castle. Judges think it's a potato. In Flumpania, that's an insult to both.",
-            "failure": "You carve a turnip into a turnip. The judges say it's 'derivative'. You're asked to stand at the back.",
+            "failure": "You carve a turnip into a turnip. The judges say it's 'just a copy'. You're asked to stand at the back.",
             "critical_failure": "The carving knife slips and you carve a small chunk out of your thumb. The turnip is unharmed. It wins a prize.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -38,7 +38,7 @@ EVENT = {
                         ]
                     },
                     "success": "The pumpkin was good practice. Your goat takes second place and the real goat is furious.",
-                    "failure": "You won with a pumpkin once. A turnip is not a pumpkin, and the judges say 'derivative'.",
+                    "failure": "You won with a pumpkin once. A turnip is not a pumpkin, and the judges say 'just a copy'.",
                 },
             ],
         },

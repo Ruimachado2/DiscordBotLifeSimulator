@@ -7,8 +7,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Timetable Lottery",
     "description": (
-        "The new timetable has arrived, and it is a work of fiction. You are apparently in two classrooms at once on Tuesday, and Thursday afternoon is just a picture of a sandwich.\n\n"
-        "Nobody can explain it. The office says to 'follow the spirit of it'."
+        "The new timetable has arrived, and it is completely made up. You are apparently in two classrooms at once on Tuesday, and Thursday afternoon is just a picture of a sandwich.\n\nNobody can explain it. The office says to 'follow the spirit of it'."
     ),
     "options": [
         {

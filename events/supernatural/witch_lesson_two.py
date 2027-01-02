@@ -23,7 +23,7 @@ EVENT = {
             "label": "Learn the Latin",
             "description": "Amo, amas, a runner bean.",
             "critical_success": "The beans climb a full storey to hear you better. The witch wipes away a proud tear.",
-            "success": "You get through a whole sentence. The beans perk up noticeably.",
+            "success": "You get through a whole sentence. The beans look much happier.",
             "mild_success": "One bean perks up. The rest are being polite.",
             "mild_failure": "You accidentally call the beans 'small tables'. They take it well enough.",
             "failure": "Your grammar is so bad the beans grow downwards.",

@@ -73,7 +73,7 @@ EVENT = {
             "critical_success": "Weeks later, the goldfish sends a postcard from the Atlantic. It's doing brilliantly and has a girlfriend.",
             "success": "You whisper 'good luck' and pull the plug. You choose to believe it made it.",
             "mild_success": "The goldfish goes down, then comes back up the next morning, waves, and goes down again.",
-            "mild_failure": "The goldfish gets stuck in the U-bend. A plumber has to be called. It's very awkward.",
+            "mild_failure": "The goldfish gets stuck in the pipe under the sink. A plumber has to be called. It's very awkward.",
             "failure": "{pet} watches you do it and never fully trusts you again.",
             "critical_failure": "The goldfish comes back up the toilet three days later, larger and angrier.",
             "checks": {"stress": -1},

@@ -15,7 +15,7 @@ EVENT = {
     },
     "once": True,
     "title": "A Tuba at the Bandstand",
-    "description": "The small round man with enormous lungs is back. His band plays the bandstand on Sunday, his second tuba has a cold, and he says you're the only other person he's heard get through most of a tune in a hallway.",
+    "description": "The small round man with enormous lungs is back. His band plays in the park on Sunday, his second tuba player has a cold, and he says you're the only other person he's heard get through most of a tune in a hallway.",
     "options": [
         {
             "label": "Play the solo",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_success": "You turn them so elegantly that the conductor offers you a biscuit from his own tin.",
             "success": "Every page on time. Nobody notices, which is the point.",
             "mild_success": "You turn two at once, only once.",
-            "mild_failure": "The wind takes the middle eight.",
+            "mild_failure": "The wind takes the middle page of the music.",
             "failure": "You drop the lot in the duck pond.",
             "critical_failure": "The band plays another tune entirely, at you.",
             "effects": {"intelligence": "+S", "social": "+S"},

@@ -31,7 +31,7 @@ EVENT = {
             "success": "A modest fee and a little local fame.",
             "mild_success": "It's printed very small, by the corn plasters.",
             "mild_failure": "Your face has been stretched to fit a bus shelter.",
-            "failure": "Children point and hoot.",
+            "failure": "Children point and laugh.",
             "critical_failure": "They add flies, peeling skin and your full name.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},

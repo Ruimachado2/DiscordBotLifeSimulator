@@ -20,10 +20,10 @@ EVENT = {
     "options": [
         {
             "label": "Put the headset back on",
-            "description": "A champion, on paper.",
+            "description": "You're a champion, officially.",
             "critical_success": "You actually hit something. Nana is so proud she splits the sponsor money down the middle.",
             "success": "You hide in a bush for the whole match while Nana wins it. Flawless teamwork.",
-            "mild_success": "You win on points. Nana blames the lag for your half.",
+            "mild_success": "You win on points. Nana says your bad half was the internet's fault.",
             "mild_failure": "You walk into the same wall nine times.",
             "failure": "You blow yourself up in the first minute. GrandpaGrenade replays it, slowly.",
             "critical_failure": "You unplug Nana by accident at match point. She does not speak for a long while.",
@@ -48,7 +48,7 @@ EVENT = {
             "label": "Make peace with GrandpaGrenade",
             "description": "He might just be lonely.",
             "critical_success": "He is. By the end of the evening he and Nana are a doubles team and you're invited to the party.",
-            "success": "He agrees to a friendly, and sends you a very old toffee.",
+            "success": "He agrees to a friendly game, and sends you a very old toffee.",
             "mild_success": "He agrees to stop posting before breakfast.",
             "mild_failure": "He talks about his hip for an hour.",
             "failure": "He screenshots your message and Nana sees it. Traitor.",

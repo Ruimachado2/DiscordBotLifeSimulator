@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Hide at Dawn",
-    "description": "Birdwatching has been doing you good. Now the little bird club wants you to **join their dawn count** out on the marsh.",
+    "description": "Birdwatching has been doing you good. Now the little bird club wants you to **help them count birds at sunrise** out on the marsh.",
     "options": [
         {
             "label": "Count with care",
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Make the bacon rolls",
             "description": "Feed the watchers",
-            "critical_success": "Your rolls become a club legend, and the whip-round leaves you well ahead.",
+            "critical_success": "Your rolls become famous in the club, and they collect so much money for you that you're well ahead.",
             "success": "Warm rolls, warm thanks and new friends.",
             "mild_success": "They're good, if a bit crispy.",
             "mild_failure": "The smell attracts every gull in the county.",
@@ -52,7 +52,7 @@ EVENT = {
             "label": "Wander off on your own",
             "description": "Follow something feathery",
             "critical_success": "You walk for miles, feel wonderful and see a sunrise worth all the followers in the world.",
-            "success": "A long, happy ramble.",
+            "success": "A long, happy walk.",
             "mild_success": "A pleasant stroll, wet at the ankles.",
             "mild_failure": "You follow a crisp packet.",
             "failure": "You sink to the knees and leave a boot behind.",

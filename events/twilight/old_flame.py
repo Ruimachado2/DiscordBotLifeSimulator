@@ -15,10 +15,7 @@ EVENT = {
     "once": True,
     "title": "A Letter from {ex}",
     "description": (
-        "A letter arrives in handwriting you'd know anywhere. It's from {ex}. "
-        '"We\'re both getting on," it says. "I\'d like to see you, once, '
-        "before one of us can't.\" There's a café address and a date.\n\n"
-        "You read it twice, standing up."
+        "A letter arrives in handwriting you'd know anywhere. It's from {ex}. \"We're both getting old,\" it says. \"I'd like to see you, once, before one of us can't.\" There's a café address and a date.\n\nYou read it twice, standing up."
     ),
     "options": [
         {

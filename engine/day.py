@@ -38,7 +38,12 @@ from .cast import apply_cast_changes, sync_cast
 from .chains import book_chain_events
 from .conditional_stats import inactive_stats
 from .conduct import note_conduct
-from .consequences import event_cause, note_link, record_day_causes
+from .consequences import (
+    event_cause,
+    note_link,
+    record_aftermath_causes,
+    record_day_causes,
+)
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
@@ -210,6 +215,7 @@ def play_day(
     report["place_news"] += send_home_if_stranded(database.get_character())
 
     _new_day(report)
+    record_aftermath_causes(report)
 
     # Players' blessings and curses wear off, or a natural 20 breaks the curses.
     if report["character_after"]["alive"]:

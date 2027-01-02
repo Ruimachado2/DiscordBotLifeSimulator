@@ -9,10 +9,7 @@ EVENT = {
     "id": "hench_clumsy",
     "title": "{hench} Fell Over Something That Wasn't There",
     "description": (
-        "{hench} is meant to be good at taking the fall, but today they took it "
-        "down the stairs, into the recycling and through a hedge, and nothing had "
-        "even gone wrong yet. They're lying on the lawn, waving.\n\n"
-        "'I'm fine,' says {hench}, to a garden gnome."
+        "{hench} is meant to take the fall for you, but today they just fell: down the stairs, into the recycling and through a hedge, and nothing had even gone wrong yet. They're lying on the lawn, waving.\n\n'I'm fine,' says {hench}, to a garden gnome."
     ),
     "conditions": {"flags": ["has_henchperson"]},
     "options": [
@@ -21,13 +18,13 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["juggling"]},
                     "success": "You teach {hench} to juggle first, to sort out the balance. It works, and {hench} has never been prouder. More loyal.",
-                    "failure": "You start them on juggling. {hench} takes the fall for all three balls. Less loyal.",
+                    "failure": "You start them on juggling. {hench} takes the blame for all three dropped balls. Less loyal.",
                 }
             ],
             "label": "Train them yourself",
             "description": "Falling properly is a skill. You'll teach it, on cushions.",
             "critical_success": "After an afternoon on the cushions, {hench} can fall down a staircase like a leaf on the wind. You're both oddly fitter. Much more loyal.",
-            "success": "{hench} learns to tuck and roll. You learn too, by accident. More loyal.",
+            "success": "{hench} learns to curl up and roll. You learn too, by accident. More loyal.",
             "mild_success": "{hench} gets the hang of rolling, mostly to the left. More loyal.",
             "mild_failure": "You demonstrate a fall and get it wrong. {hench} laughs until they cry. Less loyal, and you're bruised.",
             "failure": "You both fall off the sofa at the same time and argue about whose fault it was. Less loyal.",
@@ -43,7 +40,7 @@ EVENT = {
             "description": "There's an evening course at the college. It has a minibus.",
             "critical_success": "{hench} comes top of the class and is given a small trophy shaped like someone falling over. They dedicate it to you. More loyal.",
             "success": "{hench} passes with a merit and comes back with a certificate and a new confidence. More loyal.",
-            "mild_success": "{hench} scrapes a pass. The certificate is laminated anyway. More loyal.",
+            "mild_success": "{hench} only just passes. The certificate is laminated anyway. More loyal.",
             "mild_failure": "{hench} spends the course flirting with the instructor and learns nothing. Less loyal to you, more loyal to them.",
             "failure": "{hench} drops out after the first night and keeps the minibus money. Less loyal.",
             "critical_failure": "{hench} is expelled for falling on the headmaster. They blame your references. Less loyal.",
@@ -71,7 +68,7 @@ EVENT = {
             "label": "Let them go, gently",
             "description": "Some people just aren't meant to fall for a living.",
             "critical_success": "{hench} takes it well and becomes a stunt double for a soap opera. They send you a signed photo. No more wages.",
-            "success": "{hench} hands in their helmet and leaves with dignity, tripping only once on the step. No more wages.",
+            "success": "{hench} gives back their helmet and leaves with dignity, tripping only once on the step. No more wages.",
             "mild_success": "{hench} leaves, but falls over the gate on the way out. You wave. No more wages.",
             "mild_failure": "{hench} leaves in tears and tells everyone you sacked them for being hurt.",
             "failure": "{hench} leaves and trips on purpose outside your house so the neighbours think you pushed them.",

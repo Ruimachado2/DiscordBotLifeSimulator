@@ -16,13 +16,13 @@ EVENT = {
     "options": [
         {
             "label": "Hunt down the perfect gift",
-            "description": "Research. Spreadsheets. Light stalking.",
+            "description": "Research. Lists. A little spying.",
             "critical_success": "You discover they secretly collect tiny ceramic owls and find a rare one in a charity shop. They open it, gasp and hug you for a full minute. You are now best friends.",
-            "success": "Your thoughtful gift lands perfectly. They beam, everyone else's presents look lazy by comparison and you glow with festive pride.",
+            "success": "Your thoughtful gift is just right. They beam, everyone else's presents look lazy by comparison and you glow with festive pride.",
             "mild_success": "Your gift is nice, though they already have three of them. They thank you warmly and say 'you can never have too many'.",
             "mild_failure": "You spend weeks researching and buy them a book about trains. They're terrified of trains. They smile bravely.",
             "failure": "You get so carried away you go well over the spending limit. The organiser gives you a lecture about fairness in front of everyone.",
-            "critical_failure": "Your research is so thorough that they spot you going through their bins. You give them a lovely scarf. They give you a restraining look.",
+            "critical_failure": "Your research is so thorough that they spot you going through their bins. You give them a lovely scarf. They give you a look that says 'stay away from me'.",
             "critical_success_sets": {"flags": ["best_friend"]},
             "text_variants": [
                 {
@@ -38,11 +38,11 @@ EVENT = {
             "label": "Regift something from the cupboard",
             "description": "Nobody will ever know. Probably.",
             "critical_success": "You regift a dusty box of fancy chocolates and it turns out to be their favourite brand, discontinued years ago. They declare it the best present they've ever received.",
-            "success": "The bath salts you got last year go down a treat. Nobody suspects a thing, and you've saved yourself a trip to the shops.",
+            "success": "The bath salts you got last year are a big hit. Nobody suspects a thing, and you've saved yourself a trip to the shops.",
             "mild_success": "The regift is fine, but you forgot to remove the gift tag. You quickly cross out your name and write 'Love, Santa'.",
             "mild_failure": "You regift a candle. It's the candle they gave you last year. They recognise it immediately.",
             "failure": "You regift a scented candle without checking it. Opening it reveals a card saying 'To you, from Auntie Pam. Happy Christmas 2019'.",
-            "critical_failure": "You regift a present that was itself a regift, which was originally from them. The whole party works out the cycle in real time. It is a long silence.",
+            "critical_failure": "You regift a present that was itself a regift, which was originally from them. The whole party works out what has happened. It is a long silence.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-M"},

@@ -31,7 +31,7 @@ EVENT = {
             "success": "A soft, lovely road. Even the show-offs are pleased.",
             "mild_success": "About half the street joins in.",
             "mild_failure": "You run out of jam jars.",
-            "failure": "The wind has other plans.",
+            "failure": "It's far too windy.",
             "critical_failure": "A lantern sets light to a hedge, and it's a good hedge.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Sell lanterns on the gate",
-            "description": "A cottage industry",
+            "description": "A little home business",
             "critical_success": "They sell out in an hour, and there's a waiting list.",
             "success": "A tidy little profit.",
             "mild_success": "You sell three and give away one.",
@@ -60,7 +60,7 @@ EVENT = {
         {
             "label": "Keep yours the only one",
             "description": "Some things aren't shared",
-            "critical_success": "Yours is the calm spot in a blaze of bulbs, and you sit by it feeling wholly at peace.",
+            "critical_success": "Yours is a calm little spot among all the bright bulbs, and you sit by it feeling completely at peace.",
             "success": "One lantern, one quiet evening.",
             "mild_success": "It's peaceful, apart from the glare next door.",
             "mild_failure": "They put a floodlight beside it.",

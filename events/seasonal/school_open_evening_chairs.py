@@ -7,10 +7,7 @@ EVENT = {
     "conditions": {"children": {"min": 1}},
     "title": "The Tiny Chair",
     "description": (
-        "It's the new term's open evening. The teacher has put out chairs for the grown-ups. "
-        "They are the size of shoeboxes, in cheerful colours, and a lot of other parents "
-        "have somehow already folded into them.\n\n"
-        "You have to sit through twenty minutes of 'learning journeys'."
+        "It's the new term's open evening. The teacher has put out chairs for the grown-ups. They are the size of shoeboxes, in cheerful colours, and a lot of other parents have somehow already folded into them.\n\nYou have to sit through a twenty-minute talk about 'learning journeys'."
     ),
     "options": [
         {
@@ -31,7 +28,7 @@ EVENT = {
             "description": "Lean on the radiator like a professional.",
             "critical_success": "Standing at the back, you meet the one other sensible parent. You swap numbers and agree to rescue each other from the next meeting.",
             "success": "You hear everything, your back stays happy and the radiator is warm. You feel quietly clever.",
-            "mild_success": "You get most of the talk, though you feel a bit like a bouncer.",
+            "mild_success": "You get most of the talk, though you feel a bit like a guard at a nightclub door.",
             "mild_failure": "The teacher asks you to 'join the circle'. You stay by the wall and nod bravely.",
             "failure": "The radiator is hot. You discover this slowly, then very quickly, in front of everyone.",
             "critical_failure": "You lean on a display of papier-mache planets and Saturn falls on your head in front of the head teacher.",
@@ -41,7 +38,7 @@ EVENT = {
         },
         {
             "label": "Ask a bold question",
-            "description": "About homework. In a voice.",
+            "description": "About homework. In a loud voice.",
             "critical_success": "Your question is so good the teacher says 'finally' and promises to change the homework. The room claps and you're now a legend.",
             "success": "Your point about homework gets a murmur of agreement and a promise that it'll be 'looked at'.",
             "mild_success": "The teacher answers carefully and politely. Nothing changes, but you feel brave.",

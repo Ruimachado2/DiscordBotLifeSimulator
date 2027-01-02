@@ -22,7 +22,7 @@ EVENT = {
             "success": "It accepts, eats and leaves. You feel forgiven.",
             "mild_success": "It takes the chips but leaves the paper, as a reminder.",
             "mild_failure": "It eats the chips and stays for more.",
-            "failure": "Too little, too late. It screams at the window until the street complains.",
+            "failure": "It is too late for that. It screams at the window until the street complains.",
             "critical_failure": "It gets in. It gets into everything, and breaks most of it.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Draw the curtains",
             "description": "No gull, no problem.",
-            "critical_success": "You have a long, dim, lovely nap and the gull gets bored and takes up with next door.",
+            "critical_success": "You have a long, dim, lovely nap and the gull gets bored and goes to bother the neighbours.",
             "success": "Eventually it gives up.",
             "mild_success": "It taps for a while, then less.",
             "mild_failure": "You can see its shadow. It can see that you can.",

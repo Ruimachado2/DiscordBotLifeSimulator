@@ -67,8 +67,7 @@ EVENT = {
                     },
                     "success": "'For my coach? Anything.' It drops its voice and tells you to try platform "
                     "one. It's right.",
-                    "failure": "It wants to practise the engineering works on you first. All trains wait "
-                    "until it has finished.",
+                    "failure": "It wants to practise the railway repair notices on you first. All trains wait until it has finished.",
                 }
             ],
         },
@@ -80,7 +79,7 @@ EVENT = {
             "mild_success": "You get there on foot, chilly but private.",
             "mild_failure": "You get there on foot, frozen.",
             "failure": "You leave the coat on a bench and it's gone when you go back.",
-            "critical_failure": "The announcer broadcasts that you've abandoned a coat. Police, sniffer dog, the lot, and the coat is never returned.",
+            "critical_failure": "The announcer tells everyone you've left a coat behind. Police, sniffer dog, everything, and you never get the coat back.",
             "difficulty": "easy",
             "checks": {
                 "fitness": 1,

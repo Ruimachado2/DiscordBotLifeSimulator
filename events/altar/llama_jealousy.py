@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Suggest there's room for two",
             "description": "You're a grown-up. So is she, probably.",
-            "critical_failure": "She withdraws her favour with a slam you feel in your teeth.",
+            "critical_failure": "She stops liking you, with a bang that you can feel in your teeth.",
             "failure": "She goes very quiet and your shoelaces knot themselves.",
             "mild_failure": "She'll think about it. Thinking is loud.",
             "mild_success": "She allows the llama on Tuesdays.",

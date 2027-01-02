@@ -12,7 +12,7 @@ EVENT = {
             "critical_success": "You beat it by a full minute, lounging at the stop as it pulls in, and the whole top deck applauds.",
             "success": "You arrive just as the doors open.",
             "mild_success": "You arrive as they shut, and he relents.",
-            "mild_failure": "You get halfway and develop a stitch.",
+            "mild_failure": "You get halfway and get a sharp pain in your side.",
             "failure": "You slip on the grass by the pond.",
             "critical_failure": "You go in the pond, completely, in view of the bus, which has stopped to watch.",
             "checks": {"fitness": 1, "stress": -1},

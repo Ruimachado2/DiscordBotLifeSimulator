@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Ring with the answer",
             "description": "Do the sum carefully.",
-            "critical_success": "Right, and the only caller. You win the entire prize cupboard, which has a very proper sum of money in it.",
+            "critical_success": "Right, and the only caller. You win the whole prize cupboard, which has a good sum of money in it.",
             "success": "Eighty. Correct. A tin of shortbread is yours.",
             "mild_success": "Right answer, but you've woken yourself up completely.",
             "mild_failure": "You say a hundred and sixty. There's a pause.",
@@ -57,7 +57,7 @@ EVENT = {
             "success": "Off you drop. Refreshed by morning.",
             "mild_success": "You doze, muttering 'eighty'.",
             "mild_failure": "The question goes round your head till dawn.",
-            "failure": "You wake to hear that the prize rolled over to nobody.",
+            "failure": "You wake to hear that nobody won the prize.",
             "critical_failure": "You dream of legs.",
             "difficulty": "easy",
             "effects": {
@@ -70,11 +70,11 @@ EVENT = {
         },
         {
             "label": "Keep the presenter company",
-            "description": "They sound low.",
+            "description": "They sound sad.",
             "critical_success": "You chat till sunrise. They say you saved the night, and they never forget it.",
             "success": "A kind, quiet chat that does you both good.",
             "mild_success": "Nice, though they cry about the jingle.",
-            "mild_failure": "They tell you about their verruca.",
+            "mild_failure": "They tell you about the painful wart on their foot.",
             "failure": "You're still on the line at breakfast and useless all day.",
             "critical_failure": "They ask to stay at yours.",
             "checks": {

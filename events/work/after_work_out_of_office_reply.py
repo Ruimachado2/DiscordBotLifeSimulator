@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "IT Calls in a Favour",
-    "description": "IT proved that **you typed that out of office yourself**, and they haven't forgotten who got the blame. The message arrives: 'You owe us. Our quiz team is one short. Tonight.'",
+    "description": "IT proved that **you typed that out of office yourself**, and they haven't forgotten who got the blame. The message arrives: 'You owe us. Our quiz team needs one more person. Tonight.'",
     "options": [
         {
             "label": "Join the quiz team",
@@ -64,12 +64,12 @@ EVENT = {
         {
             "label": "Say your reply is automatic",
             "description": "'I am away and intend to stay away.'",
-            "critical_success": "They laugh so much that all is forgiven, and they send round a hat for your holiday.",
-            "success": "They respect the callback. You're off the hook.",
+            "critical_success": "They laugh so much that all is forgiven, and they collect money for your holiday.",
+            "success": "They enjoy the joke. You're free to go.",
             "mild_success": "They give you until next week.",
             "mild_failure": "They trace you to your sofa.",
             "failure": "They arrive with the quiz sheet.",
-            "critical_failure": "They reply-all to everyone you've ever emailed, with the beach.",
+            "critical_failure": "They reply to everyone you've ever emailed, with the beach picture.",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "checks": {"social": 1},

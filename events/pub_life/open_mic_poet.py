@@ -13,7 +13,7 @@ EVENT = {
             "success": "Warm applause.",
             "mild_success": "Scattered applause.",
             "mild_failure": "You forget the second line.",
-            "failure": "You rhyme orange with porridge and pay for it socially.",
+            "failure": "You try to rhyme orange with porridge, and people treat you differently afterwards.",
             "critical_failure": "Your verse about the landlord gets you charged double all night.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

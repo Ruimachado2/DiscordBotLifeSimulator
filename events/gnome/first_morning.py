@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Try to move your eyebrows",
             "description": "Start small.",
-            "critical_success": "You waggle both at a pigeon. The pigeon tells the others.",
+            "critical_success": "You wiggle both at a pigeon. The pigeon tells the others.",
             "success": "Up. Down. It takes an hour, but it's a start.",
             "mild_success": "The left one goes up. It won't come down again, so you look interested in everything.",
             "mild_failure": "You're nearly certain one of them twitched. It was an ant.",

@@ -24,8 +24,8 @@ EVENT = {
     "options": [
         {
             "label": "Take it to heart",
-            "description": "Be as plain as porridge",
-            "critical_success": "You are so magnificently dull that the elder has to sit down. You've never felt so rested.",
+            "description": "Be as plain as you can",
+            "critical_success": "You are so wonderfully boring that the elder has to sit down. You've never felt so rested.",
             "success": "You pass with a modest nod.",
             "mild_success": "You pass, apart from your socks, which have a stripe.",
             "mild_failure": "You're too keen. Keenness is flashy.",
@@ -47,7 +47,7 @@ EVENT = {
             "success": "He hears you out and admits paprika has its place.",
             "mild_success": "He agrees, but only if nobody's watching.",
             "mild_failure": "He reads you the leaflet, slowly, both sides.",
-            "failure": "He marks you down as 'flamboyant'.",
+            "failure": "He writes you down as 'too showy'.",
             "critical_failure": "Your demonstration catches light and takes the leaflet and a tea towel with it.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -61,7 +61,7 @@ EVENT = {
             "label": "Pretend to be out",
             "description": "Lights off, behind the sofa",
             "critical_success": "He leaves a very plain cake on the step, and it's the best thing you've eaten all week.",
-            "success": "He goes away, none the wiser.",
+            "success": "He goes away without finding out.",
             "mild_success": "He goes, but leaves the cardigan for you to wear.",
             "mild_failure": "He waits on the step, humming.",
             "failure": "You sneeze behind the sofa.",

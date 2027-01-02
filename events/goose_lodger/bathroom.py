@@ -31,7 +31,7 @@ EVENT = {
             "description": "It has to come out some time.",
             "critical_success": "It comes out so pleased with your manners that it leaves you a coin it found down the plughole.",
             "success": "It comes out after a while and there's still a bit of warm water. A win.",
-            "mild_success": "You wash at the kitchen sink. It's fine. It's character-building.",
+            "mild_success": "You wash at the kitchen sink. It's fine. It's probably good for you.",
             "mild_failure": "You wait until bedtime and go to bed unwashed.",
             "failure": "You wait so long that people start to comment on the smell. Yours.",
             "critical_failure": "You fall asleep outside the door. The goose steps on your face on the way out.",

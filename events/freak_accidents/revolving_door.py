@@ -4,10 +4,7 @@ EVENT = {
     "id": "freak_revolving_door",
     "title": "Round and Round",
     "description": (
-        "The revolving door at the bank has had a software update. It now goes round "
-        "considerably faster than it used to, and it doesn't seem to want to stop. {name} "
-        "has been inside it for six full turns.\n\n"
-        "The bank staff are waving through the glass. Every time you pass, they wave again."
+        "The revolving door at the bank has had a software update. It now goes round much faster than before, and it doesn't seem to want to stop. {name} has been inside it for six full turns.\n\nThe bank staff are waving through the glass. Every time you pass, they wave again."
     ),
     "options": [
         {

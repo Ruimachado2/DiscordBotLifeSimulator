@@ -19,10 +19,10 @@ EVENT = {
     "options": [
         {
             "label": "Hear both sides",
-            "description": "Sit on the step like a magistrate.",
+            "description": "Sit on the step like a judge.",
             "critical_success": "Your judgment on custard is so wise that the whole street applauds and fills your lap with coins.",
             "success": "Both sides accept the ruling and take a bow.",
-            "mild_success": "The custard is split. Nobody is thrilled.",
+            "mild_success": "The custard is shared out. Nobody is thrilled.",
             "mild_failure": "The policeman puppet will not stop interrupting.",
             "failure": "You are hit with a very small stick.",
             "critical_failure": "Both puppets turn on you for a whole second act.",
@@ -48,7 +48,7 @@ EVENT = {
             "description": "It is nearly teatime.",
             "critical_success": "The curtain falls at once. You find a packet of sausages on the step.",
             "success": "The booth packs itself up.",
-            "mild_success": "They agree to adjourn until next summer.",
+            "mild_success": "They agree to stop for now and carry on next summer.",
             "mild_failure": "The crocodile peeps out to see if you meant it.",
             "failure": "They stay all evening, arguing quietly.",
             "critical_failure": "They hold the trial anyway, and you are the accused.",

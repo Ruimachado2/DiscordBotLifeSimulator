@@ -14,7 +14,7 @@ EVENT = {
     "after": {"event": "path_fork", "option": "committee", "in_days": [2, 5]},
     "conditions": {"flags": ["path_committee"]},
     "title": "The Drains Sub-Committee",
-    "description": "You've been given **the drains**. Nobody has wanted them since the incident, and the agenda is ninety pages.",
+    "description": "You've been given **the drains**. Nobody has wanted them since the incident, and the list of things to discuss is ninety pages long.",
     "options": [
         {
             "label": "Read all ninety pages",
@@ -36,7 +36,7 @@ EVENT = {
             "success": "You find the problem. It's a shoe.",
             "mild_success": "You find a problem.",
             "mild_failure": "You lose a welly.",
-            "failure": "You come up smelling of 1983.",
+            "failure": "You come up smelling of very old drains.",
             "critical_failure": "The drain wins.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "fitness": "+S"},
@@ -49,7 +49,7 @@ EVENT = {
             "success": "A clean break, and a good night's sleep.",
             "mild_success": "They let you go, sulkily.",
             "mild_failure": "You leave, but forget your coat and have to go back.",
-            "failure": "Leaving takes four meetings.",
+            "failure": "It takes four meetings before you're allowed to leave.",
             "critical_failure": "They take it badly and follow you about for a week.",
             "choice_sets": {"flags": ["-path_committee"]},
             "effects": {"stress": "-M"},

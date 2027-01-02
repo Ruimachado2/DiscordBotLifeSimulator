@@ -3,7 +3,7 @@
 EVENT = {
     "id": "pet_bee_swarm",
     "title": "The Bees Have Chosen",
-    "description": "A swarm of bees has settled on the porch in one large, humming beard. They seem to be waiting for a decision from somebody.",
+    "description": "A big group of bees has settled on the porch, hanging together like a humming beard. They seem to be waiting for somebody to decide something.",
     "options": [
         {
             "label": "Ring a beekeeper",
@@ -30,8 +30,8 @@ EVENT = {
         },
         {
             "label": "Coax them into a box",
-            "description": "Gently, in a colander hat.",
-            "critical_success": "They march in like commuters and you become a keeper of bees, the envy of the lane.",
+            "description": "Gently, wearing a colander on your head.",
+            "critical_success": "They march in one behind another and you become a keeper of bees, and the whole lane is jealous.",
             "success": "In they go, without a single sting.",
             "mild_success": "You get the box mostly full and only two stings.",
             "mild_failure": "They like your sleeve better than the box.",
@@ -52,7 +52,8 @@ EVENT = {
             },
         },
         {
-            "label": "Negotiate",
+            "label": "Talk to them about a deal",
+            "key": "negotiate",
             "description": "Speak slowly.",
             "critical_success": "The bees agree to guard the porch against salesmen and leave a dollop of honey weekly.",
             "success": "They consider your points and move to the park.",

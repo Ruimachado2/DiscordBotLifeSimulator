@@ -7,11 +7,7 @@ EVENT = {
     "weight": 1.5,
     "title": "The Grandchildren Are Coming",
     "description": (
-        "Your kids are dropping the grandchildren off for the whole "
-        "weekend. 'They're no trouble,' your kids say, already reversing "
-        "out of the drive.\n\n"
-        "The grandchildren are standing on your doorstep. One is holding a "
-        "drum kit. The other is holding a lizard."
+        "Your kids are dropping the grandchildren off for the whole weekend. 'They're no trouble,' your kids say, already driving away.\n\nThe grandchildren are standing on your doorstep. One is holding a drum kit. The other is holding a lizard."
     ),
     "options": [
         {
@@ -22,7 +18,7 @@ EVENT = {
             "mild_success": "A brilliant weekend, though you sit out the rollercoaster with the lizard and a very bad back.",
             "mild_failure": "They have a lovely time, then get the hiccups for six hours. The drum kit is somehow involved.",
             "failure": "They're sick on the rollercoaster. Both of them. On you. In matching patterns.",
-            "critical_failure": "They're sick on the rollercoaster, then on the teacups, then on the lizard. The lizard has not forgiven anyone.",
+            "critical_failure": "They're sick on the rollercoaster, then on the spinning teacups ride, then on the lizard. The lizard has not forgiven anyone.",
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "happiness": "+L", "stress": "+S"},
             "sets": {"personality": {"spender": "+1"}},
@@ -48,7 +44,7 @@ EVENT = {
             "mild_success": "The lizard keeps the children in line, but also you. You're not allowed in the good chair any more.",
             "mild_failure": "The lizard manages a short reign of terror, then falls asleep on the radiator. The children use the drum kit as a sledge.",
             "failure": "The lizard escapes into the walls. You hear it at night. It is still there.",
-            "critical_failure": "The lizard takes over the airing cupboard and starts a following. The children bring it offerings of crisps. You are not invited.",
+            "critical_failure": "The lizard takes over the airing cupboard and gets its own fan club. The children bring it crisps as gifts. You are not invited.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},

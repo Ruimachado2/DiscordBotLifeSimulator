@@ -9,17 +9,17 @@
 EVENT = {
     "id": "tech_out_of_cyan",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "Out of Cyan",
+    "title": "Out of Blue Ink",
     "description": (
-        "You only want one black and white page. The printer says it cannot proceed without "
-        "cyan, and then says, out loud, that rules are rules."
+        "You only want one black and white page. The printer says it cannot go on without cyan (the blue ink), and then says, out loud, that rules are rules."
     ),
     "options": [
         {
-            "label": "Buy the cyan",
+            "label": "Buy the blue ink",
+            "key": "buy_the_cyan",
             "description": "Give in to the machine.",
             "critical_success": "The printer is so touched that it prints your page, a spare and a small drawing of you.",
-            "success": "One crisp page at last. The printer thanks you for your custom.",
+            "success": "One crisp page at last. The printer thanks you for shopping with it.",
             "mild_success": "You get your page, slightly blue.",
             "mild_failure": "Now it says it's low on magenta.",
             "failure": "It accepts the cyan, then declares it isn't genuine cyan.",
@@ -31,9 +31,9 @@ EVENT = {
         {
             "label": "Reason with it",
             "description": "Explain that black is black.",
-            "critical_success": "It sees your point, weeps a little toner and agrees to print whatever you like, for ever, as long as you visit.",
+            "critical_success": "It sees your point, cries a little ink and agrees to print whatever you like, for ever, as long as you visit.",
             "success": "After a frank talk it lets this one through. Just this once, it says.",
-            "mild_success": "It prints the top half of your page as a goodwill gesture.",
+            "mild_success": "It prints the top half of your page to be nice.",
             "mild_failure": "It asks you to put your request in writing, which would need printing.",
             "failure": "It quotes its own manual at you for an hour.",
             "critical_failure": "It reports you to the other appliances, and the kettle won't boil for you now.",

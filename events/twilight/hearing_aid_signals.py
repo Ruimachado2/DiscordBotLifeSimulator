@@ -11,11 +11,7 @@ EVENT = {
     "weight": 1,
     "title": "The Hearing Aid Picks Up a Signal",
     "description": (
-        "Your new hearing aid is a marvel. You can hear the birds, the "
-        "kettle and, since this morning, a taxi firm in Doncaster.\n\n"
-        '"Car forty-one, you are needed at the Co-op," says a gravelly '
-        "voice from somewhere behind your left ear. You are quite sure "
-        "you didn't order one."
+        'Your new hearing aid is a marvel. You can hear the birds, the kettle and, since this morning, a taxi firm in Doncaster.\n\n"Car forty-one, you are needed at the Co-op," says a deep, rough voice from somewhere behind your left ear. You are quite sure you didn\'t order one.'
     ),
     "options": [
         {
@@ -41,13 +37,14 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
         },
         {
-            "label": "Take it back to the audiologist",
-            "description": "It's under warranty.",
-            "critical_success": "The audiologist fixes it in seconds and gives you a free box of batteries and a kind word.",
+            "label": "Take it back to the ear expert",
+            "key": "take_it_back_to_the_audiologist",
+            "description": "It's still under guarantee.",
+            "critical_success": "The ear expert fixes it in seconds and gives you a free box of batteries and a kind word.",
             "success": "It is tuned back to local frequencies. You can hear your own kettle again.",
             "mild_success": "They fix the signal, but the aid now plays a faint hum when it rains.",
             "mild_failure": "You wait two hours and are told to come back next week.",
-            "failure": "The audiologist can't hear the taxi and decides you are being dramatic.",
+            "failure": "The ear expert can't hear the taxi and decides you are making a fuss.",
             "critical_failure": "They swap the batteries and you hear nothing but the receptionist's phone calls for a week.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -59,7 +56,7 @@ EVENT = {
             "critical_success": "You send car forty-one to the Co-op with such authority that the firm sends a cheque and a thank-you card.",
             "success": "Car forty-one gets to the Co-op on time and the grateful dispatcher sends you a fruit basket.",
             "mild_success": "A taxi arrives, though not the right one. Everyone is polite about it.",
-            "mild_failure": "You say 'over' at the wrong moment and are told to pipe down.",
+            "mild_failure": "You say 'over' at the wrong moment and are told to be quiet.",
             "failure": "A very confused man in Doncaster shouts at you and you shout back.",
             "critical_failure": "You accidentally send three taxis to your own front door. They all want paying.",
             "checks": {"social": 1, "intelligence": 1},

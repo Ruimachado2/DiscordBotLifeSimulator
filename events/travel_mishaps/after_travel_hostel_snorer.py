@@ -21,7 +21,7 @@ EVENT = {
         "adult",
     ],
     "title": "The Roller",
-    "description": "Ever since **you rolled over the snorer in bed seven** and calmed the dorm, your name has travelled round the backpacking world. A tired hostel warden has written: would you come and do a whole dorm on Friday?",
+    "description": "Ever since **you rolled over the snorer in bed seven** and calmed the dorm, backpackers all over the world have heard of you. A tired hostel warden has written: would you come and do a whole dorm on Friday?",
     "options": [
         {
             "label": "Take the job",
@@ -54,7 +54,7 @@ EVENT = {
         },
         {
             "label": "Politely retire",
-            "description": "Go out on top.",
+            "description": "Stop while you're winning.",
             "critical_success": "Your legend only grows. You sleep twelve hours and dream of applause.",
             "success": "You say no, sleep well and feel wise.",
             "mild_success": "You decline, and worry about them a bit.",

@@ -13,7 +13,7 @@ EVENT = {
             "label": "Snatch the sausage",
             "description": "Fast hands win breakfast.",
             "critical_success": "You take the sausage, a hash brown and the last croissant in one move. The hotel claps and the manager gives you a voucher.",
-            "success": "The sausage is yours. The man in the dressing gown nods with grudging respect.",
+            "success": "The sausage is yours. The man in the dressing gown nods. He doesn't like it, but he respects you.",
             "mild_success": "You split the sausage with a butter knife. It is awkward, but you both leave with half a breakfast.",
             "mild_failure": "You grab the sausage but it slips off the tongs and lands in the beans. Neither of you wants it now.",
             "failure": "The man is faster. You have a plate of cold toast and a quiet sense of shame.",
@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Offer to share",
             "conduct": "kind",
-            "description": "Civilised, if hungry.",
+            "description": "Polite, but you'll still be hungry.",
             "critical_success": "The man turns out to be a retired chef. He cooks you both a proper breakfast in the hotel kitchen and you both cry a little.",
             "success": "You halve the sausage and the man gives you his jam. You sit together and talk about the weather.",
             "mild_success": "You share, though you suspect his half is larger. You eat in polite silence.",
@@ -62,8 +62,8 @@ EVENT = {
         },
         {
             "label": "Order a cooked breakfast",
-            "description": "It is eleven pounds. It is also a plate.",
-            "critical_success": "The cooked breakfast is the best of your life, and the waiter brings extra toast for the road.",
+            "description": "It is eleven pounds. But you do get a whole plate.",
+            "critical_success": "The cooked breakfast is the best of your life, and the waiter brings extra toast to take with you.",
             "success": "The breakfast is hot, the egg is runny and you leave feeling like a king.",
             "mild_success": "The breakfast is fine, but you wait twenty minutes. Still, it's warm.",
             "mild_failure": "The egg is raw, the bacon is burnt and the waiter looks at you like it is your fault.",
@@ -79,14 +79,14 @@ EVENT = {
             "success": "The rolls are in your coat and you are away. A little smug, a lot fed.",
             "mild_success": "One roll falls out in the lift but two make it. A fair haul.",
             "mild_failure": "The rolls crumble in your pocket and you have a coat full of crumbs.",
-            "failure": "A member of staff notices and says 'enjoy your rolls' in a voice that suggests otherwise.",
+            "failure": "A member of staff notices and says 'enjoy your rolls' in a voice that doesn't mean it at all.",
             "critical_failure": "The rolls are still hot and your pocket has a grease stain the size of a dinner plate.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+XS", "happiness": "+S", "stress": "+XS"},
         },
         {
             "label": "Stare him down",
-            "description": "You have out-stared better: a gull.",
+            "description": "You have won staring contests with tougher ones. A gull, for a start.",
             "conditions": {
                 "happened": [
                     {"event": "sea_gull_remembers", "option": "stare_it_down", "outcome": "win"}
@@ -95,7 +95,7 @@ EVENT = {
             "critical_success": "He sets down the tongs, bows and brings you his own toast as well.",
             "success": "He blinks. The sausage is yours.",
             "mild_success": "You both blink and halve it.",
-            "mild_failure": "You blink. Sausages are not windowsills.",
+            "mild_failure": "You blink first. This is harder than staring at a gull.",
             "failure": "He has clearly also met a gull.",
             "critical_failure": "You stare until breakfast is cleared away, sausage and all.",
             "checks": {"stress": -1},

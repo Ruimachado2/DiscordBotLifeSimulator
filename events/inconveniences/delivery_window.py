@@ -13,7 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Make a dash for it",
-            "description": "Forty seconds, tops.",
+            "description": "Forty seconds at most.",
             "critical_failure": "The card says 'we missed you'. The parcel is now at a depot on an island.",
             "failure": "You hear the van leave mid-flush.",
             "mild_failure": "You open the door in time to see them drive off, then come back an hour later.",
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Hold it",
             "description": "Heroically.",
-            "critical_failure": "It arrives at 8.59. You don't.",
+            "critical_failure": "It arrives at 8.59. You didn't last that long.",
             "failure": "Nine o'clock comes. No parcel. No dignity.",
             "mild_failure": "It comes, for next door.",
             "mild_success": "It arrives, just as your eyes start to water.",

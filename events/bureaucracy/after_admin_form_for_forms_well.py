@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Find the loophole",
             "description": "Read the small print",
-            "critical_success": "Buried on page ninety is a clause giving her a whole fortnight. She cries on the rubber stamp.",
+            "critical_success": "Hidden on page ninety is a rule giving her two whole weeks off. She cries on the rubber stamp.",
             "success": "You find the right box. She's off on Friday.",
             "mild_success": "You find a loophole for a long lunch.",
             "mild_failure": "The loophole needs a form.",

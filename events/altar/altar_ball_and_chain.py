@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "You get it open, then accidentally lock it to the radiator, then open it again. Free.",
             "mild_failure": "The hairpin snaps off in the lock. Now it can't be opened at all.",
             "failure": "You spend all night on it and give yourself a cramp in both hands.",
-            "critical_failure": "The lock grows a second lock out of spite.",
+            "critical_failure": "The lock grows a second lock, just to annoy you.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -50,8 +50,8 @@ EVENT = {
         {
             "label": "Beg Grizelda's forgiveness",
             "description": "Go back to the altar. On your knees. Dragging the ball.",
-            "critical_success": "She lets you grovel for exactly the right amount of time, then the chain falls off. 'Don't do it again.' You won't.",
-            "success": "After a long, humiliating apology, the chain opens with a click. She's still cross, but less.",
+            "critical_success": "She lets you beg for exactly the right amount of time, then the chain falls off. 'Don't do it again.' You won't.",
+            "success": "After a long and embarrassing apology, the chain opens with a click. She's still cross, but less.",
             "mild_success": "She lets you off, but makes you promise to dust her statue every Sunday.",
             "mild_failure": "She listens, sighs, and does nothing. The ball clanks smugly.",
             "failure": "She says 'not yet'. You drag the ball home in the rain.",
@@ -70,7 +70,7 @@ EVENT = {
                 }
             ],
             "label": "Learn to love it",
-            "description": "It's a lifestyle now. Great for the calves.",
+            "description": "It's a way of life now. Great exercise for your legs.",
             "critical_success": "You start lifting it every morning. You've never been fitter. People ask where you got it.",
             "success": "You name the ball Gerald and take him for walks. Your legs are getting really strong.",
             "mild_success": "You've stopped noticing it, mostly. Your left leg is enormous.",
@@ -83,7 +83,7 @@ EVENT = {
         },
         {
             "label": "Take it to the Gym Chads",
-            "description": "Somebody there lifts heavier than grudges.",
+            "description": "Somebody there can lift much heavier things.",
             "critical_success": "Big Winston snaps the chain while weeping with admiration for how long you've carried it. Your legs are magnificent.",
             "success": "Bernadette breaks it with her elbows. There is hugging.",
             "mild_success": "Tiny Desmond stretches the chain until it gives up, link by link. It takes all afternoon and four protein shakes.",

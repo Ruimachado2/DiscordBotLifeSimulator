@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Mark the stranger's answers",
             "description": "They're wrong.",
-            "critical_success": "You work out who they are from their answers, and they're so struck by your insight that they buy you lunch.",
+            "critical_success": "You work out who they are from their answers, and they're so amazed at how well you understand them that they buy you lunch.",
             "success": "You find their score adds up wrong and feel very clever.",
             "mild_success": "You disagree with question four.",
             "mild_failure": "You can't read their sevens.",
@@ -72,7 +72,7 @@ EVENT = {
             "critical_success": "You find an old voucher that the shop, amazingly, still honours.",
             "success": "A very good idea for a crumble.",
             "mild_success": "Half the recipe is missing.",
-            "mild_failure": "It's all aspic.",
+            "mild_failure": "Every recipe is for meat in jelly.",
             "failure": "You're called in mid-recipe and never find out how it ends.",
             "critical_failure": "You're caught tearing out a page by the receptionist.",
             "effects": {

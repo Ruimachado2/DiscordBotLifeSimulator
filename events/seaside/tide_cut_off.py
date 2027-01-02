@@ -83,7 +83,7 @@ EVENT = {
         {
             "label": "Climb the cliff",
             "description": "It's not that steep.",
-            "critical_success": "You shin up like a goat to applause from the top, and feel marvellous for a week.",
+            "critical_success": "You climb up like a goat to applause from the top, and feel marvellous for a week.",
             "success": "Up you go and over the fence.",
             "mild_success": "You get up, minus the seat of your trousers.",
             "mild_failure": "You reach a ledge and stay there a while.",

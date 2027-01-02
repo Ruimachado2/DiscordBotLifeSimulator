@@ -5,16 +5,13 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Washing Line",
     "description": (
-        "The sky was blue when you pegged out a full load of washing. It is now the colour "
-        "of a bruise, there's a rumble in the distance and a single fat raindrop has landed "
-        "on your best shirt.\n\n"
-        "You are at the other end of the house, holding a mug."
+        "The sky was blue when you pegged out a full load of washing. It is now dark purple, there's a rumble in the distance and a single fat raindrop has landed on your best shirt.\n\nYou are at the other end of the house, holding a mug."
     ),
     "options": [
         {
             "label": "Sprint for the garden",
             "description": "Save what you can.",
-            "critical_success": "You whip it all in before the first drop. The washing is dry, you are dry and for one glorious moment you are king of the garden.",
+            "critical_success": "You get it all inside before the first drop. The washing is dry, you are dry and for one glorious moment you are king of the garden.",
             "success": "You grab the lot in two armfuls. A bit damp, but saved. You feel like a hero in slippers.",
             "mild_success": "You save most of it. One sock is lost to the wind and waves at you as it goes.",
             "mild_failure": "You save half, soak the other half and are yourself rather wet. The mug survives.",
@@ -27,7 +24,7 @@ EVENT = {
         },
         {
             "label": "Let it rain",
-            "description": "Free rinse cycle.",
+            "description": "A free wash.",
             "critical_success": "The rain washes everything so well, and the sun comes straight back to dry it. The washing smells like fresh air for a week.",
             "success": "It's a short shower. By teatime everything is clean and the sun has returned like nothing happened.",
             "mild_success": "It's a heavy shower. You hang everything over radiators and the flat smells like a wet dog.",
@@ -66,7 +63,7 @@ EVENT = {
         {
             "label": "Run a quick dry in the tumble dryer",
             "description": "Pretend you meant to.",
-            "critical_success": "The tumble dryer makes everything fluffy and warm, the smell fills the house and you feel absurdly cosy and rich.",
+            "critical_success": "The tumble dryer makes everything fluffy and warm, the smell fills the house and you feel very cosy and rich.",
             "success": "Everything is dry in an hour. The electric bill will be noted but not yet looked at.",
             "mild_success": "Most of it works. A few things come out the size of a doll's clothes, but you can give them away.",
             "mild_failure": "The dryer is already full of last week's laundry. You wrestle with a mountain of socks.",

@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["young_adult"],
     "title": "The Lecturer Who Died in 1872",
     "description": (
-        "Your nine o'clock lecture is given by Professor Ashworth-Pye, who "
-        "died in 1872 and has never let it get in the way of teaching. He "
-        "floats a little above the stage and uses the overhead projector "
-        "with great difficulty.\n\n"
-        "His exams are notoriously hard. His office hours are at midnight."
+        "Your nine o'clock lecture is given by Professor Ashworth-Pye, who died in 1872 and still keeps teaching. He floats a little above the stage and finds the projector very hard to use.\n\nHis exams are known to be very hard. His office hours, when students can visit him, are at midnight."
     ),
     "conditions": {
         "flags": ["student"],
@@ -63,20 +59,21 @@ EVENT = {
             "mild_success": "He answers your question in Latin. You nod as if you understood.",
             "mild_failure": "He decides your question is 'impertinent' and rattles his chains at you.",
             "failure": "He sets the whole class extra homework, and they all know it was you.",
-            "critical_failure": "He's so offended he haunts your room for a week, marking your shopping lists in red.",
+            "critical_failure": "He's so offended that he haunts your room for a week, marking your shopping lists in red.",
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "social": "+S", "academics": "+M"},
             "failure_effects": {"stress": 20},
         },
         {
-            "label": "Help him move on",
+            "label": "Help him rest in peace",
+            "key": "help_him_move_on",
             "conduct": "kind",
             "description": "He's been teaching for 150 years. He deserves a rest.",
-            "critical_success": "You find his unfinished paper, finish it for him, and he floats away into the light with a happy little wave. The department gives you a prize with a proper cheque.",
-            "success": "He thanks you, gives his last lecture and drifts off peacefully. There's a lovely, chilly silence.",
+            "critical_success": "You find his unfinished work, finish it for him, and he floats away into the light with a happy little wave. The department gives you a prize with a proper cheque.",
+            "success": "He thanks you, gives his last lecture and floats away peacefully. There's a lovely, cold silence.",
             "mild_success": "He agrees to move on 'after the exams'. It's a start.",
-            "mild_failure": "He's insulted. He has another 150 years of teaching in him.",
+            "mild_failure": "He's offended. He wants to teach for another 150 years.",
             "failure": "He moves on and is replaced by a much worse, much more alive lecturer.",
             "critical_failure": "He moves on, but into you. You now lecture on Victorian geology in your sleep.",
             "checks": {"social": 1, "intelligence": 1},
@@ -92,8 +89,8 @@ EVENT = {
             "success": "Lots of extra sleep and the notes are fine.",
             "mild_success": "The notes are a bit patchy, but you get by.",
             "mild_failure": "The notes are written in a sort of Victorian shorthand. You can't read a word.",
-            "failure": "The professor notices. He starts appearing in your bedroom mirror to take the register.",
-            "critical_failure": "He fails you in absentia and writes 'SEE ME' in the condensation on your bathroom window.",
+            "failure": "The professor notices. He starts appearing in your bedroom mirror to check you are there.",
+            "critical_failure": "He fails you because you're never there and writes 'SEE ME' on your steamy bathroom window.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+XS"},

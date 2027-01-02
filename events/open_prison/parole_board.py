@@ -13,7 +13,7 @@ EVENT = {
     "place": "open_prison",
     "weight": 8,
     "conditions": {"days_away": {"min": 3}},
-    "description": "The parole board sits at a trestle table: Governor Thrupp, a vicar and a goose with a folder. There's one chair in front of them. It's a deckchair.\n\n'Well,' says the governor. 'Have we learnt anything?' The goose turns a page.",
+    "description": "The parole board, the people who decide if you can go home, sits at a long table: Governor Thrupp, a vicar and a goose with a folder. There's one chair in front of them. It's a deckchair.\n\n'Well,' says the governor. 'Have we learnt anything?' The goose turns a page.",
     "options": [
         {
             "label": "Say what you've really learnt",
@@ -79,7 +79,7 @@ EVENT = {
             "mild_success": "They let you stay, and wonder about you.",
             "mild_failure": "They say it isn't a hotel. It does have better towels than one.",
             "failure": "The goose thinks you're up to something, and says so at length.",
-            "critical_failure": "It's put on your file that you like it here. Nobody knows what to do with you now.",
+            "critical_failure": "Somebody writes on your record that you like it here. Nobody knows what to do with you now.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "money": "+S"},

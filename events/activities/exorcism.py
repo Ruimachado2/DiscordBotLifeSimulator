@@ -5,7 +5,7 @@ EVENT = {
     "id": "activity_exorcism",
     # An activity: never the day's event, its options are picked with /activity.
     "activity": True,
-    "title": "Get Off My Patch",
+    "title": "Get Out of My House",
     "description": (
         "The ghost from the Department of Records is still with you. It "
         "moves your shoes, sighs down the back of your neck and has started "
@@ -18,20 +18,16 @@ EVENT = {
             "label": "Hire a professional exorcist",
             "description": "She has a van, a flask and very good reviews.",
             "critical_success": (
-                "The exorcist takes one look, says one word and the ghost "
-                "leaves so fast it forgets its hat. She gives you a discount "
-                "for being no trouble."
+                "The exorcist takes one look, says one word and the ghost leaves so fast it forgets its hat. She gives you money off because it was so easy."
             ),
             "success": (
-                "Candles, chanting and a firm talking-to. The ghost packs up "
-                "and goes. The house feels warm for the first time in ages."
+                "Candles, chanting and a serious telling-off. The ghost packs up and goes. The house feels warm for the first time in ages."
             ),
             "mild_success": (
-                "The ghost goes, eventually, after the exorcist agrees to give it a reference."
+                "The ghost goes, in the end, after the exorcist agrees to write it a job reference."
             ),
             "mild_failure": (
-                "The exorcist gets the ghost as far as the front step, then "
-                "her shift ends. It wanders back in. No refunds."
+                "The exorcist gets the ghost as far as the front step, then her working day ends. It wanders back in. You don't get your money back."
             ),
             "failure": (
                 "The exorcist and the ghost turn out to be old friends. They "
@@ -60,15 +56,13 @@ EVENT = {
                 "The ghost cringes so hard that it leaves."
             ),
             "mild_success": (
-                "The ghost goes, mainly to get away from the salt in the "
-                "carpet. You'll be hoovering for weeks."
+                "The ghost goes, mainly to get away from the salt in the carpet. You'll be vacuuming for weeks."
             ),
             "mild_failure": (
                 "Your circle has a gap in it. The ghost steps through, looks at you and tuts."
             ),
             "failure": (
-                "You trap yourself inside the salt circle instead, somehow. "
-                "The ghost watches you work it out."
+                "You trap yourself inside the salt circle instead, somehow. The ghost watches you try to work it out."
             ),
             "critical_failure": (
                 "You use sugar. The ghost loves sugar. It is now stronger, "
@@ -79,15 +73,14 @@ EVENT = {
             "sets": {"flags": ["-haunted"]},
         },
         {
-            "label": "Out-haunt the ghost",
+            "label": "Haunt the ghost back",
+            "key": "out_haunt_the_ghost",
             "description": "Two can play at rattling chains.",
             "critical_success": (
-                "You haunt the ghost so thoroughly that it asks you to stop, "
-                "signs the patch over to you and moves to the seaside."
+                "You haunt the ghost so well that it asks you to stop, says the house is yours and moves to the seaside."
             ),
             "success": (
-                "After a week of 3am moaning from under a bedsheet, the ghost "
-                "can't take it any more and leaves."
+                "After a week of 3am moaning from under a bedsheet, the ghost can't bear it any more and leaves."
             ),
             "mild_success": (
                 "The ghost leaves, but only because you've both lost your "
@@ -109,14 +102,13 @@ EVENT = {
         },
         {
             "label": "Ask the ghost to leave",
-            "description": "A cup of tea and a frank chat.",
+            "description": "A cup of tea and an honest chat.",
             "critical_success": (
                 "It turns out nobody has ever said please. The ghost weeps, "
                 "tidies the kitchen and goes."
             ),
             "success": (
-                "You agree the patch is all theirs. Satisfied, the ghost "
-                "shakes your hand, coldly, and leaves."
+                "You agree that the house belongs to the ghost. Happy to win, it shakes your hand with its cold one and leaves."
             ),
             "mild_success": (
                 "The ghost agrees to go if you keep its chair free. You keep the chair. It goes."
@@ -126,7 +118,7 @@ EVENT = {
             ),
             "failure": ("The ghost takes the tea as an invitation to move in properly."),
             "critical_failure": (
-                "You accidentally say 'make yourself at home'. To a ghost. Those are binding."
+                "You say 'make yourself at home' by accident. To a ghost. A ghost has to do what you say."
             ),
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "stress": "-S"},

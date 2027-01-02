@@ -19,10 +19,10 @@ EVENT = {
     "options": [
         {
             "label": "Go and give it a shake",
-            "description": "Find the stall. Do the honours.",
+            "description": "Find the stall. Do as he asks.",
             "critical_success": "You find the globe in a bargain box, buy it and shake it gently. It snows. The snowman weeps a little water and waves both sticks.",
             "success": "A good shake and the snow is back. Another tiny letter says thank you, in capitals.",
-            "mild_success": "You shake a bit hard. He's fine, but he's had words.",
+            "mild_success": "You shake a bit hard. He's fine, but he has complained.",
             "mild_failure": "You shake the wrong globe. A tiny London is furious.",
             "failure": "The stall holder thinks you're trying to steal it.",
             "critical_failure": "You drop it. You spend the evening rehousing a snowman in the freezer.",
@@ -32,7 +32,7 @@ EVENT = {
         },
         {
             "label": "Write back with a magnifying glass",
-            "description": "Very small penmanship.",
+            "description": "In very small handwriting.",
             "critical_success": "You become true pen friends. His letters arrive all winter, each with one perfect snowflake that never melts.",
             "success": "He writes back that your advice was sound and your handwriting enormous.",
             "mild_success": "Your reply arrives. It takes him a week to walk across it.",
@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Sprinkle icing sugar through the letterbox",
             "description": "Send weather.",
-            "critical_success": "It's the finest snow he's ever had. He makes a snow-snowman of it and names it after you.",
+            "critical_success": "It's the finest snow he's ever had. He makes a tiny snowman of it and names it after you.",
             "success": "He reports unusually sweet weather and no complaints.",
             "mild_success": "He reports sticky weather.",
             "mild_failure": "The postman has questions about the powder.",

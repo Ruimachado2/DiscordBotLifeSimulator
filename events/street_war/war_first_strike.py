@@ -17,13 +17,7 @@ EVENT = {
     "id": "war_first_strike",
     "title": "The Hedge Incident",
     "description": (
-        "At six o'clock this morning a tractor beam lifted Mr Pemberton's prize topiary "
-        "swan off the front of number 8 and set it, very gently, on the saucer's roof.\n\n"
-        "By five past, Mr Pemberton, in a dressing gown and his ceremonial hat, had put a "
-        "wheel clamp on the saucer's landing leg and pinned up a Notice. The Notice has "
-        "bullet points.\n\n"
-        "Znarf has beamed a Notice back. The two Notices crossed in mid-air. Now both "
-        "sides are looking at you. 'You,' says Mr Pemberton, 'know them.'"
+        "At six o'clock this morning a tractor beam lifted Mr Pemberton's prize swan-shaped bush off the front of number 8 and set it, very gently, on the saucer's roof.\n\nBy five past, Mr Pemberton, in a dressing gown and his ceremonial hat, had put a wheel clamp on the saucer's landing leg and pinned up a Notice. The Notice has bullet points.\n\nZnarf has beamed a Notice back. The two Notices crossed in mid-air. Now both sides are looking at you. 'You,' says Mr Pemberton, 'know them.'"
     ),
     "followup_only": True,
     "options": [
@@ -38,7 +32,7 @@ EVENT = {
                             },
                         },
                     },
-                    "success": "{neighbour} vouches for you before you've opened your mouth, then lends you the good hat.",
+                    "success": "{neighbour} tells them you're all right before you've opened your mouth, then lends you the good hat.",
                 },
                 {
                     "conditions": {
@@ -69,7 +63,7 @@ EVENT = {
         {
             "label": "Stand with the aliens",
             "description": "Somebody has to. They did bring a casserole.",
-            "critical_success": "Znarf is overcome and declares you 'Honorary Earthling-in-Chief'. You get a badge that glows. The street goes quiet.",
+            "critical_success": "Znarf is very moved and declares you 'Honorary Earthling-in-Chief'. You get a badge that glows. The street goes quiet.",
             "success": "The aliens are delighted. You're given a lanyard that says 'LIAISON'. The street is not.",
             "mild_success": "The aliens give you a visitor's badge and a bag of sweets. The street writes your name in the little book again.",
             "mild_failure": "The aliens are happy to have you, but they spell your name wrong on the badge for days.",
@@ -107,13 +101,13 @@ EVENT = {
             "critical_success": "You go to work, return, eat toast and watch telly, and when you look up the whole thing has been forgotten. For one evening, you win.",
             "success": "You stay out of it. You have a quiet day. It almost feels like peace.",
             "mild_success": "You stay out of it, mostly. The noise is only just audible over the telly.",
-            "mild_failure": "You stay out of it, but someone lobs a gnome through your window as a 'warning'.",
+            "mild_failure": "You stay out of it, but someone throws a gnome through your window as a 'warning'.",
             "failure": "Both sides call you a coward, one after the other, at the front door, in different voices.",
             "critical_failure": "Both sides call you a coward, then agree on it. It's their first deal, and it's about you.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
-                    "critical_success": "You pop to the shops, come home, eat toast and watch telly, and when you look up the whole thing has been forgotten. For one evening, you win.",
+                    "critical_success": "You go to the shops, come home, eat toast and watch telly, and when you look up the whole thing has been forgotten. For one evening, you win.",
                 }
             ],
             "checks": {"stress": -1},

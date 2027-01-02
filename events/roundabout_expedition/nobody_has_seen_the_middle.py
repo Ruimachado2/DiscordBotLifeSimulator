@@ -9,7 +9,7 @@
 EVENT = {
     "id": "trip_nobody_has_seen_the_middle",
     "title": "Nobody Has Seen the Middle",
-    "description": "There's a notice on the library door.\n\n'WANTED: one (1) person to walk to the middle of the old ring road roundabout. It hasn't been mown since 1983. The mowing team hasn't been seen since 1983 either. Sturdy shoes.'\n\nYou've been round it a hundred times. You've never once thought about what's in it. Now you can't stop.",
+    "description": "There's a notice on the library door.\n\n'WANTED: one (1) person to walk to the middle of the old ring road roundabout. It hasn't been mown since 1983. The mowing team hasn't been seen since 1983 either. Bring strong shoes.'\n\nYou've been round it a hundred times. You've never once thought about what's in it. Now you can't stop.",
     "stages": [
         "young_adult",
         "adult",
@@ -46,7 +46,7 @@ EVENT = {
             "description": "Boots. Flask. Danger money.",
             "critical_success": "There's been a roundabout fund since 1983, and nobody's touched it. You're going, in excellent boots.",
             "success": "You're given boot money and a small amount for 'peril'. You're going.",
-            "mild_success": "They stretch to bus fare, though the bus goes round it. You're going.",
+            "mild_success": "They can only pay for your bus fare, and the bus just goes round it. You're going.",
             "mild_failure": "You're allowed one flask, on loan, with a deposit. You're going.",
             "failure": "Your claim is refused on the grounds that it's 'only over there'. You're going anyway.",
             "critical_failure": "The council gives you a form to claim for the forms. You're going, at your own expense.",
@@ -71,7 +71,7 @@ EVENT = {
         },
         {
             "label": "Look at it from a bridge first",
-            "description": "Reconnaissance.",
+            "description": "Have a careful look first.",
             "critical_success": "Right in the middle, for a second, something flashes. It looks like a window being closed. You're going, obviously.",
             "success": "There's a lighter patch right in the middle. You draw it in your notebook, twice. You're going.",
             "mild_success": "You can make out some trees, and behind those, trees. You're going.",

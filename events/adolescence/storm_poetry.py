@@ -5,19 +5,16 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Poetry That Brought the Rain",
     "description": (
-        "Your angsty poetry is getting good. Too good. Every time you read "
-        "a poem aloud, a small black cloud forms over your head and drizzles "
-        "on you.\n\n"
-        "Your latest poem is called 'Nobody Understands Me (Part Nine)'. "
-        "The weather forecast is nervous."
+        "Your gloomy poetry is getting good. Too good. Every time you read a poem aloud, a small black cloud forms over your head and drizzles on you.\n\nYour latest poem is called 'Nobody Understands Me (Part Nine)'. The weather forecast is nervous."
     ),
     "options": [
         {
-            "label": "Read it at the open mic",
+            "label": "Read it at the poetry night",
+            "key": "read_it_at_the_open_mic",
             "description": "Share your pain with the world. And the world's hair.",
             "critical_success": "The poem summons a gentle rainbow over the café. People weep. The local paper calls you 'the voice of a damp generation'.",
             "success": "A storm of applause and a small storm of rain. Everyone agrees it was worth getting wet.",
-            "mild_success": "Polite applause and a light mist. Someone hands you an umbrella in solidarity.",
+            "mild_success": "Polite clapping and a light mist. Someone kindly hands you an umbrella.",
             "mild_failure": "A thundercloud forms and the café floods. You read the last verse standing on a table.",
             "failure": "Lightning hits the microphone. Your hair is now permanently upright.",
             "critical_failure": "The poem calls down a downpour so heavy the café floats off down the high street with you still in it.",
@@ -73,18 +70,18 @@ EVENT = {
         },
         {
             "label": "Rent yourself out to farmers",
-            "description": "There's a drought on. You're a resource.",
-            "critical_success": "You end the drought in a single afternoon of extremely sad sonnets. The farmers carry you through the village on their shoulders.",
+            "description": "There's no rain for the farmers. You can help.",
+            "critical_success": "You end the dry spell in a single afternoon of extremely sad poems. The farmers carry you through the village on their shoulders.",
             "success": "The crops are watered and you're paid in cash and turnips.",
             "mild_success": "You water one field. The farmer pays you in cabbages, mostly.",
             "mild_failure": "Your poems only work on the farmer's greenhouse, which is already watered.",
             "failure": "Your poem is too sad. It floods the sheep. The farmer wants a word.",
-            "critical_failure": "You write so movingly that the river bursts its banks and carries you out to sea on a haystack.",
+            "critical_failure": "Your poem is so moving that the river floods and carries you out to sea on a pile of hay.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"health": -25},
-            "deadly": "Washed out to sea by their own sad poetry",
+            "deadly": "Washed out to sea by their own sad poems",
         },
         {
             "label": "Burn the notebook",

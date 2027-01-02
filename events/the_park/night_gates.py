@@ -40,13 +40,13 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The snoring under the steps is company now. A surprisingly peaceful night on the boards.",
+                    "success": "The snoring under the steps is company now. A surprisingly peaceful night on the wooden floor.",
                     "failure": "You're cold and damp, and whatever's under the steps is snug in your blanket.",
                 },
             ],
             "description": "A night under the stars.",
             "critical_success": "The best sleep of your life. The dawn chorus is arranged in your honour.",
-            "success": "A surprisingly peaceful night on the boards.",
+            "success": "A surprisingly peaceful night on the wooden floor.",
             "mild_success": "You sleep, in bits.",
             "mild_failure": "The frogs hold a meeting beneath you until four.",
             "failure": "You're cold, damp and certain something is breathing under the steps.",
@@ -73,7 +73,7 @@ EVENT = {
                 },
             ],
             "description": "Dignity is for daytime.",
-            "critical_success": "Your voice carries so beautifully that the keeper lets you out and pays you to be town crier for the afternoon.",
+            "critical_success": "Your voice carries so beautifully that the keeper lets you out and pays you to shout the town news for the afternoon.",
             "success": "A kind dog walker fetches the keeper.",
             "mild_success": "Someone comes eventually, to tell you to keep it down.",
             "mild_failure": "Every dog for a mile answers. No humans do.",
@@ -86,7 +86,7 @@ EVENT = {
         {
             "label": "Use the keeper's key",
             "description": "He did give it to you.",
-            "critical_success": "The key turns like butter, and you charge two other stranded people for the service.",
+            "critical_success": "The key turns easily, and you charge two other stranded people for the service.",
             "success": "Click. You stroll out, lock up behind you and feel like royalty.",
             "mild_success": "It only opens the small gate. You leave through it sideways.",
             "mild_failure": "You try it in every gate but the right one first.",

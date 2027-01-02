@@ -8,7 +8,7 @@
 EVENT = {
     "id": "work_tangerine_day",
     "title": "Tangerine Day",
-    "description": "Remember 'a haunted tangerine in a gilet'? The whole company does. HR has made it an official annual Tangerine Day. There are bunting, orange squash and a banner with your name on it.\n\nThe CEO is coming. The gilet has been got out specially.",
+    "description": "Remember 'a haunted tangerine in a gilet'? The whole company does. HR has made it an official Tangerine Day, every year. There is bunting, orange squash and a banner with your name on it.\n\nThe CEO is coming. The gilet has been got out specially.",
     "stages": [
         "young_adult",
         "adult",
@@ -30,10 +30,10 @@ EVENT = {
         {
             "label": "Give the opening speech",
             "description": "It's your email. It's your moment.",
-            "critical_success": "The CEO weeps with laughter, announces he has been haunted for years and promotes you to Head of Morale. Nobody has ever been headed at morale so hard.",
+            "critical_success": "The CEO weeps with laughter, announces he has been haunted for years and promotes you to Head of Morale. Nobody has ever been so in charge of being cheerful.",
             "success": "Your speech is a triumph. The CEO applauds and hands you a bonus in a little orange envelope.",
-            "mild_success": "The speech goes down well, though the CEO only laughs with his mouth.",
-            "mild_failure": "You get a big laugh, then say 'gilet' once too often. The room goes careful.",
+            "mild_success": "The speech goes down well, though only the CEO's mouth is laughing.",
+            "mild_failure": "You get a big laugh, then say 'gilet' once too often. The room goes quiet and nervous.",
             "failure": "The CEO stands behind you for the whole speech. You finish it in a whisper.",
             "critical_failure": "You call him a tangerine to his face, into a microphone, on the local radio again.",
             "checks": {
@@ -58,7 +58,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "critical_success": "The CEO weeps with laughter, announces he has been haunted for years and makes you Head of Morale for life. Nobody has ever been headed at morale so hard.",
+                    "critical_success": "The CEO weeps with laughter, announces he has been haunted for years and makes you Head of Morale for life. Nobody has ever been so in charge of being cheerful.",
                 },
             ],
         },

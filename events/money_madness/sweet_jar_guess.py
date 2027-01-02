@@ -4,7 +4,7 @@ EVENT = {
     "id": "money_madness_sweet_jar_guess",
     "stages": ["young_adult", "adult"],
     "title": "Guess the Coins",
-    "description": "On the fête stall stands an enormous jar of coins. Closest guess takes the lot. A guess costs a little and the woman running it has the calm face of someone who counted them herself.",
+    "description": "On a stall at the village fair stands a huge jar of coins. The closest guess wins all of it. A guess costs a little money, and the woman running the stall looks calm, like someone who counted the coins herself.",
     "options": [
         {
             "label": "Work it out with maths",
@@ -22,8 +22,8 @@ EVENT = {
         },
         {
             "label": "Say the first number that comes",
-            "description": "Trust your gut.",
-            "critical_success": "Your gut is a genius. You win by a mile and buy the whole stall lemonade.",
+            "description": "Just trust your feelings.",
+            "critical_success": "Your first guess is brilliant. You win easily and buy everyone at the stall a lemonade.",
             "success": "You pluck a number from nowhere and it wins.",
             "mild_success": "You're close enough to feel you got your money's worth.",
             "mild_failure": "You say seven. There are clearly more than seven.",
@@ -35,8 +35,8 @@ EVENT = {
         },
         {
             "label": "Listen to the others",
-            "description": "Average out the crowd.",
-            "critical_success": "The wisdom of the crowd is real. You win and share it round, and everyone cheers your name.",
+            "description": "Use everyone's guesses and pick the middle.",
+            "critical_success": "Asking lots of people really works. You win and share the money, and everyone cheers your name.",
             "success": "You split the difference neatly and take second prize.",
             "mild_success": "You pick up some gossip and a rough idea.",
             "mild_failure": "The people in the queue were deliberately lying.",

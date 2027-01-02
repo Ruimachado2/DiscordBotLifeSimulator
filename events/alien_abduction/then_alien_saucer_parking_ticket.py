@@ -54,9 +54,9 @@ EVENT = {
         {
             "label": "Write a sharp letter upstairs",
             "description": "Somebody senior must be responsible.",
-            "critical_success": "A reply comes by return, apologising. A man arrives and takes charge entirely.",
+            "critical_success": "A reply comes straight back, saying sorry. A man arrives and takes charge completely.",
             "success": "The letter does the trick and the sky clears.",
-            "mild_success": "You get an acknowledgement and a reference number.",
+            "mild_success": "You get a note saying your letter arrived, with a number on it.",
             "mild_failure": "Your letter is sent to the Department of Ground Level.",
             "failure": "The saucers read it over your shoulder and are hurt.",
             "critical_failure": "You're appointed Acting Sky Warden, unpaid.",

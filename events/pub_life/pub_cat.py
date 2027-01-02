@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "Lovely, though you lose all feeling in one leg.",
             "mild_failure": "You miss your bus, your tea and your round, and people remember the round.",
             "failure": "The cat turns round and digs in every claw.",
-            "critical_failure": "You're there until Sunday. Your legs file a complaint.",
+            "critical_failure": "You're there until Sunday. Your legs will never forgive you.",
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": -15},
@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Bribe it with pork scratchings",
             "description": "Everyone has a price.",
-            "critical_success": "The cat takes one, bows, and returns with a coin from under the settle.",
+            "critical_success": "The cat takes one, bows, and comes back with a coin from under the old wooden bench.",
             "success": "It accepts the fee and relocates to a stranger.",
             "mild_success": "It takes the scratchings and only half moves.",
             "mild_failure": "It takes the scratchings and stays.",

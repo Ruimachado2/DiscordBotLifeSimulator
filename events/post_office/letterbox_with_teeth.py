@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Oil the hinge",
             "description": "Start with the obvious.",
-            "critical_success": "It purrs. It now sorts your post into good news and bad and keeps the bad.",
+            "critical_success": "It purrs. Now it sorts your post into good news and bad news, and keeps the bad.",
             "success": "A few drops and it's as gentle as anything.",
             "mild_success": "It's quieter, but still nips.",
             "mild_failure": "It licks up the oil and wants more.",

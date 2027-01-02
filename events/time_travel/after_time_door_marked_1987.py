@@ -33,7 +33,7 @@ EVENT = {
             "success": "You work out how it ends, and it leaves your head at last.",
             "mild_success": "You catch the chorus, which is now stuck twice as hard.",
             "mild_failure": "The door isn't there, and you're pressing your ear to the wall.",
-            "failure": "Someone finds you with your ear to the gents.",
+            "failure": "Someone finds you with your ear to the men's toilet door.",
             "critical_failure": "The playing stops, and a voice says 'Do you mind?'",
             "effects": {"intelligence": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+M"},

@@ -18,7 +18,8 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Have a heart-to-heart with the photocopier",
+            "label": "Have a long talk with the photocopier",
+            "key": "have_a_heart_to_heart_with_the_photocopier",
             "description": "It clearly admires you. Find out why.",
             "critical_success": "It just wanted a friend. It now prints your homework, perfectly, before you've done it. The appliances of the town hear of your kindness.",
             "success": "You talk it through. It agrees to copy worksheets again, with a tiny drawing of you in the corner.",
@@ -49,7 +50,7 @@ EVENT = {
             "label": "Sell the copies",
             "description": "Signed portraits, a pound each.",
             "critical_success": "Your face becomes a collector's item. You sell out by lunch and someone tattoos it on their arm.",
-            "success": "You shift a few hundred copies. People use them as dartboards, but money is money.",
+            "success": "You sell a few hundred copies. People use them as dartboards, but money is money.",
             "mild_success": "You sell twelve, mostly to your nan.",
             "mild_failure": "Nobody buys any. You're left with four thousand pictures of your own disappointed face.",
             "failure": "The head teacher confiscates them and fines you for the paper.",

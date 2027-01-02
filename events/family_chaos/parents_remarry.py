@@ -67,7 +67,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "family_rons_postcard"}]},
                     "success": "Uncle Ron, once deputy mayor of a French village by mistake, opens the joust with a speech and a baguette for a lance. Your parents love it.",
-                    "mild_failure": "Uncle Ron, who hasn't lost the habit of office, declares the joust shut for lunch. So is pudding.",
+                    "mild_failure": "Uncle Ron, who still thinks he's in charge, says the joust is closed for lunch. Pudding is closed too.",
                     "critical_failure": "You end up in the saddle yourself. The other knight is Uncle Ron, who says they take this very seriously in his village.",
                 }
             ],
@@ -82,7 +82,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "-M", "happiness": "+XL", "social": "+L"},
             "failure_effects": {"health": -25},
-            "deadly": "Unhorsed by Uncle Ron at their parents' fourth wedding",
+            "deadly": "Knocked off a horse by Uncle Ron at their parents' fourth wedding",
         },
         {
             "label": "Send a card and stay home",

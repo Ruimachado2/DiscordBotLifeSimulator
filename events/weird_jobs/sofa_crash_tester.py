@@ -5,18 +5,14 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "title": "Sofa Crash Tester",
     "description": (
-        "Plumpington Furnishings has hired you as a crash-test human. Your job is to fall "
-        "on sofas from great heights to prove how soft they are. The safety briefing is "
-        "a man called Clive saying 'should be fine'.\n\n"
-        "Today's tests include a recliner, a beanbag the size of a car and the new "
-        "'Sofa Cannon 2'."
+        "Plumpington Furnishings has hired you as a crash-test human. Your job is to fall on sofas from great heights to prove how soft they are. The only safety training is a man called Clive saying 'should be fine'.\n\nToday's tests include a recliner, a beanbag the size of a car and the new 'Sofa Cannon 2'."
     ),
     "options": [
         {
             "label": "The gentle flop test",
             "description": "Fall backwards onto a three-seater.",
             "critical_success": "Your flop is so graceful it's used in the advert. Your face is on every bus in the country, looking blissful.",
-            "success": "A perfect flop. The sofa passes with flying colours and so do you.",
+            "success": "A perfect flop. The sofa passes the test easily, and so do you.",
             "mild_success": "Good flop, but you land on the TV remote. The test is ruled 'a bit lumpy'.",
             "mild_failure": "You miss the sofa slightly and land on the arm. It's harder than it looks.",
             "failure": "The sofa folds up with you inside it. You're fished out by Clive with a broom.",
@@ -40,7 +36,7 @@ EVENT = {
             "mild_success": "Your report is good, but you rate one sofa 'like sitting on a cloud full of crisps', which Marketing don't like.",
             "mild_failure": "You fall asleep testing the recliner. The report just says 'zzz'.",
             "failure": "You accidentally rate the boss's favourite sofa 'one star, would not sit'. He reads it.",
-            "critical_failure": "Your report gets the whole range recalled. Plumpington loses millions and Clive his parking space.",
+            "critical_failure": "Because of your report, every sofa in the range is sent back. Plumpington loses millions and Clive loses his parking space.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "money": "+S", "stress": "-S"},
         },

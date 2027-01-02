@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "once": True,
     "title": "Behind the Cow",
-    "description": "Nan takes you into the pantry and shuts the door. Behind the tin with the cheerful cow is an envelope, gone brown at the corners.\n\n'The tin's for them,' she says, nodding at the family. 'You've proved you can hold your tongue, or at least use it nicely. This is for you.'",
+    "description": "Nan takes you into the pantry and shuts the door. Behind the tin with the cheerful cow is an envelope, gone brown at the corners.\n\n'The tin's for them,' she says, nodding at the family. 'You've proved you can keep a secret, or at least tell it nicely. This is for you.'",
     "after": [
         {
             "event": "family_gravy_secret",
@@ -32,7 +32,7 @@ EVENT = {
             "critical_success": "By teatime your gravy makes Nan cry. 'Better than mine,' she says, and then denies it for the rest of her life.",
             "success": "You get it right on the third pan. The real recipe is yours.",
             "mild_success": "You get it nearly right. Nan says the rest will come.",
-            "mild_failure": "You muddle the order. Nan sends you home with the envelope and a look.",
+            "mild_failure": "You do the steps in the wrong order. Nan sends you home with the envelope and a look.",
             "failure": "You scorch the pan she's had since her wedding. She gives you the envelope anyway, in silence.",
             "critical_failure": "You set the envelope alight reading it over the hob. Luckily you had read it once. Once.",
             "checks": {"intelligence": 1},
@@ -47,7 +47,7 @@ EVENT = {
             "success": "Nan shrugs, pleased, and makes you a mug of the cow with toast to dip.",
             "mild_success": "Nan puts the envelope back, a bit disappointed.",
             "mild_failure": "Nan says your cousin will do it, then, and you find that you mind.",
-            "failure": "Nan is wounded and serves you dry dinners for a month.",
+            "failure": "Nan is very hurt and serves you dry dinners for a month.",
             "critical_failure": "Nan hands the envelope to Uncle Gareth, who reads it aloud on the bus.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-M"},

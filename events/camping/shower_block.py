@@ -8,7 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Speed wash",
-            "description": "Hair, pits, out.",
+            "description": "Hair, armpits, out.",
             "critical_success": "Ninety seconds, spotless. The queue applauds and someone asks for coaching.",
             "success": "Washed and out with seconds to spare. You've never felt so efficient.",
             "mild_success": "Mostly clean. One leg will have to wait for another day.",
@@ -35,7 +35,7 @@ EVENT = {
             "success": "You enjoy every drop and ignore every knock.",
             "mild_success": "Lovely, until the last thirty seconds turn to ice.",
             "mild_failure": "The queue starts a slow handclap, and it gets into your head.",
-            "failure": "They vote to remove your clothes from the hook.",
+            "failure": "The queue votes to take your clothes off the hook.",
             "critical_failure": "You're still in there when the warden unlocks the door with his special spoon. Everyone sees.",
             "effects": {
                 "stress": "-L",

@@ -27,13 +27,13 @@ EVENT = {
     "options": [
         {
             "label": "Take the rosette",
-            "description": "Somebody has to hold the rota.",
-            "critical_success": "Your rota is so smooth that the railway pays you a bonus and names a bench after the horse and you.",
+            "description": "Somebody has to keep the list of turns.",
+            "critical_success": "Your list of turns works so well that the railway pays you a bonus and names a bench after the horse and you.",
             "success": "Everyone gets a turn and someone brings flapjacks.",
             "mild_success": "It runs nicely until the school run.",
-            "mild_failure": "You lose the rota down a drain.",
+            "mild_failure": "You lose the list of turns down a drain.",
             "failure": "The horse follows its own timetable.",
-            "critical_failure": "The rosette is eaten, then the rota, then your sandwich.",
+            "critical_failure": "The rosette is eaten, then the list of turns, then your sandwich.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
@@ -42,8 +42,8 @@ EVENT = {
         {
             "label": "Give the horse a day off",
             "description": "It's been carrying everyone.",
-            "critical_success": "The horse rests its head on your shoulder, and the whole platform goes soft.",
-            "success": "A happy horse, a bag of carrots and a nice walk in.",
+            "critical_success": "The horse rests its head on your shoulder, and everyone on the platform says 'aww'.",
+            "success": "A happy horse, a bag of carrots and a nice walk.",
             "mild_success": "The horse is grateful. The commuters less so.",
             "mild_failure": "It takes the day off next to the ticket machine.",
             "failure": "Forty people look at you instead.",

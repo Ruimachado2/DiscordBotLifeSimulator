@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Help catch the turnip",
             "description": "It can't have rolled far.",
-            "critical_success": "You rugby-tackle the turnip in one go. {scientist} is overwhelmed and says you have the reflexes of a born assistant.",
+            "critical_success": "You jump on the turnip and catch it first time. {scientist} is amazed and says you were born to be an assistant.",
             "success": "You corner the turnip behind the bins and sit on it. {scientist} thanks you warmly and writes your name down.",
             "mild_success": "You catch the turnip, and it catches your sleeve. {scientist} is grateful, if distracted.",
             "mild_failure": "The turnip gets away through a hedge. {scientist} says you tried, in a tone that suggests not very hard.",
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Complain about the noise",
             "description": "Some people have windows.",
-            "critical_success": "{scientist} is so struck by your firm manner that they soundproof the shed and bake you an apology cake that stays warm for a week.",
+            "critical_success": "{scientist} is so impressed by how firm you are that they make the shed soundproof and bake you a sorry cake that stays warm for a week.",
             "success": "{scientist} apologises and promises to keep the bangs to office hours. They more or less manage it.",
             "mild_success": "{scientist} hands you a pair of earplugs. They're quite good earplugs.",
             "mild_failure": "{scientist} agrees completely, and then there is another bang.",

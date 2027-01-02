@@ -23,7 +23,7 @@ EVENT = {
         "adult",
     ],
     "title": "Your Suitcase Wants to Talk",
-    "description": "**Your heartfelt message got through to your runaway suitcase.** It's feeling sentimental, and this evening it has sent a long voice note about what it needs from the two of you.",
+    "description": "**Your heartfelt message got through to your runaway suitcase.** It's full of feelings, and this evening it has sent a long voice note about what it needs from the two of you.",
     "options": [
         {
             "label": "Promise it more holidays",
@@ -58,7 +58,7 @@ EVENT = {
             "success": "Lovely pictures, and you get out of the house.",
             "mild_success": "It likes one of them.",
             "mild_failure": "Your thumb is in every shot.",
-            "failure": "It says you've caught its bad side, which is all of them.",
+            "failure": "It says you've shown its bad side. It says every side is its bad side.",
             "critical_failure": "You're tagged as 'the help', and it sticks.",
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-S"},

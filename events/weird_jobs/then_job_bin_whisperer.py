@@ -21,7 +21,7 @@ EVENT = {
         "young_adult",
         "adult",
     ],
-    "title": "One Good Turn",
+    "title": "The Bins Say Thank You",
     "description": "**The Elm Road bins enjoyed their wash.** This morning they're back, lids wagging, with a gift: all the lost things they've been keeping safe for people, and they want you to have first pick.",
     "options": [
         {
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Pick something nice",
-            "description": "First dibs",
+            "description": "You choose first",
             "critical_success": "Under the lids you find a splendid old radio that a collector pays well for.",
             "success": "A very good umbrella. Yours now.",
             "mild_success": "A decent jigsaw, mostly there.",
@@ -62,7 +62,7 @@ EVENT = {
             "mild_success": "They leave you one button.",
             "mild_failure": "They look a bit hurt.",
             "failure": "They leave it all on your step anyway.",
-            "critical_failure": "They take it as rejection and shut their lids on the whole street's rubbish.",
+            "critical_failure": "They think you don't like them, and refuse to take rubbish from anyone in the street.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },

@@ -66,7 +66,7 @@ EVENT = {
             "critical_success": "Your custard creams end the dispute in minutes. Drivers toot at you for the rest of your life.",
             "success": "They share the biscuits and go back to work by lunchtime.",
             "mild_success": "They eat the biscuits and agree to think about it.",
-            "mild_failure": "You brought bourbons. There's now a second dispute.",
+            "mild_failure": "You brought the wrong kind of biscuit. Now there's a second dispute.",
             "failure": "You're drawn into the talks and are still there at midnight.",
             "critical_failure": "You eat one on the way. The count is odd and the strike is extended a month, in your name.",
             "checks": {
@@ -113,7 +113,7 @@ EVENT = {
             "mild_success": "You get there, having stopped for everyone who waved.",
             "mild_failure": "You cannot find the doors button. It's a long morning with a full bus.",
             "failure": "You take a bollard with you, and the depot sends a bill.",
-            "critical_failure": "You meet the picket line head on. Nobody is hurt but your name.",
+            "critical_failure": "You drive straight into the line of strikers. Nobody is hurt, but people think badly of you.",
             "conditions": {
                 "happened": [
                     {

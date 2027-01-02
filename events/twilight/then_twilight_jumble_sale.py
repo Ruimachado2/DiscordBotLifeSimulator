@@ -25,7 +25,7 @@ EVENT = {
         {
             "label": "Join and borrow",
             "description": "Visit your own teapot",
-            "critical_success": "By a happy muddle half your things come round to you and are never asked for again.",
+            "critical_success": "Thanks to a lucky mix-up, half your things come round to you and are never asked for again.",
             "success": "You have your old clock for a fortnight. Bliss.",
             "mild_success": "You borrow your own cushion.",
             "mild_failure": "You get somebody else's colander.",

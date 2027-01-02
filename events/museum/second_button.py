@@ -8,7 +8,7 @@
 EVENT = {
     "id": "mus_second_button",
     "title": "The Second Button",
-    "description": "The curator has not stopped talking about your button. Now she has found a second one, behind a panel. It's blue. The card under it says DEFINITELY NOT THIS ONE, and she's looking at you.",
+    "description": "The museum manager has not stopped talking about your button. Now she has found a second one, behind a wall panel. It is blue. The card under it says DEFINITELY NOT THIS ONE, and she is looking at you.",
     "after": {
         "event": "mus_do_not_touch",
         "option": "press_it",

@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Pancake Race",
-    "description": "After your trophy pancake came to a sorry end, the story got about. The organiser of the charity pancake race has put you on the list as **'the one to watch'**, and not in a kind way.",
+    "description": "Your trophy pancake came to a sad end, and everyone has heard about it. The organiser of the charity pancake race has put you on the list as **'the one to watch'**, and not in a kind way.",
     "options": [
         {
             "label": "Race for your honour",
@@ -45,9 +45,9 @@ EVENT = {
             "critical_success": "Your rulings are so wise that both teams buy you lunch.",
             "success": "A fine morning of fair decisions.",
             "mild_success": "Nobody argues much.",
-            "mild_failure": "The runner-up argues all the way home.",
+            "mild_failure": "The person who came second argues all the way home.",
             "failure": "You give it to the wrong person in front of everyone.",
-            "critical_failure": "A disputed photo finish turns into a batter fight, and you're the target.",
+            "critical_failure": "An argument about who crossed the line first turns into a batter fight, and you're the target.",
             "effects": {"social": "+S", "intelligence": "+S"},
             "failure_effects": {"social": "-S"},
             "checks": {"intelligence": 1},

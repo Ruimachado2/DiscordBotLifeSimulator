@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["senior"],
     "weight": 0.5,
     "title": "Aliens at the Bingo",
-    "description": "There are new faces at bingo. Three of them, in matching cardigans, with matching grey skin and very large black eyes. They say they're from Kent.\n\nThey've won every game for a week. Margaret from the WI is furious. They're calling numbers that aren't on any card.",
+    "description": "There are new faces at bingo. Three of them, in matching cardigans, with matching grey skin and very large black eyes. They say they're from Kent.\n\nThey've won every game for a week. Margaret from the local women's club is furious. They're calling numbers that aren't on any card.",
     "options": [
         {
             "label": "Expose them",
@@ -26,7 +26,7 @@ EVENT = {
             "success": "You win a game, the first in years. The prize is a tin of biscuits, but still.",
             "mild_success": "You win half a line. You get a pen.",
             "mild_failure": "You shout \"house\" on numbers that don't exist on Earth. You're disqualified.",
-            "failure": "Your card bursts into flames. The aliens titter.",
+            "failure": "The aliens laugh quietly at you, and your card bursts into flames.",
             "critical_failure": "You win the alien jackpot: a trip to their planet. You come back two weeks later, and you've won nothing since.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
@@ -38,7 +38,7 @@ EVENT = {
             "success": "They invite you for tea. The biscuits are odd but the company is delightful.",
             "mild_success": "They're friendly, but only talk about how many teeth humans have.",
             "mild_failure": "They're friendly, and try to take you home in a jar. They mean well.",
-            "failure": "Margaret sees you chatting with them and bans you from the WI.",
+            "failure": "Margaret sees you chatting with them and bans you from her women's club.",
             "critical_failure": "They make you their leader. Margaret leads a revolt against you at the next coffee morning.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+S"},
@@ -46,7 +46,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "alien_library_book_club"}]},
                     "success": "They recognise you from the book club. 'Nine hundred times,' they say fondly, and invite you for tea.",
-                    "failure": "One of them asks, loudly, whether you've finished the herring book. Margaret hears everything and bans you from the WI.",
+                    "failure": "One of them asks, loudly, whether you've finished the herring book. Margaret hears everything and bans you from her women's club.",
                 }
             ],
         },

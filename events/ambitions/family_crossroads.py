@@ -6,11 +6,7 @@ EVENT = {
     "conditions": {"flags": ["ambition_family"]},
     "title": "The Big Table",
     "description": (
-        "There's a table in the window of the charity shop. It's solid oak, it seats twelve and "
-        "it has somebody else's initials carved underneath. You've been back to look at it four "
-        "times.\n\n"
-        "You can see the whole life around it. You can also see that you'll have to become the "
-        "sort of person who has one. **Whatever you pick will stick, however the dice fall.**"
+        "There's a table in the window of the charity shop. It's solid oak, it seats twelve and it has somebody else's initials carved underneath. You've been back to look at it four times.\n\nYou can imagine a whole life around it. You also know you'd have to become the sort of person who has one. **Whatever you pick will stick, however the dice fall.**"
     ),
     "options": [
         {
@@ -21,7 +17,7 @@ EVENT = {
             "success": "The table fills up. So does the week. You find you're somebody who likes a full house.",
             "mild_success": "Nine people come and eight of them are talking. You're getting used to the noise.",
             "mild_failure": "It won't go through the door. You hold the dinner on the pavement, and people keep joining in. You're that house now.",
-            "failure": "You burn the lot and order chips for twelve. They all say they'll come again, and they do, whether you like it or not.",
+            "failure": "You burn all the food and order chips for twelve. They all say they'll come again, and they do, whether you like it or not.",
             "critical_failure": "The table goes through the floor during pudding, and you're paying for the floor. Everyone's fine. They're also all still coming next week.",
             "money_lost": {"critical_failure": -100},
             "checks": {"social": 1},
@@ -31,7 +27,7 @@ EVENT = {
         },
         {
             "label": "Buy it for the few who matter",
-            "description": "Four chairs, and the phone off the hook.",
+            "description": "Four chairs, and no phone calls.",
             "conditions": {"money": {"min": 40}},
             "critical_success": "Four chairs, one candle and nobody in a hurry. You sleep better than you have in years, and you've stopped apologising for staying in.",
             "success": "It's a big table for so few people. You fill the rest of it with a jigsaw. It's perfect.",
@@ -47,7 +43,7 @@ EVENT = {
         {
             "label": "Leave it in the window",
             "description": "It'll be there when you're ready.",
-            "critical_success": "You walk away, and feel light. The money stays in your pocket, and the shop puts a small card on the table with your name on it, just in case.",
+            "critical_success": "You walk away, and feel free. The money stays in your pocket, and the shop puts a small card on the table with your name on it, just in case.",
             "success": "You leave it. There's no rush. You spend the afternoon doing exactly what you like.",
             "mild_success": "You leave it, and only walk past to check on it twice.",
             "mild_failure": "You leave it, and then dream about it. It was very reasonable about the whole thing.",

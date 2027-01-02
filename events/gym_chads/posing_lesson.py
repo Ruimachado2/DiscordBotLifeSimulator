@@ -26,7 +26,7 @@ EVENT = {
             "mild_success": "A decent pose. Bernadette says 'nice, but think of a lion', and you think of a mildly annoyed cat.",
             "mild_failure": "Your pose is described as 'somebody opening a stiff jar'. You are encouraged.",
             "failure": "You hold the pose too long. A cramp joins in. The chads lower you gently into a seated position.",
-            "critical_failure": "You strike a pose and your shorts give up completely. The chads form a protective wall around you and sing.",
+            "critical_failure": "You strike a pose and your shorts rip right open. The chads form a protective wall around you and sing.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S", "happiness": "-XS"},
@@ -39,7 +39,7 @@ EVENT = {
                         ]
                     },
                     "success": "It's the school photo pose, at last with the muscles to back it up. The chads roar approval.",
-                    "mild_success": "Bernadette spots an old school-photo habit in your neck and gently irons it out.",
+                    "mild_success": "Bernadette spots an old school-photo habit in your neck and gently fixes it.",
                     "failure": "You go straight into your school photo pose and pull a muscle in your neck.",
                 }
             ],

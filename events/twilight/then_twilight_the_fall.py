@@ -29,7 +29,7 @@ EVENT = {
             "success": "You lead a fine session with no casualties.",
             "mild_success": "You wobble, they copy it, it counts.",
             "mild_failure": "You call left while doing right.",
-            "failure": "You lose your place and improvise a hokey cokey.",
+            "failure": "You lose your place and make everyone do the hokey cokey.",
             "critical_failure": "You demonstrate the one-legged stand and take the piano lid with you.",
             "effects": {"social": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Just call the moves",
             "description": "From a sturdy chair",
-            "critical_success": "Your commentary has them in stitches and on one leg at once, and they ask for you every week.",
+            "critical_success": "You talk them through it so well that they laugh and stand on one leg at once, and they ask for you every week.",
             "success": "Clear calls, happy wobblers.",
             "mild_success": "You forget to say stop.",
             "mild_failure": "A lady in the front row corrects you throughout.",

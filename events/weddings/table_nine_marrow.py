@@ -27,7 +27,7 @@ EVENT = {
             "label": "Cut it down the middle",
             "description": "Fair is fair.",
             "critical_success": "Your cut is so exact that they're too impressed to argue. You're sent home with chutney for the winter.",
-            "success": "Half each, honour satisfied, and they're friends by teatime.",
+            "success": "Half each, everyone is happy, and they're friends by teatime.",
             "mild_success": "One half is judged slightly bigger. There's muttering.",
             "mild_failure": "You cut it the wrong way. Somebody gets all the middle.",
             "failure": "They haven't spoken since the knife went in.",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_success": "It wins the village show, and your name goes on the card too, as matchmaker.",
             "success": "They agree, shyly. It's rather sweet.",
             "mild_success": "They agree, but argue about whose name goes first.",
-            "mild_failure": "Alphabetical order turns out to be controversial.",
+            "mild_failure": "Putting the names in ABC order causes an argument.",
             "failure": "They both withdraw from the show and blame the seating.",
             "critical_failure": "The row spreads to every plot. The council closes the allotment gate and looks at you.",
             "effects": {

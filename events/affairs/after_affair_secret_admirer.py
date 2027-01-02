@@ -23,14 +23,14 @@ EVENT = {
     ],
     "conditions": {"partner": ["dating", "married"]},
     "title": "The Admirer at the Duck Pond",
-    "description": "You binned the note about your lovely elbows, and that was far from the end of it. Today a duck delivers a message: **'Six o'clock. Last chance. Bring the elbows.'**",
+    "description": "You threw away the note about your lovely elbows, but that was far from the end of it. Today a duck delivers a message: **'Six o'clock. Last chance. Bring the elbows.'**",
     "options": [
         {
             "label": "Go and say no",
             "description": "Kindly, clearly, in long sleeves.",
             "critical_success": "You're so kind about it that the admirer cheers up, takes up poetry about knees and never bothers you again.",
             "success": "You say a clear no by the pond. They nod, sadly, and that's the end of it.",
-            "mild_success": "They accept it, but ask for one last look at an elbow.",
+            "mild_success": "They accept it, but ask to see an elbow one last time.",
             "mild_failure": "They didn't hear you over the ducks and you have to say it all again.",
             "failure": "They cry so much that you're there until eight, patting them with a long sleeve.",
             "critical_failure": "Half the town is feeding the ducks. By morning it's all round the street.",

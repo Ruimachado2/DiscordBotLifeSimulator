@@ -25,7 +25,7 @@ EVENT = {
             "success": "You wear it to dinner and {partner} glows with quiet pride.",
             "mild_success": "You wear it, and {partner} smiles, and nobody mentions the nose.",
             "mild_failure": "It is a very warm jumper, and you are sat next to a very warm radiator. The nose will not switch off.",
-            "failure": "{partner} notices a pencil mark on the receipt in your hand, and the room goes very quiet.",
+            "failure": "{partner} sees a pencil mark on the receipt in your hand, and the room goes very quiet.",
             "critical_failure": "You are spotted on the high street, in a reindeer jumper, nose flashing, by everyone you know.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -39,7 +39,7 @@ EVENT = {
             "success": "It becomes a funny story you tell for years, with sound effects.",
             "mild_success": "You both laugh, a bit awkwardly, then go for a cup of tea.",
             "mild_failure": "{partner} is a little hurt that you went through a drawer.",
-            "failure": "You hadn't realised it was a small matter, and now it's a medium one.",
+            "failure": "It wasn't a big problem before. Now it's a slightly bigger one.",
             "critical_failure": "{partner} sulks for an hour and then asks why you were in the drawer anyway.",
             "text_variants": [
                 {

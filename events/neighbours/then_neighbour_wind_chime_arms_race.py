@@ -22,12 +22,12 @@ EVENT = {
         "senior",
     ],
     "title": "The Peacemaker",
-    "description": "You did some good in the fountain war. Now the next road over again has written: theirs is **a dispute about garden gnomes**, and they've heard you're the one.",
+    "description": "You did some good in the fountain war. Now the road after that has written to you: theirs is **an argument about garden gnomes**, and they've heard you're the person to help.",
     "options": [
         {
             "label": "Hear both sides",
             "description": "A pot of tea each",
-            "critical_success": "By teatime the gnomes are all facing each other like old friends, and the grateful road passes a hat round for you.",
+            "critical_success": "By teatime the gnomes are all facing each other like old friends, and the grateful road collects money for you.",
             "success": "A fair settlement and a plate of biscuits.",
             "mild_success": "One gnome moves. It's progress.",
             "mild_failure": "They talk about fishing rods for hours.",
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Draw a gnome boundary",
             "description": "Lines and pegs",
-            "critical_success": "Your map is so clever that the parish asks for a copy and pays for it.",
+            "critical_success": "Your map is so clever that the local council asks for a copy and pays for it.",
             "success": "The pegs go in and the peace holds.",
             "mild_success": "Both accept it, grumbling.",
             "mild_failure": "The gnomes are over the line by morning.",

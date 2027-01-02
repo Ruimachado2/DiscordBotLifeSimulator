@@ -4,22 +4,19 @@ EVENT = {
     "id": "money_hamster_hedge_fund",
     "stages": ["young_adult", "adult"],
     "once": True,
-    "title": "The Hamster Hedge Fund",
+    "title": "The Hamster Money Fund",
     "description": (
-        "A man at the pub swears his hamster, Sir Nibbles, can pick winning shares by "
-        "running on a wheel covered in company names. Sir Nibbles has 'beaten the market "
-        "three years running' and now manages a fund.\n\n"
-        "The man is offering you a stake. Sir Nibbles is wearing a tiny tie."
+        "A man at the pub says his hamster, Sir Nibbles, can choose which companies will make money, by running on a wheel covered in company names. Sir Nibbles has 'done better than all the experts for three years' and now runs a money fund.\n\nThe man asks you to put money in. Sir Nibbles is wearing a tiny tie."
     ),
     "options": [
         {
             "label": "Invest a bit",
             "description": "Trust the hamster.",
-            "critical_success": "Sir Nibbles picks a tiny company that invents a cure for hiccups. Your stake is worth a fortune. You send him a carrot.",
-            "success": "The hamster's picks soar. You make a lovely profit and frame a picture of Sir Nibbles above the fireplace.",
+            "critical_success": "Sir Nibbles chooses a tiny company that invents a cure for hiccups. Your share is worth a fortune. You send him a carrot.",
+            "success": "The hamster's choices do brilliantly. You make a lovely profit and hang a picture of Sir Nibbles above the fireplace.",
             "mild_success": "A small profit. Sir Nibbles was asleep for most of the week, but still.",
-            "mild_failure": "Sir Nibbles stuffs all your money in his cheeks. You get most of it back, damp.",
-            "failure": "Sir Nibbles runs off the wheel and into a company that sells ice to penguins. It goes under.",
+            "mild_failure": "Sir Nibbles stuffs all your money in his cheeks. You get most of it back, wet.",
+            "failure": "Sir Nibbles runs off the wheel and chooses a company that sells ice to penguins. It goes out of business.",
             "money_lost": {"critical_failure": -170},
             "critical_failure": "The fund collapses. Sir Nibbles flees the country with the money in his cheeks. Nobody's seen him since.",
             "checks": {"intelligence": 1},
@@ -45,12 +42,12 @@ EVENT = {
         {
             "label": "Start a rival fund with a gerbil",
             "description": "Two can play at this game.",
-            "critical_success": "Your gerbil, Lady Whiskers, outperforms Sir Nibbles by miles. The newspapers call it 'the Rodent Wars'. You're rich.",
-            "success": "Lady Whiskers has a good eye for shares. Your fund makes a decent return and a lot of friends. Lady Whiskers stays on as your fund manager.",
+            "critical_success": "Your gerbil, Lady Whiskers, does far better than Sir Nibbles. The newspapers call it 'the Rodent Wars'. You're rich.",
+            "success": "Lady Whiskers is good at choosing companies. Your fund makes a fair profit and a lot of friends. Lady Whiskers stays on to run it.",
             "mild_success": "Lady Whiskers picks a few winners and a few duds. You break about even, but she's very cute and she moves in.",
-            "mild_failure": "Lady Whiskers only picks companies that make sunflower seeds. Diversification is a problem.",
+            "mild_failure": "Lady Whiskers only chooses companies that make sunflower seeds. It is risky to have all your money in seeds.",
             "failure": "Lady Whiskers bites the investors. All of them. You're sued for gerbil damages.",
-            "critical_failure": "Lady Whiskers and Sir Nibbles merge their funds and cut you out. Rodents look after their own.",
+            "critical_failure": "Lady Whiskers and Sir Nibbles join their funds and leave you out. Rodents look after each other.",
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"money": "+M", "intelligence": "+S"},

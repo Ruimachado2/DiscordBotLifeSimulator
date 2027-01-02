@@ -10,11 +10,7 @@ EVENT = {
     "once": True,
     "title": "Blood, Sweat and Victoria Sponge",
     "description": (
-        "The village bake-off is tomorrow. For forty years the same woman, "
-        "Dorothy from the post office, has won it. This year she has been "
-        "spotted buying industrial quantities of baking powder and a "
-        "welding mask.\n\n"
-        "The vicar has asked everyone to 'keep it civil'. Nobody has agreed."
+        "The village bake-off is tomorrow. For forty years the same woman, Dorothy from the post office, has won it. This year she has been seen buying huge amounts of baking powder and a welding mask.\n\nThe vicar has asked everyone to stay polite. Nobody has agreed."
     ),
     "stages": ["senior"],
     "options": [

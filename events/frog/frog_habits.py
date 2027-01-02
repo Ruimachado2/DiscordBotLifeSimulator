@@ -49,7 +49,7 @@ EVENT = {
             "description": "Chew. Swallow. Smile.",
             "critical_success": "You hold eye contact with such confidence that two of the queue try it themselves. You've started a craze.",
             "success": "Nobody dares mention it. Flawless.",
-            "mild_success": "One woman moves away. The rest buy it.",
+            "mild_success": "One woman moves away. The rest believe you.",
             "mild_failure": "A wing is stuck to your lip all morning.",
             "failure": "A child points and shouts 'frog!'. You flinch and hop.",
             "critical_failure": "You croak. Loudly. There's no coming back from the croak.",
@@ -75,7 +75,7 @@ EVENT = {
                         ]
                     },
                     "success": "Maestro asks for one more solo. It comes out as a very human hum, and the pond is still moved.",
-                    "failure": "The choir asks for your famous solo. All you have now is a baritone. They all jump in.",
+                    "failure": "The choir asks for your famous solo. All you have now is a deep human voice. They all jump in the water.",
                 },
             ],
             "description": "See how everyone's doing.",
@@ -83,7 +83,7 @@ EVENT = {
             "success": "A nice afternoon on the bank. It's good to see them.",
             "mild_success": "They're polite, but you're one of the big ones now.",
             "mild_failure": "They don't recognise you and all jump in.",
-            "failure": "You try to sit on a lily pad. It's not rated for that.",
+            "failure": "You try to sit on a lily pad. It is not strong enough for that.",
             "critical_failure": "A heron recognises you. You run like you've never run.",
             "checks": {
                 "happiness": 1,
@@ -100,7 +100,7 @@ EVENT = {
         {
             "label": "See a doctor",
             "description": "There may be a cream.",
-            "critical_success": "The doctor was a toad for a while herself. She has you sorted in one visit and waives the fee.",
+            "critical_success": "The doctor was a toad for a while herself. She fixes you in one visit and does not charge.",
             "success": "A course of human lessons does the job.",
             "mild_success": "She says it'll wear off. Mostly.",
             "mild_failure": "She's fascinated and invites some students.",
@@ -122,7 +122,7 @@ EVENT = {
             "mild_success": "You clear one kitchen. They pay you to leave.",
             "mild_failure": "You're full before lunch.",
             "failure": "You catch a wasp.",
-            "critical_failure": "Health and safety have never seen anything like it, and never want to again.",
+            "critical_failure": "The health inspectors have never seen anything like it, and never want to again.",
             "checks": {
                 "fitness": 1,
             },

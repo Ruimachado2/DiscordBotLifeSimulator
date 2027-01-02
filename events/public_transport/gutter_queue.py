@@ -57,7 +57,7 @@ EVENT = {
             "success": "They take it well and compare gutters with each other.",
             "mild_success": "They leave the photographs, just in case.",
             "mild_failure": "One of them stays for tea, and then supper.",
-            "failure": "They say you've got above yourself.",
+            "failure": "They say you think you're too important now.",
             "critical_failure": "A fifth arrives, with a megaphone.",
             "effects": {"stress": "-M"},
             "difficulty": "easy",

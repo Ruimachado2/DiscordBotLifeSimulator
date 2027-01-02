@@ -12,7 +12,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "once": True,
     "title": "Dilys Has Found You",
-    "description": "You slipped away from that wedding without saying goodbye. Great-Aunt Dilys did not. She is on your doorstep with a tin of fruit cake, the ring and the air of a woman who has asked at every bus stop in the county.",
+    "description": "You slipped away from that wedding without saying goodbye. Great-Aunt Dilys noticed. She is on your doorstep with a tin of fruit cake, the ring and the look of a woman who has asked at every bus stop in the county.",
     "after": [
         {
             "event": "date_fake_plus_one",
@@ -32,7 +32,7 @@ EVENT = {
             "label": "Tell her the truth",
             "conduct": "honest",
             "description": "Sit her down first.",
-            "critical_success": "Dilys says she knew at the soup. She has been hiring fake family for years. You're booked for Christmas, paid.",
+            "critical_success": "Dilys says she knew back when the soup was served. She has been hiring fake family for years. You're booked for Christmas, paid.",
             "success": "She takes it very well and leaves you the cake, as you're the nicest liar they've had.",
             "mild_success": "She hears it, nods and leaves. She takes half the cake.",
             "mild_failure": "She doesn't believe a word and thinks it's wedding nerves.",

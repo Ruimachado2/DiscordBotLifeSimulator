@@ -73,7 +73,8 @@ EVENT = {
             "failure_sets": {"cast": {"librarian": "-1"}},
         },
         {
-            "label": "Send a sternly worded card",
+            "label": "Send a very strict card",
+            "key": "send_a_sternly_worded_card",
             "description": "Laminate it yourself.",
             "critical_success": "Your card is so fearsome that the book arrives within the hour, with flowers. {librarian} keeps a copy to study.",
             "success": "The book turns up on the step by morning. {librarian} approves of your lamination.",
@@ -91,7 +92,7 @@ EVENT = {
             "label": "Say you don't owe her anything",
             "description": "Stand your ground. Softly.",
             "critical_success": "{librarian} checks the card, finds she is wrong and apologises. Nobody has ever seen this. She owes you now.",
-            "success": "{librarian} considers it and withdraws the card without hard feelings.",
+            "success": "{librarian} considers it and takes back the card without being upset.",
             "mild_success": "{librarian} lets it go this time. 'This time,' she whispers, twice.",
             "mild_failure": "{librarian} says nothing and simply stands there until bedtime.",
             "failure": "{librarian} stamps something with real force. It's near your name.",

@@ -13,14 +13,15 @@ EVENT = {
     "description": "A car alarm down the road has been going off every nine minutes for six nights. You can hear it when it isn't going. You think you may be able to see it.",
     "options": [
         {
-            "label": "Go and have it out with the owner",
+            "label": "Go and complain to the owner",
+            "key": "go_and_have_it_out_with_the_owner",
             "description": "In your dressing gown.",
-            "critical_success": "They're mortified, fix it on the spot and bring you a lasagne.",
+            "critical_success": "They're very sorry, fix it at once and bring you a lasagne.",
             "success": "A firm word and the night is silent.",
             "mild_success": "They promise to look at it. It only goes off twice more.",
             "mild_failure": "Nobody answers. You stand in the drizzle knocking.",
             "failure": "A shouting match wakes the whole street, and you shake for days.",
-            "critical_failure": "The owner sets the alarm off on purpose, all week. You come apart at the seams.",
+            "critical_failure": "The owner sets the alarm off on purpose, all week. You fall to pieces.",
             "checks": {"social": 1},
             "effects": {"stress": "-L", "social": "+S"},
             "failure_effects": {"stress": "+XL", "health": "-S"},
@@ -43,10 +44,10 @@ EVENT = {
             "label": "Sleep in the shed",
             "description": "It's further away.",
             "critical_success": "The shed is silent and cosy. You may never go back indoors.",
-            "success": "You sleep like a log among the flowerpots.",
+            "success": "You sleep very deeply among the flowerpots.",
             "mild_success": "You sleep, with a rake for company.",
             "mild_failure": "The alarm carries perfectly to the shed.",
-            "failure": "It's freezing and you wake with a chest like a bag of gravel.",
+            "failure": "It's freezing and you wake with a bad, rattling chest.",
             "critical_failure": "The shelf of paint tins comes down on you at four in the morning.",
             "checks": {"health": 1},
             "effects": {"stress": "-M"},
@@ -62,7 +63,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The dove comes too and coos just loud enough to cover the car alarm. You sleep like a log among the flowerpots.",
+                    "success": "The dove comes too and coos just loud enough to cover the car alarm. You sleep very deeply among the flowerpots.",
                     "failure": "The dove comes too, and it turns out to have views on sheds. Between it and the alarm, you're up all night.",
                 }
             ],
@@ -70,7 +71,7 @@ EVENT = {
         {
             "label": "Sleep in the surgery waiting room",
             "description": "That chair never let you down.",
-            "critical_success": "You sleep the clock round in your old chair and wake brand new.",
+            "critical_success": "You sleep all day and all night in your old chair and wake feeling brand new.",
             "success": "The radiator, the slow clock, the chair. Bliss.",
             "mild_success": "You get an hour before someone's cough starts up.",
             "mild_failure": "Your chair is taken.",
@@ -99,7 +100,7 @@ EVENT = {
             "critical_success": "Halfway down you've written 'try the back bedroom'. You do, and sleep for eleven hours.",
             "success": "It's so calm and sensible that you drop off before the signature.",
             "mild_success": "It helps, and you doze between alarms.",
-            "mild_failure": "You lie awake admiring your own turns of phrase.",
+            "mild_failure": "You lie awake admiring how well you write.",
             "failure": "The letter is mainly about how well you're sleeping.",
             "critical_failure": "You start writing back, and by dawn you've done nine pages and no sleeping.",
             "effects": {"stress": "-M", "health": "+XS"},

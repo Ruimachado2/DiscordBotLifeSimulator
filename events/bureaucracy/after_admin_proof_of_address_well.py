@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "His Own Three Proofs",
-    "description": "The man outside got your three proofs through the council. Today he sidles up: he's been asked for **three proofs of his own**, and he mostly lives on that bench.",
+    "description": "The man outside got your three proofs through the council. Today he comes up to you quietly: he's been asked for **three proofs of his own**, and he mostly lives on that bench.",
     "options": [
         {
             "label": "Vouch for him",
@@ -61,7 +61,7 @@ EVENT = {
             "mild_success": "They take the menu and keep it for lunch.",
             "mild_failure": "They spot your name on the fine.",
             "failure": "The menu is out of date and so, they say, is he.",
-            "critical_failure": "They think you're both running a racket, and you spend the day explaining.",
+            "critical_failure": "They think you're both doing a scam, and you spend the day explaining.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
             "conduct": "shifty",

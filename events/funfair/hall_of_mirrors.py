@@ -51,7 +51,7 @@ EVENT = {
             "mild_success": "You have a theory. It only covers most of it.",
             "mild_failure": "You walk into three panes of glass looking for wires.",
             "failure": "There is no trick. You wish you hadn't checked.",
-            "critical_failure": "You crack a mirror and the owner adds it to your ticket, and seven years besides.",
+            "critical_failure": "You crack a mirror. The owner adds it to your bill, and you get seven years of bad luck too.",
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
             "checks": {"intelligence": 1},

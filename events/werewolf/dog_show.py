@@ -8,11 +8,7 @@ EVENT = {
     "weight": 1.5,
     "title": "Best in Show",
     "description": (
-        "You come round after a full moon with a rosette pinned to your "
-        "fur and a number on your back. You are standing in a ring at the "
-        "county dog show.\n\n"
-        "A judge in tweed is approaching with a clipboard. Whatever "
-        "happens next, the wolf is still in charge."
+        "You wake up after a full moon with a rosette pinned to your fur and a number on your back. You are standing in a ring at the county dog show.\n\nA judge in tweed is coming towards you with a clipboard. Whatever happens next, the wolf is still in charge."
     ),
     "options": [
         {
@@ -21,7 +17,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "pet_best_in_show"}]},
                     "success": "You trot beautifully and come second, behind Duchess the poodle. You know that owner, and that speech.",
-                    "failure": "You chase Duchess the poodle across three rings and into the refreshment tent. Her owner has waited for this.",
+                    "failure": "You chase Duchess the poodle across three rings and into the refreshment tent. Her owner has been waiting for a moment like this.",
                 },
             ],
             "description": "Head up, tail high.",

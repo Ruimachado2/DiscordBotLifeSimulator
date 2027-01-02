@@ -51,7 +51,8 @@ EVENT = {
             "critical_failure_effects": {"money": "-M"},
         },
         {
-            "label": "Read out the original grievance in Flumpanian",
+            "label": "Read out the first complaint in Flumpanian",
+            "key": "read_out_the_original_grievance_in_flumpanian",
             "description": "You're the only one who can pronounce it.",
             "conditions": {"flags": ["speaks_flumpanian"]},
             "critical_success": "It turns out the whole war began over a mispronounced 'soup'. You say it properly. Both villages weep, embrace and carry you round the village on a cauldron lid.",

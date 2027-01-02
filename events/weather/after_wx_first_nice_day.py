@@ -22,11 +22,11 @@ EVENT = {
         "senior",
     ],
     "title": "Barbecue Remedial Class",
-    "description": "**The barbecue you lit** is still being talked about. An anonymous well-wisher has enrolled you in a Saturday class called 'Fire and Sausages for the Worried'.",
+    "description": "**The barbecue you lit** is still being talked about. Someone, who didn't give their name, has signed you up for a Saturday class called 'Fire and Sausages for the Worried'.",
     "options": [
         {
             "label": "Attend the class",
-            "description": "Swallow your pride.",
+            "description": "Don't be too proud.",
             "critical_success": "You're top of the class and win a fine pair of tongs and a cash prize.",
             "success": "You produce an evenly brown sausage and nearly cry.",
             "mild_success": "You pass, with a note about patience.",
@@ -47,7 +47,7 @@ EVENT = {
             "success": "A very respectable chop.",
             "mild_success": "The food's fine after a finish in the oven.",
             "mild_failure": "The charcoal simply refuses.",
-            "failure": "Your sleeve catches, briefly and theatrically.",
+            "failure": "Your sleeve catches fire for a moment, very dramatically.",
             "critical_failure": "The smoke blankets the street's washing and you buy new sheets for three households.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M", "health": -15},
@@ -57,7 +57,7 @@ EVENT = {
         },
         {
             "label": "Declare yourself a salad person",
-            "description": "With conviction.",
+            "description": "And really mean it.",
             "critical_success": "Your salads are sensational and you're never handed tongs again.",
             "success": "You bring a crunchy bowl and are left in peace.",
             "mild_success": "It's mostly lettuce.",

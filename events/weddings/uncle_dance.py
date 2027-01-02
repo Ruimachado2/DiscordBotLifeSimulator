@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Accept the challenge",
             "description": "Unleash everything.",
-            "critical_success": "You do something with your knees that nobody can name. The uncle bows. Clips are everywhere by morning.",
+            "critical_success": "You do something with your knees that nobody can name. The uncle bows. Videos are everywhere by morning.",
             "success": "You out-dance him cleanly and he shakes your hand.",
             "mild_success": "A draw. You both need a sit down.",
             "mild_failure": "Your best move is his warm-up.",
@@ -75,8 +75,8 @@ EVENT = {
         {
             "label": "Sway politely",
             "description": "Feet barely moving.",
-            "critical_success": "Your sway is so serene that the uncle joins you, weeping gently.",
-            "success": "You sway, he tires himself out, honour is satisfied.",
+            "critical_success": "Your sway is so calm that the uncle joins you, crying gently.",
+            "success": "You sway, he tires himself out, and everyone is happy.",
             "mild_success": "You sway for three songs longer than you meant to.",
             "mild_failure": "He picks you up and dances with you anyway.",
             "failure": "He calls your sway 'an insult to the family'.",
@@ -95,10 +95,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "He has not forgotten your chat about volume. He dances quietly, tires "
-                    "himself out, and honour is satisfied.",
-                    "failure": "He is still sore about the volume, and calls your sway 'an insult to the "
-                    "family'.",
+                    "success": "He has not forgotten your chat about volume. He dances quietly, tires himself out, and everyone is happy.",
+                    "failure": "He is still cross about the volume, and calls your sway 'an insult to the family'.",
                 },
                 {
                     "conditions": {
@@ -110,7 +108,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Having tried competing before, you sway. He tires himself out, and honour is satisfied.",
+                    "success": "Having tried competing before, you sway. He tires himself out, and everyone is happy.",
                     "failure": "He remembers when you used to try. He calls your sway 'an insult to the family'.",
                 },
             ],

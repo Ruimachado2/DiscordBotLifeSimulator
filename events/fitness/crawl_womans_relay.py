@@ -12,7 +12,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "once": True,
     "title": "She Needs a Fourth Leg",
-    "description": "The front crawl woman from the medium lane is on your doorstep, still in her cap. The county relay is Saturday and her fourth swimmer has a verruca.",
+    "description": "The front crawl woman from the medium lane is on your doorstep, still in her swimming cap. The county relay race is on Saturday and her fourth swimmer has a sore wart on one foot.",
     "followup_only": True,
     "after": {
         "event": "fitness_lane_swimming_rage",
@@ -22,10 +22,11 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Swim the last leg",
+            "label": "Swim the last turn",
+            "key": "swim_the_last_leg",
             "description": "Glory or cramp.",
             "critical_success": "You overtake two teams in the final length and are carried out of the water by a woman who has never smiled before.",
-            "success": "A strong last leg and a bronze. She calls you 'useful', which is her highest honour.",
+            "success": "You swim the last part well and win bronze. She calls you 'useful', which is her highest praise.",
             "mild_success": "You hold your place and nobody shouts at you.",
             "mild_failure": "You dive in before your turn.",
             "failure": "You lose two places and she watches every stroke.",
@@ -56,7 +57,7 @@ EVENT = {
             "mild_success": "She says she'll ask on Tuesday.",
             "mild_failure": "She comes back on Tuesday.",
             "failure": "She looks at you the whole of the next swim.",
-            "critical_failure": "She takes the breaststroke man instead and they win. You hear of little else.",
+            "critical_failure": "She takes the breaststroke man instead and they win. People talk about nothing else.",
             "difficulty": "easy",
             "effects": {"stress": "-XS"},
             "failure_effects": {"happiness": "-S"},

@@ -4,12 +4,7 @@ EVENT = {
     "id": "celeb_wrong_award_winner",
     "title": "And the Award Goes To... You?",
     "description": (
-        "You've sneaked into the Glitterbowl Film Awards to use the posh "
-        "toilets. On your way out, the host, Dame Clementine Fizzwick, "
-        "opens a golden envelope and reads out your name.\n\n"
-        "You've won Best Supporting Performance for a film called 'The "
-        "Lighthouse of Regret'. You have never heard of it. A spotlight "
-        "finds you, holding a paper towel."
+        "You've sneaked into the Glitterbowl Film Awards to use the posh toilets. On your way out, the host, Dame Clementine Fizzwick, opens a golden envelope and reads out your name.\n\nYou've won Best Supporting Actor for a film called 'The Lighthouse of Regret'. You have never heard of it. A spotlight finds you, holding a paper towel."
     ),
     "stages": ["young_adult", "adult", "senior"],
     "options": [
@@ -19,9 +14,9 @@ EVENT = {
             "critical_success": "Your speech is so moving that the whole room stands. The real director casts you in his next film on the spot.",
             "success": "You thank your mum, your dentist and 'the lighthouse itself'. The room weeps. Nobody checks anything.",
             "mild_success": "The speech rambles, but you end it by holding the trophy aloft, and that's what's on the news.",
-            "mild_failure": "You thank the wrong people, including a famous actor's ex-wife. Two tables start a row.",
+            "mild_failure": "You thank the wrong people, including a famous actor's ex-wife. Two tables start arguing.",
             "failure": "Halfway through, the real winner stands up. Security walk you out, still holding the paper towel.",
-            "critical_failure": "You thank everyone, cry, then trip down the stairs into the orchestra pit. The trombonist is livid.",
+            "critical_failure": "You thank everyone, cry, then fall down the stairs into the band. The trombone player is very angry.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+L", "stress": "+S"},
             "sets": {"flags": ["mood_viral"]},
@@ -34,7 +29,7 @@ EVENT = {
             "critical_success": "The audience laughs so much that the clip becomes the most watched in awards history. You're given an honorary award for honesty.",
             "success": "Everyone laughs. Dame Clementine gives you a goodie bag anyway. It has a scented candle and a tiny gold statue of a toilet.",
             "mild_success": "A few people laugh, and the real winner shakes your hand on the way up.",
-            "mild_failure": "Nobody laughs. A single cough echoes around the hall for some time.",
+            "mild_failure": "Nobody laughs. One cough echoes around the hall for a long time.",
             "failure": "You're escorted out, and the posh toilets put up a sign with your face on it saying 'NOT THIS PERSON'.",
             "critical_failure": "It's broadcast to forty countries. In thirty-nine of them you're now known only as 'the toilet one'.",
             "checks": {"stress": -1, "social": 1},
@@ -46,7 +41,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["heist_pulled_off"]},
-                    "success": "Compared with the marrow, this is nothing. You stroll out with it like a professional and it looks magnificent on your mantelpiece.",
+                    "success": "After stealing the marrow, this is easy. You walk out with it like a professional and it looks wonderful on your mantelpiece.",
                     "failure": "You're rugby-tackled by a famous action star. Mr Throgmorton could have told him to watch the front door.",
                 },
                 {
@@ -56,7 +51,7 @@ EVENT = {
                 },
             ],
             "description": "It's solid gold. Probably.",
-            "critical_success": "You escape in a stolen golf buggy. The trophy really is gold, and one small handle you snap off and sell brings in a fortune. Nobody ever comes looking for it.",
+            "critical_success": "You escape in a stolen golf cart. The trophy really is gold, and you snap off one small handle and sell it for a fortune. Nobody ever comes looking for it.",
             "success": "You get it home. It looks magnificent on your mantelpiece and you tell visitors you were 'very good in the lighthouse film'.",
             "mild_success": "You escape with the trophy, but it's only gold paint over a plastic dolphin.",
             "mild_failure": "You get as far as the red carpet before slipping on it. Very publicly.",
@@ -72,13 +67,14 @@ EVENT = {
             "critical_failure_effects": {"health": -35},
         },
         {
-            "label": "Pretend you really were in the film",
+            "label": "Pretend you were in the film",
+            "key": "pretend_you_really_were_in_the_film",
             "conduct": "shifty",
             "description": "You were the lighthouse keeper's mysterious friend.",
-            "critical_success": "Your interviews are so convincing that the film is re-released with a 'director's cut' that actually includes you.",
-            "success": "You do three red-carpet interviews about 'finding the character'. A talent agent hands you her card.",
+            "critical_success": "Your interviews are so believable that the film is released again in a new version that really includes you.",
+            "success": "You give three red carpet interviews about how you prepared for the part. A talent agent gives you her card.",
             "mild_success": "You get through one interview before someone asks a question about the plot.",
-            "mild_failure": "You say your character 'loved the sea'. The film is set in a desert. The lighthouse is a metaphor.",
+            "mild_failure": "You say your character 'loved the sea'. The film is set in a desert. The lighthouse is not a real lighthouse.",
             "failure": "The film's actual cast confront you on live TV. The lighthouse keeper is particularly upset.",
             "critical_failure": "You claim you did all your own stunts. The film has a scene where a man is fired out of a cannon. You're asked to do it again.",
             "checks": {"intelligence": 1, "social": 1},

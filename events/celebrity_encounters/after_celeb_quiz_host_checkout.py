@@ -31,7 +31,7 @@ EVENT = {
             "description": "Press the buzzer",
             "critical_success": "You win on the final question. Rex bows, hands over a prize cheque and retires, briefly.",
             "success": "You answer well enough to get a prize and a rest.",
-            "mild_success": "You scrape a draw and he accepts it.",
+            "mild_success": "You only just get a draw and he accepts it.",
             "mild_failure": "You buzz before the question and lose the point.",
             "failure": "You score nothing and he wants round three.",
             "critical_failure": "You lose so badly that the forfeit is buying him lunch for a week.",
@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Post it back",
             "description": "No, thank you",
-            "critical_success": "He is so wounded that he sends a hamper by way of apology and leaves you alone.",
+            "critical_success": "He is so hurt that he sends a food basket to say sorry and leaves you alone.",
             "success": "The buzzer goes and Rex takes the hint.",
             "mild_success": "He takes it back, with one final question in the post.",
             "mild_failure": "It buzzes all the way to the post box.",

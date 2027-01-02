@@ -20,12 +20,12 @@ EVENT = {
         "young_adult",
         "adult",
     ],
-    "title": "Legal Aid for Fridges",
-    "description": "Word travels between appliances. They've heard you **got the better of a minibar**, and your own fridge has cleared its throat.\n\n'A friend of mine,' it says coldly, 'a chest freezer at the chippy, is in a dispute about fish fingers. We require counsel.'",
+    "title": "A Lawyer for Fridges",
+    "description": "Word travels between appliances. They've heard you **beat a minibar**, and your own fridge has cleared its throat.\n\n'A friend of mine,' it says coldly, 'a chest freezer at the chippy, is in a dispute about fish fingers. We need a lawyer.'",
     "options": [
         {
             "label": "Take the case",
-            "description": "You've a gift for this.",
+            "description": "You're very good at this.",
             "critical_success": "You're magnificent. The freezer is cleared of all charges, and the chip shop owner pays your fee with a smile and a supper.",
             "success": "You win, and there are chips.",
             "mild_success": "A settlement: half the fish fingers and an apology.",
@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Arrange a peaceful talk",
             "description": "Both sides, round a table.",
-            "critical_success": "By closing time the freezer and the chippy are the best of friends, and you're toasted by every toaster in town.",
+            "critical_success": "By closing time the freezer and the chippy are the best of friends, and every toaster in town is cheering you.",
             "success": "They shake on it, as best they can.",
             "mild_success": "A truce until the weekend.",
             "mild_failure": "Nobody will sit down, the freezer least of all.",
@@ -68,7 +68,7 @@ EVENT = {
             "description": "One minibar was enough.",
             "critical_success": "The fridge understands, and confides that it's relieved. It makes ice in the shape of little hearts.",
             "success": "It accepts your answer, coolly.",
-            "mild_success": "It accepts, and turns itself up a notch.",
+            "mild_success": "It accepts, and makes itself a bit colder.",
             "mild_failure": "Your milk goes off early.",
             "failure": "The light stays off for a week.",
             "critical_failure": "It reads your late-night snacking record aloud to visitors.",

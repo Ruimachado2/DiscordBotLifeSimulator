@@ -14,8 +14,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "admin_recycling_inspector"}]},
-                    "success": "With the inspector's marks still ringing in your ears, you study it until you understand it. You are the only person on the street who does.",
-                    "failure": "The more you read, the less it makes sense. Somewhere, a woman in a hi-vis tabard clicks her torch on.",
+                    "success": "Remembering what the inspector said, you study it until you understand it. You are the only person on the street who does.",
+                    "failure": "The more you read, the less it makes sense. Somewhere, a woman in a bright safety jacket clicks her torch on.",
                 }
             ],
             "description": "Highlighter pens. A glass of wine.",

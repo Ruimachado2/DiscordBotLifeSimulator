@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Ring your mum",
             "description": "No hard feelings.",
-            "critical_success": "A long, soppy call. Sunday dinner is now a standing invitation.",
+            "critical_success": "A long, sweet call. You are now always invited to Sunday dinner.",
             "success": "You both feel better.",
             "mild_success": "A short call, mostly about post.",
             "mild_failure": "You get your dad, who talks about traffic.",

@@ -22,7 +22,7 @@ EVENT = {
             "description": "Safe. Probably.",
             "critical_failure": "You call them 'mate', then 'chief', then 'Mum'. They leave, offended.",
             "failure": "'You don't remember me, do you?' You don't.",
-            "mild_failure": "'Mate' lands flat, three times.",
+            "mild_failure": "'Mate' does not work, three times.",
             "mild_success": "You get through it on 'mate' and nodding.",
             "success": "Smooth. They never suspect.",
             "critical_success": "They're so delighted to be your mate they buy the coffees.",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "Your phone rings while you're talking on it. They watch you the whole time.",
             "failure": "You back into a bin while saying 'yes, the figures'.",
             "mild_failure": "You escape, waving, in the wrong direction.",
-            "mild_success": "A clean enough getaway.",
+            "mild_success": "You get away, more or less.",
             "success": "Flawless. They even hold the door.",
             "critical_success": "So convincing that they tell people you're very important now.",
             "effects": {

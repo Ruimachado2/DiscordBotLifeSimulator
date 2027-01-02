@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "cast_frenemies",
-    "title": "Frenemies",
+    "title": "Rivals or Friends?",
     "description": (
         "{rival} has turned up at your door with a bottle of fizz and an awkward smile. "
         "'So,' they say, 'I've been thinking. All that competing. What if we... "

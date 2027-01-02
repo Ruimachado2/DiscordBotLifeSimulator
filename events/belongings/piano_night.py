@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Play very softly",
             "description": "Just a little something.",
-            "critical_success": "You invent a melody so lovely that you cry, then sleep like a log.",
+            "critical_success": "You invent a melody so lovely that you cry, then sleep very deeply.",
             "success": "A gentle tune settles you nicely.",
             "mild_success": "Three good notes and a few others.",
             "mild_failure": "The pedal squeaks louder than the music.",
@@ -25,7 +25,7 @@ EVENT = {
             "label": "Give it everything",
             "description": "The big finish.",
             "critical_success": "People gather in their dressing gowns and clap. Someone brings cocoa.",
-            "success": "A rousing performance for an audience of you.",
+            "success": "A lively performance for an audience of you.",
             "mild_success": "Loud, enthusiastic and nearly a tune.",
             "mild_failure": "You forget the middle and do the start again, and again.",
             "failure": "The people next door bang on the wall in perfect time, which only encourages you.",

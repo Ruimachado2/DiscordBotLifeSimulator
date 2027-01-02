@@ -2,8 +2,8 @@
 
 EVENT = {
     "id": "college_witch_exams",
-    "title": "The Invigilator",
-    "description": "Three hours, one paper and an invigilator with squeaky shoes who keeps standing behind you. Your fingers are itching green.",
+    "title": "The Exam Watcher",
+    "description": "Three hours, one exam paper and an invigilator (the person who watches the exam) with squeaky shoes who keeps standing behind you. Your fingers are itching green.",
     "forms": ["human"],
     "weight": 3,
     "conditions": {
@@ -11,9 +11,10 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Frog the invigilator",
+            "label": "Frog the exam watcher",
+            "key": "frog_the_invigilator",
             "description": "Just for the afternoon.",
-            "critical_failure": "The spell rebounds off the clock. You finish the exam as a frog.",
+            "critical_failure": "The spell bounces off the clock. You finish the exam as a frog.",
             "failure": "You get the clock instead. Nobody knows the time.",
             "mild_failure": "Only their shoes turn into frogs.",
             "mild_success": "A quiet, green three hours. You copy nothing, but you relax.",

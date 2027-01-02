@@ -32,7 +32,7 @@ EVENT = {
             "success": "It settles down and washes better than ever.",
             "mild_success": "It forgives you, though it keeps one saucer hostage.",
             "mild_failure": "It accepts the descaler and carries on sighing.",
-            "failure": "It squirts you with rinse aid.",
+            "failure": "It squirts dishwasher liquid at you.",
             "critical_failure": "It empties itself onto the floor, plate by plate, while looking at you. Somehow.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},

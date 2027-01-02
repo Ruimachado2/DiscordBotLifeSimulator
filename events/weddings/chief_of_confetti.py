@@ -7,7 +7,8 @@ EVENT = {
     "description": "You have been handed a sack of confetti the size of a small sheep and one instruction: 'when they come out'. The church hall has two doors.",
     "options": [
         {
-            "label": "Pick a door and commit",
+            "label": "Pick a door and stay there",
+            "key": "pick_a_door_and_commit",
             "description": "Fifty-fifty.",
             "critical_success": "Right door, perfect gust. The photo ends up framed in the chip shop.",
             "success": "They step out into a flawless paper blizzard.",
@@ -36,7 +37,7 @@ EVENT = {
         },
         {
             "label": "Rig the porch",
-            "description": "A bucket, some string and ambition.",
+            "description": "A bucket, some string and big plans.",
             "critical_success": "Your contraption works so well that two more couples ask to borrow it.",
             "success": "One tug and it snows confetti. Very clever.",
             "mild_success": "It goes off slightly early, onto a delighted small child.",

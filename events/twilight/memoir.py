@@ -35,7 +35,7 @@ EVENT = {
                     "conditions": {"flags": ["heist_pulled_off"]},
                     "critical_success": "The marrow chapter alone sells out the town bookshop. The judge who lost it asks for a signed copy, coldly.",
                     "success": "It's all there, the good, the ridiculous and the marrow. Reading it back, you realise it's been quite a life.",
-                    "mild_failure": "You get to the marrow chapter, look at the statute of limitations and stop there.",
+                    "mild_failure": "You get to the marrow chapter, worry that the police might read it and stop there.",
                     "failure": "The truth about the marrow upsets the flower show committee and the man from the chip shop.",
                 },
                 {
@@ -58,7 +58,7 @@ EVENT = {
             "critical_success": "Half of it is made up and it's a bestseller. A film company wants the dragon chapter.",
             "success": "The book is thrilling and almost a quarter true. The publisher calls it 'brave'.",
             "mild_success": "The book is fun, but your little brother writes to the paper to say you were never in the SAS.",
-            "mild_failure": "The publisher files it under fiction. You're quietly furious about the dragon.",
+            "mild_failure": "The publisher puts it with the made-up stories. You're quietly furious about the dragon.",
             "failure": "Nobody believes a word of it, including the true parts.",
             "critical_failure": "A real spy agency writes asking how you know about chapter nine. You don't. Nobody believes that either.",
             "text_variants": [
@@ -78,7 +78,7 @@ EVENT = {
             "description": "A short book.",
             "critical_success": "It's a slim, warm little book that makes everyone who reads it phone their mum.",
             "success": "A lovely book about the happy days. You read it in bed and smile.",
-            "mild_success": "It's quite short. The publisher pads it out with photos of your garden.",
+            "mild_success": "It's quite short. The publisher fills it up with photos of your garden.",
             "mild_failure": "Without the disasters, there's not much of a story. The book is twelve pages long.",
             "failure": "The publisher returns it with a note: 'Where's the bit with the goat?'",
             "critical_failure": "The publisher prints it with the wrong cover: someone else's face. They're much better-looking. People think they wrote it.",

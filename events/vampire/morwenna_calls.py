@@ -25,7 +25,7 @@ EVENT = {
             "label": "Cook her dinner at yours",
             "description": "No garlic. You checked twice.",
             "critical_success": "She stays until just before dawn and resigns from the Guild by text. She keeps the crossbow for spiders.",
-            "success": "A charming evening. She only sizes up your heart once, and fondly.",
+            "success": "A charming evening. She only looks at where your heart is once, and fondly.",
             "mild_success": "Dinner goes well, apart from the moment she measures the coffin.",
             "mild_failure": "She brought her own garlic bread. You spend dinner at the far end of the hall.",
             "failure": "The stake was not in the car.",
@@ -50,7 +50,7 @@ EVENT = {
         {
             "label": "Send a polite note saying no",
             "description": "It's not you, it's the stakes.",
-            "critical_success": "She writes back that it's the most considerate rejection a hunter has ever had, and takes your street off the round.",
+            "critical_success": "She writes back that it's the kindest no a hunter has ever had, and stops hunting on your street.",
             "success": "She sends a sad little face and no crossbow bolts.",
             "mild_success": "She takes it quite well, for someone standing outside.",
             "mild_failure": "She asks for a reason, in person, with a clipboard.",

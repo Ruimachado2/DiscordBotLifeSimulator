@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Make it thrilling",
             "description": "Slow motion. Drums.",
-            "critical_success": "It's the first safety film anyone has asked to see twice. There's a fee, a certificate and a very smug helmet.",
+            "critical_success": "It's the first safety film anyone has asked to see twice. There's a fee, a certificate and a very proud helmet.",
             "success": "They love it, and pay up.",
             "mild_success": "It's good, though the drums drown the message.",
             "mild_failure": "It makes helmets look optional.",
@@ -46,7 +46,7 @@ EVENT = {
         {
             "label": "Star your friends",
             "description": "Let them have their moment.",
-            "critical_success": "They're naturals. The premiere is a riot of joy and everyone has a helmet on.",
+            "critical_success": "They're naturals. The first showing is full of joy and everyone has a helmet on.",
             "success": "A happy shoot and a decent film.",
             "mild_success": "Lots of giggling takes.",
             "mild_failure": "Nobody can remember their line.",
@@ -59,7 +59,7 @@ EVENT = {
         },
         {
             "label": "Turn it down",
-            "description": "Art can't be ordered.",
+            "description": "Nobody can tell art what to do.",
             "critical_success": "Your stand is so admired that a film club offers you your own night.",
             "success": "You keep your weekends.",
             "mild_success": "They ask twice more.",

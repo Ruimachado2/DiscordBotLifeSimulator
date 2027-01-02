@@ -16,7 +16,7 @@ EVENT = {
             "label": "Apologise and explain",
             "conduct": "honest",
             "description": "It's not about them. It's about everything.",
-            "critical_success": "You explain everything that's been piling up. {partner} listens, then takes half of it off your plate: the bills, the in-laws, the bin rota. You could cry with relief.",
+            "critical_success": "You explain everything that's been piling up. {partner} listens, then takes over half of it: the bills, the in-laws, the bin rota. You could cry with relief.",
             "success": "{partner} understands. You make a plan together to make life a bit less much.",
             "mild_success": "{partner} accepts the apology. They're still a bit wary, but you're talking.",
             "mild_failure": "The apology comes out wrong. 'So it IS about me,' they say.",

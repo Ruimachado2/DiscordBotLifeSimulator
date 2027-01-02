@@ -109,7 +109,7 @@ EVENT = {
             "success": "At night, when you come down for a glass of water, the fridge has got its door open so that the light's on it.",
             "mild_success": "It's a bit too blue, but they like it.",
             "mild_failure": "You've hung it upside down. The fridge doesn't like to say.",
-            "failure": "It's Skegness. They can tell.",
+            "failure": "It's a picture of Skegness, not their sea. They can tell.",
             "critical_failure": "It's a very good picture. By Wednesday, they've all got their coats on again.",
             "checks": {
                 "intelligence": 1,

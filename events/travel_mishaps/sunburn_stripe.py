@@ -17,7 +17,7 @@ EVENT = {
     "options": [
         {
             "label": "Embrace the look",
-            "description": "Own the owl face.",
+            "description": "Enjoy your owl face.",
             "critical_success": "The group loves the owl face and calls you 'Hooty'. The photo goes on the hotel's noticeboard and you are a minor celebrity.",
             "success": "You wear it with pride. It is a good talking point.",
             "mild_success": "A few giggles, a few jokes. You laugh with them.",
@@ -30,7 +30,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "{friend} draws matching circles on their own face in solidarity. By the photo, the whole group has them.",
+                    "critical_success": "{friend} draws matching circles on their own face to support you. By the photo, the whole group has them.",
                     "success": "{friend} calls you 'the owl' with real affection. You wear it with pride.",
                     "failure": "{friend} takes a close-up. It will be on every birthday card you ever get.",
                 }
@@ -43,7 +43,7 @@ EVENT = {
             "success": "The stripes fade. You look almost normal, and feel it.",
             "mild_success": "The make-up is slightly too orange, but the stripes are hidden.",
             "mild_failure": "The foundation melts in the heat and you look like a melting candle.",
-            "failure": "The foundation is the wrong colour. Your face is now two tones and a stripe.",
+            "failure": "The foundation is the wrong colour. Your face is now two colours and a stripe.",
             "critical_failure": "You use mascara by mistake and are asked if you are a pirate.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+XS", "money": "-XS"},

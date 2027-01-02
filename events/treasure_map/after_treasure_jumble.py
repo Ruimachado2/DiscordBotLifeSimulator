@@ -16,8 +16,8 @@ EVENT = {
         "outcome": "loss",
         "in_days": [2, 8],
     },
-    "title": "The Urn Rota",
-    "description": "After **the trouble with the teas at the auction**, you'd hoped that was that. But your name has appeared on the church hall urn rota, for every Friday until further notice.",
+    "title": "Your Turn at the Tea Urn",
+    "description": "After **the trouble with the teas at the auction**, you'd hoped that was that. But your name has appeared on the list of people who look after the church hall tea urn, every Friday until further notice.",
     "options": [
         {
             "label": "Face the urn again",
@@ -37,13 +37,13 @@ EVENT = {
         },
         {
             "label": "Bring a big flask",
-            "description": "Go round the urn altogether.",
-            "critical_success": "Your flask tea is so good they pension off the urn and pay you for your recipe.",
+            "description": "Don't use the urn at all.",
+            "critical_success": "Your flask tea is so good that they stop using the urn and pay you for your recipe.",
             "success": "Everyone gets a decent cup. The urn sulks.",
             "mild_success": "It runs out after eight cups.",
             "mild_failure": "Somebody says it's not the same.",
             "failure": "You've brought soup.",
-            "critical_failure": "The flask and the urn take against each other and the pensioners flee the steam.",
+            "critical_failure": "The flask and the urn start a fight and the pensioners run from the steam.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": 15},
             "conduct": "kind",

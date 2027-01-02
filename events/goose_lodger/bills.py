@@ -38,7 +38,7 @@ EVENT = {
             "success": "It pays up in old coins from somewhere. You don't ask where.",
             "mild_success": "It offers one button and a chip. You take the chip.",
             "mild_failure": "It reads the bill, eats the bill and goes back to its film.",
-            "failure": "It hands you a bill of its own, for 'company'.",
+            "failure": "It hands you a bill of its own, for 'keeping you company'.",
             "critical_failure": "It takes offence, orders a second heated nest and charges it to you.",
             "checks": {"social": 1},
             "difficulty": "hard",

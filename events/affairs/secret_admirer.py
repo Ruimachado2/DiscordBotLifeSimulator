@@ -35,7 +35,7 @@ EVENT = {
             "label": "Write back",
             "description": "Paper can't hurt anyone.",
             "critical_success": "Your reply is so good that they turn up in person with flowers, at a safe hour. It's a whole thing now.",
-            "success": "The notes keep coming, and soon they're more than notes.",
+            "success": "The notes keep coming, and soon it is more than notes.",
             "mild_success": "A few letters later, you have a secret on your hands.",
             "mild_failure": "Your reply goes unanswered. Perhaps your handwriting put them off.",
             "failure": "You leave the note in the wrong pocket, and spend an evening explaining elbows.",

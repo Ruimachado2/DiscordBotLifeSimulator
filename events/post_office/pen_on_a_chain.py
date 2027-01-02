@@ -10,16 +10,16 @@ EVENT = {
     "id": "post_pen_on_a_chain",
     "stages": ["adult", "senior"],
     "title": "The Pen on a Chain",
-    "description": "The counter pen has not written since anyone can remember. You're the next in line, and you have a form.",
+    "description": "The counter pen has not written for as long as anyone can remember. You're next in line, and you have a form.",
     "options": [
         {
             "label": "Make it work",
             "description": "Scribble, breathe on it, scribble.",
-            "critical_success": "Ink flows. The whole queue gasps, and the postmistress declares you Keeper of the Pen, with a small honorarium.",
+            "critical_success": "Ink flows. The whole queue gasps, and the postmistress names you Keeper of the Pen, with a small payment.",
             "success": "A thin blue line appears. You finish your form like a champion.",
             "mild_success": "It writes every other letter. You're now 'Mr o Mrs'.",
             "mild_failure": "You tear straight through the form.",
-            "failure": "The chain snaps and the pen flies into the greetings cards.",
+            "failure": "The chain snaps and the pen flies into the birthday cards.",
             "critical_failure": "The pen explodes over your best clothes and the postmistress's cardigan, and you replace the cardigan.",
             "checks": {
                 "stress": -1,
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Bring out your own pen",
             "description": "You came prepared. You always do.",
-            "critical_success": "Your pen is admired so much that the queue rents it off you by the signature.",
+            "critical_success": "People love your pen so much that the queue pays you to borrow it, one signature at a time.",
             "success": "Smooth, swift, done. People watch you with envy.",
             "mild_success": "You lend it round and get it back chewed.",
             "mild_failure": "You lend it and never see it again.",
@@ -72,10 +72,10 @@ EVENT = {
         {
             "label": "Teach the queue your signature",
             "description": "While you're waiting.",
-            "critical_success": "Your flourish is so splendid that the queue forms a little class, and you go home a celebrity.",
+            "critical_success": "Your signature is so splendid that the queue forms a little class, and you go home a celebrity.",
             "success": "There's warm applause for the big loop.",
             "mild_success": "One person copies it, badly.",
-            "mild_failure": "You're asked to move along, mid-loop.",
+            "mild_failure": "You're asked to move along, halfway through a loop.",
             "failure": "Your flourish knocks over the display of padded envelopes.",
             "critical_failure": "Someone learns it too well and starts ordering things in your name.",
             "conditions": {

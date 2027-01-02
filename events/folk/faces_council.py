@@ -5,7 +5,7 @@ EVENT = {
     "weight": 0.6,
     "faction": "council",
     "title": "Ms Hartigan, Room 4",
-    "description": "Ms Hartigan, who has run the council's Room 4 since before the carpet, calls your number.",
+    "description": "Ms Hartigan, who has run the council's Room 4 since before it had a carpet, calls your number.",
     "options": [
         {
             "label": "Bring her a biscuit",

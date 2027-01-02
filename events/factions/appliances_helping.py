@@ -20,7 +20,7 @@ EVENT = {
             "success": "The appliances take over the chores. You get your evenings back.",
             "mild_success": "They do most things well. The iron is a little too enthusiastic about creases.",
             "mild_failure": "The hoover and the dishwasher fight about who does the kitchen.",
-            "failure": "The appliances unionise and demand weekends off.",
+            "failure": "The appliances join a union and demand weekends off.",
             "critical_failure": "The microwave declares itself king of the kitchen. Not everyone agrees.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
@@ -33,7 +33,7 @@ EVENT = {
             "success": "The appliances love it. Everything in the house hums happily for a week.",
             "mild_success": "A nice party, though the smoke alarm went off twice. It was joining in.",
             "mild_failure": "You blow a fuse. The party ends in darkness and confusion.",
-            "failure": "The blender gets drunk on electricity and says some things it can't take back.",
+            "failure": "The blender gets drunk on electricity and says some very rude things.",
             "critical_failure": "The party overloads the wiring. The house is dark and the appliances are very sorry.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "-S"},
@@ -42,7 +42,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["pet_toaster"]},
-                    "success": "Crumbles gives the toast, in both senses. Everything in the house hums for a week.",
+                    "success": "Crumbles makes the speech and the toast. Everything in the house hums for a week.",
                     "failure": "The blender tells Crumbles what it really thinks of crumpets. Nobody can take it back.",
                 },
                 {
@@ -66,8 +66,8 @@ EVENT = {
             "success": "You unplug them. The silence is nice, honestly.",
             "mild_success": "You do the dishes by hand. The dishwasher watches. You can feel it watching.",
             "mild_failure": "The appliances take it badly. The kettle won't boil for days.",
-            "failure": "You unplug the fridge. Everything in it goes off. It wasn't a good plan.",
-            "critical_failure": "As you reach for the last plug, every light in the house flickers at once. Message received.",
+            "failure": "You unplug the fridge. Everything in it goes bad. It wasn't a good plan.",
+            "critical_failure": "As you reach for the last plug, every light in the house flickers at once. You understand the warning.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": 20},

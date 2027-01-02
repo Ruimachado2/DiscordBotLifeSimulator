@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "It moves a bit.",
             "mild_failure": "A wheel comes off.",
             "failure": "It flattens your fence.",
-            "critical_failure": "It goes off.",
+            "critical_failure": "It explodes.",
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+L"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},

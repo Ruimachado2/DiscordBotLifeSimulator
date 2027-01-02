@@ -44,7 +44,7 @@ EVENT = {
             "label": "Steal it while she isn't looking",
             "conduct": "shifty",
             "description": "She's wearing very dark glasses.",
-            "critical_success": "You palm it smoothly. As you walk away, she chuckles. 'Good hands,' she says, without turning. The amulet is yours.",
+            "critical_success": "You take it smoothly. As you walk away, she laughs quietly. 'Good hands,' she says, without turning. The amulet is yours.",
             "success": "You slip it into your pocket. Nobody notices. The amulet is yours, and it feels heavier than it should.",
             "mild_success": "You get it, though the cushion comes too. The amulet is yours.",
             "mild_failure": "She grabs your wrist without looking. 'Rude,' she says, and the stall is gone.",

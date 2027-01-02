@@ -57,7 +57,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You pass on the one you got from number 14. {neighbour} has never had anything so fresh, and you make the masthead.",
+                    "success": "You pass on the one you got from number 14. {neighbour} has never had such fresh news, and your name goes at the top of the paper.",
                     "failure": "It's one from number 14, and {neighbour} can tell by the flour. Now everyone knows where you've been.",
                 },
             ],

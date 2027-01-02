@@ -12,12 +12,7 @@ EVENT = {
     "weight": 10,
     "title": "The Book from 1994",
     "description": (
-        "A letter from the library arrives, printed on paper so old it "
-        "crackles. You have an overdue book, 'Advanced Hedge Law', due "
-        "back on the third of March 1994.\n\n"
-        "The fine, with compound interest, is the price of a small car. "
-        "The librarian says you can speak to a 'fines panel'. There are "
-        "no windows in the room where it sits."
+        "A letter from the library arrives, printed on paper so old it crackles. You have an overdue book, 'Advanced Hedge Law', due back on the third of March 1994.\n\nThe fine, after all these years of extra charges, is the price of a small car. The librarian says you can speak to a 'fines panel'. There are no windows in the room where it sits."
     ),
     "options": [
         {
@@ -52,13 +47,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "ambush_librarians"}]},
-                    "success": "It's under the spare bed, where you have checked nightly since the soft shoes came. You return it very quietly and the fine is waived.",
+                    "success": "It's under the spare bed, where you have checked nightly since the soft shoes came. You return it very quietly and the fine is cancelled.",
                     "failure": "You search for hours. Somewhere outside, you're almost sure, a floorboard does not creak.",
                 }
             ],
             "description": "It's got to be in the loft.",
             "critical_success": "You find the book in a box of old cassettes and it turns out to be rather good. You also find a tenner.",
-            "success": "It's under the spare bed. You return it with a shy smile and the fine is waived.",
+            "success": "It's under the spare bed. You return it with a shy smile and the fine is cancelled.",
             "mild_success": "You find it behind the wardrobe, with a page missing. You pay a small fee.",
             "mild_failure": "You find a different overdue book. It is called 'Advanced Hedge Law, Part Two'.",
             "failure": "You search for hours and find nothing but cobwebs and a sock you thought was gone.",
@@ -76,7 +71,7 @@ EVENT = {
             "mild_success": "The letters keep coming, though they get shorter.",
             "mild_failure": "The letters keep coming and now include a photo of the book's cover.",
             "failure": "A tiny, polite librarian turns up at your door and waits in the garden.",
-            "critical_failure": "The librarian turns up with a clipboard and a van and stays for tea. Awkward is a word.",
+            "critical_failure": "The librarian turns up with a clipboard and a van and stays for tea. It is very, very awkward.",
             "checks": {"stress": -1},
             "effects": {"stress": "+XS", "happiness": "+XS"},
             "failure_effects": {"stress": "+S"},
@@ -85,7 +80,7 @@ EVENT = {
             "label": "Look in the charity shop",
             "description": "You did a shift there once.",
             "conditions": {"happened": [{"event": "thrift_first_shift"}]},
-            "critical_success": "There it is on the shelf, with a banknote for a bookmark. The fine is waived and the note is yours.",
+            "critical_success": "There it is on the shelf, with a banknote for a bookmark. The fine is cancelled and the note is yours.",
             "success": "Third shelf down, fifty pence. The library takes it back and tears up the fine.",
             "mild_success": "It's there, but you have to buy it back with a small fee on top.",
             "mild_failure": "They sold it on Tuesday.",

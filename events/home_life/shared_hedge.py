@@ -11,12 +11,12 @@ EVENT = {
     "title": "Whose Turn Is the Hedge",
     "after": {"event": "war_peace_party", "in_days": [8, 18]},
     "conditions": {"flags": ["war_peace"]},
-    "description": "Since the peace, the hedge between the street and the saucer has not stopped growing. Both sides call it shared, so neither has cut it. The saucer's door is now a rumour. They've asked you.",
+    "description": "Since the peace, the hedge between the street and the saucer has not stopped growing. Both sides call it shared, so neither has cut it. Nobody can find the saucer's door now. They've asked you.",
     "options": [
         {
             "label": "Trim it yourself",
             "description": "Somebody must.",
-            "critical_success": "You clip it into two shaking hands so fine that both sides pay you to keep it up.",
+            "critical_success": "You clip it into the shape of two hands shaking. It is so good that both sides pay you to keep it up.",
             "success": "A neat hedge and a street at peace.",
             "mild_success": "Your half is neat. Which half that is causes talk.",
             "mild_failure": "You find a gnome in it who has been there since the war.",
@@ -44,7 +44,7 @@ EVENT = {
                         ]
                     },
                     "success": "You have committee training. Everyone signs, some of them in three places.",
-                    "failure": "You call it a subcommittee. Two people turn up with shears on the same day.",
+                    "failure": "You call it a small committee. Two people turn up with shears on the same day.",
                 },
             ],
             "description": "Alternate Sundays.",
@@ -53,7 +53,7 @@ EVENT = {
             "mild_success": "It works for one Sunday.",
             "mild_failure": "The aliens don't have Sundays.",
             "failure": "Two people turn up with shears on the same day.",
-            "critical_failure": "The rota starts the second Hedge Incident, briefly.",
+            "critical_failure": "The rota starts the second Hedge Incident, for a short time.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -73,7 +73,7 @@ EVENT = {
         },
         {
             "label": "Send the robot vacuum round it",
-            "description": "It likes a border.",
+            "description": "It likes an edge to follow.",
             "critical_success": "It maps every root, finds the saucer's lost door and both sides pay a finder's fee.",
             "success": "It hoovers the trimmings as they fall. Both sides are charmed.",
             "mild_success": "It does the bottom foot very thoroughly.",

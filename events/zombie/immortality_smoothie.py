@@ -24,11 +24,11 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["was_zombie"], "form": ["human"]},
-                    "success": "Mud and pennies. You know this taste. At midnight your heart stops again, with the air of someone who saw it coming.",
-                    "failure": "You throw up immediately. Your body remembers last time and is having none of it.",
+                    "success": "Mud and pennies. You know this taste. At midnight your heart stops again, as if it expected this.",
+                    "failure": "You throw up immediately. Your body remembers last time and does not want it.",
                 }
             ],
-            "description": "Immortality and five-a-day.",
+            "description": "Live for ever, and your fruit and veg.",
             "critical_success": "It tastes, oddly, of strawberries. At midnight your heart stops, very peacefully. You're a zombie with excellent skin and free smoothies for life.",
             "success": "It tastes of mud and pennies. You feel nothing. Then, at midnight, you feel nothing at all. Your heart has stopped. You're a zombie.",
             "mild_success": "It works, and you're a zombie now, but a bit of kale is stuck in your teeth and, since you can't feel a thing, it stays there for weeks.",
@@ -64,7 +64,7 @@ EVENT = {
                 }
             ],
             "description": "That ingredient was definitely moving.",
-            "critical_success": "The inspectors close it down and the council gives you a 'Vigilant Citizen' badge. The juice man sends a grudging thank-you card, very slowly.",
+            "critical_success": "The inspectors close it down and the council gives you a 'Watchful Citizen' badge. The juice man sends a rather unhappy thank-you card, very slowly.",
             "success": "Health inspectors close it down within the hour. The juice man shuffles off down the high street, very slowly.",
             "mild_success": "The inspectors come, but only manage to ban the secret ingredient. The bar stays open, selling just kale.",
             "mild_failure": "The inspector is late and the bar has closed for 'lunch'. You've wasted an afternoon, and the juice man waves at you slowly from the window.",

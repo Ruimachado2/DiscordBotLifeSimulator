@@ -19,7 +19,7 @@ EVENT = {
             "description": "And your neck.",
             "critical_success": "The Reverend leaves singing, takes a llama name and presses the church's lucky coin on you. A Reverend Okafor arrives on Monday.",
             "success": "Reverend Tansley goes. The new vicar, Okafor, is brisk and has her own biscuits.",
-            "mild_success": "The Reverend goes, a bit sheepishly. Okafor takes over.",
+            "mild_success": "The Reverend goes, looking a bit embarrassed. Okafor takes over.",
             "mild_failure": "The Reverend joins on a trial basis and is back by evensong.",
             "failure": "The congregation hears it was your idea.",
             "critical_failure": "The Reverend goes, and takes your coat.",
@@ -32,7 +32,7 @@ EVENT = {
         {
             "label": "Talk up the raffle",
             "description": "There's always the raffle.",
-            "critical_success": "The Reverend's faith returns so hard the raffle raises a roof. You win the hamper.",
+            "critical_success": "The Reverend's faith comes back so strongly that the raffle pays for a new roof. You win the hamper.",
             "success": "The Reverend stays, and owes you one.",
             "mild_success": "The Reverend stays for the summer.",
             "mild_failure": "The Reverend asks what the prize is, and is let down.",

@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Send it back",
             "description": "Pop it in the post box.",
-            "critical_success": "The sandwich vanishes with a gentle pop, and yesterday you receives a lovely surprise. A thank-you note arrives.",
+            "critical_success": "The sandwich vanishes with a gentle pop, and yesterday-you gets a lovely surprise. A thank-you note arrives.",
             "success": "The sandwich vanishes. You assume yesterday is happy. You are happy.",
             "mild_success": "The sandwich vanishes, and you vaguely recall being given a second one yesterday. Oh well.",
             "mild_failure": "The sandwich vanishes, then you find a note: 'Thanks, but I was full.'",
@@ -56,7 +56,7 @@ EVENT = {
             "conduct": "kind",
             "conditions": {"flags": ["has_job"]},
             "description": "Don't waste it.",
-            "critical_success": "Your colleague loves it and returns the favour with a sandwich from tomorrow. You are now in sandwich credit.",
+            "critical_success": "Your colleague loves it and returns the favour with a sandwich from tomorrow. Now they owe you sandwiches.",
             "success": "Your colleague is delighted and says it's the best lunch they've had. You have a nice chat.",
             "mild_success": "Your colleague takes half and says it's a bit odd. They eat it anyway.",
             "mild_failure": "Your colleague says they had one just like it yesterday. You both stare at the empty wrapper.",
@@ -69,7 +69,7 @@ EVENT = {
         {
             "label": "Bin it",
             "description": "It's a bit suspicious.",
-            "critical_success": "You bin it and the bin gives a tiny round of applause. You feel strangely validated.",
+            "critical_success": "You bin it and the bin gives a tiny round of applause. You feel strangely pleased with yourself.",
             "success": "The sandwich goes in the bin. The universe seems fine with this decision.",
             "mild_success": "You bin it and feel a bit wasteful. You buy a meal deal to apologise.",
             "mild_failure": "You bin it, then it reappears on your desk, in a nicer wrapper.",

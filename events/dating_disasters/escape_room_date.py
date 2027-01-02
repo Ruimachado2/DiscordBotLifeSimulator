@@ -16,17 +16,17 @@ EVENT = {
     "options": [
         {
             "label": "Solve the puzzles together",
-            "description": "Teamwork makes the duck dream work.",
-            "critical_success": "You smash the venue record and burst out on a wave of ducks. Persimmon asks you out properly before you've even dried off.",
+            "description": "Two heads are better than one, even with ducks.",
+            "critical_success": "You beat the record and burst out on a wave of ducks. Persimmon asks you out properly before you've even dried off.",
             "success": "You crack the final code with three seconds to spare and burst out in a flood of rubber ducks. Persimmon declares you their 'mission partner for life'.",
             "mild_success": "You escape in time, though you've called Persimmon 'Percy' all evening. They decide they like it and ask for a second date.",
             "mild_failure": "The owner lets you out, eventually. Persimmon shakes your hand firmly and calls it 'a useful exercise'.",
-            "failure": "You solve every puzzle, but they all just open more puzzles. You emerge six hours later, older and wiser, both of you named in the owner's will.",
+            "failure": "You solve every puzzle, but they all just open more puzzles. You come out six hours later, older and wiser, both of you named in the owner's will.",
             "critical_failure": "You enter the wrong code so many times the room locks down. The fire brigade frees you both at dawn. Persimmon files a report.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "friend_escape_room_lockout"}]},
-                    "success": "You've been in a locked room with a plastic cat before, and you learned from it. Persimmon watches you go straight for the clue and looks faint with love.",
+                    "success": "You've been in a locked room with a plastic cat before, and you learned from it. Persimmon watches you go straight for the clue and looks very much in love.",
                     "mild_failure": "You spend ten minutes looking for a plastic cat that isn't in this one. Persimmon makes a note.",
                     "critical_failure": "It's the same company as the Pharaoh's Surprisingly Damp Tomb. The game master remembers you and locks the second door too.",
                 }
@@ -39,7 +39,7 @@ EVENT = {
             "label": "Break down the door",
             "description": "Puzzles are for people with patience.",
             "critical_success": "The door flies off its hinges and lands in the car park. Persimmon films it, and you make the local news.",
-            "success": "You shoulder-charge the door and it flies open. Persimmon is so impressed they slow-clap for a full minute.",
+            "success": "You charge the door with your shoulder and it flies open. Persimmon is so impressed they clap slowly for a full minute.",
             "mild_success": "The door gives way on the third charge. Persimmon is impressed, but your shoulder clicks for a week.",
             "mild_failure": "You bounce off the door, twice. Persimmon kindly pretends not to notice and picks the lock with a hairpin.",
             "failure": "You charge the wrong wall. It was cardboard. You fall into the next room, interrupting someone's very emotional wedding proposal.",
@@ -50,7 +50,7 @@ EVENT = {
         {
             "label": "Hold a romantic duck picnic",
             "description": "Embrace the ducks. Make it a date.",
-            "critical_success": "Your duck heart and terrible jokes are so charming that Persimmon asks for a second date on the spot. The owner frames a photo.",
+            "critical_success": "Your heart made of ducks and your terrible jokes are so charming that Persimmon asks for a second date on the spot. The owner frames a photo.",
             "success": "You arrange the ducks into a heart and share the snacks from Persimmon's vest. It's the most charming evening either of you has ever had.",
             "mild_success": "The picnic is lovely, though a duck squeaks loudly in the middle of your best line. Persimmon laughs and asks to see you again.",
             "mild_failure": "The picnic is nice for about two minutes before the ducks reach your knees. Persimmon is polite, but has to go.",

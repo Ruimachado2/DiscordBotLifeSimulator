@@ -23,7 +23,7 @@ EVENT = {
         "young_adult",
         "adult",
     ],
-    "title": "The Method",
+    "title": "Do Nothing and Wait",
     "description": "Leaving your fallen phone alone for a while worked out rather well. So when **an ominous brown envelope** lands on the mat, you wonder if the same method will do.",
     "options": [
         {
@@ -33,8 +33,8 @@ EVENT = {
             "success": "A week later it turns out to be about nothing at all.",
             "mild_success": "It's only mildly urgent by the time you look.",
             "mild_failure": "The envelope is followed by a second, browner one.",
-            "failure": "It was time-limited. The time has been.",
-            "critical_failure": "The envelopes now form a drift and the door won't open.",
+            "failure": "There was a time limit. It has passed.",
+            "critical_failure": "The envelopes now make such a big pile that the door won't open.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+S"},

@@ -15,7 +15,7 @@ EVENT = {
             "label": "Wear the lampshade",
             "description": "Stand very still.",
             "critical_failure": "Your friend points straight at you to show how well you're hidden.",
-            "failure": "Your foot sticks out. Your friend says whose it isn't.",
+            "failure": "Your foot sticks out. Your friend tells them whose foot it definitely isn't.",
             "mild_failure": "You sneeze, and have to run for it.",
             "mild_success": "The lampshade holds, just, until they give up.",
             "success": "You make an excellent lamp. They leave and don't come back.",

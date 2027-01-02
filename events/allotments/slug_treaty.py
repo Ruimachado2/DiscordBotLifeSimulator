@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "March out beside them",
-            "description": "A treaty is a treaty.",
+            "description": "You made a promise.",
             "critical_success": "The snails see you coming and surrender on the spot. The slugs carry a lettuce leaf home for you, like a medal.",
             "success": "Together you see the snails off. The lead slug bows, which takes some time.",
             "mild_success": "You hold one side of the plot. The slugs hold the other, mostly.",
@@ -43,11 +43,11 @@ EVENT = {
         },
         {
             "label": "Say you were never at war",
-            "description": "Read the small print.",
-            "critical_success": "You find a clause so clever that the slugs apologise for bothering you.",
-            "success": "The clause holds. The slugs slide off to manage on their own.",
+            "description": "Check the tiny words in the treaty.",
+            "critical_success": "You find a rule so clever that the slugs apologise for bothering you.",
+            "success": "The rule works. The slugs slide off to manage on their own.",
             "mild_success": "They accept, with a long, damp look.",
-            "mild_failure": "The small print turns out to be in slime, and it has smudged.",
+            "mild_failure": "The tiny words turn out to be written in slime, and they have smudged.",
             "failure": "They declare the treaty over and you find them in your shoes.",
             "critical_failure": "Slugs in the shoes, the kettle and the post. It is a long week.",
             "checks": {"intelligence": 1},

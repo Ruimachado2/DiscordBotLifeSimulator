@@ -22,12 +22,12 @@ EVENT = {
         "senior",
     ],
     "title": "Louder This Time",
-    "description": "Shouting on the man's behalf ended badly. He's back, not remotely put off, with a suggestion: **a megaphone**.",
+    "description": "Shouting for the man ended badly. He is back, still keen, with an idea: **a megaphone**.",
     "options": [
         {
             "label": "Have one more shout",
-            "description": "Now with amplification",
-            "critical_success": "The shop surrenders before you finish the first word, and he splits the spoils with you.",
+            "description": "Now much louder",
+            "critical_success": "The shop gives in before you finish the first word, and he shares the money with you.",
             "success": "You win it cleanly this time.",
             "mild_success": "You get him a voucher, which counts.",
             "mild_failure": "The batteries die on 'how'.",
@@ -41,8 +41,8 @@ EVENT = {
         },
         {
             "label": "Write a polite letter",
-            "description": "Ink, not lungs",
-            "critical_success": "Your letter is so devastatingly polite that the shop sends money to you both.",
+            "description": "Write it, don't shout it",
+            "critical_success": "Your letter is so extremely polite that the shop sends money to you both.",
             "success": "A reply arrives with a full refund for him.",
             "mild_success": "They offer half. He takes it.",
             "mild_failure": "They reply with a leaflet.",
@@ -56,8 +56,8 @@ EVENT = {
         },
         {
             "label": "Send him to the neighbours",
-            "description": "Somebody else's champion",
-            "critical_success": "He finds a retired town crier three doors down, and they bring you a bun to say thank you.",
+            "description": "Let them help him instead",
+            "critical_success": "He finds a retired town shouter three doors down, and they bring you a bun to say thank you.",
             "success": "He trundles off happily.",
             "mild_success": "He goes, but leaves the megaphone.",
             "mild_failure": "Nobody will have him, and back he comes.",

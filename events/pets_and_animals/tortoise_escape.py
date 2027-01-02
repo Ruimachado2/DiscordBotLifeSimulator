@@ -8,7 +8,7 @@
 EVENT = {
     "id": "pet_tortoise_escape",
     "title": "The Professor Is at Large",
-    "description": "The Professor, your tortoise from the rescue centre, is gone. There's a gap under the fence and a single, unhurried trail through the flowerbed. At his current speed he could be as far as next door's recycling.",
+    "description": "The Professor, your tortoise from the rescue centre, is gone. There's a gap under the fence and a single, slow trail through the flowerbed. At his speed he could be as far as next door's recycling.",
     "once": True,
     "conditions": {
         "pets": {
@@ -25,12 +25,12 @@ EVENT = {
         {
             "label": "Put up posters",
             "description": "With a photo of his best side.",
-            "critical_success": "Half the town joins the search. He's found presiding over a garden centre, and they pay you to let him visit on Saturdays.",
+            "critical_success": "Half the town joins the search. He's found acting like the boss of a garden centre, and they pay you to let him visit on Saturdays.",
             "success": "A kind stranger rings within the day. He'd got as far as the postbox.",
             "mild_success": "You get nine calls about stones and one about him.",
             "mild_failure": "Someone hands in a different tortoise. You give it back with regret.",
             "failure": "The posters blow away. So does your afternoon.",
-            "critical_failure": "The council fine you for fly-posting, with the Professor watching from under the bench outside.",
+            "critical_failure": "The council fine you for putting up posters where you shouldn't, with the Professor watching from under the bench outside.",
             "checks": {
                 "social": 1,
             },
@@ -62,7 +62,7 @@ EVENT = {
         {
             "label": "Wait for him to come back",
             "description": "He knows where the food is.",
-            "critical_success": "He's back by nightfall with a lady tortoise and an air of triumph.",
+            "critical_success": "He's back by nightfall with a lady tortoise, looking very proud.",
             "success": "Three days later he's at the back door, tapping.",
             "mild_success": "He comes back, but only for the lettuce, then leaves again for an hour.",
             "mild_failure": "He returns in autumn and acts as if you're the one who left.",

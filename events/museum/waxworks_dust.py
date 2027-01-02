@@ -15,7 +15,7 @@ EVENT = {
         "senior",
     ],
     "title": "Dusting the Waxworks",
-    "description": "The Living History room has six waxworks, and they are filthy. You've been handed a feather duster and told not to take the blacksmith's head off again.",
+    "description": "The Living History room has six wax models of people, and they are filthy. You have been given a feather duster and told not to knock the blacksmith's head off again.",
     "options": [
         {
             "label": "Dust with great care",
@@ -57,7 +57,7 @@ EVENT = {
         },
         {
             "label": "Pose among them",
-            "description": "Take a break as a cooper.",
+            "description": "Take a break as a barrel maker.",
             "critical_success": "A school trip walks in. You wink. The scream is heard in the next town, and they book again.",
             "success": "You have a lovely standing nap and nobody notices.",
             "mild_success": "You hold it for an hour and get pins and needles.",
@@ -81,14 +81,14 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Anyone who's done panto can stand still in a silly costume. Nobody notices.",
-                    "failure": "You sneeze in front of a party of pensioners, two of whom saw your panto.",
+                    "success": "If you have acted in a silly Christmas show, you can stand still in a silly costume. Nobody notices.",
+                    "failure": "You sneeze in front of a group of old people, two of whom saw you in your Christmas show.",
                 }
             ],
         },
         {
             "label": "Touch up their faces too",
-            "description": "You've painted scenery. This is scenery with noses.",
+            "description": "You have painted stage scenery. This is scenery with noses.",
             "conditions": {
                 "happened": [
                     {
@@ -99,7 +99,7 @@ EVENT = {
                 ]
             },
             "critical_success": "The milkmaid has never looked so alive. An art society asks who your teacher was.",
-            "success": "Six rosy, clean waxworks. Scout hut training pays off.",
+            "success": "Six rosy, clean wax models. Your training at the scout hall pays off.",
             "mild_success": "Five look well. The blacksmith looks surprised.",
             "mild_failure": "All six now look faintly like Gerry.",
             "failure": "You give the milkmaid a moustache that won't come off.",

@@ -19,7 +19,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Human Log",
-    "description": "Your attempt to roll after the cheese like a log **went badly off course**. The footage has been going round, and Lower Wobbling wants you back for a rematch.",
+    "description": "Your attempt to roll after the cheese like a log **went badly off course**. People keep sharing the video, and Lower Wobbling wants you back for a rematch.",
     "options": [
         {
             "label": "Train properly this time",
@@ -40,12 +40,12 @@ EVENT = {
         },
         {
             "label": "Go as a commentator",
-            "description": "You know the pitfalls.",
+            "description": "You know what can go wrong.",
             "critical_success": "Your commentary is so good that local radio pays you and asks for next year.",
-            "success": "The crowd hangs on your every word.",
+            "success": "The crowd listens to every word you say.",
             "mild_success": "You describe the cheese rather well.",
             "mild_failure": "You lose sight of the cheese and describe a hedge.",
-            "failure": "You relive your own roll on air, and weep.",
+            "failure": "You remember your own roll while on the radio, and cry.",
             "critical_failure": "You drop the microphone and it follows the cheese down the hill.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": 20},
@@ -57,7 +57,7 @@ EVENT = {
             "label": "Decline and watch with a sandwich",
             "description": "Dignity, at last.",
             "critical_success": "You find the perfect spot, and the winning cheese rolls to a gentle stop at your feet. Yours, they say.",
-            "success": "A lovely day out, entirely upright.",
+            "success": "A lovely day out, and you never fall over once.",
             "mild_success": "Lovely, apart from the chanting of your name.",
             "mild_failure": "People keep asking you to roll for them.",
             "failure": "A runner lands on your sandwich.",

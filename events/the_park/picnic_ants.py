@@ -21,7 +21,7 @@ EVENT = {
         },
         {
             "label": "Move the picnic",
-            "description": "Retreat with honour.",
+            "description": "Give up politely.",
             "critical_success": "You find a perfect spot by the water and have the finest lunch of the year.",
             "success": "A nicer spot, as it turns out.",
             "mild_success": "A slightly damp spot.",

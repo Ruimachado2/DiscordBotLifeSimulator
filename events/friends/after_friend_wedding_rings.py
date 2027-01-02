@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["best_friend"]},
     "title": "The Peacock Delivers",
-    "description": "Your **confession about the rings** did not go well at the wedding. Today a small parcel arrives from the stately home. The peacock has, in the fullness of time, returned both rings. They have been washed.",
+    "description": "Your **confession about the rings** did not go well at the wedding. Today a small parcel arrives from the big country house. At last, the peacock has given back both rings, the natural way. They have been washed.",
     "options": [
         {
             "label": "Deliver them in person",
@@ -40,7 +40,7 @@ EVENT = {
         },
         {
             "label": "Post them with an apology",
-            "description": "Recorded delivery.",
+            "description": "Signed for at the door.",
             "critical_success": "Your letter is so lovely that it's read out at their first dinner party, fondly.",
             "success": "A short, warm message comes back.",
             "mild_success": "A thumbs up arrives. It's a start.",
@@ -54,10 +54,10 @@ EVENT = {
         {
             "label": "Have them polished first",
             "description": "Make them better than new.",
-            "critical_success": "The jeweller finds them so fine that he engraves them free, and your friend is bowled over.",
+            "critical_success": "The jeweller finds them so lovely that he writes their names on them for free, and your friend is amazed.",
             "success": "They gleam. It's a good peace offering.",
             "mild_success": "A nice shine, though it costs you a lunch.",
-            "mild_failure": "The jeweller recognises a whiff of peacock.",
+            "mild_failure": "The jeweller notices a smell of peacock.",
             "failure": "The engraving has the wrong date.",
             "critical_failure": "The jeweller swaps them in error, and you pay to get them back.",
             "effects": {"happiness": "+M"},

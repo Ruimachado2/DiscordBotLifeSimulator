@@ -13,11 +13,11 @@ EVENT = {
         {
             "label": "Lie on the lawn all day",
             "description": "It's technically lunch.",
-            "critical_failure": "You root and have to be dug up.",
+            "critical_failure": "You grow roots and have to be dug up.",
             "failure": "A neighbour mows round you, badly.",
             "mild_failure": "A bird nests on you.",
             "mild_success": "A full, green afternoon.",
-            "success": "You're positively blooming.",
+            "success": "You're growing and glowing with health.",
             "critical_success": "You flower. People come from miles to see.",
             "checks": {
                 "health": 1,
@@ -34,8 +34,8 @@ EVENT = {
         {
             "label": "Put the energy to use",
             "description": "You've got plenty.",
-            "critical_failure": "You prune yourself by accident.",
-            "failure": "You overdo it and wilt.",
+            "critical_failure": "You cut bits off yourself by accident.",
+            "failure": "You overdo it and go limp.",
             "mild_failure": "You water the garden and then yourself.",
             "mild_success": "The shed gets painted.",
             "success": "A whole summer's jobs in a day.",

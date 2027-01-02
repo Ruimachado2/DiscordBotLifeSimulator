@@ -28,7 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Laugh loudest",
-            "description": "Take the joke back.",
+            "description": "Make the joke your own.",
             "critical_success": "You add a better caption than any of theirs and become much loved for it.",
             "success": "You join in, and it stops stinging.",
             "mild_success": "You laugh, a bit too hard.",
@@ -59,7 +59,7 @@ EVENT = {
             "success": "A small, happy trade in badges.",
             "mild_success": "You sell three, two to yourself.",
             "mild_failure": "The owl on the mugs looks more like a potato.",
-            "failure": "Nobody buys an owl of you.",
+            "failure": "Nobody buys a single owl from you.",
             "critical_failure": "You order five hundred mugs and have them all to drink from.",
             "effects": {"happiness": "+S", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},

@@ -43,7 +43,7 @@ EVENT = {
             "description": "Let it keep up.",
             "critical_success": "You glide along at a pleasant dawdle, and for the first time you notice the little things. Your shadow is delighted.",
             "success": "A slow, shared stroll. Neither of you rushes, and neither of you minds.",
-            "mild_success": "You get most of the way there. People overtake you on both sides and tut a bit.",
+            "mild_success": "You get most of the way there. People walk past you on both sides and look annoyed.",
             "mild_failure": "You are late for the bus, but your shadow isn't, which seems unfair.",
             "failure": "You are so slow that you are late for three things. The shadow was early for all of them.",
             "critical_failure": "You walk so slowly that your shadow overtakes you. It is not sure what to do next.",
@@ -55,7 +55,7 @@ EVENT = {
             "label": "Ask it politely to be on time",
             "description": "A firm but friendly word.",
             "critical_success": "It nods, straightens up and is on time for a full month. It even starts to arrive early, just to be nice.",
-            "success": "It takes the hint and keeps closer. You feel properly accompanied.",
+            "success": "It takes the hint and stays closer. It feels like you have real company.",
             "mild_success": "It shortens to four minutes late. It's a start.",
             "mild_failure": "It doesn't answer, but does the little shrug that shadows do.",
             "failure": "It takes offence and goes the other way for the rest of the afternoon.",
@@ -79,13 +79,13 @@ EVENT = {
         },
         {
             "label": "Ask your reflection to fetch it",
-            "description": "You stood by it in the strike.",
-            "critical_success": "Your reflection marches in with your shadow by the ear. Both are early from now on, and you feel wonderfully whole.",
-            "success": "One word from your reflection and the shadow's back on time. Solidarity.",
+            "description": "You supported it during its strike.",
+            "critical_success": "Your reflection marches in, pulling your shadow by the ear. Both are early from now on, and you feel wonderfully whole.",
+            "success": "One word from your reflection and the shadow is on time again. They stick together.",
             "mild_success": "It catches up, sulking.",
             "mild_failure": "Your reflection says it'll ask around.",
             "failure": "They go off together for the afternoon.",
-            "critical_failure": "They form a union of two and you're the management.",
+            "critical_failure": "The two of them start their own union, and you are the boss they are against.",
             "conditions": {
                 "happened": [
                     {

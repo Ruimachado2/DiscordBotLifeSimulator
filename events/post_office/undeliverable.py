@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "It's a recipe for dumplings.",
             "mild_failure": "It's a bill, for someone very like you.",
             "failure": "It's a long complaint, and you take it to heart.",
-            "critical_failure": "It's a chain letter, and you break it, and your shoelace, your mug and your mood.",
+            "critical_failure": "It's a chain letter. You don't pass it on, and then your shoelace and your mug break and your good mood goes too.",
             "effects": {"happiness": "+S", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_gained": {"critical_success": "+M"},
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Say it isn't yours",
             "description": "Spelt wrong, not mine.",
-            "critical_success": "The postmistress is so pleased with your rigour that she lets you use the good pen.",
+            "critical_success": "The postmistress is so pleased with how careful you are that she lets you use the good pen.",
             "success": "Fair enough, she says.",
             "mild_success": "She gives you a look.",
             "mild_failure": "It comes to your door anyway.",

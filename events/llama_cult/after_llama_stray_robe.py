@@ -26,7 +26,7 @@ EVENT = {
             "description": "Clean, folded and somebody else's.",
             "critical_success": "It reaches the right owner, who sends back a very generous thank-you.",
             "success": "Off it goes, and it stays gone.",
-            "mild_success": "It goes, though they send you a leaflet by return.",
+            "mild_success": "It goes, though they post you a leaflet straight back.",
             "mild_failure": "The parcel comes back marked 'too well wrapped'.",
             "failure": "It shrinks in the wash and you must write a long letter.",
             "critical_failure": "It turns your whole load of washing beige, and some of those clothes were your best.",

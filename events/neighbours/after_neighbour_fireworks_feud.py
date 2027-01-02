@@ -19,7 +19,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Tortoise Sitter",
-    "description": "You joined the neighbours' party for their 60-year-old tortoise and **had a nice time**. Now they are off for two nights, and would you mind tortoise-sitting?",
+    "description": "You went to the neighbours' party for their 60-year-old tortoise and **had a nice time**. Now they are going away for two nights, and they ask if you would look after the tortoise.",
     "options": [
         {
             "label": "Sit with the tortoise",

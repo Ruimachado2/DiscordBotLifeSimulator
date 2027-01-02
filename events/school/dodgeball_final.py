@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Dodgeball Final",
     "description": (
-        "Mr Brackley the PE teacher has entered himself into the school "
-        "dodgeball final. He has been training since 1994. He has a "
-        "headband and a thousand-yard stare.\n\n"
-        "Your team is you, two Year 8s and a boy who is mostly elbows."
+        "Mr Brackley the PE teacher has entered himself into the school dodgeball final. He has been training since 1994. He has a headband and a very serious stare.\n\nYour team is you, two Year 8s and a boy who is mostly elbows."
     ),
     "options": [
         {
@@ -24,7 +21,7 @@ EVENT = {
             "mild_success": "You catch it, but the force spins you round three times. You win, dizzily.",
             "mild_failure": "The ball hits you so hard your trainers stay where you were standing.",
             "failure": "You are struck in the face and wake up on a crash mat. Someone has drawn a moustache on you.",
-            "critical_failure": "The ball breaks the sound barrier. The school's windows go first. Then you.",
+            "critical_failure": "The ball flies faster than sound. The school's windows go first. Then you.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "fitness": "+S"},
@@ -83,8 +80,8 @@ EVENT = {
             "success": "He agrees to throw with his weaker arm. You lose, but everyone keeps their teeth.",
             "mild_success": "He agrees to a truce, then breaks it in the last minute. At least you got a minute.",
             "mild_failure": "He listens, nods, then throws the ball at you mid-sentence.",
-            "failure": "He gives you a lap of the field for 'chatting'. In the rain.",
-            "critical_failure": "He considers your truce an act of war. You're doing burpees until Easter.",
+            "failure": "He makes you run round the field for 'chatting'. In the rain.",
+            "critical_failure": "He thinks your truce is an act of war. You're doing hard exercises until Easter.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"fitness": "+XS", "stress": "+S"},

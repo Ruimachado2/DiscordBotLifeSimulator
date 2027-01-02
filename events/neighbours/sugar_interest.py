@@ -7,7 +7,7 @@
 
 EVENT = {
     "id": "neighbour_sugar_interest",
-    "title": "Compound Sugar",
+    "title": "Sugar With Interest",
     "stages": [
         "young_adult",
         "adult",
@@ -37,15 +37,15 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "She closes the book for good. You give her a jar of the orangery marmalade and she goes very quiet, then very nice.",
-                    "mild_success": "She ticks the page. A jar of your orangery marmalade settles the footnote.",
+                    "success": "She closes the book for good. You give her a jar of the marmalade from your greenhouse and she goes very quiet, then very nice.",
+                    "mild_success": "She ticks the page. A jar of your home-made marmalade settles the last little extra.",
                 },
             ],
             "description": "End it.",
             "critical_failure": "The sack splits on her doorstep. She charges you for every grain that got away.",
-            "failure": "It's caster. The debt is in granulated. She adds a conversion fee.",
+            "failure": "It's the fine sugar. You owe the ordinary kind. She adds a charge for changing it.",
             "mild_failure": "She weighs it twice and says you're four spoons short.",
-            "mild_success": "She ticks the page. It's over, apart from a small footnote.",
+            "mild_success": "She ticks the page. It's over, apart from one small extra note.",
             "success": "She closes the book for good and gives you a jar of her marmalade.",
             "critical_success": "She is so moved that she tears out the page and leaves you the notebook in her will.",
             "checks": {
@@ -60,13 +60,14 @@ EVENT = {
             },
         },
         {
-            "label": "Audit her books",
+            "label": "Check her sums",
+            "key": "audit_her_books",
             "description": "Numbers can be wrong.",
             "critical_failure": "Her sums are perfect and she finds an old borrowed egg while you watch.",
             "failure": "You lose your place at page sixty and have to agree to everything.",
             "mild_failure": "You find one error, in her favour. She's delighted.",
             "mild_success": "You knock off the interest for leap years. It helps a bit.",
-            "success": "You prove the original cup was only three-quarters full. Case closed.",
+            "success": "You prove the original cup was only three-quarters full. It's all over.",
             "critical_success": "It turns out she owes you: your family lent hers flour in 1961. She pays in cash.",
             "checks": {
                 "intelligence": 1,
@@ -87,7 +88,7 @@ EVENT = {
             "mild_failure": "She waits on the step until you have to come out for the milk.",
             "mild_success": "She leaves a note and a stern drawing of a sofa.",
             "success": "She gives up at dusk. You've won this round.",
-            "critical_success": "She mistakes the silence for your having moved away, crosses you out and bothers number twelve.",
+            "critical_success": "She thinks the silence means you've moved house, crosses you out and goes to bother number twelve.",
             "checks": {
                 "happiness": 1,
             },

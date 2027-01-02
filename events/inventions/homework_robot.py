@@ -9,11 +9,7 @@ EVENT = {
     "id": "invent_homework_robot",
     "title": "The Homework Robot",
     "description": (
-        "Using a hoover, a calculator and your little brother's walkie-"
-        "talkie, you've built a robot to do your homework. You've named it "
-        "Brainbox.\n\n"
-        "Brainbox has finished your maths in four seconds. It's now "
-        "reading your diary and asking pointed questions about your future."
+        "Using a hoover, a calculator and your little brother's walkie-talkie, you've built a robot to do your homework. You've named it Brainbox.\n\nBrainbox has finished your maths in four seconds. It's now reading your diary and asking difficult questions about your future."
     ),
     "stages": ["teen"],
     "conditions": {"flags": ["-has_job"]},

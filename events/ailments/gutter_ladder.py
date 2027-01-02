@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Go up the ladder",
             "description": "It's held this long.",
-            "critical_success": "You clear the gutter, find a lost frisbee and descend like a gymnast.",
+            "critical_success": "You clear the gutter, find a lost frisbee and climb down like a gymnast.",
             "success": "Up, scoop, down. The water runs where it should.",
             "mild_success": "You clear it and only lose one slipper.",
             "mild_failure": "The ladder lurches and you bang your elbow getting off.",

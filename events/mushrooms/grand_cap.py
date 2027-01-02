@@ -16,16 +16,13 @@ EVENT = {
     "place": "toadstool_dream",
     "followup_only": True,
     "description": (
-        "The Grand Cap is a mushroom the size of a town hall, wearing a chain of office made "
-        "of conkers. His voice comes up through your feet.\n\n"
-        "'SO,' he says. 'YOU WISH TO GO HOME. NOBODY LEAVES WITHOUT TELLING ME SOMETHING I "
-        "DO NOT KNOW.' He waits. He has been damp for a thousand years and can wait more."
+        "The Grand Cap is a mushroom the size of a town hall, wearing a mayor's chain made of conkers. His voice comes up through your feet.\n\n'SO,' he says. 'YOU WISH TO GO HOME. NOBODY LEAVES WITHOUT TELLING ME SOMETHING I DO NOT KNOW.' He waits. He has been damp for a thousand years and can wait much longer."
     ),
     "options": [
         {
             "label": "Tell him about bin day",
             "description": "He can't possibly know which week it is.",
-            "critical_success": "'ALTERNATE WEEKS?' The Grand Cap is shaken to his roots. He opens your third eye as thanks and sends you home.",
+            "critical_success": "'EVERY OTHER WEEK?' The Grand Cap is completely amazed. To thank you, he opens a third eye in your mind and sends you home.",
             "success": "He takes notes, grows thoughtful and lets you go, with your mind a little wider than before.",
             "mild_success": "He half follows it. You're sent home with a third eye that opens a crack.",
             "mild_failure": "He already knew. He knows about the bank holidays too. You're sneezed home.",
@@ -70,7 +67,8 @@ EVENT = {
             "failure_sets": HOME,
         },
         {
-            "label": "Present the wedding favour",
+            "label": "Give him the wedding present",
+            "key": "present_the_wedding_favour",
             "description": "It's a sugared almond. It's still ticking.",
             "conditions": {"flags": ["shroom_wedding_favour"]},
             "difficulty": "easy",

@@ -53,7 +53,7 @@ EVENT = {
             "mild_success": "Good points, mostly about the vicar.",
             "mild_failure": "They want to know what a vicar is, again.",
             "failure": "You can't remember the plot. They can.",
-            "critical_failure": "They catch you out: you never finished it.",
+            "critical_failure": "They find out that you never finished it.",
             "checks": {
                 "intelligence": 1,
             },
@@ -70,7 +70,7 @@ EVENT = {
             "critical_success": "The walk is so like chapter three that they're overcome, and carry you home in triumph.",
             "success": "A lovely stroll, with only a little pointing at churches.",
             "mild_success": "They walk, reading.",
-            "mild_failure": "It rains on their books.",
+            "mild_failure": "Their books get wet in the rain.",
             "failure": "One of them arrests a gardener.",
             "critical_failure": "They search the whole parish for clues until the police get involved.",
             "difficulty": "easy",

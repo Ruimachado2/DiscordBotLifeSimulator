@@ -61,7 +61,7 @@ EVENT = {
             "mild_success": "They put up a sign saying they're looking into it.",
             "mild_failure": "The postmistress says you're never satisfied.",
             "failure": "Somehow the one window they had is now closed for improvements.",
-            "critical_failure": "Your speech sounds like you want the locker back.",
+            "critical_failure": "Your speech sounds like you want the parcel locker back.",
             "difficulty": "hard",
             "checks": {
                 "intelligence": 1,

@@ -32,7 +32,7 @@ EVENT = {
                 {
                     "conditions": {"children": {"min": 1}},
                     "success": "Nine months later, a tiny, furious person arrives. {child} inspects them, asks for a receipt and then refuses to put them down.",
-                    "mild_failure": "Not this time. {child}, who has been campaigning for a sibling with posters, takes it badly.",
+                    "mild_failure": "Not this time. {child}, who has been making posters asking for a baby brother or sister, takes it badly.",
                 }
             ],
             "checks": {"health": 1, "happiness": 1},

@@ -38,7 +38,7 @@ EVENT = {
             "critical_success": "Grown people weep. You're made Life President, with first place in every queue in town.",
             "success": "A warm speech, warmly stood for, in an orderly line.",
             "mild_success": "They listen, while keeping their places.",
-            "mild_failure": "You go on so long that someone's parcel expires.",
+            "mild_failure": "You go on so long that someone's parcel goes out of date.",
             "failure": "They don't believe it was you. You're sent to the back.",
             "critical_failure": "You say queues are silly. In front of them.",
             "checks": {

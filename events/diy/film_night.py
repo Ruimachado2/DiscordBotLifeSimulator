@@ -35,10 +35,10 @@ EVENT = {
             "label": "Fight for the remote",
             "description": "Oven gloves again.",
             "critical_success": "You win so gracefully that it respects you for good, and hands over the good cushion too.",
-            "success": "The remote is yours. It sulks prettily.",
+            "success": "The remote is yours. It sulks sweetly.",
             "mild_success": "You get the remote but not the batteries.",
             "mild_failure": "A long stalemate. The telly stays on the menu.",
-            "failure": "It gets you through the glove.",
+            "failure": "It stings you through the glove.",
             "critical_failure": "The remote is now stuck full of spines, and so are you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Invite the street",
             "description": "Make a night of it.",
-            "critical_success": "It's the best attended film night the road has known, and the cactus is the toast of it.",
+            "critical_success": "It's the best attended film night the road has known, and the cactus is the star of it.",
             "success": "Friends, crisps and a very proud cactus.",
             "mild_success": "Two neighbours come and talk over the end.",
             "mild_failure": "Nobody comes. The cactus pretends not to mind.",
@@ -67,7 +67,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The street still remembers your ham, and turns out in force. The cactus is very proud.",
+                    "success": "The street still remembers your ham, and lots of people come. The cactus is very proud.",
                     "failure": "They came expecting ham. There is no ham, and somebody sits in the cactus's spot.",
                 },
             ],

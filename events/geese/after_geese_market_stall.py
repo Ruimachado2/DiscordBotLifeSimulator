@@ -19,7 +19,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Theirs, Definitely",
-    "description": "You haggled at the goose stall and came away with money from the box marked 'YOURS, POSSIBLY'. A man at your door says **one of those coins is his**, definitely.",
+    "description": "You argued about prices at the goose stall and came away with money from the box marked 'YOURS, POSSIBLY'. A man at your door says **one of those coins is his**, definitely.",
     "options": [
         {
             "label": "Hand it over",
@@ -54,12 +54,12 @@ EVENT = {
         {
             "label": "Say you've never seen it",
             "description": "Look blank.",
-            "critical_success": "He believes you entirely, apologises and presses a note into your hand for your trouble.",
+            "critical_success": "He believes you completely, says sorry and gives you a banknote for your trouble.",
             "success": "He shrugs and goes. The coin is yours.",
             "mild_success": "He goes, but looks back at your pocket.",
             "mild_failure": "The coin falls out as you say it.",
             "failure": "He goes and gets a photo of himself with it.",
-            "critical_failure": "A goose who saw the sale steps forward as a witness, and you are shamed in the street.",
+            "critical_failure": "A goose who saw the sale speaks up, and everyone in the street makes you feel ashamed.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"social": "-S"},
             "conduct": "shifty",

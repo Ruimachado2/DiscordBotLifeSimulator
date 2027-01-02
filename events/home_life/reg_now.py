@@ -48,9 +48,9 @@ EVENT = {
             "description": "It waited this long.",
             "critical_failure": "The box ticks all night, sulking, and you lie under it wide awake until the milk arrives.",
             "failure": "The box does not accept this. It's on the landing by morning.",
-            "mild_failure": "The box ticks once, disapprovingly, and lets it go for now.",
+            "mild_failure": "The box ticks once, as if it is unhappy with you, and lets it go for now.",
             "mild_success": "The word fades back to 'SOON'. You can live with 'SOON'.",
-            "success": "The box goes quiet and warm again. It seems to respect a person with boundaries.",
+            "success": "The box goes quiet and warm again. It seems to respect a person who can say no.",
             "critical_success": "A box of very good chocolates is waiting on the hatch next morning, labelled 'FAIR ENOUGH. REG.'",
             "checks": {
                 "social": 1,

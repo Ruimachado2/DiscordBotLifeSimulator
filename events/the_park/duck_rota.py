@@ -31,7 +31,7 @@ EVENT = {
             "description": "Oats and peas, like a responsible adult.",
             "critical_success": "The ducks are converted. The park keeper gives you an honorary whistle and the ducks give you a feather each.",
             "success": "The ducks approve, after some discussion.",
-            "mild_success": "They eat the peas and leave the oats in a pointed little pile.",
+            "mild_success": "They eat the peas and leave the oats in a little pile to make a point.",
             "mild_failure": "They spit the peas back at you.",
             "failure": "They take this as an insult and follow you home quacking.",
             "critical_failure": "The entire queue charges. You're knocked in, peas and all.",
@@ -52,7 +52,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "mild_failure": "A goose recognises you from the peace loaf business and takes the crust as this month's instalment.",
+                    "mild_failure": "A goose remembers you from the peace loaf business and takes the crust as this month's payment.",
                 },
             ],
             "description": "What the sign doesn't see.",
@@ -90,7 +90,7 @@ EVENT = {
             "description": "Rules are rules.",
             "critical_success": "The ducks study the sign, nod gravely and disperse. You have never been so respected by anything.",
             "success": "The ducks grumble and go.",
-            "mild_success": "Half of them go. The rest stage a sit-in.",
+            "mild_success": "Half of them go. The rest sit down and refuse to move.",
             "mild_failure": "They point back, somehow, at your pocket.",
             "failure": "The ducks tear down the sign and look at you as if you did it.",
             "critical_failure": "The park keeper thinks you're the ringleader of the protest.",
@@ -103,7 +103,7 @@ EVENT = {
             "success": "The keeper produces a bag of official peas. The queue is served.",
             "mild_success": "He says he'll raise it with himself.",
             "mild_failure": "He arrives in the hat and the ducks mob him instead of you.",
-            "failure": "He says one hat doesn't buy a byelaw.",
+            "failure": "He says one hat doesn't change a park rule.",
             "critical_failure": "The hat blows back into the pond. Both of you look at you.",
             "conditions": {
                 "happened": [{"event": "park_keeper_hat", "option": "wade", "outcome": "win"}]
@@ -115,13 +115,13 @@ EVENT = {
         {
             "label": "Broker a pond treaty",
             "key": "member_pond_treaty",
-            "description": "You've done harder ones over bath time.",
+            "description": "You've solved harder arguments at bath time.",
             "conditions": {"flags": ["member_frogs"]},
             "critical_success": "Ducks and frogs sign with their feet. There's a park bench with your name on it by the weekend.",
             "success": "You get the ducks duck food twice a week and the frogs some peace. All sides croak or quack.",
             "mild_success": "A temporary arrangement, involving peas.",
             "mild_failure": "The ducks don't see what frogs have got to do with it.",
-            "failure": "The talks collapse over a crust, and you're holding it.",
+            "failure": "The talks fail because of a crust, and you're holding it.",
             "critical_failure": "Ducks and frogs unite for the first time in history, against you.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

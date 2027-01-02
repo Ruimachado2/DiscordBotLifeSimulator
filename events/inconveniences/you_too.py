@@ -39,10 +39,10 @@ EVENT = {
             "description": "In detail.",
             "critical_failure": "You explain for so long that the chef comes out to listen, and sits down too.",
             "failure": "He looks hurt, and your soup arrives cold.",
-            "mild_failure": "He leaves, slowly, maintaining eye contact.",
+            "mild_failure": "He leaves, slowly, looking at you the whole time.",
             "mild_success": "He understands. Mostly.",
             "success": "You both laugh it off.",
-            "critical_success": "He admits he once said 'love you' to a customer. You're bonded.",
+            "critical_success": "He admits he once said 'love you' to a customer. You're friends now.",
             "effects": {
                 "stress": "-S",
             },

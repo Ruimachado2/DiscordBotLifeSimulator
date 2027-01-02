@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Borrowed Hoodie",
     "description": (
-        "Three weeks ago someone lent you their hoodie on a cold bus stop. It is "
-        "very soft. It smells faintly of fabric conditioner and mild regret.\n\n"
-        "You have worn it every day since. They have now started looking at it "
-        "across the corridor, the way you look at a library book you know is overdue."
+        "Three weeks ago someone lent you their hoodie at a cold bus stop. It is very soft. It smells a little of clean washing and guilt.\n\nYou have worn it every day since. Now they have started looking at it in the school corridor, as if you should have given it back long ago."
     ),
     "options": [
         {
@@ -22,9 +19,9 @@ EVENT = {
             "description": "Do the decent thing, with a little bag.",
             "critical_success": "You hand it over in a ribbon-tied bag. They are so touched they lend you another one, and a friendship is born.",
             "success": "They thank you warmly and say you could have kept it. You feel decent and slightly cold.",
-            "mild_success": "They take it with a nod. It shrank a bit in the wash, but they're too polite to say.",
+            "mild_success": "They take it with a nod. It got a bit smaller in the wash, but they're too polite to say.",
             "mild_failure": "It comes out of the wash a different colour. You hand it over anyway, and say nothing.",
-            "failure": "You fold it so tightly it creases for ever, and they hold it up like evidence.",
+            "failure": "You fold it so tightly that the creases never come out, and they hold it up to show everyone.",
             "critical_failure": "You hand over the wrong bag. It contains your PE socks, and everyone saw.",
             "critical_success_sets": {"flags": ["best_friend"]},
             "text_variants": [
@@ -43,7 +40,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "If you act confident, it becomes yours.",
             "critical_success": "They never mention it again, and a week later a rumour starts that you invented the hoodie.",
-            "success": "Nobody says a word. You are warm and morally fuzzy.",
+            "success": "Nobody says a word. You are warm and a little bit guilty.",
             "mild_success": "They stare at it twice but give up. You keep it, with a very small stomach ache.",
             "mild_failure": "They start wearing a very similar hoodie to make a point.",
             "failure": "They loudly say 'nice hoodie' in front of the whole bus.",
@@ -54,8 +51,8 @@ EVENT = {
         },
         {
             "label": "Swap it for one of yours",
-            "description": "A fair trade, if you squint.",
-            "critical_success": "Your hoodie turns out to be exactly the one they lost in Year 8. You are a hero.",
+            "description": "A fair swap, more or less.",
+            "critical_success": "Your hoodie turns out to be exactly the one they lost years ago. You are a hero.",
             "success": "They accept it, with a bit of a shrug. Everybody is warm.",
             "mild_success": "They like yours a bit less, but it'll do.",
             "mild_failure": "Yours has a hole in the elbow that you forgot to mention.",
@@ -68,7 +65,7 @@ EVENT = {
         {
             "label": "Pretend you've never seen it",
             "conduct": "shifty",
-            "description": "What hoodie? You're wearing a jumper.",
+            "description": "What hoodie? This is a different jumper.",
             "critical_success": "They question their own memory so deeply that they apologise to you.",
             "success": "They shrug. Maybe it was someone else's.",
             "mild_success": "They look doubtful but let it go, for now.",

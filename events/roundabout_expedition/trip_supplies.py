@@ -20,7 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Sandwiches. Lots of sandwiches",
-            "description": "An expedition marches on its cheese and pickle.",
+            "description": "Explorers need cheese and pickle.",
             "critical_success": "You make the best sandwiches of your life. You'd follow you anywhere.",
             "success": "Two dozen, wrapped in paper and labelled by day. You feel ready for anything, within reason.",
             "mild_success": "There's enough. Some are egg, and those will have to go first.",
@@ -48,9 +48,9 @@ EVENT = {
             "description": "There's only one. It's in a drawer.",
             "critical_success": "It's beautiful. On the back, somebody has written where not to stand.",
             "success": "It's hand-drawn and careful, with a small cross in the middle and the word 'sorry'.",
-            "mild_success": "It's an old photocopy with a coffee ring. The ring might be the roundabout.",
-            "mild_failure": "You're given the map. You unfold it once. It'll never go back, and it isn't a map again until it does.",
-            "failure": "The librarian whispers that it's out. It's been out since 1983.",
+            "mild_success": "It's an old photocopy with a round coffee stain. The stain might be the roundabout.",
+            "mild_failure": "You're given the map. You unfold it once. It'll never fold back, and until it does, you can't use it as a map.",
+            "failure": "The librarian whispers that somebody has borrowed it. They borrowed it in 1983.",
             "critical_failure": "The map is a tea towel. You've signed for a tea towel.",
             "checks": {
                 "social": 1,
@@ -99,7 +99,7 @@ EVENT = {
             "label": "Travel light",
             "description": "A coat, a pencil and hope.",
             "critical_success": "You feel you could walk to the sea, or at least to the big Tesco. It'll see you through the first night.",
-            "success": "You stride. You haven't strode for years.",
+            "success": "You walk with big, proud steps. You haven't done that for years.",
             "mild_success": "There's nothing to carry, and nothing to drop.",
             "mild_failure": "You pat your pockets all the way there. It isn't restful.",
             "failure": "You travel so light that you feel you've forgotten something. You go back four times.",

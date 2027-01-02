@@ -34,7 +34,7 @@ EVENT = {
             "success": "You coax {partner} down safely. They wake up in your arms on the patio, confused and very grateful.",
             "mild_success": "You both get down, slowly. {partner} has fixed three slates in their sleep. You've scraped both knees.",
             "mild_failure": "You get stuck by the chimney until the milkman helps you down. {partner} is back in bed, snoring.",
-            "failure": "You slide down the roof and into the water butt. {partner} sleep-rescues you, then sleep-scolds you.",
+            "failure": "You slide down the roof and into the rain barrel. {partner} rescues you in their sleep, then tells you off in their sleep.",
             "critical_failure": "You follow your sleepwalking partner onto the roof and wake up somewhere much higher.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
@@ -59,7 +59,7 @@ EVENT = {
         {
             "label": "Take them to a sleep clinic",
             "description": "Wires, monitors, a man with a clipboard.",
-            "critical_success": "The clinic cures it in one night and gives you both a free mattress. You sleep like logs for the first time in months.",
+            "critical_success": "The clinic cures it in one night and gives you both a free mattress. You sleep very deeply for the first time in months.",
             "success": "The clinic helps. {partner} sleeps through the night. You both feel human again.",
             "mild_success": "Better, mostly. {partner} still gets up, but only to make tea, which is honestly fine.",
             "mild_failure": "{partner} sleepwalks out of the clinic, still wired up, and is found in the car park conducting traffic.",

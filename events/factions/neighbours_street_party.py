@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "Your speech is short and sweet. People clap and go back to their sausages.",
             "mild_failure": "Your speech goes on a bit. The bouncy castle deflates during the third part.",
             "failure": "You thank everybody by name, and forget the woman who organised it all.",
-            "critical_failure": "You get the microphone feedback so bad that every dog on the street starts howling.",
+            "critical_failure": "The microphone screeches so badly that every dog on the street starts howling.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
@@ -34,7 +34,7 @@ EVENT = {
                     },
                     "success": "Councillor or not, you give a speech with no promises in it. The street has never heard anything like it.",
                     "mild_success": "Your speech drifts into bin policy, but they're fond of you.",
-                    "failure": "You slip into your campaign speech. Somebody heckles for the goat.",
+                    "failure": "You slip into your campaign speech. Somebody shouts for the goat.",
                 },
                 {
                     "conditions": {

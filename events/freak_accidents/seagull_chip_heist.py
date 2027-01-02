@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Hang on to your chips",
             "description": "They were £4.50. This is a matter of principle.",
-            "critical_success": "You win the tug of war and the gull flies off empty-beaked. You eat every chip in triumph.",
+            "critical_success": "You win the tug of war and the gull flies off with nothing. You eat every chip in triumph.",
             "success": "The bag tears and you keep most of the chips. The gull retreats, beaten.",
             "mild_success": "You keep half the chips and all of your dignity. Mostly.",
             "mild_failure": "The gull drags you to the very edge before you let go, shaking.",
@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Out-scream the seagull",
-            "description": "Assert dominance.",
+            "description": "Show it who's boss.",
             "critical_success": "Your scream is so terrible the gull drops the chips and leaves the county. Everyone on the beach claps.",
             "success": "The gull is startled and lets go. You keep your chips and become a local legend.",
             "mild_success": "The gull lets go, but so does your voice for a couple of days.",
@@ -63,7 +63,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["pet_toaster"]},
-                    "success": "The gull takes a slice of your toaster's best and leaves the chips. Business is business.",
+                    "success": "The gull takes a slice of your toaster's best toast and leaves the chips. Business is business.",
                     "critical_success": "The gull and the toaster strike a long-term deal. No bird on the seafront will touch your chips again.",
                 },
             ],
@@ -73,7 +73,7 @@ EVENT = {
             "mild_success": "It takes the sausage roll and half the chips. Fair, really.",
             "mild_failure": "It takes the sausage roll and all the chips.",
             "failure": "It takes the sausage roll, the chips and your pocket.",
-            "critical_failure": "It takes everything and tells its friends you're an easy mark.",
+            "critical_failure": "It takes everything and tells its friends you're easy to steal from.",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S"},
             "money_gained": {"critical_success": 1},

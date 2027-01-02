@@ -9,7 +9,7 @@ EVENT = {
         {
             "label": "Pedal like mad",
             "description": "Outrun nature.",
-            "critical_success": "You leave a wake like a speedboat. The swan bows out, and the hire man refunds you for the spectacle.",
+            "critical_success": "You leave waves like a speedboat. The swan gives up, and the hire man pays you back for the great show.",
             "success": "You reach the far side with all your limbs.",
             "mild_success": "You escape, but only in circles.",
             "mild_failure": "A pedal comes off. You're charged for it.",
@@ -35,7 +35,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "This swan has heard you pay up promptly on the footbridge. It waves you through.",
+                    "success": "This swan has heard you pay quickly on the footbridge. It waves you through.",
                 },
                 {
                     "conditions": {
@@ -47,7 +47,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "mild_failure": "The swan has heard about a toll jumper and asks to see your receipt.",
+                    "mild_failure": "The swan has heard about someone who doesn't pay the toll, and asks to see your receipt.",
                     "failure": "Word from the footbridge: you don't pay. The swan sees no reason to talk.",
                 },
             ],
@@ -77,7 +77,7 @@ EVENT = {
         {
             "label": "Offer the peace loaf again",
             "description": "It worked on a goose.",
-            "critical_success": "The swan accepts the loaf, climbs into the back seat and lets you pedal it round in state.",
+            "critical_success": "The swan accepts the loaf, climbs into the back seat and lets you pedal it round like a king.",
             "success": "The swan takes the loaf to the far bank and leaves you be.",
             "mild_success": "The swan takes half and watches the rest closely.",
             "mild_failure": "A goose arrives to ask why the swan got your loaf.",
@@ -102,10 +102,10 @@ EVENT = {
             "description": "Ambassadors don't pedal alone.",
             "conditions": {"flags": ["member_frogs"]},
             "critical_success": "Four hundred frogs tow you round the lake at a stately pace. The swan salutes, or something close to it.",
-            "success": "A guard of honour surrounds the pedalo, and the swan thinks better of it.",
+            "success": "A line of frogs surrounds the pedalo to protect you, and the swan changes its mind.",
             "mild_success": "A handful turn up and croak sternly. It's enough, if you stick to the edge.",
             "mild_failure": "They turn up and demand a reception first.",
-            "failure": "The swan isn't a signatory. Your escort dives, and you're on your own.",
+            "failure": "The swan never signed the frog agreement. Your frogs dive, and you're on your own.",
             "critical_failure": "Your escort climbs aboard for safety and the pedalo sinks under the weight of them.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},

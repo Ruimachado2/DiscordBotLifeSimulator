@@ -35,7 +35,8 @@ EVENT = {
             "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
-            "label": "The drive",
+            "label": "The driveway",
+            "key": "the_drive",
             "description": "Camp at home.",
             "critical_success": "The best night's sleep you've ever had, ten feet from your own kettle.",
             "success": "A cosy night under the fairy lights.",

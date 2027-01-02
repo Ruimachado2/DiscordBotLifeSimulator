@@ -4,7 +4,7 @@ EVENT = {
     "id": "post_card_from_auntie",
     "stages": ["teen", "young_adult"],
     "title": "A Card With Something In It",
-    "description": "A birthday card has arrived, months off your birthday, from an Auntie Nobody-Can-Place. It feels suspiciously thick.",
+    "description": "A birthday card has arrived, months away from your birthday, from an Auntie that nobody can remember. It feels suspiciously thick.",
     "options": [
         {
             "label": "Rip it open",
@@ -31,12 +31,12 @@ EVENT = {
         {
             "label": "Write a thank-you first",
             "description": "Before opening it. She'd want that.",
-            "critical_success": "Your manners are so rare that a second, fatter envelope arrives by return.",
+            "critical_success": "Your manners are so unusual that a second, fatter envelope arrives straight away.",
             "success": "You write, you open, you find money and a clear conscience.",
             "mild_success": "You write it, then lose it.",
             "mild_failure": "You thank her for the wrong present.",
             "failure": "You misspell 'Auntie' and she notices, somehow.",
-            "critical_failure": "She takes your note as an invitation to stay for a fortnight and eats you out of house and home.",
+            "critical_failure": "She takes your note as an invitation to stay for a fortnight and eats nearly all your food.",
             "checks": {
                 "intelligence": 1,
             },
@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Save it for your actual birthday",
             "description": "Willpower.",
-            "critical_success": "Your restraint becomes a legend. You feel so splendid you could manage anything.",
+            "critical_success": "You become famous for your patience. You feel so good that you could do anything.",
             "success": "It sits on the shelf, promising. The waiting is half the joy.",
             "mild_success": "You hold it to the light every evening.",
             "mild_failure": "You forget where you put it.",

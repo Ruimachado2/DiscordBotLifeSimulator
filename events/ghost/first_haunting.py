@@ -11,7 +11,7 @@ EVENT = {
             "label": "Moan and rattle",
             "description": "Stick to the classics.",
             "critical_success": "He runs into the street in one slipper. People talk about it for months. You save the slipper.",
-            "success": "He wakes, sees you and goes the colour of milk. You feel ten feet tall, and then you check, and you are.",
+            "success": "He wakes, sees you and goes completely white. You feel ten feet tall, and then you check, and you are.",
             "mild_success": "He pulls the blanket up. It could have been the cold, but you're counting it.",
             "mild_failure": "He mutters, 'Pipes,' and rolls over.",
             "failure": "He turns the television up.",

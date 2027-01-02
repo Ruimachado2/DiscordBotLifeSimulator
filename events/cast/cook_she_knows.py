@@ -10,7 +10,7 @@
 EVENT = {
     "id": "cast_cook_she_knows",
     "title": "She Knows",
-    "description": "{cook} is at your door in her tabard, arms folded. She hasn't said anything. She is holding a tub of margarine.",
+    "description": "{cook} is at your door in her apron, arms folded. She hasn't said anything. She is holding a tub of margarine.",
     "after": {
         "event": "cast_cook_the_napkin",
         "option": "use_margarine",
@@ -21,7 +21,8 @@ EVENT = {
     "conditions": {"cast": {"cook": "met"}},
     "options": [
         {
-            "label": "Own up",
+            "label": "Admit it",
+            "key": "own_up",
             "conduct": "honest",
             "description": "Hang your head.",
             "critical_success": "She's so pleased by your honesty that she gives you the other recipe, the one for the good days.",
@@ -58,7 +59,7 @@ EVENT = {
             "success": "She tastes it, nods once and puts the margarine away.",
             "mild_success": "'Better,' she says.",
             "mild_failure": "You've run out of butter halfway.",
-            "failure": "The top catches.",
+            "failure": "The top burns.",
             "critical_failure": "You set the tea towel alight and need a new one, and a new tray.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},

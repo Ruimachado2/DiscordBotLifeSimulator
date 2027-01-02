@@ -6,17 +6,13 @@ EVENT = {
     "conditions": {"partner": "single"},
     "title": "The Karaoke Gladiator",
     "description": (
-        "Your date suggested karaoke. Fun! Then they put on a sweatband, "
-        "did fifteen minutes of vocal warm-ups and handed you a signed "
-        "waiver.\n\n"
-        "They have entered you both in the regional final. Nobody told you "
-        "there was a regional final."
+        "Your date suggested karaoke. Fun! Then they put on a sweatband, warmed up their voice for fifteen minutes and handed you a form to sign, saying it's not their fault if you get hurt.\n\nThey have entered you both in the regional final. Nobody told you there was a regional final."
     ),
     "options": [
         {
             "label": "Sing a duet with them",
             "description": "Harmony. Teamwork. Hope.",
-            "critical_success": "Your duet brings the pub to its feet. You win the regional final, a trophy shaped like a microphone and a second date. You start dating.",
+            "critical_success": "Your duet makes the whole pub stand up and cheer. You win the regional final, a trophy shaped like a microphone and a second date. You start dating.",
             "success": "Your voices blend beautifully, mostly by accident. Your date looks at you differently. You start dating.",
             "mild_success": "You come third out of four. Your date says you 'have potential' and books you both in for lessons. It's a date, technically.",
             "mild_failure": "You forget the words in the second verse and hum for four minutes. Your date sings louder to cover for you, and never calls again.",
@@ -35,7 +31,7 @@ EVENT = {
                     },
                     "critical_success": "Your date saw the clip of you and the power ballad. 'That was YOU?' Together you win the regional final and they ask you out on the winners' podium. You start dating.",
                     "success": "You've survived a key change before, in front of your friends and a phone camera. Your voices blend beautifully. You start dating.",
-                    "mild_failure": "You reach for the big note that went so well last time. It has moved.",
+                    "mild_failure": "You try the big note that went so well last time. This time you miss it.",
                     "failure": "Somebody shows the judges the clip of your power ballad. Expectations are high. You sing the wrong song.",
                 }
             ],
@@ -49,9 +45,9 @@ EVENT = {
             "conduct": "selfish",
             "description": "They want competition? Give them competition.",
             "critical_success": "Your power ballad is so good your date drops to their knees in respect. They ask to be your manager, and also your partner. You start dating.",
-            "success": "You win. Your date is furious for about a minute, then deeply impressed. You start dating, and you are insufferably pleased with yourself.",
+            "success": "You win. Your date is furious for about a minute, then deeply impressed. You start dating, and you are very, very pleased with yourself.",
             "mild_success": "You narrowly beat your date. They demand a rematch next Friday, which is basically a second date.",
-            "mild_failure": "You lose by half a point. Your date does a victory lap of the pub and forgets you're there.",
+            "mild_failure": "You lose by half a point. Your date walks round the pub celebrating and forgets you're there.",
             "failure": "Your date wins and makes you hold their trophy while they do an encore. And another.",
             "critical_failure": "You lose so badly that the pub puts your photo behind the bar with the words 'Never Again'.",
             "checks": {"happiness": 1, "stress": -1},
@@ -62,9 +58,10 @@ EVENT = {
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
-            "label": "Become their roadie",
+            "label": "Become their helper",
+            "key": "become_their_roadie",
             "description": "Hold the mic stand. Fetch water. Be supportive.",
-            "critical_success": "You're the best roadie the pub has ever seen. Your date dedicates the winning song to you, with your name in the lyrics.",
+            "critical_success": "You're the best helper the pub has ever seen. Your date dedicates the winning song to you, with your name in the lyrics.",
             "success": "Your date wins and thanks you in their speech. The whole pub cheers for you, and you didn't even sing.",
             "mild_success": "Your date wins, though you trip over the mic cable at the worst moment. They forgive you, eventually.",
             "mild_failure": "You bring them the wrong water. Sparkling. They hiccup through the final and blame you.",

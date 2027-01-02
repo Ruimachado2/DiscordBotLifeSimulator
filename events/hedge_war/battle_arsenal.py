@@ -12,7 +12,7 @@
 EVENT = {
     "id": "battle_arsenal",
     "title": "Arming Up",
-    "description": "Across the road, the Committee is drilling with brooms. A man in a cycling helmet is being taught to hold a bin lid. Mr Pemberton has put on his ceremonial hat.\n\nIt's time you had something in your hands too.",
+    "description": "Across the road, the Committee is practising with brooms like soldiers. A man in a cycling helmet is being taught to hold a bin lid. Mr Pemberton has put on his ceremonial hat.\n\nIt's time you had something in your hands too.",
     "faction": "neighbours",
     "stages": [
         "young_adult",
@@ -31,14 +31,15 @@ EVENT = {
     ],
     "options": [
         {
-            "label": "Rig a hose battery",
-            "description": "Three hoses, one tap, total dominance.",
+            "label": "Build a hose cannon",
+            "key": "rig_a_hose_battery",
+            "description": "Three hoses, one tap, total control.",
             "critical_success": "You can reach his bedroom window, round corners. It's a beautiful piece of plumbing.",
             "success": "All three fire at once. You can reach the far pavement.",
             "mild_success": "Two of the three work. That's two more than they've got.",
             "mild_failure": "The pressure's so low that it only threatens ankles, and not strongly.",
             "failure": "All three hoses tie themselves in one knot, with you in it.",
-            "critical_failure": "The joint bursts indoors. You've successfully besieged your own kitchen.",
+            "critical_failure": "The joint bursts indoors. You've successfully attacked your own kitchen.",
             "checks": {
                 "intelligence": 1,
             },
@@ -60,7 +61,7 @@ EVENT = {
             "description": "Lid on the arm, colander on the head.",
             "critical_success": "A passing child asks for your autograph. You've never felt so protected.",
             "success": "Lid, colander, two seed trays. You clank magnificently.",
-            "mild_success": "You look daft, but you're padded where it counts.",
+            "mild_success": "You look silly, but the important bits are well protected.",
             "mild_failure": "It fits, if you don't bend, turn or sit.",
             "failure": "The armour's made of last week's cardboard. It goes soft at the first cloud.",
             "critical_failure": "You walk into your own door frame in full kit and can't get up until the postie comes.",
@@ -114,10 +115,10 @@ EVENT = {
         },
         {
             "label": "Let Big Sue build a catapult",
-            "description": "It used to be a clothes horse.",
-            "critical_success": "It drops a sponge into his teacup from forty paces. Sue weeps, and so does the clothes horse, somehow.",
+            "description": "It used to be a clothes rack.",
+            "critical_success": "It drops a sponge into his teacup from forty steps away. Sue weeps, and so does the clothes rack, somehow.",
             "success": "It lobs a sponge right over his hedge. Sue gives it a pat.",
-            "mild_success": "It throws a wet sponge as far as the road. Sue says that's a soft launch.",
+            "mild_success": "It throws a wet sponge as far as the road. Sue says that's a good, gentle first try.",
             "mild_failure": "It only throws things straight up. You stand well back.",
             "failure": "It works once, in the wrong direction, and the greenhouse of number 3 is no more.",
             "critical_failure": "It fires Sue's flask, then your hat, then itself.",
@@ -148,12 +149,12 @@ EVENT = {
         },
         {
             "label": "Raid the jumble sale boxes",
-            "description": "One person's tat is another's arsenal.",
+            "description": "One person's rubbish is another's weapon.",
             "critical_success": "You find a full set of fencing masks and a referee's whistle that everyone obeys.",
             "success": "Six umbrellas. You can make a wall of them.",
             "mild_success": "A snorkel, two umbrellas and a megaphone that half works. It'll do.",
             "mild_failure": "A fishing net with a large hole. A tennis racket with a larger one.",
-            "failure": "You come home with a lampshade and a jigsaw with a piece missing. The piece was the point.",
+            "failure": "You come home with a lampshade and a jigsaw with a piece missing. It was the most important piece.",
             "critical_failure": "The box belongs to the Committee. You're caught wearing their curtains, and made to pay for them.",
             "checks": {
                 "social": 1,

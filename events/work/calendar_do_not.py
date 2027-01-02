@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Turn up and see",
             "description": "Where, though?",
-            "critical_success": "You follow your instinct to the stationery cupboard and find the whole third floor in there with a cake. You are welcomed in and given the corner slice.",
+            "critical_success": "You have a good guess, try the stationery cupboard and find the whole third floor in there with a cake. You are welcomed in and given the corner slice.",
             "success": "You find four colleagues hiding in the stationery cupboard with biscuits. It's the best half hour of the week.",
             "mild_success": "You find one man from Payroll eating a yoghurt alone. He shares the lid.",
             "mild_failure": "You wander the building for an hour looking for it and find nothing but locked doors.",

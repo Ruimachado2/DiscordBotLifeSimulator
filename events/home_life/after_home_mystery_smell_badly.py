@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "A Smell With a Reputation",
-    "description": "You chose to **live with the mystery smell**, and word got round. Whatever became of that one, there's a whiff in the hallway again today, and a neighbour is asking over the fence if they might come and have a sniff.",
+    "description": "You chose to **live with the mystery smell**, and people heard about it. Whatever happened to that one, there's a smell in the hallway again today, and a neighbour is asking over the fence if they can come and have a sniff.",
     "options": [
         {
             "label": "Host a sniffing party",
@@ -30,9 +30,9 @@ EVENT = {
             "critical_success": "A retired tea taster traces it to a forgotten pot behind the boiler. The applause is long and the air is sweet.",
             "success": "Between you, you track it down and throw it out. You all have cake with the windows open.",
             "mild_success": "They narrow it down to 'somewhere upstairs-ish', which is progress.",
-            "mild_failure": "Everyone has a theory and nobody has a nose. They eat all your biscuits.",
+            "mild_failure": "Everyone has an idea and nobody can smell where it is. They eat all your biscuits.",
             "failure": "They agree the smell is worse than you thought and tell the whole street.",
-            "critical_failure": "One guest faints for effect. The street now crosses the road at your gate.",
+            "critical_failure": "One guest pretends to faint. The street now crosses the road at your gate.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "standing": {
@@ -42,12 +42,12 @@ EVENT = {
         },
         {
             "label": "Call in a professional",
-            "description": "Pay a proper nose",
-            "critical_success": "The expert finds it in seconds, then is so charmed by the case that she waives her fee and gives you a scented plant.",
+            "description": "Pay a smell expert",
+            "critical_success": "The expert finds it in seconds. She enjoys the case so much that she doesn't charge you, and gives you a scented plant.",
             "success": "A tidy woman with a clipboard finds the cause, removes it and charges fairly.",
             "mild_success": "She finds one of the smells. There turn out to be two.",
             "mild_failure": "She sniffs for an hour, shrugs and sends a bill.",
-            "failure": "She says it is 'characterful' and charges extra for the word.",
+            "failure": "She says the smell 'has character' and charges extra for saying so.",
             "critical_failure": "She pulls up three floorboards, finds nothing and leaves them up.",
             "effects": {"stress": "-M", "health": "+XS"},
             "failure_effects": {"stress": "+M"},

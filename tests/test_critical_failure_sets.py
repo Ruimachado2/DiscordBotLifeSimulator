@@ -15,7 +15,7 @@ def option(event_id: str, label: str) -> Option:
 
 
 def test_a_natural_1_only_adds_its_critical_failure_sets(character: Character) -> None:
-    settle = option("rebel_dog_lawyer", "Settle out of court")
+    settle = option("rebel_dog_lawyer", "Make a deal with them")
 
     worst = engine.resolve_option(settle, character, roll=1)
     bad = engine.resolve_option(settle, character, roll=2)

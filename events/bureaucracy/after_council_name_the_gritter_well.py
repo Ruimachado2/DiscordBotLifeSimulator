@@ -32,7 +32,7 @@ EVENT = {
             "success": "A warm, rumbling, wonderful morning.",
             "mild_success": "Lovely, apart from the smell of damp glove.",
             "mild_failure": "You pull the wrong lever and grit a bus stop quite thoroughly.",
-            "failure": "You're cab-sick all the way down the hill.",
+            "failure": "You feel sick in the cab all the way down the hill.",
             "critical_failure": "You grit the inside of the mayor's open car, and there's a bill.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": -15, "stress": "+S"},

@@ -45,9 +45,9 @@ EVENT = {
         },
         {
             "label": "Get it rescued",
-            "description": "Throw yourself on a barber's mercy.",
+            "description": "Beg a barber for help.",
             "critical_success": "The barber weeps, rolls up their sleeves and creates a masterpiece from the wreckage.",
-            "success": "They even it out and only tut eleven times.",
+            "success": "They even it out, and only make annoyed noises eleven times.",
             "mild_success": "It's even now, mainly because there's very little left.",
             "mild_failure": "The barber asks who did this and makes you say it out loud.",
             "failure": "The barber calls colleagues over to look. They take turns.",
@@ -64,7 +64,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The barber remembers your pun fondly. They even it out and only tut eleven times.",
+                    "success": "The barber remembers your joke fondly. They even it out, and only make annoyed noises eleven times.",
                     "failure": "The barber says this goes well beyond anything a pun can cover, and calls colleagues over to look.",
                 },
             ],

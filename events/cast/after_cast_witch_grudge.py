@@ -59,7 +59,7 @@ EVENT = {
             "mild_success": "She takes it, and complains about the fingerprints.",
             "mild_failure": "She says you broke it and wants a new one.",
             "failure": "She hangs it facing your front window.",
-            "critical_failure": "She drops it, blames you, and sends a bill in green ink.",
+            "critical_failure": "She drops it, blames you, and sends a bill written in green ink.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": 20},
             "conduct": "honest",

@@ -5,20 +5,16 @@ EVENT = {
     "conditions": {"pets": {"min": 1}},
     "title": "Best in Show",
     "description": (
-        "The village pet show is this weekend. The prize is a rosette, a "
-        "year's supply of pet food and eternal bragging rights.\n\n"
-        "Last year's winner, a poodle called Duchess, has won six years "
-        "in a row. Her owner has been seen practising acceptance speeches "
-        "in the café."
+        "The village pet show is this weekend. The prize is a rosette, a year's supply of pet food and the right to show off for ever.\n\nLast year's winner, a poodle called Duchess, has won six years in a row. Her owner has been seen practising winner's speeches in the café."
     ),
     "options": [
         {
             "label": "Train hard for weeks",
-            "description": "Agility course in the back garden.",
+            "description": "Jumps and tunnels in the back garden.",
             "critical_success": "{pet} does the course backwards, blindfolded, in record time. Duchess retires on the spot. You win the rosette, the food and a mention in the national press. The rosette goes on the wall for good.",
             "success": "{pet} clears every jump and bows at the end. Duchess's owner faints. You win.",
             "mild_success": "{pet} wins, but only after stopping mid-course to sniff a judge for a full minute. Victory is yours. The judge's dignity is not.",
-            "mild_failure": "{pet} does a flawless round, then lies down on the finish line and refuses to cross it. You come second to Duchess by a whisker.",
+            "mild_failure": "{pet} does a perfect round, then lies down on the finish line and refuses to cross it. You come second, only just behind Duchess.",
             "failure": "{pet} does the course perfectly, then does it again, in reverse, eating the judges' sandwiches.",
             "critical_failure": "{pet} takes the course at full speed, clears the fence and the car park, and is found an hour later in the café eating Duchess's cake.",
             "checks": {"health": 1, "intelligence": 1},
@@ -41,8 +37,8 @@ EVENT = {
         {
             "label": "Spy on Duchess",
             "description": "Know your enemy.",
-            "critical_success": "Your intel is perfect. Duchess is undone by bagpipes, a squirrel and a sudden urge to dig. {pet} wins, and Duchess's owner gives you a respectful nod.",
-            "success": "You discover Duchess's secret: she hates bagpipes. A friend plays bagpipes during her round. You win by default.",
+            "critical_success": "Your spying works perfectly. Duchess is beaten by bagpipes, a squirrel and a sudden wish to dig. {pet} wins, and Duchess's owner gives you a respectful nod.",
+            "success": "You discover Duchess's secret: she hates bagpipes. A friend plays bagpipes during her round. You win because she gives up.",
             "mild_success": "Your spying works and {pet} wins, but you were spotted leaving the hedge. Everyone in the café now whispers when you walk in.",
             "mild_failure": "You get stuck in the hedge for an hour and miss the whole round. You're not banned, but you've lost all credibility and most of your jumper.",
             "failure": "Duchess's owner catches you in the hedge. You are banned from the show, and the café, for the rest of the day.",

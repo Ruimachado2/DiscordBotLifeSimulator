@@ -10,19 +10,14 @@ EVENT = {
     "conditions": {"money": {"max": 25}},
     "title": "The Get-Rich-Quick Scheme",
     "description": (
-        "Your bank account is so empty it echoes. Lying awake at 4 a.m., "
-        "you are struck by a series of brilliant, terrible ideas.\n\n"
-        "By sunrise you have a plan, a whiteboard full of arrows, and a "
-        "business card that says 'CEO' in glitter pen."
+        "Your bank account is completely empty. You lie awake at 4 a.m. and have lots of brilliant, terrible ideas.\n\nBy sunrise you have a plan, a whiteboard full of arrows, and a business card that says 'CEO' in glitter pen."
     ),
     "options": [
         {
             "label": "Sell bottled 'mountain air'",
             "description": "It's from the hill behind the bus stop.",
             "critical_success": (
-                "A wellness guru declares your jars 'life-changing' and "
-                "orders a lorryload. You hire your cousin to stand on the "
-                "hill and breathe in the right direction."
+                "A health expert says your jars are 'life-changing' and orders a lorry full of them. You pay your cousin to stand on the hill and breathe in the right direction."
             ),
             "success": (
                 "Your 'Artisanal Breath of the Peaks' sells out at the "
@@ -85,8 +80,7 @@ EVENT = {
                 "home."
             ),
             "mild_failure": (
-                "Your only customer complains that your shadow keeps moving "
-                "and leaves without paying. You get mild sunburn on one ear."
+                "Your only customer complains that your shadow keeps moving and leaves without paying. One of your ears gets a bit sunburnt."
             ),
             "failure": (
                 "It rains for nine days straight. Nobody needs shade. You "
@@ -106,9 +100,7 @@ EVENT = {
             "label": "Train pigeons as couriers",
             "description": "Faster than post, cheaper than vans.",
             "critical_success": (
-                "Your pigeons deliver 400 parcels by lunchtime without "
-                "landing on a single bishop. A logistics giant buys a stake "
-                "in your flock."
+                "Your pigeons deliver 400 parcels by lunchtime without dropping any on a bishop. A big delivery company buys part of your flock."
             ),
             "success": (
                 "Your pigeon fleet delivers 40 parcels on day one. Only one "
@@ -126,15 +118,11 @@ EVENT = {
                 "them and keep the bread."
             ),
             "failure": (
-                "The pigeons unionise immediately and demand bread-based "
-                "pensions. They deliver every parcel to the same park bench. "
-                "You are now being sued by a man called Clive."
+                "The pigeons form a trade union and demand bread when they retire. They deliver every parcel to the same park bench. A man called Clive is now suing you."
             ),
             "critical_failure_effects": {"happiness": -25},
             "critical_failure": (
-                "The pigeons stage a coup, seize your whiteboard and run the "
-                "company themselves. They fire you by dropping a letter on "
-                "your head from a great height."
+                "The pigeons take over, grab your whiteboard and run the company themselves. They fire you by dropping a letter on your head from very high up."
             ),
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
@@ -160,9 +148,7 @@ EVENT = {
                 "Just."
             ),
             "mild_failure": (
-                "A publisher accepts the book, then asks you to turn it into "
-                "a colouring book. It sells badly, but your neighbour likes the "
-                "pictures."
+                "A publisher accepts the book, then asks you to turn it into a colouring book. It sells badly, but your neighbour likes the pictures."
             ),
             "failure": (
                 "The book is three pages long and the third page just says "
@@ -180,13 +166,13 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "debt_advice"}]},
                     "success": "'From Red Letters to Rich Thoughts' is a surprise bestseller. The debt adviser buys two.",
-                    "failure": "Chapter one is about the drawer of red letters. There is no chapter two. It sells one copy, to the adviser.",
+                    "failure": "Chapter one is about the drawer full of unpaid bills. There is no chapter two. It sells one copy, to the debt adviser.",
                 }
             ],
         },
         {
             "label": "Ask Trevor for a Gherkin & Tonic franchise",
-            "description": "Family discount.",
+            "description": "Cheaper for family.",
             "critical_failure": "The brine leaks through the floor. Trevor bills you for the lost pickle.",
             "failure": "Nobody on your street wants a pickle at 8 a.m.",
             "mild_failure": "You sell four jars, two of them to Trevor.",

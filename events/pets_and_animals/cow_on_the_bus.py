@@ -32,7 +32,7 @@ EVENT = {
         {
             "label": "Ask for your sandwich back",
             "description": "That was cheese and pickle. You were looking forward to it.",
-            "critical_success": "The cow apologises, gives you the sandwich back and buys you a milkshake at the next stop. Ethically complicated, but delicious.",
+            "critical_success": "The cow says sorry, gives you the sandwich back and buys you a milkshake at the next stop. It's a bit odd to drink cow's milk with her, but delicious.",
             "success": "The cow hands you back the sandwich with a slightly guilty look. Most of it is still there.",
             "mild_success": "You get half back. The cow keeps the pickle.",
             "mild_failure": "The cow finishes the sandwich while making eye contact.",
@@ -61,12 +61,12 @@ EVENT = {
         {
             "label": "Film it for the internet",
             "description": "Nobody will believe you otherwise.",
-            "critical_success": "Your video of the cow on the bus goes viral. You get a million followers and the cow gets her own fashion line.",
+            "critical_success": "Your video of the cow on the bus is watched all over the world. You get a million followers and the cow gets her own clothing range.",
             "success": "The video gets lots of views. Everyone in town knows who you are now.",
             "mild_success": "A few hundred likes. One of them is from the cow.",
             "mild_failure": "The video is blurry. Everyone says it's a man in a costume.",
             "failure": "The cow sees you filming and eats your phone.",
-            "critical_failure": "The cow's video of YOU goes viral instead, titled 'Rude Person On Bus'.",
+            "critical_failure": "Everyone watches the cow's video of YOU instead. It is called 'Rude Person On Bus'.",
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"social": "+M", "happiness": "+S"},

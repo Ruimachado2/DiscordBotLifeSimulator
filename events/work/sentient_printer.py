@@ -6,10 +6,7 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "The Printer Has Opinions",
     "description": (
-        "The office printer has become self-aware. It has not used this gift for good. "
-        "It now refuses to print anything it finds 'derivative', and it has jammed on "
-        "your report three times while making a low, judgemental hum.\n\n"
-        "Your deadline is in twenty minutes."
+        "The office printer has become self-aware. It is not using this power for good. It now refuses to print anything it finds 'unoriginal', and it has jammed on your report three times while making a low, judging hum.\n\nYour deadline is in twenty minutes."
     ),
     "options": [
         {
@@ -32,7 +29,7 @@ EVENT = {
                         ],
                     },
                     "success": "You mention that Crumbles, your toaster, speaks highly of it. The printer blushes toner and prints your report perfectly.",
-                    "mild_success": "Crumbles's name opens doors. The printer prints your report, apart from one page it felt strongly about.",
+                    "mild_success": "Crumbles's name helps. The printer prints your report, apart from one page it felt strongly about.",
                     "failure": "You mention your toaster. The printer has views about toasters. Three hundred of them, double-sided.",
                 },
                 {
@@ -52,11 +49,11 @@ EVENT = {
             "label": "Handwrite the whole report",
             "description": "Who needs machines? You have a biro.",
             "critical_success": "Your handwriting is so beautiful the board frames the report. A calligraphy society sends you a fan letter.",
-            "success": "You finish with a minute to spare. Your manager calls it 'refreshingly analogue' and gives you a gold star sticker.",
+            "success": "You finish with a minute to spare. Your manager calls it 'nice and old-fashioned' and gives you a gold star sticker.",
             "mild_success": "You finish on time, but the last page is mostly arrows and the word 'etc'. It's accepted, with a sigh.",
             "mild_failure": "Your hand cramps into a claw on page two. The rest of the report is dictated to a colleague who can't spell 'quarterly'.",
             "failure": "Your handwriting is so bad the report is mistaken for a ransom note. Security escorts you to a quiet room.",
-            "critical_failure": "The biro explodes in your top pocket. You present the report blue from the neck down, like a disappointing smurf impersonator.",
+            "critical_failure": "The biro explodes in your top pocket. You present the report blue from the neck down, like a very sad cartoon character.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "stress": "-S"},
@@ -67,11 +64,11 @@ EVENT = {
             "conduct": "selfish",
             "description": "The oldest repair technique in the book.",
             "critical_success": "One perfect kick and the printer's sentience drains away with a sad beep. It prints your report and, briefly, a thank-you note.",
-            "success": "The printer coughs out your report, then a small cloud of toner, then silence. Respect has been established.",
+            "success": "The printer coughs out your report, then a small cloud of toner, then silence. Now it respects you.",
             "mild_success": "The report comes out, along with a strongly worded complaint addressed to your shoe.",
             "mild_failure": "You stub your toe. The printer prints a picture of you crying and pins it to the fridge.",
             "failure": "The printer kicks back. You didn't know it had legs. Nobody did. You limp to the meeting empty-handed.",
-            "critical_failure": "The printer files a grievance with HR. It wins. You are moved to a desk next to the bins, facing the wall.",
+            "critical_failure": "The printer makes a complaint to HR. It wins. You are moved to a desk next to the bins, facing the wall.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"health": -15, "stress": "+S"},
@@ -84,7 +81,7 @@ EVENT = {
             "success": "You wriggle in, yank out a crumpled memo and the printer bursts back into life. The office applauds your bravery.",
             "mild_success": "You clear the jam but come out warm, flat and slightly laminated. The report prints fine.",
             "mild_failure": "You get stuck at the hips. The fire brigade free you with butter. Your report is still jammed.",
-            "failure": "The rollers grab your tie and feed you through double-sided. You come out the other end bruised and collated.",
+            "failure": "The rollers grab your tie and feed you through twice. You come out the other end bruised and neatly stacked.",
             "critical_failure": "The printer swallows you whole and prints you out as three hundred A4 sheets. The office has a long weekend putting you back together.",
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",

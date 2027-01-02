@@ -23,13 +23,13 @@ EVENT = {
     ],
     "conditions": {"cast": {"dragon": {"max": -2}}},
     "title": "The Folding Stool",
-    "description": "You out-waited Mr Smouldersby and he went home. He left behind **his folding stool**, and tucked underneath it, a page of notes headed 'Things I Have Not Yet Looked At'.",
+    "description": "You waited until Mr Smouldersby gave up and went home. He left behind **his folding stool**, and under it, a page of notes called 'Things I Have Not Yet Looked At'.",
     "options": [
         {
             "label": "Return the stool",
             "description": "With the notes, unread.",
-            "critical_success": "He is so struck by your manners that he closes your file with a flourish and a small gold coin.",
-            "success": "He takes it, sniffs and admits it was civil of you.",
+            "critical_success": "He is so impressed by your manners that he closes your file for good and gives you a small gold coin.",
+            "success": "He takes it, sniffs and admits it was polite of you.",
             "mild_success": "He takes the stool and counts the legs.",
             "mild_failure": "He asks how you know the notes are unread.",
             "failure": "He opens the stool on your doorstep and starts again.",
@@ -42,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Read the notes",
-            "description": "Know thine inspector.",
+            "description": "Find out what your inspector is planning.",
             "critical_success": "You get ahead of every item, and find he owes you a rebate, which he'd rather you never mentioned.",
             "success": "You tidy the lot before he can think of it. You feel untouchable.",
             "mild_success": "Half of it is his sandwich order.",

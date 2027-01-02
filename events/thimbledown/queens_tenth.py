@@ -18,12 +18,12 @@ EVENT = {
     },
     "forms": ["miniature"],
     "place": "thimbledown",
-    "description": "The ant queen has arrived in person, on a litter made of a plaster, to collect the tenth of the crumbs you agreed. The village's baker has, this very morning, sat on them.",
+    "description": "The ant queen has arrived in person, carried on a bed made from a sticking plaster, to collect the tenth of the crumbs you agreed. The village's baker has, this very morning, sat on them.",
     "options": [
         {
             "label": "Explain about the baker",
             "description": "Honesty, then ducking.",
-            "critical_success": "She laughs so much that she waives the whole year and leaves you a button for the entertainment.",
+            "critical_success": "She laughs so much that she lets you off for the whole year and leaves you a button for the entertainment.",
             "success": "She accepts flat crumbs. They travel better.",
             "mild_success": "She takes half now and the rest with interest.",
             "mild_failure": "She asks to speak to the baker, at length.",
@@ -50,7 +50,7 @@ EVENT = {
         {
             "label": "Offer her a tour instead",
             "description": "Culture is as good as crumbs.",
-            "critical_success": "She loves the bottle-top museum so much that she moves her summer palace next door and pays ground rent in buttons.",
+            "critical_success": "She loves the bottle-top museum so much that she moves her summer palace next door and pays rent in buttons.",
             "success": "A very successful visit.",
             "mild_success": "She's tired by the second matchbox.",
             "mild_failure": "She sits on the mayor's hat.",

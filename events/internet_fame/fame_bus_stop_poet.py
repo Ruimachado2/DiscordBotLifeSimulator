@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Write a follow-up poem",
             "description": "Give the people what they want.",
-            "critical_success": "Your new poem about delayed trains is hailed as a classic. A local theatre offers you a slot, with a stipend and a good seat.",
+            "critical_success": "Your new poem about delayed trains is called a classic. A local theatre asks you to perform, and pays you and gives you a good seat.",
             "success": "Your second poem gets even more views and you gain a handful of fans. A bus driver sends a polite thank-you.",
             "mild_success": "The second poem is a little weaker, but fans are loyal and you get kind notes.",
             "mild_failure": "Your second poem rhymes 'orange' with 'door-hinge' and the comments are brutal but affectionate.",
@@ -38,13 +38,13 @@ EVENT = {
         },
         {
             "label": "Give a quiet interview to a local paper",
-            "description": "Dignified and brief.",
+            "description": "Calm and short.",
             "critical_success": "The paper puts you on page three, next to the weather, and a photo of you at the stop. People wave to you for a week.",
             "success": "The article is kind and short, and you get recognised in the baker's. A free bun appears.",
             "mild_success": "They misspell your name but the article is nice enough. A neighbour cuts it out for you, and for the bus stop.",
             "mild_failure": "The reporter keeps asking about the buses and you have no strong feelings. It makes a dull article.",
             "failure": "They print a quote you did not say. It's a better quote than anything you did say, which is worse.",
-            "critical_failure": "The paper prints the wrong photo, of someone with a very different face and a parrot, and attributes your poem to that person.",
+            "critical_failure": "The paper prints the wrong photo, of someone with a very different face and a parrot, and says that person wrote your poem.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+XS"},
         },
@@ -68,7 +68,7 @@ EVENT = {
         },
         {
             "label": "Sell mugs with the poem on",
-            "description": "Strike while the iron is hot.",
+            "description": "Do it while people still care.",
             "critical_success": "The mugs sell out in an afternoon and the bus company orders a hundred for staff. You make real money and your name is on a mug.",
             "success": "A few dozen mugs sell and you earn a modest profit. People say 'it's the poet' when you pass.",
             "mild_success": "The mugs sell steadily to friends and family. It's a small, warm business.",

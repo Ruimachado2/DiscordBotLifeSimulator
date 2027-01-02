@@ -14,10 +14,10 @@ EVENT = {
             "label": "Fold up a piece of paper",
             "description": "The classic fix.",
             "critical_success": "The paper fits perfectly and the desk is rock solid. Your handwriting improves and the teacher gives you a merit.",
-            "success": "The wobble stops. The silence is oddly eerie but you are pleased.",
+            "success": "The wobble stops. The silence is strange but you are pleased.",
             "mild_success": "The wobble is better, but it still has a tiny sway.",
             "mild_failure": "The paper slips out and you find it later, flattened and sad.",
-            "failure": "You fold your homework by mistake. It is now a very sturdy desk wedge.",
+            "failure": "You fold your homework by mistake. It is now a very strong block under the desk leg.",
             "critical_failure": "You use the permission slip for the trip. The trip is no longer yours.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -36,7 +36,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "school_recorder_concert"}]},
-                    "success": "Desk percussion, far better than anything sixty damp recorders managed. The class plays it in a round.",
+                    "success": "Desk drumming, far better than anything sixty damp recorders managed. The class plays it in a round.",
                     "mild_success": "Somebody adds a recorder. The rhythm survives, barely.",
                     "failure": "The music teacher hears it from next door and books you all a second concert.",
                 }
@@ -58,10 +58,10 @@ EVENT = {
         {
             "label": "Ignore it and keep writing",
             "description": "Click-clack. Click-clack.",
-            "critical_success": "You enter a calm trance and write the best essay of your life. The wobble is somehow part of it.",
+            "critical_success": "You get very calm, almost dreamy, and write the best essay of your life. The wobble is somehow part of it.",
             "success": "You get used to it and get on with your work. There is a calm in the click.",
             "mild_success": "It's slightly annoying but you finish the work.",
-            "mild_failure": "Your handwriting looks like a seismograph reading. The teacher asks if you are all right.",
+            "mild_failure": "Your handwriting looks like an earthquake chart. The teacher asks if you are all right.",
             "failure": "The wobble makes you spill ink on your page and on your trousers.",
             "critical_failure": "The desk collapses with a bang. You and your pencil case end up on the floor.",
             "checks": {"stress": -1, "intelligence": 1},

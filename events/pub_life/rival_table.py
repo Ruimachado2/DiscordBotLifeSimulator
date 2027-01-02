@@ -9,7 +9,7 @@ EVENT = {
     "id": "pub_rival_table",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Other Table Want a Word",
-    "description": "Since your pun took the quiz, the reigning champions have been glaring over their halves. Their captain has pushed a beer mat towards you. It says 'REMATCH'.",
+    "description": "Since your pun won the quiz, the old champions have been glaring at you over their drinks. Their captain has pushed a beer mat towards you. It says 'REMATCH'.",
     "after": {
         "event": "pub_team_name",
         "option": "a_dreadful_pun",
@@ -48,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Offer to merge teams",
-            "description": "Peace in our time.",
+            "description": "Make peace.",
             "critical_success": "The merged team is unstoppable and you're elected captain by beer mat.",
             "success": "A warm handshake and a stronger side.",
             "mild_success": "They agree, but keep their own pencil.",

@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Wait it out",
             "description": "You have a bun and no plans.",
-            "critical_success": "You're served in minutes after a mass surrender, and win the monthly raffle for patient customers.",
+            "critical_success": "Everyone ahead of you suddenly gives up, so you're served in minutes. You also win the monthly raffle for patient customers.",
             "success": "You wait, you post, you leave with the deep calm of a monk.",
             "mild_success": "You get served just as the blind comes down. Your parcel goes, your afternoon is gone.",
             "mild_failure": "You reach the window and the stamps have run out.",
@@ -55,7 +55,7 @@ EVENT = {
             "success": "Eight people follow you, the window opens and you're out in five minutes.",
             "mild_success": "The window opens, but someone nips in ahead of you.",
             "mild_failure": "The window is painted on.",
-            "failure": "Your queue is declared unlicensed and dispersed. You lose your place in the real one.",
+            "failure": "Your queue is declared illegal and broken up. You lose your place in the real one.",
             "critical_failure": "The two queues go to war with rolled-up padded envelopes, and you're blamed by both.",
             "difficulty": "hard",
             "checks": {
@@ -74,7 +74,7 @@ EVENT = {
         },
         {
             "label": "Chat to number 399",
-            "description": "Misery loves company.",
+            "description": "Nobody likes to be bored alone.",
             "critical_success": "399 is delightful, gives you a tip about a bargain and buys your stamps out of sheer goodwill.",
             "success": "You swap recipes and the time flies.",
             "mild_success": "Pleasant, though you now know a lot about a hip.",

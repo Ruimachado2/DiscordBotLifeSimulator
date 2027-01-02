@@ -17,9 +17,9 @@ EVENT = {
             "critical_success": "You steer the whole route from memory with such flair that the passengers give you a standing ovation, carefully.",
             "success": "You get everyone home, and only one of them by way of the garden centre.",
             "mild_success": "You get the bus there in the end, after two goes at the roundabout.",
-            "mild_failure": "You guide him confidently into a cul-de-sac. It takes nine manoeuvres to get out.",
+            "mild_failure": "You guide him confidently into a dead-end street. It takes nine goes to turn round.",
             "failure": "You send the bus down a farm track. Everyone has to push, and they know who to thank.",
-            "critical_failure": "'Left!' you cry, and left he goes, off the end of the jetty into the deep end of the duck pond. Everyone swims out but you, who stayed to fold the map.",
+            "critical_failure": "'Left!' you cry, and left he goes, off the end of the little pier into the deep end of the duck pond. Everyone swims out but you, who stayed to fold the map.",
             "key": "guide",
             "checks": {
                 "intelligence": 1,
@@ -43,9 +43,9 @@ EVENT = {
             "description": "You can drive. How different can it be?",
             "critical_success": "You handle the bus like a swan on a lake. The driver asks you to sign his map.",
             "success": "You bring it home smoothly, and the driver is so relieved he hands you his sandwiches.",
-            "mild_success": "You get it there, taking one bollard along for company.",
+            "mild_success": "You get it there, knocking over one post on the way.",
             "mild_failure": "You stall it eight times. An old man begins timing you aloud.",
-            "failure": "You reverse into a letterbox, and the company sends you the damage.",
+            "failure": "You drive into a letterbox, and the bus company sends you the bill.",
             "critical_failure": "You take the mirrors off six parked vans in a row. Six drivers would like a word.",
             "conditions": {
                 "experiences": ["driving"],

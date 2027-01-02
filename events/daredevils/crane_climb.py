@@ -9,10 +9,7 @@ EVENT = {
     "id": "dare_crane_climb",
     "title": "The Cone on the Crane",
     "description": (
-        "There's a crane on the new building site, the tallest thing in town, and tradition "
-        "says somebody has to put a traffic cone on top of it. Nobody remembers starting "
-        "this tradition. {name} has been handed the cone. It's quite a big cone.\n\n"
-        "The site's security guard is asleep in his hut, snoring like a tractor."
+        "There's a crane on the new building site, the tallest thing in town, and tradition says somebody has to put a traffic cone on top of it. Nobody remembers starting this tradition. {name}, you've been given the cone. It's quite a big cone.\n\nThe site's security guard is asleep in his hut, snoring like a tractor."
     ),
     "stages": ["teen", "young_adult"],
     "options": [
@@ -35,7 +32,7 @@ EVENT = {
         {
             "label": "Climb just to the cab",
             "description": "The cab's high enough to count. Surely.",
-            "critical_success": "You reach the cab and find the keys. You don't use them, but you spin the crane round once for the photo. Iconic.",
+            "critical_success": "You reach the cab and find the keys. You don't use them, but you spin the crane round once for the photo. It's a famous photo.",
             "success": "You leave the cone on the cab roof. Good enough, everyone agrees.",
             "mild_success": "You get near the cab and leave the cone on a ledge. It's sort of up there.",
             "mild_failure": "You drop the cone. It wakes the guard.",
@@ -63,7 +60,7 @@ EVENT = {
             "label": "Return the cone to the roadworks",
             "conduct": "honest",
             "description": "It belongs to a hole in the road somewhere.",
-            "critical_success": "The roadworks foreman is so grateful he gives you a hi-vis jacket and twenty quid.",
+            "critical_success": "The roadworks foreman is so grateful he gives you a bright safety jacket and twenty pounds.",
             "success": "You put the cone back. A small hole in the road is safe again.",
             "mild_success": "You put it back on the wrong hole. Close enough.",
             "mild_failure": "Your mates call you 'Cone Monitor' all week.",
@@ -81,7 +78,7 @@ EVENT = {
             "critical_success": "You rise past the cab, place the cone without touching a rung and descend to a standing ovation. The guard salutes.",
             "success": "You roar up, drop the cone neatly on top and land in the sand. Nobody has to climb anything.",
             "mild_success": "The cone goes on at an angle. You land in next door's skip.",
-            "mild_failure": "The petrol gives out halfway and you glide, noisily, into the fence.",
+            "mild_failure": "The petrol runs out halfway and you glide, noisily, into the fence.",
             "failure": "The blowers blow the cone clean off the site and you after it.",
             "critical_failure": "You circle the crane four times, unable to stop, waving.",
             "checks": {"intelligence": 1},

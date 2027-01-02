@@ -88,7 +88,7 @@ EVENT = {
             "mild_success": "It takes them a night to read. In the morning there's one scone on his step.",
             "mild_failure": "They read them all again, and it only makes them feel silly. They'd rather that you stayed on your own side of the road.",
             "failure": "They've both already lit the fire.",
-            "critical_failure": "You swap them over and then, not sure, swap them back. They think that you're gloating.",
+            "critical_failure": "You swap them over and then, not sure, swap them back. They think that you're laughing at them.",
             "checks": {
                 "intelligence": 1,
             },
@@ -141,7 +141,7 @@ EVENT = {
             "success": "You leave them be, and it turns out that's all they'd needed. She takes him a scone, and it's Thursday.",
             "mild_success": "You leave them be, and after a while there's one light on late, and then two.",
             "mild_failure": "You leave them be. They nod at each other now, on bin days. It isn't much.",
-            "failure": "You leave them be, and they're let be. It's a pity about the scones.",
+            "failure": "You leave them be, and nothing at all happens. It's a pity about the scones.",
             "critical_failure": "You leave them be. The silence gets into the pipes. The whole street's tea tastes of it.",
             "checks": {
                 "stress": -1,

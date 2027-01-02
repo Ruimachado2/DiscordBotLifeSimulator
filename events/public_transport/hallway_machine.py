@@ -57,7 +57,7 @@ EVENT = {
             "critical_success": "It prints: FOR YOU, ALWAYS FREE, and returns your coins with "
             "interest.",
             "success": "You travel to the kitchen in great style.",
-            "mild_success": "Your ticket is for off-peak toast only.",
+            "mild_success": "Your ticket is only for toast at quiet times.",
             "mild_failure": "It gives no change.",
             "failure": "It says your ticket is not valid on the landing.",
             "critical_failure": "It keeps your card and will not discuss it.",

@@ -18,7 +18,7 @@ EVENT = {
     },
     "once": True,
     "title": "The Day Centre Wants You Back",
-    "description": "Since you reunited them with their teeth, the day centre regulars have plans for you. They've sent a card. It has a drawing of a very big grin.",
+    "description": "Since you got their teeth back to them, the people at the day centre have plans for you. They've sent a card. It has a drawing of a very big grin.",
     "options": [
         {
             "label": "Call the bingo",
@@ -26,7 +26,7 @@ EVENT = {
             "critical_success": "A triumph. Every number gets a cheer and the winner splits her prize with you.",
             "success": "A lovely afternoon. Nobody has been so well heard in years.",
             "mild_success": "You call a few numbers twice. They let it go.",
-            "mild_failure": "Two ladies shout 'house' at once and look at you.",
+            "mild_failure": "Two ladies shout 'house' (the word for winning) at once and look at you.",
             "failure": "You lose a ball down the radiator.",
             "critical_failure": "You call the wrong card all afternoon and there is a riot with cushions.",
             "effects": {"social": "+M", "happiness": "+S"},
@@ -36,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Bring toffee",
-            "description": "They can manage it now.",
+            "description": "They can chew it now.",
             "critical_success": "Not a tooth is lost. They vote you an honorary member for life.",
             "success": "Sticky, happy silence.",
             "mild_success": "Most of them cope. One set needs retrieving.",

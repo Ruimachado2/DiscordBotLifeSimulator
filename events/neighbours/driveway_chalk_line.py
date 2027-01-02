@@ -11,16 +11,12 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Driveway Chalk Line",
     "description": (
-        "You and the neighbours share a driveway. This morning a "
-        "perfectly straight white chalk line has appeared down the "
-        "middle, drawn with a ruler and the quiet confidence of someone "
-        "who has been thinking about it for years.\n\n"
-        "Your wheelie bin is a hand's width over it."
+        "You and the neighbours share a driveway. This morning a perfectly straight white chalk line has appeared down the middle. Somebody has drawn it with a ruler, and has clearly been planning it for years.\n\nYour wheelie bin is a hand's width over it."
     ),
     "options": [
         {
             "label": "Rub it out with a wet cloth",
-            "description": "Chalk is not law.",
+            "description": "Chalk is not the law.",
             "critical_success": "The line is gone, with nothing but a sparkle on the concrete. By afternoon the neighbours act as if nothing has happened.",
             "success": "The line fades. A new, much shakier one appears by evening, and you let it go.",
             "mild_success": "You rub out most of it. The rest stays as a faint ghost line.",
@@ -33,7 +29,7 @@ EVENT = {
         },
         {
             "label": "Draw your own line, slightly wider",
-            "description": "Negotiation, by chalk.",
+            "description": "Settle it with chalk.",
             "critical_success": "They look at your line, look at theirs, and shake your hand. A treaty is signed in coloured chalk.",
             "success": "You draw a new line half a foot over. They leave it. A tense peace holds.",
             "mild_success": "The line sticks for a week, after which a new line appears slightly back.",
@@ -47,10 +43,10 @@ EVENT = {
         {
             "label": "Tuck the bin in and say nothing",
             "key": "fold_the_wing_mirror_in_and_say_nothing",
-            "description": "Tuck it in. Win the moral high ground.",
+            "description": "Move the bin. Be the better person.",
             "critical_success": "The neighbour sees the tucked-in bin, blushes, and leaves a box of eggs on your step.",
             "success": "The bin moves over and the matter closes. You feel quietly noble.",
-            "mild_success": "The bin moves over, and you feel nobler than anyone has ever been about a bin.",
+            "mild_success": "The bin moves over, and you feel like the best person ever to own a bin.",
             "mild_failure": "You tuck the bin in, but the drive slopes and it rolls back out. The line wins.",
             "failure": "You tuck it in and out so many times that a wheel comes off in your hand.",
             "critical_failure": "The tucked-in bin is flattened by their delivery van. They say it was in the way.",
@@ -72,13 +68,13 @@ EVENT = {
                         ]
                     },
                     "success": "You mention the sugar, and how well that ended over tea. The kettle goes on and the line is rubbed out together.",
-                    "failure": "They've heard you're a soft touch from number nine, and arrive with a ledger of parking.",
+                    "failure": "They've heard from number nine that you're easy to push around, and arrive with a book of every time you parked badly.",
                 }
             ],
             "description": "Just a chat. About a line.",
-            "critical_success": "You have a lovely chat, share tea and agree a new rota. Your driveway is shared with a friend.",
+            "critical_success": "You have a lovely chat, share tea and agree to take turns. You share your driveway with a friend now.",
             "success": "You agree what goes where. The chalk line is rubbed out together.",
-            "mild_success": "You agree on a compromise that satisfies neither of you, which is the point of a compromise.",
+            "mild_success": "You agree to meet halfway. Neither of you is happy, which is how halfway works.",
             "mild_failure": "They agree, with a tight smile, to everything except the line.",
             "failure": "The conversation goes in circles, ending with 'well, I measured'.",
             "critical_failure": "They produce a laminated plan of the driveway. It has a key. You are not on it.",
@@ -90,10 +86,10 @@ EVENT = {
             "label": "Let the street decide",
             "description": "You've friends on the Close. Use them.",
             "conditions": {"rep": {"neighbours": {"min": 3}}},
-            "critical_success": "The whole Close turns out, paces it and rules in your favour. Someone paints your name on your side.",
-            "success": "A show of hands settles it. You get your hand's width back.",
+            "critical_success": "The whole Close turns out, measures it and decides you are right. Someone paints your name on your side.",
+            "success": "Everyone votes by putting up their hands. You get your small strip of driveway back.",
             "mild_success": "The street rules for the middle, and brings biscuits.",
-            "mild_failure": "Half the street remembers their own grievances and it becomes a long evening.",
+            "mild_failure": "Half the street remembers their own complaints and it becomes a long evening.",
             "failure": "The vote goes to the neighbour, who has been baking.",
             "critical_failure": "By nightfall every drive on the Close has a chalk line, and they blame you.",
             "checks": {"social": 1},

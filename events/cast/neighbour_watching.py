@@ -10,16 +10,13 @@ EVENT = {
     "faction": "neighbours",
     "title": "Someone Is Watching",
     "description": (
-        "Every time you leave the house, a curtain twitches across the road. Every "
-        "time you come home, it twitches again. Today there's a telescope.\n\n"
-        "A small card comes through your letterbox: '{neighbour}. Neighbourhood "
-        "Watch. Watching.'"
+        "Every time you leave the house, a curtain moves across the road. Every time you come home, it moves again. Today there's a telescope.\n\nA small card comes through your letterbox: '{neighbour}. Neighbourhood Watch. Watching.'"
     ),
     "conditions": {"cast": {"neighbour": "unmet"}, "living": ["shared", "own_place"]},
     "options": [
         {
             "label": "Pop round and say hello",
-            "description": "Neighbourly. Disarming.",
+            "description": "Friendly. They won't expect it.",
             "critical_success": "{neighbour} invites you in for tea and tells you the secrets of every house on the street. You have a powerful new friend.",
             "success": "{neighbour} is delighted to meet you, and very well informed. You now know who's been stealing the recycling.",
             "mild_success": "{neighbour} is friendly, in a slightly unsettling way. They know your birthday. You never told them.",

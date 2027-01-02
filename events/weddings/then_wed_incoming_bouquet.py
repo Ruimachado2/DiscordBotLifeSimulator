@@ -27,8 +27,8 @@ EVENT = {
     "options": [
         {
             "label": "Accept the booking",
-            "description": "They want the classic",
-            "critical_success": "You take it in the face to rapturous applause and are paid a proper appearance fee.",
+            "description": "She wants the famous one",
+            "critical_success": "You take it in the face to wild applause and are paid a proper fee for appearing.",
             "success": "You stand beautifully and get cake.",
             "mild_success": "You flinch, but they still get a laugh.",
             "mild_failure": "She wants five rehearsals.",
@@ -42,9 +42,9 @@ EVENT = {
         },
         {
             "label": "This time, catch it",
-            "description": "Rewrite your legend",
-            "critical_success": "A clean, one-handed, film-worthy catch. The new clip buries the old one and you're a hero.",
-            "success": "You catch it. History is revised.",
+            "description": "Change your story",
+            "critical_success": "A clean, one-handed catch, like in a film. Everyone forgets the old clip and you're a hero.",
+            "success": "You catch it. You've changed history.",
             "mild_success": "You catch half.",
             "mild_failure": "You catch a small bridesmaid instead.",
             "failure": "It goes off your forehead into the punch.",

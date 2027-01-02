@@ -24,8 +24,8 @@ EVENT = {
             "success": "After months of visits, a child comes home to you.",
             "mild_success": "After a long wait and a lost file, a child comes home to you.",
             "mild_failure": "They ask you to try again when things are calmer.",
-            "failure": "The assessor doesn't care for your stairs. It's a no, for now.",
-            "critical_failure": "The assessor arrives as the chip pan goes up.",
+            "failure": "The person checking your home doesn't like your stairs. It's a no, for now.",
+            "critical_failure": "The person checking your home arrives just as the chip pan catches fire.",
             "sets": {
                 "children": "+1",
             },

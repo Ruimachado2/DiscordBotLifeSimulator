@@ -28,7 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Take the whole family home",
-            "description": "Kevin and thirty-one possibles.",
+            "description": "Kevin and thirty-one eggs.",
             "critical_success": "All thirty-one hatch and line up along the curtain rail. The school gives you a certificate with a drawing of a twig.",
             "success": "A quiet weekend of very small twigs. Mr Hartley says you're a natural.",
             "mild_success": "Some hatch. You're fairly sure. It's hard to tell them from the house plant.",

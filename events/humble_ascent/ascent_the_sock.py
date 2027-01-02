@@ -10,7 +10,7 @@
 EVENT = {
     "id": "ascent_the_sock",
     "title": "The Sock",
-    "description": "You're sent to dust the little bell. As far as anybody will admit, it has never been rung properly.\n\nYou look inside. There is a sock in it: beige, carefully folded, with an elder's name tape sewn in. Footsteps are coming along the passage.",
+    "description": "You're sent to dust the little bell. As far as anybody will admit, it has never been rung properly.\n\nYou look inside. There is a sock in it: beige, carefully folded, with an elder's name label sewn in. Footsteps are coming along the passage.",
     "faction": "cult",
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
@@ -36,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Ask the elder about it, privately",
-            "description": "There's a name tape, after all.",
+            "description": "There's a name label, after all.",
             "conduct": "kind",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
@@ -64,7 +64,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"social": "-M"},
             "choice_sets": {"flags": ["ascent_blabbed"]},
-            "critical_success": "You hold it aloft in a shaft of light. It's the grandest moment the hall has ever had, and somebody takes a rubbing.",
+            "critical_success": "You hold it up high in a ray of light. It's the greatest moment the hall has ever had, and somebody draws a copy of it.",
             "success": "Gasps. The sock is out, and so is the truth. Several people are glad you did it.",
             "mild_success": "Only two people see, but they're the two who tell everyone.",
             "mild_failure": "You're asked why you're waving an elder's sock about.",

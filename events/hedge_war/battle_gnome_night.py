@@ -109,11 +109,11 @@ EVENT = {
             "label": "Pull the curtains and sit it out",
             "description": "Gnomes can't hurt you. Probably.",
             "critical_success": "You sleep so well that you wake up, open the door and sell the lot to a man with a van.",
-            "success": "You sleep like a log, and the Committee's furious that you didn't mind.",
+            "success": "You sleep very deeply, and the Committee's furious that you didn't mind.",
             "mild_success": "You get some sleep, and in the morning they're only gnomes.",
             "mild_failure": "You doze, badly, dreaming of little hats.",
             "failure": "You lie awake counting barrows.",
-            "critical_failure": "You peep once. All of them have moved closer. You don't sleep again.",
+            "critical_failure": "You look once. All of them have moved closer. You don't sleep again.",
             "checks": {
                 "stress": -1,
             },

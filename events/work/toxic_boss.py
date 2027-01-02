@@ -19,10 +19,10 @@ EVENT = {
     "options": [
         {
             "label": "Stand up for yourself",
-            "description": "Calmly set the record straight.",
-            "critical_success": "You calmly set the record straight and the whole team applauds. Your boss apologises in writing, copied to everyone.",
-            "success": "Your boss backs down and your colleagues quietly cheer.",
-            "mild_success": "Your boss backs down, but sulks for a week and copies you into every email as revenge.",
+            "description": "Calmly explain what really happened.",
+            "critical_success": "You calmly explain what really happened and the whole team applauds. Your boss apologises in writing, copied to everyone.",
+            "success": "Your boss gives in and your colleagues quietly cheer.",
+            "mild_success": "Your boss gives in, but sulks for a week and copies you into every email to get back at you.",
             "mild_failure": "Your boss nods, says 'noted' and books a meeting with you about tone. You're not in trouble, exactly.",
             "failure": "Your boss takes it personally and gives you the worst projects for months.",
             "critical_failure": "Your voice cracks halfway and you accidentally address your boss as 'Your Majesty'. The team will never forget it. Neither will your boss.",
@@ -40,21 +40,22 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've faced Mr Brackley. This is nothing. Your boss sees the look and backs down.",
+                    "success": "You've faced Mr Brackley. This is nothing. Your boss sees your face and gives in.",
                     "mild_success": "Your voice wobbles, but you once caught a Brackley throw, and you keep going.",
                     "failure": "Your boss throws the blame back harder than any dodgeball.",
                 }
             ],
         },
         {
-            "label": "Keep your head down",
+            "label": "Stay quiet and get paid",
+            "key": "keep_your_head_down",
             "description": "It's just a job. Collect the pay cheque.",
             "critical_success": "You get a bonus, a quiet desk and a boss who forgets you exist. It's the best year of your working life.",
             "success": "You get a bonus for being reliable. The boss leaves you alone.",
             "mild_success": "The boss leaves you alone, mostly, but keeps 'borrowing' your stapler and never gives it back.",
-            "mild_failure": "You keep your head down so far you get a stiff neck. The boss still emails at midnight.",
+            "mild_failure": "You stay so quiet, bent over your desk, that you get a stiff neck. The boss still emails at midnight.",
             "failure": "The resentment builds up and you dread every Monday.",
-            "critical_failure": "You keep your head down so successfully that the boss takes credit for your whole year, and for the plant on your desk.",
+            "critical_failure": "You stay so quiet that the boss takes credit for your whole year, and for the plant on your desk.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"money": "+XS", "stress": "-XS"},
@@ -74,7 +75,8 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
-            "label": "Quit on the spot",
+            "label": "Quit right now",
+            "key": "quit_on_the_spot",
             "description": "Walk out and don't look back.",
             "critical_success": "You walk out to a slow clap from your colleagues. Three recruiters call before you reach the car park.",
             "success": "The feeling of freedom is incredible. You're sure something better is coming.",
@@ -93,11 +95,11 @@ EVENT = {
             "label": "Invite the goose to your next meeting",
             "description": "He still remembers who was good to him.",
             "critical_success": "The goose sits in, hisses at exactly the right moment and your boss apologises to you in front of everyone, then again by email.",
-            "success": "Your boss tries to take credit for your work, meets the goose's eye and thinks better of it.",
+            "success": "Your boss tries to take credit for your work, sees the goose looking and changes their mind.",
             "mild_success": "The goose behaves. Your boss behaves. Nobody knows how long it will last.",
             "mild_failure": "The goose falls asleep on the agenda.",
             "failure": "Your boss offers the goose a bigger sandwich, and he changes sides.",
-            "critical_failure": "The goose chases everybody, you included, and the meeting is minuted as your idea.",
+            "critical_failure": "The goose chases everybody, you included, and the meeting notes say it was your idea.",
             "conditions": {
                 "happened": [
                     {

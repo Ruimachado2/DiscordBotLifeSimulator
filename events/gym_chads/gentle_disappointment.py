@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise sincerely",
-            "description": "Eat a bit of humble pie. They'll bring a plate.",
+            "description": "Say sorry. They'll bring snacks.",
             "critical_success": "You apologise so well that every chad cries and a group hug forms. Winston gives you his spare vest and they all say it's forgotten.",
             "success": "You say sorry. They nod slowly, and Desmond hands you a flapjack as a peace offering.",
             "mild_success": "They accept your apology, but ask you to 'do better' in a hushed voice. It hurts more than shouting.",
@@ -34,11 +34,11 @@ EVENT = {
         {
             "label": "Bring snacks to make amends",
             "description": "Cakes, flapjacks, a very large fruit bowl.",
-            "critical_success": "The snacks are perfect and the chads weep with joy. A banner is unfurled: WE LOVE YOU REALLY.",
-            "success": "They fall on the snacks like happy bears. The air gets warmer, and so do the hugs.",
+            "critical_success": "The snacks are perfect and the chads weep with joy. They open up a banner: WE LOVE YOU REALLY.",
+            "success": "They attack the snacks like happy bears. The air gets warmer, and so do the hugs.",
             "mild_success": "They eat the snacks and say 'thanks' in a small voice. It's a start.",
             "mild_failure": "You bring the wrong kind of flapjack. It's a long, quiet afternoon of misunderstandings.",
-            "failure": "The snacks contain nuts. Bernadette is allergic. Everyone is understanding, but the ambulance is a lot.",
+            "failure": "The snacks contain nuts. Bernadette is allergic. Everyone is understanding, but the ambulance is a bit much.",
             "critical_failure": "The snacks are, for some reason, dog treats. The chads eat them politely, to spare your feelings, and are ill for a day.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+XS"},
@@ -53,7 +53,7 @@ EVENT = {
             "mild_success": "You say you've been busy and they say 'we've all been busy', in a way that's deeply sad.",
             "mild_failure": "You say you've been busy, and Winston bursts into tears at the idea of your busyness.",
             "failure": "They show you a chart of how often you've come to the gym. It's mostly empty. They have drawn little sad faces.",
-            "critical_failure": "Your excuse falls apart when a chad says he saw you at the cinema. The room gasps in a sorrowful chord.",
+            "critical_failure": "Your excuse falls apart when a chad says he saw you at the cinema. Everyone in the room gasps sadly at once.",
             "checks": {"social": 1},
             "effects": {"stress": "-XS"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},

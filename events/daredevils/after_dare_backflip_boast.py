@@ -28,8 +28,8 @@ EVENT = {
         {
             "label": "Learn a real backflip",
             "description": "Show them all.",
-            "critical_success": "After a week on crash mats you land a real one in front of the original crowd. Silence, then uproar.",
-            "success": "You manage a proper flip with a spotter. Your friend films that one too.",
+            "critical_success": "After a week on crash mats you land a real one in front of the original crowd. Silence, then wild cheering.",
+            "success": "You manage a proper flip, with someone ready to catch you. Your friend films that one too.",
             "mild_success": "You get halfway round, which is more than last time.",
             "mild_failure": "You mostly learn about crash mats, from very close up.",
             "failure": "You strain your neck and have to look sideways at people all week.",
@@ -45,7 +45,7 @@ EVENT = {
             "success": "People laugh with you now, which is a great improvement.",
             "mild_success": "Your remix gets a few likes and takes some heat out of it.",
             "mild_failure": "Your remix is less funny than the original. People say so.",
-            "failure": "You accidentally post the original again, with 'enjoy' underneath.",
+            "failure": "By mistake, you post the first video again, and write 'enjoy' under it.",
             "critical_failure": "Your remix brings the video to a whole new town. They have opinions too.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Keep your head down",
-            "description": "It will blow over.",
+            "description": "People will forget about it.",
             "critical_success": "By Friday a goose has done something on the high street and nobody remembers you at all.",
             "success": "It fades. You enjoy a quiet week with your hood up.",
             "mild_success": "It mostly fades. One person still hums opera at you.",

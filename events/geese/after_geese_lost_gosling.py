@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "A Rosette in the Post",
-    "description": "You minded a lost gosling in a tiny rosette, and it went home without a scratch. This morning a **second tiny rosette** arrived, addressed to you, with a card reading 'Acting Minder, Second Class'.",
+    "description": "You looked after a lost baby goose in a tiny rosette, and it went home safe and well. This morning a **second tiny rosette** arrived, addressed to you, with a card reading 'Acting Minder, Second Class'.",
     "options": [
         {
             "label": "Wear it proudly",
@@ -57,7 +57,7 @@ EVENT = {
             "success": "You are paid one small, shiny coin for past services.",
             "mild_success": "The wage is half a seed cake. You take it.",
             "mild_failure": "The wage is 'the honour'. You are told the honour is enormous.",
-            "failure": "Asking is considered very rude. The rosette is removed by beak.",
+            "failure": "Asking is very rude. A goose takes the rosette back with its beak.",
             "critical_failure": "You are billed for the rosette, the ribbon and the pin.",
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

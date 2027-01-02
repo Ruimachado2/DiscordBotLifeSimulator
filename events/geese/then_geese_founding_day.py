@@ -17,14 +17,14 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Please Explain Your Neighbours",
-    "description": "The **neighbours you brought to the puddle opening** showed you up. A goose arrives with a scroll. The committee would like to know, in your own words, what that was.",
+    "description": "The **neighbours you brought to the puddle opening** embarrassed you. A goose arrives with a scroll. The committee would like to know, in your own words, what that was.",
     "options": [
         {
             "label": "Take the blame",
             "description": "They're your guests.",
             "critical_success": "Your speech is so noble that the committee weeps and gives you a ceremonial reed.",
             "success": "They accept it. The matter is closed.",
-            "mild_success": "Accepted, with one long hiss for form's sake.",
+            "mild_success": "Accepted, with one long hiss, because that's the custom.",
             "mild_failure": "They ask for it again in front of the puddle.",
             "failure": "You're sentenced to sweep the puddle's edge.",
             "critical_failure": "They decide you planned the lot and every goose on the pond is told.",
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Blame the neighbours",
             "description": "It was entirely them.",
-            "critical_success": "The geese nod gravely and agree that neighbours are a trial to everyone.",
+            "critical_success": "The geese nod seriously and agree that neighbours are hard work for everyone.",
             "success": "They believe you and cross your name off.",
             "mild_success": "They half believe you.",
             "mild_failure": "One of the neighbours is walking past and hears.",

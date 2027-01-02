@@ -22,9 +22,9 @@ EVENT = {
         {
             "label": "Start again with care",
             "description": "Every page, slowly",
-            "critical_success": "You mend every page without changing a single meaning. The geese are so moved that they present you with their finest crust.",
+            "critical_success": "You fix every page without changing a single meaning. The geese are so moved that they give you their finest crust.",
             "success": "A clean copy, delivered by supper. The delegation nods, which from them is high praise.",
-            "mild_success": "You mend most of it. They take it away, still watching you.",
+            "mild_success": "You fix most of it. They take it away, still watching you.",
             "mild_failure": "Halfway through, you are made to read page one aloud, twice.",
             "failure": "You change a comma and they hold a meeting about it.",
             "critical_failure": "You spill your tea across the whole draft, and they will remember your face.",
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Hand them a dictionary",
-            "description": "Teach a goose to fish",
+            "description": "Let them learn for themselves",
             "critical_success": "They take to it at once, correct the petition themselves and find three mistakes in a council sign as well.",
             "success": "They look up every word, happily, and leave you alone.",
             "mild_success": "They keep the dictionary and return some of the watching.",

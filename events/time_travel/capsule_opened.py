@@ -38,7 +38,7 @@ EVENT = {
             "critical_success": "It's all just as you left it, and the crowd loves every word of your explanation. Mayor {mayor} gives you the photograph.",
             "success": "You help lift things out. It's strange and rather lovely to see them old.",
             "mild_success": "It's damp in there, but you can make most of it out.",
-            "mild_failure": "Whatever it was, a mole has been at it.",
+            "mild_failure": "Whatever it was, a mole has chewed it.",
             "failure": "You say 'oh, there it is' before anyone's told you what it is.",
             "critical_failure": "You reach in and pull out something still ticking. It's only a clock. By then everyone is behind the bandstand.",
             "checks": {"social": 1},

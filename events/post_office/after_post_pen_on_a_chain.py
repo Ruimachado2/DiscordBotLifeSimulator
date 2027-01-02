@@ -27,10 +27,10 @@ EVENT = {
     "options": [
         {
             "label": "Offer to fix the pen",
-            "description": "Bring ink and humility.",
+            "description": "Bring ink and say sorry.",
             "critical_success": "It writes like silk. The postmistress tears up the card and pays you for your time.",
             "success": "It works, and your name is cleared.",
-            "mild_success": "It works on Tuesdays, which will do.",
+            "mild_success": "It only works on Tuesdays, but that's good enough.",
             "mild_failure": "You get ink to the elbows.",
             "failure": "The chain winds round your wrist and she has to fetch cutters.",
             "critical_failure": "Ink goes over a tray of stamps, and you buy the lot.",
@@ -48,7 +48,7 @@ EVENT = {
             "success": "The card comes down.",
             "mild_success": "The card moves to a smaller window.",
             "mild_failure": "She takes the biscuits and leaves the card.",
-            "failure": "She is off biscuits this month, and says so sharply.",
+            "failure": "She isn't eating biscuits this month, and says so crossly.",
             "critical_failure": "The queue eats them and she blames you for the crumbs.",
             "effects": {"social": "+M"},
             "failure_effects": {"happiness": "-S"},

@@ -19,8 +19,8 @@ EVENT = {
     "options": [
         {
             "label": "Throw the bread and run",
-            "description": "Give them what they want and leg it.",
-            "critical_success": "You hurl the bread like a discus. The geese peel off after it and you jog away whistling.",
+            "description": "Give them what they want and run for it.",
+            "critical_success": "You throw the bread as far as you can. The geese turn and chase it, and you jog away whistling.",
             "success": "The bread buys you just enough time to reach the bandstand. Safe, breathless and honked at.",
             "mild_success": "Most of them go for the bread. One doesn't, and it follows you home, but you make it.",
             "mild_failure": "The bread falls at your feet. So does the stampede.",
@@ -52,7 +52,7 @@ EVENT = {
             "critical_success": "The flock accepts you as their new leader. You lead them peacefully into the pond and walk away a legend.",
             "success": "Your honk is convincing. They thunder past, nodding politely.",
             "mild_success": "They're not fooled, but they're confused enough to leave you alone.",
-            "mild_failure": "A goose challenges you to a honk-off and you lose badly. Peck, peck, peck.",
+            "mild_failure": "A goose challenges you to a honking contest and you lose badly. Peck, peck, peck.",
             "failure": "They're insulted. Very insulted. You're pecked across most of the park.",
             "critical_failure": "They accept you as one of their own and make you swim the pond in November.",
             "text_variants": [

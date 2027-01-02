@@ -10,11 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Novelist Reads Your Review",
     "description": (
-        "On the 5:42 to nowhere in particular, the bestselling novelist Delphine Marsh-Orlov sits "
-        "down opposite you. She is reading the reviews of her latest book on her phone, and "
-        "quietly muttering them aloud.\n\n"
-        "'One star,' she says. 'Too many pages and the dog dies.' You wrote that review. "
-        "She has not yet looked up."
+        "On the 5:42 train to nowhere special, the best-selling novelist Delphine Marsh-Orlov sits down opposite you. She is reading the reviews of her latest book on her phone and quietly saying them aloud.\n\n'One star,' she says. 'Too many pages and the dog dies.' You wrote that review. She has not looked up yet."
     ),
     "options": [
         {
@@ -32,7 +28,7 @@ EVENT = {
             "success": "She takes it well and spends the next hour explaining why the dog had to go. You leave with a signed copy and a weird feeling of friendship.",
             "mild_success": "She raises an eyebrow, says 'noted', and returns to her phone. You get a nod at the next station.",
             "mild_failure": "She says she'll be thinking about it for years. It is a very long silence for the next four stops.",
-            "failure": "She reads your review aloud, in a dramatic voice, to the whole carriage. A man in a hat gives it nine out of ten.",
+            "failure": "She reads your review aloud, in an actor's voice, to the whole train carriage. A man in a hat gives the performance nine out of ten.",
             "critical_failure": "She reads out every other review you have ever written, which she has already looked up. There are quite a lot of them, and some are about toasters.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -69,9 +65,9 @@ EVENT = {
             "label": "Defend your review",
             "description": "You stand by every word.",
             "critical_success": "You make a stirring argument about pacing and pet mortality. Delphine is so impressed she offers you a place on her editorial panel.",
-            "success": "She argues back, you argue harder, and the carriage gets quietly invested. You part as respectful rivals.",
+            "success": "She argues back, you argue harder, and the other passengers start to care. You leave as rivals who respect each other.",
             "mild_success": "Neither of you gives ground but the debate is lively. Someone offers you both a sweet.",
-            "mild_failure": "You lose your thread halfway and she finishes your point for you, better.",
+            "mild_failure": "You forget your point halfway and she finishes it for you, better.",
             "failure": "Your argument collapses when you admit you only read the first half. She nods slowly.",
             "critical_failure": "Delphine bursts into tears at your arguments and the guard has to bring tissues. The whole carriage glares at you for the rest of the journey.",
             "checks": {"intelligence": 1, "social": 1},

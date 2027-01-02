@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Canoe Invitation",
-    "description": "Your **polite wave** did not keep the new neighbour at a polite distance. Now the cardboard chef is standing on your path, holding an envelope: would you care to help launch the canoe?",
+    "description": "Your **polite wave** did not keep the new neighbour away. Now the neighbour with the cardboard chef is standing on your path, holding an envelope: would you like to help put their new canoe in the water?",
     "options": [
         {
             "label": "Get in the canoe",
@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "You go round in circles, chatting.",
             "mild_failure": "You've got the paddle with the hole.",
             "failure": "You capsize in the shallows.",
-            "critical_failure": "The canoe sails off without either of you, and you're walking home in weed.",
+            "critical_failure": "The canoe floats off without either of you, and you walk home covered in river weed.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},
@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "They agree, and whisper their greetings.",
             "mild_failure": "They think you said 'quiet canoeing'.",
             "failure": "They're upset, and wave sadly, all day.",
-            "critical_failure": "The cardboard chef is left on your step as a reproach, watching.",
+            "critical_failure": "The cardboard chef is left on your step, watching you, to make you feel guilty.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "checks": {"social": 1},

@@ -21,7 +21,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "A Slur on the Coaching",
+    "title": "An Insult to Gary",
     "description": "**Gary's darts lessons left their mark on you.** Now a man at the pub says Gary couldn't teach a fish to swim, and Gary is looking at you with enormous, pleading eyes.",
     "options": [
         {
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Make it about teaching",
             "description": "Let the man have a lesson",
-            "critical_success": "Gary takes the man on, and within the hour they're best friends and buying your drinks all night.",
+            "critical_success": "Gary gives the man a lesson, and within the hour they're best friends and buying your drinks all night.",
             "success": "The man learns to stand properly and admits it's something.",
             "mild_success": "The man agrees to one lesson, under protest.",
             "mild_failure": "The lesson is mostly about Gary's childhood, again.",
@@ -56,8 +56,8 @@ EVENT = {
             "label": "Stay out of it",
             "description": "It's not your fight",
             "critical_success": "Gary wins the argument himself with a speech so fine that you applaud, and he thanks you for believing in him.",
-            "success": "It blows over by closing time.",
-            "mild_success": "It blows over, though Gary keeps glancing at you.",
+            "success": "Everyone forgets about it by closing time.",
+            "mild_success": "Everyone forgets about it, though Gary keeps glancing at you.",
             "mild_failure": "Gary says 'I see' in a small voice.",
             "failure": "The man takes your silence as a vote for him.",
             "critical_failure": "Gary tells the whole pub your elbows are your own fault.",

@@ -34,7 +34,7 @@ EVENT = {
         },
         {
             "label": "Enter the council housing draw",
-            "description": "Free to enter. Long odds.",
+            "description": "Free to enter. Small chance of winning.",
             "critical_success": "Your name comes out first. A sunny flat with a balcony and a lovely neighbour who waters your plants when you're away.",
             "success": "Your number comes up! A plain little flat with a working boiler. Luxury.",
             "mild_success": "You get a flat on the fourteenth floor. The lift is broken, but it's yours, and your legs will be magnificent.",
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "You move in. The house comes with seven cats and a parrot who repeats everything you say. It's still yours.",
             "mild_failure": "She's back after a week. 'That's enough of a while,' she says. You go back to Derek.",
             "failure": "The house is haunted. Politely, but firmly. You leave after one night.",
-            "critical_failure": "It wasn't her house. It's an extremely long conversation with the police, and you don't come out of it the same.",
+            "critical_failure": "It wasn't her house. It's an extremely long conversation with the police, and it changes you.",
             "critical_failure_effects": {"stress": "=100"},
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
@@ -75,7 +75,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "You and Derek are thick as thieves. He sits on your shoulder while you cook. The flatshare has never been happier.",
+                    "critical_success": "You and Derek are very close. He sits on your shoulder while you cook. The flatshare has never been happier.",
                 }
             ],
             "checks": {"stress": -1},

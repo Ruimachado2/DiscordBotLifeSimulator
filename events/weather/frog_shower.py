@@ -9,15 +9,15 @@ EVENT = {
     "id": "wx_frog_shower",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "A Light Shower of Frogs",
-    "description": "The forecast said a light shower. It did not say of what. Small, damp, politically engaged frogs are landing softly all over the pavement.",
+    "description": "The forecast said a light shower. It did not say of what. Small, damp frogs with strong political views are landing softly all over the pavement.",
     "options": [
         {
             "label": "Catch them in a tea towel",
             "description": "A soft landing for all.",
-            "critical_success": "You save hundreds. A delegation returns that evening to make you a Friend of the Pond, with a ribbon.",
+            "critical_success": "You save hundreds. A group of them returns that evening to make you a Friend of the Pond, with a ribbon.",
             "success": "You catch plenty and set them down by the canal. They're grateful.",
             "mild_success": "You catch a few and drop a few, apologising.",
-            "mild_failure": "One of them objects to the tea towel on principle.",
+            "mild_failure": "One of them really does not like the tea towel.",
             "failure": "You miss every one, and they have long memories.",
             "critical_failure": "You flick one into a passing gentleman's hat. It was their leader.",
             "checks": {
@@ -65,10 +65,10 @@ EVENT = {
             "label": "Put up an umbrella",
             "description": "Sensible.",
             "critical_success": "They bounce merrily off and form a queue to have another go. A crowd pays to watch.",
-            "success": "You stay dry and unfrogged.",
+            "success": "You stay dry and frog-free.",
             "mild_success": "Only one gets down your neck.",
             "mild_failure": "They ride on top, chanting.",
-            "failure": "The umbrella collapses under the weight of the debate.",
+            "failure": "The umbrella falls apart under the weight of their arguing.",
             "critical_failure": "Your umbrella catapults a frog through a shop window. You're the one holding it.",
             "difficulty": "easy",
             "effects": {
@@ -88,11 +88,11 @@ EVENT = {
         {
             "label": "Ask what they want",
             "description": "They seem to have a point.",
-            "critical_success": "You draft their manifesto with them. It's the finest thing you've ever written.",
+            "critical_success": "You help them write their list of demands. It's the finest thing you've ever written.",
             "success": "You learn a great deal about drainage.",
             "mild_success": "They want something about lily pads. You nod.",
             "mild_failure": "They want you to sign a petition with a very wet pen.",
-            "failure": "You're caught between two factions.",
+            "failure": "You're stuck between two groups of frogs.",
             "critical_failure": "You say 'toad' by mistake.",
             "checks": {
                 "social": 1,
@@ -129,8 +129,7 @@ EVENT = {
                     },
                     "success": "They want the other half of the second ditch. You learn a great deal about "
                     "drainage.",
-                    "failure": "Half of them love the ditch you won and half want a better one. You're "
-                    "caught between two factions.",
+                    "failure": "Half of them love the ditch you won and half want a better one. You're stuck between two groups of frogs.",
                 }
             ],
         },
@@ -164,10 +163,10 @@ EVENT = {
             "conditions": {"flags": ["member_frogs"]},
             "critical_success": "You welcome them so grandly that they vote on the pavement to think the world of you.",
             "success": "A short speech, a few directions to the canal, and every frog knows where it is.",
-            "mild_success": "They queue up, more or less, and you stamp a few feet with a potato.",
+            "mild_success": "They queue up, more or less, and you stamp a few of their feet with a potato stamp.",
             "mild_failure": "Every one of them wants a private audience.",
-            "failure": "They're from a pond yours has never recognised, and they take the sash as a provocation.",
-            "critical_failure": "You welcome them in the wrong dialect. It was a declaration of something.",
+            "failure": "They're from a pond that yours has never accepted, and they think your sash is an insult.",
+            "critical_failure": "You welcome them in the wrong frog accent. You've just announced something, and nobody is sure what.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},

@@ -18,7 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Grab the fence with both hands",
-            "description": "Go big or go home.",
+            "description": "Do it properly or not at all.",
             "critical_success": "The fence is switched off. Nobody knows that but you. You hold it for a minute, staring everyone down. Legend.",
             "success": "A massive jolt. Your hair stands up. But you held it, and the party chants your name.",
             "mild_success": "A big zap and a little scream. You held it for two seconds. Still counts.",
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Tap it with a blade of grass",
             "description": "Technically, you touched it.",
-            "critical_success": "Your loophole is so clever the whole party bursts out laughing. You're crowned Party Lawyer.",
+            "critical_success": "Your trick is so clever the whole party bursts out laughing. You're crowned Party Lawyer.",
             "success": "A tiny tingle through the grass. Everyone groans, but they accept it.",
             "mild_success": "Some say it doesn't count. Others are impressed with your thinking.",
             "mild_failure": "The grass is wet. The tingle is more of a thump.",
@@ -71,7 +71,7 @@ EVENT = {
         {
             "label": "Spin the bottle again when nobody's looking",
             "description": "Bottles can be wrong.",
-            "critical_success": "It lands on the loudest person at the party. They grab the fence. You watch, safe and smug.",
+            "critical_success": "It lands on the loudest person at the party. They grab the fence. You watch, safe and very pleased with yourself.",
             "success": "You spin it again and it lands on someone else. Nobody saw. Phew.",
             "mild_success": "It lands on you again. But it's somehow a different dare now: sing a song.",
             "mild_failure": "Someone saw. You're a cheat, officially.",

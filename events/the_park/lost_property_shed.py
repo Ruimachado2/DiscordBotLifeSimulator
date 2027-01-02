@@ -4,7 +4,7 @@ EVENT = {
     "id": "park_keepers_shed",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Lost and Found",
-    "description": "The park's lost property shed is open for its yearly clear out. Everything must go: one welly, many gloves, and a trombone nobody will look in the eye.",
+    "description": "The park's lost property shed is open for its yearly clear out. Everything must go: one welly, many gloves, and a trombone that nobody dares to look at.",
     "options": [
         {
             "label": "Take the trombone",
@@ -38,7 +38,8 @@ EVENT = {
             "conduct": "kind",
         },
         {
-            "label": "Rummage for treasure",
+            "label": "Search for treasure",
+            "key": "rummage_for_treasure",
             "description": "Dig deep.",
             "critical_success": "A tin of old coins at the very bottom.",
             "success": "A good scarf with a few coins knotted in it.",

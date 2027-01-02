@@ -11,11 +11,7 @@ EVENT = {
     "conditions": {"partner": "single"},
     "title": "Blind Date with a Badger",
     "description": (
-        "Your friend set you up on a blind date and said they were "
-        "'a bit of a character'. They arrive in a full, two-metre foam "
-        "badger costume: Kevin, mascot of the local football club.\n\n"
-        "They say they came straight from the match. They do not take the "
-        "head off. They order soup."
+        "Your friend set you up on a blind date and said they were 'a bit unusual'. They arrive in a full, two-metre foam badger costume: Kevin, mascot of the local football club.\n\nThey say they came straight from the match. They do not take the head off. They order soup."
     ),
     "options": [
         {
@@ -68,12 +64,12 @@ EVENT = {
         },
         {
             "label": "Show up as a mascot too",
-            "description": "Nip to the fancy dress shop. They have a penguin.",
+            "description": "Go quickly to the fancy dress shop. They have a penguin.",
             "critical_success": "Kevin falls for you instantly. The home fans write a song about your penguin-badger romance, and the club makes you an honorary mascot.",
             "success": "Kevin falls in love on the spot. Your penguin-badger romance is broadcast on the stadium screen at half time. The whole crowd cheers.",
-            "mild_success": "Kevin is smitten, though your penguin suit is a child's size and you can only waddle. You agree to meet again, in normal clothes. Probably.",
+            "mild_success": "Kevin is in love, though your penguin suit is a child's size and you can only waddle. You agree to meet again, in normal clothes. Probably.",
             "mild_failure": "Your penguin suit smells strongly of mothballs. Kevin is polite, keeps their distance and leaves after the soup.",
-            "failure": "A rival club spots the penguin and assumes you're their mascot defecting. A very slow, very fluffy chase ensues across town.",
+            "failure": "A rival club spots the penguin and thinks you're their mascot, changing sides. A very slow, very fluffy chase follows across town.",
             "critical_failure": "Your penguin suit jams in the restaurant's revolving door. You go round for an hour while Kevin films it for the club's channel.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+L"},
@@ -82,10 +78,10 @@ EVENT = {
         {
             "label": "Take Kevin to a fancy dinner",
             "description": "The posh place. Make it weird for everyone.",
-            "critical_success": "Kevin is mistaken for a reclusive billionaire and you're given the chef's table. The bill is still yours, but the photos are priceless.",
-            "success": "The maître d' assumes Kevin is an eccentric millionaire. You get the best table, free champagne and a photo on the wall.",
+            "critical_success": "Kevin is mistaken for a very private billionaire and you're given the chef's table. The bill is still yours, but the photos are priceless.",
+            "success": "The head waiter thinks Kevin is a strange millionaire. You get the best table, free champagne and a photo on the wall.",
             "mild_success": "The posh place loves Kevin, but you're seated by the kitchen door and spend the evening dodging trays.",
-            "mild_failure": "The maître d' seats you behind a pillar, and Kevin's head blocks the only view of the room.",
+            "mild_failure": "The head waiter seats you behind a pillar, and Kevin's head blocks the only view of the room.",
             "failure": "Kevin's tail knocks over a tower of profiteroles. The bill is enormous and nobody believes the badger's card is real.",
             "critical_failure": "Kevin's tail catches a candle and sets off the sprinklers. Everyone is soaked, the soup is cold and the bill still arrives.",
             "conditions": {"money": {"min": 50}},

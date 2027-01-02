@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Ask to be paid",
             "description": "Sequins are work.",
-            "critical_success": "The organiser pays double for a solo spot and you nail it.",
+            "critical_success": "The organiser pays double for a solo spot and you do it perfectly.",
             "success": "A fair fee, a fine ride and a free toffee apple.",
             "mild_success": "You are paid half in cash and half in raffle tickets.",
             "mild_failure": "The budget is one book of stamps. You take it.",
@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Teach someone else to ride",
             "description": "Pass it on.",
-            "critical_success": "Your pupil rides beautifully and thanks you from the float with a loudhailer.",
+            "critical_success": "Your pupil rides beautifully and thanks you from the float with a megaphone.",
             "success": "Your pupil manages the whole parade. You feel like a wise old master.",
             "mild_success": "Your pupil rides ten yards, which you both treat as a triumph.",
             "mild_failure": "Your pupil has no balance and many complaints.",

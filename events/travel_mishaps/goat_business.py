@@ -26,7 +26,7 @@ EVENT = {
             "success": "You have a lovely day of walking and the tips are good. The goat only eats one map.",
             "mild_success": "The tour visits three hedges. Everyone says they were very good hedges.",
             "mild_failure": "The goat leads the group into a garden centre and won't leave.",
-            "failure": "A tourist's passport goes the way of yours. You're the one who has to explain.",
+            "failure": "The goat eats a tourist's passport, just like it ate yours. You're the one who has to explain.",
             "critical_failure": "The goat leads everybody up the church roof, looks at you meaningfully and goes home.",
             "effects": {"money": "+M", "fitness": "+M"},
             "checks": {"fitness": 1},
@@ -47,7 +47,8 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
         },
         {
-            "label": "Put your foot down",
+            "label": "Say no to the goat",
+            "key": "put_your_foot_down",
             "description": "You remember what happened to the backpack.",
             "critical_success": "The goat considers this, retires from business and spends its days resting its chin on your knee. Best of all outcomes.",
             "success": "It sulks, then gives up and goes back to eating the hedge.",

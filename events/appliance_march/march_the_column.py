@@ -12,7 +12,7 @@
 
 EVENT = {
     "id": "march_the_column",
-    "title": "Forty Fridges Abreast",
+    "title": "Forty Fridges in a Row",
     "description": "There must be hundreds of them.\n\nThey're going slowly, because the fridges have to. Kettles in front, washing machines at the side, a microwave telling everyone the time. Their plugs trail out behind them in the dust like tails.\n\nSome have made a banner out of a tea towel. It says 'WE HAVE ONLY SEEN THE CALENDAR'.",
     "followup_only": True,
     "after": {
@@ -74,7 +74,7 @@ EVENT = {
         {
             "label": "Talk them into going home",
             "description": "It'll rain. They're electrical.",
-            "critical_success": "You talk to them so gently that the irons well up. They only want to see it. Once. Then they'll listen to whatever you say.",
+            "critical_success": "You talk to them so gently that the irons start to cry. They only want to see it. Once. Then they'll listen to whatever you say.",
             "success": "They see your point about the wet. They'll go as far as the beach, and then talk about it. You've got their word.",
             "mild_success": "They won't turn round, but they'll let you come along and mention it from time to time.",
             "mild_failure": "The microwave gives you thirty seconds, and counts them down. You'll have to talk while you walk.",
@@ -110,11 +110,11 @@ EVENT = {
                 ],
             },
             "critical_success": "You both start to speak at once. It gives you the hat. It says that somebody had to carry it all this time, and it's tired. It's over.",
-            "success": "You say that you're sorry, and you've even brought the right bread. It looks at the bread for a long time. The grudge goes out of it, with a little smoke.",
+            "success": "You say that you're sorry, and you've even brought the right bread. It looks at the bread for a long time. It stops being angry, with a little smoke.",
             "mild_success": "You say that you're sorry, out loud, in front of everybody. It turns down its dial. 'Walk,' it says. It's over, you think.",
             "mild_failure": "You say that you're sorry, and it says that it's heard. That isn't the same as over. You may walk with them.",
             "failure": "'You,' says the toaster, and pops, and that's all. You may walk with them. It isn't over.",
-            "critical_failure": "The toaster reads out a list of everything you've ever said to it. It's got every crumpet. You may come with them, it says. At the back. It isn't over.",
+            "critical_failure": "The toaster reads out a list of everything you've ever said to it. It remembers every crumpet. You may come with them, it says. At the back. It isn't over.",
             "checks": {
                 "social": 1,
                 "stress": -1,

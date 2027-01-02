@@ -5,14 +5,12 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Slippers Move an Inch",
     "description": (
-        "Every night you leave your slippers by the bed, neatly side by side. Every morning they are exactly one inch to the left. "
-        "Nothing else in the room has moved. The slippers are, if anything, a bit smug about it.\n\n"
-        "It isn't harmful. It's just very specific."
+        "Every night you leave your slippers by the bed, neatly side by side. Every morning they are exactly one inch to the left. Nothing else in the room has moved. The slippers seem, if anything, a bit pleased with themselves.\n\nIt isn't harmful. It's just very specific."
     ),
     "options": [
         {
             "label": "Leave them an inch to the right",
-            "description": "Meet the problem halfway.",
+            "description": "Try a middle way.",
             "critical_success": "The slippers go back to the middle, perfectly lined up, and a tiny warm patch appears inside, like a thank-you. You sleep beautifully.",
             "success": "The next morning they are back where you put them. Whatever it was seems satisfied, and the room feels cosy.",
             "mild_success": "They stay put for a night and then shift two inches the other way. You take that as a compromise.",
@@ -48,7 +46,7 @@ EVENT = {
             "success": "The new pair stays still, which is a relief, though the old ones sulk in the cupboard.",
             "mild_success": "The new ones hold their place for a week and then drift an inch. At least they were slower.",
             "mild_failure": "The new slippers are exactly the wrong size, and also moved. It is a small double blow.",
-            "failure": "Both pairs now move an inch in opposite directions. It looks like a small, passive-aggressive dance.",
+            "failure": "Both pairs now move an inch in opposite directions. It looks like two pairs having a small, silent argument.",
             "critical_failure": "In the morning all the slippers in the house have moved an inch, including the guests' shoes, the next-door cat's collar and your keys.",
             "checks": {"money": 1},
             "effects": {"money": "-S", "happiness": "+S"},
@@ -58,7 +56,7 @@ EVENT = {
             "description": "It never hurts to be polite.",
             "critical_success": "You speak softly and in the morning both slippers are warm, and a lovely small breeze passes through. You feel strangely thanked.",
             "success": "You say good night to the slippers. They stay where they are, for the first time in a month.",
-            "mild_success": "The slippers move half an inch, a gesture of goodwill, or possibly a shrug.",
+            "mild_success": "The slippers move half an inch, to be friendly, or possibly as a shrug.",
             "mild_failure": "No answer, but a floorboard creaks in a way that sounds a little bit sarcastic.",
             "failure": "You feel very silly talking to footwear, and the slippers, rather rudely, move two inches that night.",
             "critical_failure": "The slippers answer, in the morning, by being very neatly turned to face the door. It's clear what they think of you.",

@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Ask a few questions first",
             "description": "Such as why it has to be this late.",
-            "critical_success": "He answers each one with such charm and candour that you end up with a friend and a history lesson.",
+            "critical_success": "He answers each one so charmingly and honestly that you end up with a friend and a history lesson.",
             "success": "His answers are polite and nearly complete. You arrange a game for another night.",
             "mild_success": "He avoids the one about mirrors, but seems pleased to chat.",
             "mild_failure": "Your questions get rather personal. He studies the doormat.",

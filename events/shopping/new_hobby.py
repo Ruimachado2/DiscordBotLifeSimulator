@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Join the gym",
-            "description": "New year, new you, any month.",
+            "description": "A new you, in any month of the year.",
             "critical_success": "You sign up on a two-for-one day and the personal trainer adopts you as a project. You're a gym member now, and your muscles have muscles.",
             "success": "You join the gym and actually go. Twice a week! The receptionist knows your name and says it with respect.",
             "mild_success": "You join the gym and mostly use the sauna. It counts. Your membership card says so.",
@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Fit a fancy kitchen",
-            "description": "For your cooking phase.",
+            "description": "Because you're really into cooking now.",
             "text_variants": [
                 {
                     "conditions": {
@@ -58,7 +58,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Number 14 comes to inspect the oven and approves. You can now hold your end of any sponge.",
+                    "success": "Number 14 comes to inspect the oven and approves. You can now make a sponge cake as good as anyone's.",
                     "failure": "The kitchen arrives bright mustard. Number 14 says nothing has ever risen in a mustard kitchen. It's yours.",
                 },
             ],
@@ -66,7 +66,7 @@ EVENT = {
             "success": "Your fancy kitchen has an island, a tap that does sparkling water and a drawer that closes itself. You cook a risotto and weep with pride.",
             "mild_success": "The kitchen is gorgeous, but the oven has 47 settings and you only understand 'off'. You make excellent toast.",
             "mild_failure": "Your fancy kitchen is fitted, but the fridge door opens into the oven door. You cook every meal in a narrow sideways shuffle.",
-            "failure": "The kitchen arrives in the wrong colour: a bright, insistent mustard. It's yours. Every meal now looks slightly jaundiced.",
+            "failure": "The kitchen arrives in the wrong colour: a very bright mustard yellow. It's yours. All your food now looks a bit yellow and ill.",
             "critical_failure": "The fitters install your fancy kitchen upside down. The cupboards are on the floor and the sink drains upwards. It's yours, and it's very fancy.",
             "conditions": {"flags": ["-item_kitchen"]},
             "checks": {"money": 1, "intelligence": 1},

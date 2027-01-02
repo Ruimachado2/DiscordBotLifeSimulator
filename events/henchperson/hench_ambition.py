@@ -13,7 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Promote them to partner in crime",
-            "description": "If you can't beat them, make them a business partner.",
+            "description": "If you can't stop them, make them your business partner.",
             "critical_success": "{hench} is overwhelmed. 'Partners?' You start a small, slightly shady business together and it makes real money. Loyal for life.",
             "success": "You go into business together: dog walking, mostly. It pays, and {hench} is much more loyal.",
             "mild_success": "The partnership works, sort of. {hench} is happier, and more loyal.",

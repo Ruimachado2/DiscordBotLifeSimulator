@@ -45,7 +45,7 @@ EVENT = {
             "mild_success": "You leave half the books at home. You will survive without them, probably.",
             "mild_failure": "You give up the hat and then find out the forecast is rain. {partner} is smug in a lovely sunhat.",
             "failure": "You leave behind your only pair of good shoes. {partner} says you will manage in your slippers.",
-            "critical_failure": "You leave everything you need behind, including the tickets. {partner} is a stern, long-suffering silence on the doorstep.",
+            "critical_failure": "You leave everything you need behind, including the tickets. {partner} stands on the doorstep, very cross and very quiet.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "money_lost": {"critical_failure": "-M"},

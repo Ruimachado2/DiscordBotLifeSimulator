@@ -15,7 +15,7 @@ EVENT = {
             "label": "Open it",
             "description": "It's on your doorstep. Basically yours.",
             "critical_success": "Inside is a small glowing gadget that makes every cup of tea the exact perfect temperature, for ever. You will never drink a lukewarm brew again.",
-            "success": "It's a box of space biscuits. They taste like Jammie Dodgers that have seen the universe. You feel wonderfully cheerful.",
+            "success": "It's a box of space biscuits. They taste like jam biscuits that have seen the universe. You feel wonderfully cheerful.",
             "mild_success": "It's a pair of slippers with seven toes each. They fit weirdly well and are very warm.",
             "mild_failure": "It's a tin of something that screams when opened. It stops after an hour. Your ears do not.",
             "failure": "It's a sticky pouch of space goo that gets on the carpet, the ceiling and one eyebrow. The eyebrow doesn't come back.",
@@ -51,7 +51,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Your neighbour passes it to the saucer on the waste ground, where it belonged all along. A bottle of something fizzy turns up for your trouble.",
+                    "success": "Your neighbour passes it to the saucer on the empty land, where it belonged all along. A bottle of something fizzy turns up for your trouble.",
                     "failure": "Your neighbour says it's obviously yours: you're the one who was out there chatting to the humming saucer. You are now the person with the alien post.",
                 },
                 {
@@ -64,7 +64,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Your neighbour passes it to the saucer on the waste ground, where it belonged all along. A bottle of something fizzy turns up for your trouble.",
+                    "success": "Your neighbour passes it to the saucer on the empty land, where it belonged all along. A bottle of something fizzy turns up for your trouble.",
                     "failure": "Your neighbour says it's obviously yours: you're the one who was out there chatting to the humming saucer. You are now the person with the alien post.",
                 },
             ],
@@ -77,7 +77,7 @@ EVENT = {
             "mild_success": "It's gone by morning, though there's a faint scorch mark where it sat. Nobody mentions the scorch mark.",
             "mild_failure": "The parcel comes back the next day with 'not known' crossed out and 'definitely you' written beside it.",
             "failure": "The parcel is returned three times. By the third, it has your name on it and a sticker saying 'Final Notice'.",
-            "critical_failure": "The parcel returns with a bill for 'return handling, interplanetary'. You spend the evening on hold to a planet that plays the same eleven seconds of music.",
+            "critical_failure": "The parcel returns with a bill for sending it back across space. You spend the evening waiting on the phone to a planet that plays the same eleven seconds of music.",
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"critical_failure": -140},
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -85,12 +85,12 @@ EVENT = {
         {
             "label": "Sell it on the internet",
             "description": "'Mystery box. No returns. Hums.'",
-            "critical_success": "A collector from three counties away pays well over the odds, and then asks if you've got any more. You haven't, but you could look.",
+            "critical_success": "A collector from very far away pays much more than it's worth, and then asks if you've got any more. You haven't, but you could look.",
             "success": "It sells quickly. The buyer says only 'ah, I've been waiting for this one' in a very flat voice.",
             "mild_success": "It goes for a modest sum, mostly because the listing photo is blurry and the box is humming in it.",
             "mild_failure": "Nobody bids. Someone does ask whether it's 'the humming one' and then stops replying.",
             "failure": "A buyer gives you a one-star review before it even arrives. It says 'Wrong planet.'",
-            "critical_failure": "The listing gets reported and removed. It comes back as 'Item not as described: contains Earth'. You are no longer allowed to sell a thing.",
+            "critical_failure": "Your advert gets reported and removed. It comes back as 'Item not as described: contains Earth'. You are no longer allowed to sell anything.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "stress": "+XS"},
         },

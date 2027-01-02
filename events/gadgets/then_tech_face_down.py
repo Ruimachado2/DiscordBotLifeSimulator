@@ -59,7 +59,7 @@ EVENT = {
             "mild_success": "It goes back, and only a postcard follows.",
             "mild_failure": "It comes straight back with a sticker on.",
             "failure": "The postman points out your name on it.",
-            "critical_failure": "A bailiff's polite cousin arrives to confirm who lives here, and there's a fee.",
+            "critical_failure": "A polite cousin of the debt collectors arrives to check who lives here, and there's a fee.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "conduct": "shifty",

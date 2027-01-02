@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Give it its own drawer",
-            "description": "A little privacy for all concerned.",
+            "description": "Some privacy for everyone.",
             "critical_success": "The spoons relax, and you find a polite note in the empty drawer that simply says 'Thoughtful.'",
             "success": "Peace in the cutlery. You feel you've handled it well.",
             "mild_success": "It's quieter, though the drawer rattles at breakfast.",

@@ -27,9 +27,9 @@ EVENT = {
         },
         {
             "label": "Be the strongman",
-            "description": "Grimace.",
+            "description": "Pull a tough face.",
             "critical_success": "You look so convincing that someone asks you to open a jar, and you actually do.",
-            "success": "Every inch a champion.",
+            "success": "You look like a real champion.",
             "mild_success": "You look more surprised than strong.",
             "mild_failure": "The hole is at knee height for you.",
             "failure": "You pull a muscle pulling the face.",
@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Be the prawn",
             "description": "Somebody must.",
-            "critical_success": "It's the best photograph ever taken on the front, and copies sell all summer with your cut.",
+            "critical_success": "It's the best photograph ever taken on the front. Copies sell all summer and you get some of the money.",
             "success": "People queue to laugh with you.",
             "mild_success": "A decent prawn.",
             "mild_failure": "Your friends use it on everything.",

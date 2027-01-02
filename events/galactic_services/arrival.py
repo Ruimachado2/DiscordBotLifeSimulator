@@ -8,18 +8,13 @@ EVENT = {
     "weight": 8,
     "conditions": {"days_away": {"max": 1}},
     "description": (
-        "The doors hiss shut behind you. You're standing in a mall with no windows, a "
-        "ceiling that's a long way up and a sign that says 'GALACTIC SERVICES: THE NEXT ONE "
-        "IS 40,000 LIGHT YEARS'. A jingle plays in a key you've never heard. A small "
-        "plastic mascot called Pump-Pump waves from every wall.\n\n"
-        "Your lift is nowhere to be seen. Somewhere, a very long way off, a saucer is "
-        "pulling out of a car park."
+        "The doors hiss shut behind you. You're standing in a mall with no windows, a very high ceiling and a sign that says 'GALACTIC SERVICES: THE NEXT ONE IS 40,000 LIGHT YEARS'. A catchy advert song plays, and it sounds like nothing you've ever heard. A small plastic mascot called Pump-Pump waves from every wall.\n\nYour lift is nowhere to be seen. Somewhere, a very long way off, a saucer is driving out of a car park."
     ),
     "options": [
         {
             "label": "Study the map",
             "description": "There's always a map, with a red dot that says 'YOU ARE HERE'.",
-            "critical_success": "The map has a legend, a key and a clear note: 'SHUTTLE HOME: LEVEL 3, FROM DAY THREE'. You've never read a map so well.",
+            "critical_success": "The map explains everything, with a clear note: 'SHUTTLE HOME: LEVEL 3, FROM DAY THREE'. You've never read a map so well.",
             "success": "You find the food court, the toilets and a shuttle stop marked 'HOME (EVENTUALLY)'. You feel almost in control.",
             "mild_success": "You work out where the toilets are, and a good café. The rest is a bit blurry.",
             "mild_failure": "The red dot is in a different place every time you look. It seems to be moving about to annoy you.",
@@ -37,7 +32,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["travelled"]},
                     "success": "You've read worse maps in worse stations. You find the food court, the toilets and the shuttle stop.",
-                    "failure": "A year of seeing the world did not cover four dimensions. You lose an hour in a part-time corridor.",
+                    "failure": "Your year of travelling didn't teach you about four dimensions. You lose an hour in a corridor that only exists some of the time.",
                 },
             ],
         },
@@ -56,7 +51,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_galactic_services"]},
-                    "success": "'Oh, you again,' says Kevin, pleased, and hands you the same leaflet, which he has saved. He skips the rules you broke least.",
+                    "success": "'Oh, you again,' says Kevin, pleased, and hands you the same leaflet, which he has saved. He leaves out the rules you only broke a little.",
                     "mild_success": "Kevin remembers you, and remembers that you never said goodbye.",
                     "failure": "Kevin says people who get out do not normally come back, and goes to lunch to think about it.",
                 }
@@ -67,7 +62,7 @@ EVENT = {
             "description": "There's a chair, a plant and a vending machine that hums your favourite song.",
             "critical_success": "You sit by the plant and, after an hour, the plant starts to speak. It's very wise, and has a lot of loyalty points.",
             "success": "You have a long, calm sit and decide you'll be fine. The vending machine seems to agree.",
-            "mild_success": "You sit for an hour. It's something, though you can't say what.",
+            "mild_success": "You sit for an hour. It does you some good, though you can't say how.",
             "mild_failure": "The seat is warm and was recently somebody else's. They come back, and they're a very large crab.",
             "failure": "You sit for hours and watch the departures board. The only word you can read is 'DELAYED'.",
             "critical_failure": "The chair, it turns out, is a ride. It takes you round the whole mall, twice, at speed.",
@@ -95,7 +90,7 @@ EVENT = {
             "description": "Your old exchange student's family did love a service station.",
             "conditions": {"happened": [{"event": "alien_exchange_student"}]},
             "critical_success": "Glorp's cousin is on the desk. You get a staff discount, a warm bunk and directions to the shuttle that only staff know.",
-            "success": "Everyone knows Glorp. Someone buys you a drink on the strength of it and shows you where things are.",
+            "success": "Everyone knows Glorp. Because you do too, someone buys you a drink and shows you where things are.",
             "mild_success": "Somebody knew a Glorp. A different one. They're nice about it.",
             "mild_failure": "Glorp owes money here. You're asked about it.",
             "failure": "It means something rude in the local dialect.",

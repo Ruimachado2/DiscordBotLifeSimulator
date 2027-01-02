@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Accept the glove",
             "description": "Politely.",
-            "critical_success": "Next morning the other glove is on the step, stuffed with coins. You don't ask questions.",
+            "critical_success": "Next morning the other glove is on the step, full of coins. You don't ask questions.",
             "success": "The fox bows slightly and trots off, pleased.",
             "mild_success": "It lets you have the glove for a minute.",
             "mild_failure": "It takes the glove back, offended by your tone.",
@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Offer it a sausage",
             "description": "Fair's fair.",
-            "critical_success": "You become the fox's favourite, and it keeps every other nuisance off your patch.",
+            "critical_success": "You become the fox's favourite, and it keeps every other pest away from your home.",
             "success": "It takes the sausage with great delicacy.",
             "mild_success": "It takes half and leaves you the rest, as manners require.",
             "mild_failure": "It sniffs the sausage and sighs.",
@@ -48,13 +48,13 @@ EVENT = {
         {
             "label": "Follow it",
             "description": "In your socks.",
-            "critical_success": "It leads you to an ancient purse nobody is coming back for, a lovely view and a patch of wild strawberries.",
+            "critical_success": "It leads you to a very old purse nobody is coming back for, a lovely view and a patch of wild strawberries.",
             "success": "You have a brisk, magical walk round the back of everything.",
             "mild_success": "You follow it as far as the recycling centre.",
             "mild_failure": "It loses you at the first hedge.",
             "failure": "You're stuck in a fence until a dog walker helps.",
             "deadly": "Followed a fox into a stream to see what it wanted",
-            "critical_failure": "It leads you into a stream, much deeper and faster than it looked, and watches with interest until you're out of sight. It keeps the other glove.",
+            "critical_failure": "It leads you into a stream, much deeper and faster than it looked, and watches with interest until the water carries you out of sight. It keeps the other glove.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+S",

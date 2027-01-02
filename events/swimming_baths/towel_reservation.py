@@ -37,8 +37,8 @@ EVENT = {
             "critical_success": "The last stranger bows as he leaves and you emerge glowing, a legend of the bench.",
             "success": "You win, pink and proud.",
             "mild_success": "You beat two of them.",
-            "mild_failure": "You come last but one.",
-            "failure": "You go very swimmy and have to be fanned.",
+            "mild_failure": "You come second to last.",
+            "failure": "You go very dizzy and have to be fanned.",
             "critical_failure": "You're carried out on a float and revived with squash.",
             "effects": {
                 "fitness": "+M",

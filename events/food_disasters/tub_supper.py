@@ -16,9 +16,9 @@ EVENT = {
         {
             "label": "Open a supper club",
             "description": "Charge at the door.",
-            "critical_success": "It's the hottest table in Little Bracing. You make a small fortune in one night.",
+            "critical_success": "It's the most popular place to eat in Little Bracing. You make a small fortune in one night.",
             "success": "A good night, and a good takings tin.",
-            "mild_success": "You do a little better than break even, with soup left.",
+            "mild_success": "You make a tiny profit, with soup left over.",
             "mild_failure": "You run out at bowl nine.",
             "failure": "The inspector of soups arrives.",
             "critical_failure": "Thirty people are unwell and want their money and yours.",

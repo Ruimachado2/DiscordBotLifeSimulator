@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Write 'Return to sender'",
             "description": "Whoever that may be. Eventually.",
-            "critical_success": "{postie} says that's the first sensible thing anyone's done with one, and shakes your hand. You sleep like a log.",
+            "critical_success": "{postie} says that's the first sensible thing anyone's done with one, and shakes your hand. You sleep very deeply.",
             "success": "{postie} nods, stamps it and pops it back in the bag. A weight comes off.",
             "mild_success": "{postie} takes it back, though you wonder about it all afternoon.",
             "mild_failure": "It comes back through the letterbox an hour later. {postie} shrugs, a little crossly.",

@@ -23,13 +23,14 @@ EVENT = {
     },
     "weight": 0.6,
     "title": "Ballot Box in the Break Room",
-    "description": "The staff are voting on a strike, chiefly about the removal of the second kettle. All eyes turn to you.",
+    "description": "The staff are voting on a strike, mostly because the second kettle was taken away. All eyes turn to you.",
     "options": [
         {
-            "label": "Give a rousing speech",
+            "label": "Give a big speech",
+            "key": "give_a_rousing_speech",
             "description": "For the kettle!",
             "critical_success": "They weep. Somebody makes a banner of your face.",
-            "success": "A landslide. They lift you on to a swivel chair.",
+            "success": "Nearly everyone votes yes. They lift you on to a swivel chair.",
             "mild_success": "A narrow yes, and some applause.",
             "mild_failure": "They vote yes, mainly to stop you talking.",
             "failure": "Your speech is met by one cough. The strike goes ahead anyway.",
@@ -50,7 +51,7 @@ EVENT = {
             "critical_success": "You're home early with the last of the biscuits.",
             "success": "Nobody notices you at all. Bliss.",
             "mild_success": "A quiet vote. A quiet evening.",
-            "mild_failure": "You're spotted leaving and drafted to make placards.",
+            "mild_failure": "You're spotted leaving and made to paint strike signs.",
             "failure": "Both sides think you're the other side.",
             "critical_failure": "You post your vote in the suggestion box, signed.",
             "effects": {
@@ -62,7 +63,7 @@ EVENT = {
         },
         {
             "label": "Tell the boss what's planned",
-            "description": "Curry favour.",
+            "description": "Try to please the boss.",
             "critical_success": "A fat bonus and a promise of secrecy that holds.",
             "success": "Your boss remembers this at bonus time.",
             "mild_success": "A grateful nod, and some cold looks.",

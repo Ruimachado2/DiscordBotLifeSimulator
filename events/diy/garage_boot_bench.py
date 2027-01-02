@@ -8,7 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Fetch it in your car",
-            "description": "Seats down, hope up.",
+            "description": "Fold the seats down and hope.",
             "critical_success": "It slides in perfectly, and there's a drawer full of old notes nobody wants back.",
             "success": "You get it home with the boot tied shut.",
             "mild_success": "It fits, if you drive with your chin on the wheel.",
@@ -24,8 +24,8 @@ EVENT = {
         {
             "label": "Carry it home",
             "description": "One end at a time.",
-            "critical_success": "Strangers join in, a brass band falls in behind, and you arrive a local hero.",
-            "success": "You walk it home corner by corner and feel enormous.",
+            "critical_success": "Strangers join in, a brass band marches behind you, and you arrive a local hero.",
+            "success": "You walk it home corner by corner and feel very strong.",
             "mild_success": "You make it with one leg fewer.",
             "mild_failure": "You abandon it halfway and sit on it to think.",
             "failure": "It lands on your foot.",

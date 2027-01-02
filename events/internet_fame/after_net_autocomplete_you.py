@@ -43,7 +43,7 @@ EVENT = {
             "label": "Invite them for a walk",
             "description": "It worked for you.",
             "critical_success": "They forget all about shoes, and you gain a cheerful walking companion.",
-            "success": "A pleasant stroll. They go home with rosier cheeks.",
+            "success": "A pleasant walk. They go home with pink cheeks.",
             "mild_success": "A nice walk, though they keep glancing down.",
             "mild_failure": "They walk a pace behind, watching your left foot.",
             "failure": "Their questions cover the whole walk and part of the bus home.",
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Answer the door barefoot",
             "description": "No shoe, no question.",
-            "critical_success": "They're so baffled that they give up the hobby and take up pottery.",
+            "critical_success": "They're so confused that they give up the hobby and take up pottery.",
             "success": "They have nothing to look at and go.",
             "mild_success": "They go, after asking where it is.",
             "mild_failure": "They ask to wait until you put it on.",

@@ -10,7 +10,7 @@
 EVENT = {
     "id": "phoenix_raven_crush",
     "title": "The Raven Has News",
-    "description": "Another note in purple ink, through the letterbox. 'I AM FORTY-THREE AND THERE IS A CRUSH,' it begins, getting straight to the point. 'They work at the bakery. They said good morning. WHAT DOES IT MEAN. Yours in darkness, The Raven.'",
+    "description": "Another note in purple ink, through the letterbox. 'I AM FORTY-THREE AND I LIKE SOMEONE,' it begins, getting straight to the point. 'They work at the bakery. They said good morning. WHAT DOES IT MEAN. Yours in darkness, The Raven.'",
     "stages": [
         "teen",
         "young_adult",
@@ -29,9 +29,10 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Coach them through it",
+            "label": "Teach them what to do",
+            "key": "coach_them_through_it",
             "description": "Lesson one: no capes.",
-            "critical_success": "It goes so well that The Raven gives up crime for good and sends you their entire loot, mostly spoons, some of them silver.",
+            "critical_success": "It goes so well that The Raven gives up crime for good and sends you everything they ever stole, mostly spoons, some of them silver.",
             "success": "They manage a whole sentence at the bakery. You get a very dark thank-you cake.",
             "mild_success": "They say 'good morning' back, loudly, and run.",
             "mild_failure": "They try your advice in the wrong order and compliment a loaf.",
@@ -70,7 +71,7 @@ EVENT = {
         },
         {
             "label": "Stay out of it",
-            "description": "You're not an agony aunt for burglars.",
+            "description": "Solving burglars' love problems isn't your job.",
             "critical_success": "Left alone, they sort it out themselves and invite you to the wedding.",
             "success": "The notes stop. Peace.",
             "mild_success": "The notes slow down to two a week.",

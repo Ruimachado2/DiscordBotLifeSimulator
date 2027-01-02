@@ -21,14 +21,14 @@ EVENT = {
     "stages": [
         "teen",
     ],
-    "title": "The Foreman",
+    "title": "The New Boss",
     "description": "Ever since you **got your history group to do some actual work**, word has spread. A group building a model volcano has turned up at your desk, holding a bag of flour and looking hopeful.",
     "options": [
         {
             "label": "Take charge of the volcano",
             "description": "Jobs for everyone, no passengers",
             "critical_success": "The volcano erupts on cue, in three colours. The teacher calls it the finest eruption of her career.",
-            "success": "Everyone does their job and the volcano fizzes beautifully. You barely lift a finger.",
+            "success": "Everyone does their job and the volcano fizzes beautifully. You hardly do anything.",
             "mild_success": "It erupts, though mostly sideways, into somebody's pencil case.",
             "mild_failure": "The flour person and the glue person fall out. You end up with a sort of volcanic dough.",
             "failure": "Nobody does anything you ask, and the volcano is a wet lump by Friday.",
@@ -45,14 +45,14 @@ EVENT = {
             "mild_success": "They get the hang of being bossy, though not of being polite.",
             "mild_failure": "Your pupil just shouts 'DO YOUR BIT' at people until they cry a little.",
             "failure": "The group votes your pupil out and blames your training.",
-            "critical_failure": "Your pupil takes over your own friendship group and you are given the washing-up of it.",
+            "critical_failure": "Your pupil takes over your own group of friends and you are left doing their washing-up.",
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "kind",
         },
         {
             "label": "Retire at the top",
-            "description": "Say your managing days are over",
+            "description": "Say your days of being in charge are over",
             "critical_success": "Your refusal is so dignified that they give you a biscuit just for considering it. Then they manage perfectly well.",
             "success": "They go away, and you have a lovely free lunchtime.",
             "mild_success": "They go away, then come back once to ask what glue is.",

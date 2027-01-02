@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"health": -25, "stress": "+M"},
-            "deadly": "Joined the vampire hunters' club as a disguise and was voted the first target",
+            "deadly": "Dated a vampire hunter. On the third date they brought a wooden stake",
         },
         {
             "label": "Climb out of the toilet window",
@@ -70,7 +70,7 @@ EVENT = {
         {
             "label": "Find the one other vampire in the room",
             "description": "That pale man by the radiator looks familiar...",
-            "critical_success": "It's another vampire and it's love at first bite. You run off into the night together, and you're officially an item by dawn.",
+            "critical_success": "It's another vampire and it's love at first bite. You run off into the night together, and you're officially a couple by dawn.",
             "success": "You and the other vampire sneak off to a lovely late-night cafe. Lots in common.",
             "mild_success": "It is a vampire. He's lovely, but he talks about the 1600s a lot. A real lot.",
             "mild_failure": "He's not a vampire. He's just from Swindon. He's very nice about it.",

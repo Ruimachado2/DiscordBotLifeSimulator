@@ -3,8 +3,8 @@
 EVENT = {
     "id": "bus_signal_failure",
     "stages": ["young_adult", "adult"],
-    "title": "Points Failure at Muddle Junction",
-    "description": "Your train has stopped outside Muddle Junction. The guard says the points are frozen, or possibly offended.\n\nWork starts in fifteen minutes and the signal is one bar.",
+    "title": "Signal Trouble at Muddle Junction",
+    "description": "Your train has stopped outside Muddle Junction. The guard says the railway switches are frozen, or possibly offended.\n\nWork starts in fifteen minutes and your phone signal is very weak.",
     "conditions": {
         "flags": ["has_job"],
     },

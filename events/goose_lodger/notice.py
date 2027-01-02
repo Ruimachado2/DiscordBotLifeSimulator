@@ -54,7 +54,7 @@ EVENT = {
         },
         {
             "label": "Change the locks",
-            "description": "While it's out getting a paper.",
+            "description": "While it's out buying a newspaper.",
             "critical_success": "It tries the door, shrugs and moves in with someone who deserves it.",
             "success": "The new lock holds. After an hour of honking, it gives up.",
             "mild_success": "It's out. It honks through the letterbox for a week, then stops.",
@@ -100,7 +100,7 @@ EVENT = {
             "description": "A loaf it can't refuse, delivered to a very nice pond.",
             "critical_failure": "It takes the loaf, and the oven.",
             "failure": "It eats the loaf in your chair and asks what's for pudding.",
-            "mild_failure": "It likes it enough to stay for seconds.",
+            "mild_failure": "It likes it enough to stay for more.",
             "mild_success": "It follows the loaf out of the door and you shut it.",
             "success": "One sniff and it's packed. It moves to the pond with the bread.",
             "critical_success": "The whole flock is so moved that they'll think well of you for life.",

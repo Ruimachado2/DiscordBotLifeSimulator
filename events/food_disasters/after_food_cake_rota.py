@@ -23,13 +23,13 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "Bake It Or Else",
-    "description": "Your **shop cake on a home plate** was found out. Today there's a tin on your doorstep and a typed note from the people on the rota: 'Redemption sponge. From scratch. We will know.'",
+    "description": "People found out that the **cake you put on a home plate came from a shop**. Today there's a tin on your doorstep and a typed note from the people who share the baking: 'Say sorry with a sponge. Home-made. We will know.'",
     "options": [
         {
             "label": "Bake it honestly",
             "description": "Flour, eggs, humility.",
             "critical_success": "It's glorious. The note that comes back says 'forgiven', with a gift token tucked inside.",
-            "success": "A good sponge, and your honour is restored.",
+            "success": "A good sponge, and people respect you again.",
             "mild_success": "It's a bit flat but plainly yours, and that's what counts.",
             "mild_failure": "It sinks in the middle.",
             "failure": "You use salt for sugar.",

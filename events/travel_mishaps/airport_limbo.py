@@ -4,11 +4,7 @@ EVENT = {
     "id": "travel_airport_limbo",
     "title": "Trapped in Terminal Six",
     "description": (
-        "Your flight has been delayed. Then delayed again. It's now day "
-        "four. You've made friends with the cleaner, a pilot nobody seems "
-        "to employ and a man who claims to have been here since 2008.\n\n"
-        "The departures board has started showing flights to places that "
-        "don't exist."
+        "Your flight has been delayed. Then delayed again. It's now day four. You've made friends with the cleaner, a pilot who doesn't seem to work for anyone and a man who claims to have been here since 2008.\n\nThe departures board has started showing flights to places that don't exist."
     ),
     "stages": ["adult", "senior"],
     "options": [
@@ -20,7 +16,7 @@ EVENT = {
             "mild_success": "The flight goes in a big circle and lands back at the same airport, but the snacks were great.",
             "mild_failure": "The flight lands somewhere very cold and very foggy. You get the next flight back. It takes two days.",
             "failure": "The plane turns out to be the airport's training simulator. You spend six hours in a hangar.",
-            "critical_failure": "The flight to nowhere goes exactly there. Nobody ever sees the plane again.",
+            "critical_failure": "The flight to nowhere goes to nowhere. Nobody ever sees the plane again.",
             "checks": {"happiness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
@@ -53,8 +49,8 @@ EVENT = {
             "success": "After a lot of paperwork, you get a decent cheque and a voucher for a sandwich.",
             "mild_success": "You get some money back. And a mug.",
             "mild_failure": "The airline sends you a form. It's the size of a phone book and has no pen.",
-            "failure": "The airline argues the delay was 'an act of goose'. You get nothing.",
-            "critical_failure": "The airline countersues you for 'loitering for four days'. You lose.",
+            "failure": "The airline says a goose caused the delay. You get nothing.",
+            "critical_failure": "The airline sues you back for 'loitering for four days'. You lose.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "stress": "-S"},
         },
@@ -64,7 +60,7 @@ EVENT = {
             "critical_success": "A wonderful train journey through the mountains. You meet fascinating people and arrive before the plane would have.",
             "success": "The train takes longer, but it's comfortable and you arrive in one piece.",
             "mild_success": "The train gets you there, though you're stuck in the seat next to the toilet.",
-            "mild_failure": "The train is cancelled. A rail replacement service is waiting outside.",
+            "mild_failure": "The train is cancelled. A replacement bus is waiting outside.",
             "failure": "You get on the wrong train and end up somewhere even further away.",
             "critical_failure": "The train breaks down outside the airport. You can see your gate from the window.",
             "checks": {"stress": -1},
@@ -77,7 +73,7 @@ EVENT = {
             "failure": "You land in the wrong country, then the wrong one again.",
             "mild_failure": "You get there, a week late, from above.",
             "mild_success": "A quick hop. No queues.",
-            "success": "You're on the beach before the board updates.",
+            "success": "You're on the beach before the departures board even changes.",
             "critical_success": "You give half the terminal a lift. They never stop thanking you.",
             "conditions": {
                 "experiences": ["saucer_pilot"],

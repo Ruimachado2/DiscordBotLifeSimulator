@@ -20,13 +20,13 @@ EVENT = {
     "options": [
         {
             "label": "Accept the whistle",
-            "description": "It takes a thief to guard a marrow.",
+            "description": "Who better to guard a marrow than a thief?",
             "critical_success": "You're sworn in before the whole committee. The job comes with a small wage from the show fund and a very large amount of respect.",
             "success": "You take the whistle and the deckchair. It's the most trusted you have ever been. There's a little envelope in it too.",
             "mild_success": "You agree to Saturdays only. He thinks about it and hands over half a whistle's worth of responsibility.",
             "mild_failure": "You blow the whistle to try it and the whole village turns out in dressing gowns. They are not pleased.",
             "failure": "You doze off on your first watch. A child draws a moustache on the marrow.",
-            "critical_failure": "The marrow goes missing on your first night. It turns up in the vicar's wheelbarrow, but you never hear the end of it.",
+            "critical_failure": "The marrow goes missing on your first night. It turns up in the vicar's wheelbarrow, but people never stop talking about it.",
             "effects": {"money": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "checks": {"fitness": 1},
@@ -41,14 +41,14 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Anyone who can sit up with an otter can sit up with a marrow. There's a little envelope in it too.",
+                    "success": "If you can stay up all night with an otter, you can stay up with a marrow. There's a little envelope in it too.",
                 }
             ],
         },
         {
             "label": "Ask what he wants for keeping quiet",
             "description": "Everybody has a price.",
-            "critical_success": "His price is one game of draughts a week. He also lets slip where the committee hides the good biscuits.",
+            "critical_success": "His price is one game of draughts a week. He also tells you by mistake where the committee hides the good biscuits.",
             "success": "He wants a tin of shortbread. You buy him two. A bargain.",
             "mild_success": "He wants his hedge trimmed. It's a long hedge.",
             "mild_failure": "He is deeply offended and makes you apologise to the deckchair.",
@@ -73,7 +73,7 @@ EVENT = {
         },
         {
             "label": "Shut the door gently",
-            "description": "You've retired from marrows.",
+            "description": "You're finished with marrows.",
             "critical_success": "He nods with deep respect, one professional to another, and leaves a jar of chutney on the step.",
             "success": "He understands. You enjoy a completely vegetable-free afternoon.",
             "mild_success": "He stands on the step a while, then wanders off. You feel a little mean.",

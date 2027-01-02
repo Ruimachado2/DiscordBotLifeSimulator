@@ -16,8 +16,8 @@ EVENT = {
         {
             "label": "Drink it all and shake",
             "description": "First things first.",
-            "critical_success": "You drink it in one, burp in a major key and the paper shoots out into your hand.",
-            "success": "It takes some shaking, but out it comes, sticky and legible.",
+            "critical_success": "You drink it in one go, do an enormous burp and the paper shoots out into your hand.",
+            "success": "It takes some shaking, but out it comes, sticky and you can still read it.",
             "mild_success": "You get it out, and most of the pop is down your front.",
             "mild_failure": "You drink it all. The paper stays put. Now you've got hiccups.",
             "failure": "You shake first. You'd meant to do that second.",

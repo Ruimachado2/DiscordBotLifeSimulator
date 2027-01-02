@@ -69,7 +69,7 @@ EVENT = {
             "mild_success": "You take one skittle to the shin.",
             "mild_failure": "You're still down there when the next ball arrives.",
             "failure": "You spend the night as the tenth pin.",
-            "critical_failure": "You find what happened in here last time, and it follows you home, then loses interest.",
+            "critical_failure": "You find out what happened in here last time. It follows you home, then gets bored.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"health": -15},

@@ -5,17 +5,14 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The County Napping Open",
     "description": (
-        "The County Napping Open has a cash prize this year. Competitors "
-        "are given a camp bed in a sports hall and judged on how fast they "
-        "drop off, how deeply they sleep and the artistic merit of their snoring.\n\n"
-        "The reigning champion has brought her own pillow. It has its own pillow."
+        "The County Napping Open has a cash prize this year. Competitors are given a camp bed in a sports hall and judged on how fast they fall asleep, how deeply they sleep and how beautifully they snore.\n\nThe reigning champion has brought her own pillow. It has its own pillow."
     ),
     "options": [
         {
             "label": "Go for the deep sleep title",
             "description": "Total unconsciousness, under pressure.",
             "critical_success": "You fall asleep before the starting whistle and don't wake for eleven hours. They have to give you the trophy while you're still snoring, and it stays on your shelf.",
-            "success": "You drop off in seconds and sleep like a felled tree. Gold medal and a cheque you collect in your pyjamas.",
+            "success": "You fall asleep in seconds and sleep very deeply. Gold medal and a cheque you collect in your pyjamas.",
             "mild_success": "You nap respectably and take bronze, though you dribbled slightly, which costs points.",
             "mild_failure": "You can't sleep with judges watching you. You lie there for four hours pretending. They can tell.",
             "failure": "You sleepwalk off the camp bed, across the hall and into the trophy cabinet.",
@@ -34,8 +31,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The Competitive Napping Club taught you well. You're gone before the camp bed stops creaking. Gold and a cheque.",
-                    "mild_success": "Your old club form is still in there. Bronze, with some dribble.",
+                    "success": "The Competitive Napping Club taught you well. You're asleep before the camp bed stops creaking. Gold and a cheque.",
+                    "mild_success": "You still have the skill from your old club. Bronze, with some dribble.",
                     "failure": "The old club would be ashamed. You sleepwalk across the hall and into the trophy cabinet.",
                 },
             ],
@@ -43,11 +40,11 @@ EVENT = {
         {
             "label": "Enter artistic snoring",
             "description": "A snore so beautiful it makes the judges weep.",
-            "critical_success": "Your snore modulates through three octaves and a key change. A choir director in the crowd offers you a solo.",
+            "critical_success": "Your snore goes up and down like real music. A choir director in the crowd offers you a solo.",
             "success": "Your snoring has rhythm, drama and a powerful finish. First place in Artistic.",
             "mild_success": "A pleasant snore. Some judges call it 'whistly'. Silver.",
             "mild_failure": "You snore beautifully but with your mouth open, and a fly goes in. You wake up mid-routine, choking.",
-            "failure": "You can't snore on demand. You fake it, badly. You're accused of lip-syncing.",
+            "failure": "You can't snore when you're asked to. You fake it, badly, and you're accused of cheating.",
             "critical_failure": "Your snore is so loud it sets off the hall alarm. Six hundred people are evacuated. You stay asleep throughout.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -56,11 +53,11 @@ EVENT = {
             "label": "Sabotage the champion's pillow",
             "conduct": "shifty",
             "description": "A pinch of itching powder. Nobody will know.",
-            "critical_success": "The champion scratches all night and you win the title in a crushing upset. She shakes your hand. She knows. She'll be back.",
+            "critical_success": "The champion scratches all night and you win the title in a big surprise. She shakes your hand. She knows. She'll be back.",
             "success": "The champion tosses and turns and you win. You'll feel guilty about it in about ten years.",
-            "mild_success": "The champion is rattled and comes third. You come second. Morally, it was close.",
+            "mild_success": "The champion is upset and comes third. You come second. Morally, it was close.",
             "mild_failure": "You put the powder on the wrong pillow. Yours.",
-            "failure": "You're caught red-handed by a judge in a dressing gown and disqualified. You're asked to hand back the blanket.",
+            "failure": "A judge in a dressing gown catches you doing it and you're disqualified. You're asked to hand back the blanket.",
             "critical_failure": "The champion's pillow's pillow wakes up. It was a cat. It was always a cat. You need a tetanus jab.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",

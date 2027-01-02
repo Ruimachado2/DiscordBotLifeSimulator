@@ -27,9 +27,9 @@ EVENT = {
         {
             "label": "Go for a trip on the boat",
             "description": "Thirty-one years of stories.",
-            "critical_success": "A golden day, and she insists you take the premium bonds she's forgotten about twice.",
+            "critical_success": "A golden day, and she insists you take the savings bonds she has forgotten about twice.",
             "success": "Ducks, tea and very good gossip.",
-            "mild_success": "A pleasant potter, with one long story about ledgers.",
+            "mild_success": "A slow, pleasant trip, with one long story about account books.",
             "mild_failure": "She audits your lunch.",
             "failure": "You're put in charge of the lock.",
             "critical_failure": "You open the wrong gate and drain the canal. Maureen is thrilled, but the bill is yours.",

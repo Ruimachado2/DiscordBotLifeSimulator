@@ -4,17 +4,14 @@ EVENT = {
     "id": "college_bathtub_regatta",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
-    "title": "The Charity Bathtub Regatta",
+    "title": "The Charity Bathtub Race",
     "description": (
-        "It's charity week, and the big event is the bathtub regatta: teams "
-        "race old bathtubs down the river for a good cause. The course ends "
-        "just before the weir. Just before.\n\n"
-        "Your team's bathtub is pink, has a duck painted on the side, and "
-        "still has the plug chain attached."
+        "It's charity week, and the big event is the bathtub race: teams race old bathtubs down the river to raise money. The race ends just before the weir (a small dam with a drop). Just before.\n\nYour team's bathtub is pink, has a duck painted on the side, and still has the plug chain on it."
     ),
     "options": [
         {
-            "label": "Paddle for glory",
+            "label": "Paddle to win",
+            "key": "paddle_for_glory",
             "description": "Win it for charity. And for the duck.",
             "critical_success": "You win by a mile, raise a fortune for charity, and the local paper calls you 'Admiral of the Tub'.",
             "success": "First across the line! A big cheque for charity and a medal shaped like a tap.",
@@ -30,11 +27,11 @@ EVENT = {
         },
         {
             "label": "Dress up and wave",
-            "description": "It's for charity. Costume points count.",
+            "description": "It's for charity. Costumes win points too.",
             "critical_success": "Your costume (a giant bar of soap) wins Best in Show and raises more money than the winners.",
             "success": "The crowd loves your costume. Lots of money in the bucket.",
             "mild_success": "Your costume gets a few laughs, and gets soaked.",
-            "mild_failure": "The soap costume dissolves. Literally. You finish the race in a towel.",
+            "mild_failure": "The soap costume melts away. Really. You finish the race in a towel.",
             "failure": "Your costume is so big the tub tips over at the start.",
             "critical_failure": "You're dressed as a duck and a real swan takes it very personally.",
             "checks": {"social": 1},
@@ -45,7 +42,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["item_nans_costume"]},
                     "success": "Nan's knitted costume is the hit of the regatta. The bucket fills up with money.",
-                    "failure": "Wool, it turns out, soaks up most of a river. The tub tips over at the start.",
+                    "failure": "It turns out that wool soaks up most of a river. The tub tips over at the start.",
                 },
             ],
         },
@@ -69,8 +66,8 @@ EVENT = {
             "success": "A lovely afternoon of cake and cheering. A good amount for charity.",
             "mild_success": "You sell plenty, though a lot of the cake is eaten by you.",
             "mild_failure": "A capsized tub splashes your whole stall. Soggy sponges all round.",
-            "failure": "The ducks raid the stall while you're watching the race.",
-            "critical_failure": "A runaway bathtub ploughs through the bank and your stall. Lemon drizzle everywhere, for miles.",
+            "failure": "The ducks attack the stall while you're watching the race.",
+            "critical_failure": "A runaway bathtub crashes through the river bank and your stall. Lemon drizzle cake everywhere, for miles.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
@@ -88,7 +85,7 @@ EVENT = {
                     },
                     "success": "You bring the flapjacks that sold out at the school bake sale. They sell out again before the first tub sinks.",
                     "mild_success": "The old flapjack recipe holds up. Mostly.",
-                    "failure": "The ducks have clearly heard about your flapjacks. They come in formation.",
+                    "failure": "The ducks have clearly heard about your flapjacks. They arrive in neat lines.",
                 }
             ],
         },
@@ -96,12 +93,12 @@ EVENT = {
             "label": "Steer it like you passed your test",
             "description": "Mirror, signal, paddle.",
             "conditions": {"experiences": ["driving"]},
-            "critical_success": "You take the racing line, indicate, and win by three lengths. The local paper calls you a natural.",
+            "critical_success": "You steer the best route, use your indicator and win by a long way. The local paper says you were born to do it.",
             "success": "Smooth steering, no weir, first tub home.",
             "mild_success": "You stall, somehow, but finish second.",
             "mild_failure": "You look for the handbrake at the crucial moment.",
             "failure": "You reverse into the umpire.",
-            "critical_failure": "Whoever taught you to drive never covered weirs. Over you go.",
+            "critical_failure": "Whoever taught you to drive never taught you about weirs. Over you go.",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": -15},
             "checks": {"intelligence": 1},

@@ -26,8 +26,8 @@ EVENT = {
     "options": [
         {
             "label": "Hand the book over",
-            "description": "Come quietly.",
-            "critical_success": "She's so thrilled to get it back that she waives everything and pays you the finder's fee.",
+            "description": "Don't argue.",
+            "critical_success": "She's so thrilled to get it back that she cancels all the fines and pays you a reward for finding it.",
             "success": "She stamps it, thanks you and vanishes before lunch.",
             "mild_success": "She takes it, with a short remark about the state of the cover.",
             "mild_failure": "She takes the book and charges you for the creases.",

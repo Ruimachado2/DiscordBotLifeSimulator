@@ -11,10 +11,7 @@ EVENT = {
     "conditions": {"fitness": {"min": 40}},
     "title": "Strongest Person in Little Grumbling",
     "description": (
-        "The town's Strongest Person contest is on the green. Events "
-        "include pulling a milk float, carrying two grandmothers up a hill, "
-        "and the grand finale: lifting a fridge over your head.\n\n"
-        "The fridge is still plugged in. Nobody will say why."
+        "The town's Strongest Person contest is on the green. Events include pulling a milk float (a small electric milk van), carrying two grandmothers up a hill, and the grand finale: lifting a fridge over your head.\n\nThe fridge is still plugged in. Nobody will say why."
     ),
     "options": [
         {
@@ -62,12 +59,13 @@ EVENT = {
             "money_gained": {"success": 2},
         },
         {
-            "label": "Commentate on the tannoy",
-            "description": "Strength of voice, if not of arm.",
+            "label": "Commentate on the loudspeaker",
+            "key": "commentate_on_the_tannoy",
+            "description": "You can use your voice, if not your arms.",
             "critical_success": "Your commentary is so thrilling regional radio asks for a copy. You're hired to commentate next year.",
             "success": "You bring drama to every lift. The crowd loves it. So do the fridges.",
             "mild_success": "Fine, though you called the winner by the wrong name for three hours.",
-            "mild_failure": "The tannoy screeches every time you speak. Dogs leave the area.",
+            "mild_failure": "The loudspeaker screeches every time you speak. Dogs leave the area.",
             "failure": "You accidentally broadcast your private opinion of the milkman.",
             "critical_failure": "You leave the microphone on during your lunch. Everyone hears you eat a pasty for twelve minutes.",
             "checks": {"social": 1},
@@ -83,8 +81,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You kept Puddle FM going for the length of a loo crisis, so a fridge lift is easy. You bring drama to every lift.",
-                    "failure": "You forget the tannoy is on, which is odd for someone with broadcasting experience, and share your private opinion of the milkman.",
+                    "success": "You kept Puddle FM going for as long as a toilet emergency lasted, so a fridge lift is easy. You bring drama to every lift.",
+                    "failure": "You forget the loudspeaker is on, which is odd for someone with radio experience, and share your private opinion of the milkman.",
                 },
             ],
         },

@@ -31,11 +31,11 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "It's Mrs Huxley from the velvet rope. She waves back with both arms and you laugh all the way to the stop.",
+                    "success": "It's Mrs Huxley from the queue for the club. She waves back with both arms and you laugh all the way to the stop.",
                     "failure": "Your wave looks exactly like the one you did on Mr Huxley's dance floor. They have not forgotten it.",
                 }
             ],
-            "description": "Double down. Own it.",
+            "description": "Wave again and be proud of it.",
             "critical_success": "Your second wave is so warm that the neighbour laughs and jogs over. You get on the bus as friends.",
             "success": "They wave back with a grin. The tension is broken and you both end up laughing at the stop.",
             "mild_success": "They give a small wave back. It's weird, but it's a shared weird and that counts.",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_success": "You stop to tie a shoelace you didn't need to, and they pull ahead. It's elegant, like a dance.",
             "success": "You slow down. They speed up. The gap grows and you share a nod of mutual respect on the bus.",
             "mild_success": "You hang back long enough to miss them but not so long that you miss the bus. Close.",
-            "mild_failure": "They also slow down, to be polite. You are now both walking like snails.",
+            "mild_failure": "They also slow down, to be polite. You are now both walking very, very slowly.",
             "failure": "You both stop at the same time. You look at the sky. They look at the sky. The bus goes by.",
             "critical_failure": "You slow so much you miss the bus. The neighbour waits on the bus, waving in a sorrowful way as it pulls off.",
             "checks": {"intelligence": 1},
@@ -85,7 +85,7 @@ EVENT = {
                     "failure": "The neighbour has also got their phone out, and is watching the video of you.",
                 }
             ],
-            "description": "Nobody expects eye contact from a phone.",
+            "description": "The phone is a perfect excuse not to look.",
             "critical_success": "The phone buzzes with a bit of really good news. You walk on, smiling. The neighbour thinks you are very cool.",
             "success": "You read an article about trains. It is the best article about trains and you arrive at the stop informed and calm.",
             "mild_success": "You scroll through nothing in particular. It works as a shield, though your thumb gets sore.",

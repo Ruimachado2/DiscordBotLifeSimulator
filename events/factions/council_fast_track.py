@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "The Gold Card works at the library and nowhere else. Still, the library is very quick now.",
             "mild_failure": "The Gold Card needs a form to activate it. The form needs a Gold Card.",
             "failure": "You flash the Gold Card at a bouncer. It's not that kind of card.",
-            "critical_failure": "You use the Gold Card so much that the council suspends it for 'excessive civic enthusiasm'.",
+            "critical_failure": "You use the Gold Card so much that the council takes it away for being far too keen.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"stress": "+S"},

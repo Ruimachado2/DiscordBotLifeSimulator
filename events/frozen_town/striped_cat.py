@@ -31,7 +31,7 @@ EVENT = {
             "mild_success": "It licks the butter. You faint and wake in the ice, holding two slices.",
             "mild_failure": "It sniffs, and looks at you with all three eyes. You faint and wake in the ice, sandwich frozen solid.",
             "failure": "It's insulted. You faint, and wake in the ice with a sandwich like a roof slate.",
-            "critical_failure": "It's mortally insulted. You faint onto your own lunch and wake frozen to it.",
+            "critical_failure": "It is as insulted as a cat can be. You faint onto your own lunch and wake frozen to it.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"happiness": "-S"},

@@ -5,12 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Family Photo",
     "description": (
-        "Auntie Maureen has decided this is the year for a proper family "
-        "portrait, 'with everyone looking at the camera'. She has borrowed "
-        "a tripod and a timer.\n\n"
-        "It is the fifteenth attempt. Someone is blinking, someone is "
-        "sulking and Uncle Terry has put a tea towel on his head. Maureen "
-        "is turning a colour."
+        "Auntie Maureen has decided this is the year for a proper family portrait, 'with everyone looking at the camera'. She has borrowed a tripod and a timer.\n\nIt is the fifteenth attempt. Someone is blinking, someone is sulking and Uncle Terry has put a tea towel on his head. Maureen's face is turning red."
     ),
     "options": [
         {
@@ -18,7 +13,7 @@ EVENT = {
             "description": "Someone competent has to be in charge.",
             "critical_success": "You get a flawless shot with all thirty faces looking at the lens. Maureen frames it and gives you the original, in a glittery card.",
             "success": "The photo is perfect, and Maureen says it's the first time the family has looked normal. She is slightly offended by that.",
-            "mild_success": "Most people look at the camera. The tea towel is still there, but you call it character.",
+            "mild_success": "Most people look at the camera. The tea towel is still there, but you say it adds charm.",
             "mild_failure": "The photo has everyone in it, plus a thumb. It is yours.",
             "failure": "You set the timer wrong and take a lovely picture of the carpet. Maureen has to sit down.",
             "critical_failure": "The tripod collapses onto the cake. Everyone is in the photo, covered in sponge.",
@@ -54,10 +49,10 @@ EVENT = {
         {
             "label": "Sneak out of the shot",
             "description": "Photos are for other people.",
-            "critical_success": "You hide behind a plant and manage to be the family's best-ever photobomb, in the corner of every picture. Everybody loves it.",
+            "critical_success": "You hide behind a plant and then appear by surprise in the corner of every picture. Everybody loves it.",
             "success": "You slip away to the kitchen for a quiet biscuit. Nobody notices until the end, by which time all is forgiven.",
             "mild_success": "You miss the shot but get a long cuppa. Maureen will tell you about it later.",
-            "mild_failure": "Someone spots you mid-sneak and your cousin calls it out. You get a very public ticking-off.",
+            "mild_failure": "Someone spots you mid-sneak and your cousin points it out. You get told off in front of everyone.",
             "failure": "The photo has a large gap and Maureen sticks a picture of you from 1998 in it. You are in a nappy.",
             "critical_failure": "You lean on the garden gate and fall into the compost heap. It makes it into the photo as a small, muddy blur.",
             "checks": {"fitness": 1},

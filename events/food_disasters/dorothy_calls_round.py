@@ -43,9 +43,9 @@ EVENT = {
         {
             "label": "Offer her a rematch",
             "description": "In your kitchen. Now.",
-            "critical_success": "You edge it, narrowly, and she is so thrilled to have a real opponent that she takes ten years off.",
+            "critical_success": "You win, only just, and she is so thrilled to have a real opponent that she looks ten years younger.",
             "success": "A dead heat. You both eat the evidence and agree on a date for next month.",
-            "mild_success": "She wins this one. She walks home on air.",
+            "mild_success": "She wins this one. She walks home very happy.",
             "mild_failure": "Both cakes are awful. Nobody is to speak of it.",
             "failure": "Hers is glorious. Yours is a coaster.",
             "critical_failure": "It ends with flour, a broom and the vicar being fetched.",

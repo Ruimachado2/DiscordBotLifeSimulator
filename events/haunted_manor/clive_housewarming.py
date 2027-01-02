@@ -28,12 +28,12 @@ EVENT = {
     "options": [
         {
             "label": "Go, and mind your forks",
-            "description": "Outside in. You think.",
+            "description": "Start with the outside fork. You think.",
             "critical_success": "Spindle watches you all evening and at the end gives one small nod. Clive says he's been working for that nod for weeks and never had it.",
             "success": "A lovely evening in the house that was almost yours. Nobody is corrected.",
             "mild_success": "You're only corrected twice, both about bread.",
             "mild_failure": "You use the fish fork on a cheese. The candles go out.",
-            "failure": "Spindle sends you to eat in the scullery, with Clive.",
+            "failure": "Spindle sends you to eat in the little washing-up room, with Clive.",
             "critical_failure": "You put your elbow on the table and every portrait turns to the wall for a week.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+L", "happiness": "+M"},
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Bring Clive a houseplant",
             "description": "Something that won't mind ghosts.",
-            "critical_success": "The plant flowers overnight. Spindle claims it was his doing, and Clive insists you take home a silver sugar bowl's worth of thank-you money.",
+            "critical_success": "The plant flowers overnight. Spindle claims it was his doing, and Clive insists you take home a silver sugar bowl full of thank-you money.",
             "success": "Clive is delighted and names it after you.",
             "mild_success": "Clive likes it, though Spindle moves it an inch every hour.",
             "mild_failure": "It's a cactus. Spindle walks through it and takes it personally.",
@@ -59,7 +59,7 @@ EVENT = {
             "success": "'None,' says Clive, fondly straightening a spoon. It's nice to know it went to a good home.",
             "mild_success": "He talks about the damp for an hour.",
             "mild_failure": "He asks if you'd like it back. Spindle looks very hopeful and you have to say no.",
-            "failure": "He produces the heating bills and asks you to share the regret.",
+            "failure": "He shows you the heating bills and asks you to help pay them.",
             "critical_failure": "He bursts into tears into the soup. Spindle blames you for the soup.",
             "checks": {"social": 1},
             "effects": {"money": "+M"},

@@ -17,13 +17,13 @@ EVENT = {
     "options": [
         {
             "label": "Ask for a rise anyway",
-            "description": "Nothing ventured.",
+            "description": "If you don't ask, you don't get.",
             "critical_success": "A big rise, paid for by the fountain.",
             "success": "A proper rise. The fountain is scaled down.",
             "mild_success": "A tiny rise, 'not to be mentioned'.",
             "mild_failure": "No, but you get a mug.",
             "failure": "No. And now they know you look at job adverts.",
-            "critical_failure": "They explain the freeze, then thaw some of your pay in the wrong direction.",
+            "critical_failure": "They explain the freeze, and then somehow your pay goes down.",
             "effects": {
                 "happiness": "+M",
                 "stress": "+S",
@@ -47,10 +47,10 @@ EVENT = {
         },
         {
             "label": "Take home the stationery",
-            "description": "A rise in kind.",
+            "description": "Pay yourself in pens.",
             "critical_success": "Nobody misses the good stapler, and you sell it.",
             "success": "A year's supply of everything.",
-            "mild_success": "A modest haul of sticky notes.",
+            "mild_success": "A small pile of sticky notes.",
             "mild_failure": "You get away with one highlighter and a guilty conscience.",
             "failure": "Your bag splits in reception, by the fountain.",
             "critical_failure": "You're caught with a whole chair.",
@@ -70,7 +70,7 @@ EVENT = {
             "label": "Do exactly your hours",
             "description": "Not a minute more.",
             "critical_success": "Everyone copies you, and you get more done than ever.",
-            "success": "You've rediscovered hobbies, and sleep.",
+            "success": "You have found your hobbies again, and sleep.",
             "mild_success": "Evenings return to you.",
             "mild_failure": "You leave on time and feel bad about it.",
             "failure": "Your boss times your tea breaks in revenge.",

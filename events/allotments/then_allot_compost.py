@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Marrow Question",
-    "description": "Your **letter to the marrow** did nothing to stop it growing. It's now the length of a canoe, and its owner is asking how you intend to finish this.",
+    "description": "Your **letter to the marrow** did nothing to stop it growing. It's now as long as a canoe, and its owner is asking what you are going to do about it.",
     "options": [
         {
             "label": "Make it into soup",
@@ -38,8 +38,9 @@ EVENT = {
             "money_lost": {"failure": "-S", "critical_failure": -40},
         },
         {
-            "label": "Write a grovelling apology",
-            "description": "Perhaps it was your tone.",
+            "label": "Write a very sorry letter",
+            "key": "write_a_grovelling_apology",
+            "description": "Maybe you sounded rude.",
             "critical_success": "The marrow stops that very night. It wins a rosette and you are forgiven for ever.",
             "success": "It stops growing. You both move on.",
             "mild_success": "It slows to a crawl, which will do.",

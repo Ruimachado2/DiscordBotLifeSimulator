@@ -11,10 +11,7 @@ EVENT = {
     "faction": "neighbours",
     "title": "Shed Roof, Trampoline, Glory",
     "description": (
-        "There's a trampoline in next door's garden and a shed in yours, and someone has "
-        "worked out that if you jump from one to the other you'd go very high indeed. The "
-        "shed roof is felt and slightly rotten. The trampoline has a hole in it.\n\n"
-        "{name}'s mates are already on the shed, egging each other on."
+        "There's a trampoline in next door's garden and a shed in yours, and someone has worked out that if you jump from one to the other you'd go very high indeed. The shed roof is old and slightly rotten. The trampoline has a hole in it.\n\n{name}, your mates are already on the shed, telling each other to jump."
     ),
     "stages": ["teen", "young_adult"],
     "options": [
@@ -46,7 +43,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": -25},
-            "deadly": "Fell through a rotten shed roof",
+            "deadly": "Jumped right past the trampoline from the shed roof",
         },
         {
             "label": "Be the spotter",
@@ -67,7 +64,7 @@ EVENT = {
             "critical_success": "Next door is delighted, brings out lemonade and a proper ladder, and everyone has a safe, brilliant afternoon.",
             "success": "Next door makes everyone get down. Annoying, but nobody dies.",
             "mild_success": "Next door shouts a bit. Everyone gets down. You're a bit unpopular.",
-            "mild_failure": "Your mates call you a grass all week.",
+            "mild_failure": "Your mates call you a tell-tale all week.",
             "failure": "Next door blames you for the whole thing.",
             "critical_failure": "Next door joins in and breaks his leg. Somehow this is your fault.",
             "text_variants": [

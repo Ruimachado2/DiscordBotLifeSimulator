@@ -24,9 +24,9 @@ EVENT = {
             "label": "Go back in",
             "description": "You heard that kettle.",
             "critical_success": "You walk straight in with your eyes shut, following the kettle. When you open them you're on mown grass.",
-            "success": "You turn round without a word. The trees seem impressed. The path is just where you didn't leave it.",
+            "success": "You turn round without a word. The trees seem impressed. The path is there again, in a different place from before.",
             "mild_success": "You go back in. This time you don't look for the path, and there it is.",
-            "mild_failure": "You get as far as the mossy cone. It's facing the other way. You decide to take the hint, and the expedition is over.",
+            "mild_failure": "You get as far as the mossy cone. It's facing the other way. You decide it's a sign, and the expedition is over.",
             "failure": "You're in there until dark. When you come out it's the same afternoon. The expedition is over.",
             "critical_failure": "You go back in, and come out at once, on the far side, facing a garden centre. That's that. The expedition is over.",
             "checks": {
@@ -98,12 +98,12 @@ EVENT = {
         },
         {
             "label": "Go home and have a bath",
-            "description": "Some things are better wondered about.",
+            "description": "Some things are nicer to imagine.",
             "critical_success": "You have the best bath of your life and put the word 'explorer' on your library card anyway.",
             "success": "You sink in up to your ears. Somebody else will find the middle. You found the bubble bath.",
             "mild_success": "You have a long bath and go to bed. The expedition is over, and you're quite dry.",
             "mild_failure": "It's a good bath, but you keep saying 'we were so close' to the taps. The expedition is over.",
-            "failure": "You lie in the bath and think of a kettle. The expedition is over, but it's not over with you.",
+            "failure": "You lie in the bath and think of a kettle. The expedition is over, but you can't forget it.",
             "critical_failure": "You have a bath. There's a leaf in it. There's a leaf in every bath after that. The expedition is over.",
             "checks": {
                 "happiness": 1,

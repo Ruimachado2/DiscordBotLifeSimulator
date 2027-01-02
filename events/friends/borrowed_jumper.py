@@ -10,20 +10,19 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Borrowed Jumper",
     "description": (
-        "A mate lent you a jumper in March. That was months ago. They have just walked in wearing a coat and a look.\n\n"
-        "The jumper is in your wardrobe. It has been through the wash twice and, in a moment of weakness, a stew."
+        "A friend lent you a jumper in March. That was months ago. They have just walked in wearing a coat and an annoyed face.\n\nThe jumper is in your wardrobe. It has been through the wash twice and, in a weak moment, a stew."
     ),
     "options": [
         {
             "label": "Return it with a heartfelt speech",
             "conduct": "honest",
-            "description": "Dignity, at least.",
+            "description": "At least you'll look good doing it.",
             "critical_success": "You return the jumper with such feeling that your mate hugs you, forgives everything and lends you a scarf out of sheer admiration.",
             "success": "Your speech is moving and the jumper is clean. Your mate says you can keep it, which was never the point but is nice.",
             "mild_success": "Your mate accepts the jumper and the speech, though they do ask why it smells faintly of gravy.",
             "mild_failure": "Halfway through the speech you realise it's the wrong jumper. It's your own. Your mate nods slowly.",
             "failure": "Your mate cuts the speech short, holds the jumper up and finds a stew stain in the exact shape of Wales.",
-            "critical_failure": "You hand it over and it falls apart like a very sad pastry. Your mate now has a sleeve and a story.",
+            "critical_failure": "You hand it over and it falls apart like very old cake. Your friend now has a sleeve and a story.",
             "checks": {"social": 1, "intelligence": 1},
             "failure_effects": {"social": "-S"},
             "effects": {"social": "+M", "stress": "-S"},
@@ -31,12 +30,12 @@ EVENT = {
         {
             "label": "Pretend it was always yours",
             "conduct": "shifty",
-            "description": "Brazen it out.",
+            "description": "Act bold and admit nothing.",
             "critical_success": "You wear it with such confidence that your mate decides they must be thinking of a different jumper. They compliment it.",
             "success": "Your mate squints, frowns and shrugs. Nobody mentions it ever again.",
-            "mild_success": "Your mate buys the story for now, but keeps glancing at the elbows.",
+            "mild_success": "Your friend believes you for now, but keeps looking at the elbows.",
             "mild_failure": "You say it's yours. Your mate points at the name tag sewn in by their mum. Awkward.",
-            "failure": "Your mate calls you out in front of everyone, and the room goes very quiet.",
+            "failure": "Your friend says in front of everyone that you are lying, and the room goes very quiet.",
             "critical_failure": "Your mate's mum is also in the room. She remembers knitting it. She remembers everything.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
@@ -60,7 +59,7 @@ EVENT = {
             "conduct": "honest",
             "description": "Make it a special moment.",
             "critical_success": "The gift bag melts your mate's heart. They give you a jumper of their own, a better one, and the pie is declared a triumph.",
-            "success": "Your mate loves the pie and forgets the jumper entirely. A neat piece of diplomacy.",
+            "success": "Your friend loves the pie and forgets the jumper completely. Very clever of you.",
             "mild_success": "The pie is a bit dry, but it's the thought that counts, and it counts quite a lot.",
             "mild_failure": "The pie falls out of the bag and the jumper gets the crumbs. You both stare at it.",
             "failure": "The pie turns out to be last year's. Your mate checks the date in silence.",

@@ -33,7 +33,7 @@ EVENT = {
         },
         {
             "label": "Sell it as an antique",
-            "description": "One careful owner.",
+            "description": "It has had only one careful owner.",
             "critical_success": "A collector of old sweets pays a remarkably large sum and asks if the drawer has any more.",
             "success": "Someone buys it, sight unseen, and seems delighted.",
             "mild_success": "It sells for about the price of the postage.",
@@ -48,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Put it back in the drawer",
-            "description": "Let history decide.",
+            "description": "Let the future decide.",
             "critical_success": "While you're in there you find an envelope of money you'd clean forgotten.",
             "success": "Back with the bent things, where it belongs.",
             "mild_success": "The drawer closes, with effort.",

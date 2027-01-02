@@ -8,7 +8,7 @@
 EVENT = {
     "id": "park_walking_club",
     "title": "The Slow Club",
-    "description": "The jogger in the headband has started a walking club, and it's your fault. Six former joggers are waiting by the gates, itching to go. They want the founder of slowness to lead them.",
+    "description": "The jogger in the headband has started a walking club, and it's your fault. Six former joggers are waiting by the gates, very keen to start. They want the person who invented slowness to lead them.",
     "after": {
         "event": "park_jogger_lesson",
         "option": "teach_him_to_walk",
@@ -45,16 +45,16 @@ EVENT = {
                         ]
                     },
                     "success": "You add a section on guarding a pond. They listen, and only jog on the spot a little.",
-                    "mild_failure": "They've heard about you and the pond, and ask for your split times to the water.",
+                    "mild_failure": "They've heard about you and the pond, and ask how fast you can get to the water.",
                 }
             ],
             "description": "Stillness, part two.",
             "critical_success": "Six grown joggers weep at a conker.",
             "success": "They listen, and only jog on the spot a little.",
             "mild_success": "They take notes while stretching.",
-            "mild_failure": "They ask what your split times are.",
+            "mild_failure": "They ask how fast you usually walk.",
             "failure": "They've gone before your second point.",
-            "critical_failure": "You point at a swan and it takes against the whole club.",
+            "critical_failure": "You point at a swan and it gets angry with the whole club.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
         },
@@ -74,10 +74,10 @@ EVENT = {
             "label": "Put them on pond patrol",
             "description": "Slow feet, sharp eyes.",
             "critical_success": "Six very slow people form an unbreakable line. Not a crumb gets wet, and the keeper salutes.",
-            "success": "They amble round the pond and turn back two loaves.",
+            "success": "They walk slowly round the pond and turn back two loaves.",
             "mild_success": "They patrol nicely, apart from one who feeds a duck.",
             "mild_failure": "They jog the patrol, and the ducks think it's a game.",
-            "failure": "They all brought sandwiches, and you can see where this is going.",
+            "failure": "They all brought sandwiches, and you know what happens next.",
             "critical_failure": "Six joggers, one bun, and you end up in the shallows.",
             "conditions": {
                 "happened": [

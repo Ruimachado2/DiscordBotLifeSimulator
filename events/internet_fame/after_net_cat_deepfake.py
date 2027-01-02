@@ -28,7 +28,7 @@ EVENT = {
             "success": "The money arrives, with a tin of the product.",
             "mild_success": "They pay a modest sum, mostly in cat treats.",
             "mild_failure": "They want you to sit in the box in person.",
-            "failure": "They discover you're not a cat and ask for the advance back.",
+            "failure": "They discover you're not a cat and ask for their money back.",
             "critical_failure": "You're sued by the cat account for impersonating a cat impersonating you.",
             "effects": {"happiness": "+S", "money": "+L"},
             "failure_effects": {"stress": "+M"},
@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Set them straight",
             "description": "You are the original face.",
-            "critical_success": "They're so impressed by your honesty that they hire you to front a campaign for people.",
+            "critical_success": "They're so impressed by your honesty that they hire you to be the face of an advert for people.",
             "success": "They apologise and send a voucher.",
             "mild_success": "They apologise, but ask if you know how to reach the cat.",
             "mild_failure": "They say the cat has a better face for it.",
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Get a real cat to compete",
             "description": "Fight fur with fur.",
-            "critical_success": "A neighbour's cat takes to it at once and buries the fake one in likes.",
+            "critical_success": "A neighbour's cat takes to it at once and gets far more likes than the fake one.",
             "success": "Your videos do well and the fake one fades a bit.",
             "mild_success": "The borrowed cat manages one good clip.",
             "mild_failure": "The borrowed cat sleeps through the whole shoot.",

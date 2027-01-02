@@ -38,10 +38,10 @@ EVENT = {
             "description": "Somebody has to.",
             "critical_success": "Not a cup spilt, and the street votes it the best morning of the year.",
             "success": "Brisk, friendly and only one mix-up with the jam.",
-            "mild_success": "You're run off your feet.",
+            "mild_success": "You're very, very busy.",
             "mild_failure": "Number six gets number seven's eggs.",
             "failure": "A tray goes over the lot.",
-            "critical_failure": "You slip on the butter and take the whole sitting with you.",
+            "critical_failure": "You slip on the butter and knock over everyone who is eating.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "fitness": "+XS"},
             "failure_effects": {"stress": "+S"},
@@ -59,7 +59,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've handled a touchy author before. Crumbles puts the red pen away until lunch.",
+                    "success": "You've handled an easily upset author before. Crumbles puts the red pen away until lunch.",
                     "failure": "You try what worked on the critic. Crumbles is not a critic, and fails the pupil for the napkins.",
                 }
             ],
@@ -69,7 +69,7 @@ EVENT = {
             "mild_success": "It marks quietly, muttering.",
             "mild_failure": "It marks out loud.",
             "failure": "It fails the pupil for the napkins.",
-            "critical_failure": "It fires the marmalade jar lid across the room in protest.",
+            "critical_failure": "It is so cross that it fires the marmalade jar lid across the room.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},

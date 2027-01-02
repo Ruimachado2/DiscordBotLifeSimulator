@@ -10,8 +10,8 @@
 EVENT = {
     "id": "thrift_bingo_regulars",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "Eyes Down on Tuesday",
-    "description": "Since you called their bingo, the day centre regulars won't hear of anyone else. They've sent the minibus. The driver says he isn't to go back without you.",
+    "title": "Bingo on Tuesday",
+    "description": "Since you called their bingo, the people at the day centre won't have anyone else. They've sent the minibus. The driver says he isn't to go back without you.",
     "after": {
         "event": "thrift_day_centre",
         "option": "call_the_bingo",
@@ -21,10 +21,11 @@ EVENT = {
     "once": True,
     "options": [
         {
-            "label": "Give them the full patter",
-            "description": "Clickety-click and all.",
+            "label": "Do all the funny bingo calls",
+            "key": "give_them_the_full_patter",
+            "description": "'Clickety-click' and all the rest.",
             "critical_success": "You invent a call for every number and they make you say them all again. The winner insists on sharing.",
-            "success": "Every number lands. A man laughs so much his top set goes on holiday.",
+            "success": "Every number goes well. A man laughs so much that his false teeth fly out.",
             "mild_success": "They enjoy it, apart from your eleven.",
             "mild_failure": "Your new call for 62 is not well received.",
             "failure": "You call 88 as a snowman and lose the room.",
@@ -37,12 +38,12 @@ EVENT = {
         {
             "label": "Fix it for the quiet one",
             "description": "She hasn't won since spring.",
-            "critical_success": "She wins fair and square before you can do a thing, and kisses the top of your head.",
+            "critical_success": "She wins fairly before you can do a thing, and kisses the top of your head.",
             "success": "A full house for the quiet one. Nobody notices a thing.",
             "mild_success": "She wins a line. It's something.",
             "mild_failure": "You read out her numbers so slowly that people become suspicious.",
             "failure": "The woman beside her has the same card.",
-            "critical_failure": "You're caught peeking in the bag. There is a tribunal with biscuits.",
+            "critical_failure": "You're caught looking in the number bag. There is a trial, with biscuits.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"social": "-S"},

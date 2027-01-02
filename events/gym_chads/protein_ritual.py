@@ -34,7 +34,7 @@ EVENT = {
             "label": "Make your own, to look professional",
             "description": "How hard can powder and water be?",
             "critical_success": "You invent a shake so good that Bernadette asks for the recipe. The chads call it 'The Newbie' and put it on the board.",
-            "success": "A respectable shake. The chads inspect it, sniff it and pronounce it 'a real one'.",
+            "success": "A respectable shake. The chads inspect it, sniff it and say it's 'a real one'.",
             "mild_success": "Lumpy, but drinkable. The chads say 'it's got character'.",
             "mild_failure": "You mix it in the wrong order and it turns into a sort of cement. You eat it with a spoon, bravely.",
             "failure": "The lid pops off, powder goes everywhere and for the rest of the day you look like a ghost of a croissant.",

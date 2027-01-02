@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Recipe, Please",
-    "description": "Your **cake at the outdoor gym** softened her heart. The pensioner with the whistle has caught you by the park gate with a notebook and a sharp pencil. 'The recipe,' she says. 'I'm entering it in something.'",
+    "description": "Your **cake at the outdoor gym** made her like you. The pensioner with the whistle has caught you by the park gate with a notebook and a sharp pencil. 'The recipe,' she says. 'I'm entering it in something.'",
     "options": [
         {
             "label": "Give her the recipe",
@@ -26,7 +26,7 @@ EVENT = {
             "success": "She copies it out carefully and gives you a flask of tea for your trouble.",
             "mild_success": "She takes it, and suggests 'improvements' on the spot.",
             "mild_failure": "She can't read your writing and keeps you there until dusk while she works it out.",
-            "failure": "Her version sinks and she says you left something out.",
+            "failure": "Her cake does not rise and she says you left something out.",
             "critical_failure": "She enters it under your name, it comes last, and she blows the whistle at you in the street.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
@@ -49,12 +49,12 @@ EVENT = {
         {
             "label": "Swap it for one of her secrets",
             "description": "She must have a few.",
-            "critical_success": "She tells you how to sleep like a log. It works, and you wake up feeling twenty years bouncier.",
+            "critical_success": "She tells you how to sleep very deeply. It works, and you wake up feeling twenty years bouncier.",
             "success": "A fair swap: your sponge for her remedy for stiff knees.",
             "mild_success": "You get half a secret. The rest is for another day.",
             "mild_failure": "The secret is a very long story about a bus.",
             "failure": "She takes your recipe and remembers she has no secrets.",
-            "critical_failure": "The secret is so scandalous that you can't look anyone at the bowls club in the eye.",
+            "critical_failure": "The secret is so shocking that you can't look anyone at the bowls club in the eye.",
             "effects": {"health": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},

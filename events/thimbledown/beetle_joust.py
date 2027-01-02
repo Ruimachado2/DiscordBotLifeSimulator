@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Beetle Joust",
     "forms": ["miniature"],
     "place": "thimbledown",
-    "description": "It's the yearly joust: riders on stag beetles, cotton bud lances and a jar of brass buttons for the winner. Somebody has already saddled a beetle for you.",
+    "description": "It's the yearly joust: riders on stag beetles, cotton bud spears and a jar of brass buttons for the winner. Somebody has already saddled a beetle for you.",
     "options": [
         {
             "label": "Ride in the joust",
@@ -25,8 +25,8 @@ EVENT = {
             ],
             "description": "How hard can a beetle be?",
             "critical_success": "You unseat the champion with one perfect poke and win the whole jar.",
-            "success": "A glorious tilt. The buttons are yours.",
-            "mild_success": "You stay on, come second and win a consolation button.",
+            "success": "A glorious charge. The buttons are yours.",
+            "mild_success": "You stay on, come second and win a small button for trying.",
             "mild_failure": "Your beetle stops for a snack.",
             "failure": "You're knocked into a puddle in front of everyone.",
             "deadly": "Flown over the garden fence on a jousting beetle and into a bird bath",
@@ -66,7 +66,7 @@ EVENT = {
         {
             "label": "Ride Gerald instead",
             "description": "The rules say 'a steed'. They don't say which.",
-            "critical_failure": "Gerald sits down in the middle of the list and the beetles ride over you both.",
+            "critical_failure": "Gerald sits down in the middle of the jousting field and the beetles ride over you both.",
             "failure": "Gerald goes for the refreshment stall, with you attached.",
             "mild_failure": "The judges rule that a hamster isn't a beetle, after you've already lost.",
             "mild_success": "You come second on a hamster, while the beetles lodge a complaint.",

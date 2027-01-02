@@ -6,10 +6,7 @@ EVENT = {
     "conditions": {"flags": ["spider_powers"]},
     "title": "The Eye Test",
     "description": (
-        "You've been seeing things from the back of your head lately. Not "
-        "metaphorically. You can actually read the clock behind you.\n\n"
-        "The optician on the high street has a sign: 'ALL EYES WELCOME'. "
-        "You hope they mean it."
+        "Lately you have been seeing things from the back of your head. Really. You can read the clock behind you.\n\nThe eye shop on the high street has a sign: 'ALL EYES WELCOME'. You hope they mean it."
     ),
     "options": [
         {
@@ -40,13 +37,13 @@ EVENT = {
         },
         {
             "label": "Use it to win at everything",
-            "description": "Nobody can sneak up on you now. Cards, darts, hide-and-seek...",
+            "description": "Nobody can surprise you from behind now. Cards, darts, hide-and-seek...",
             "critical_success": "You win the pub darts league, the quiz and the raffle in one night. They put your photo on the wall, eyes and all.",
             "success": "You clean up at the pub. Nobody can work out how you saw that dart coming from behind.",
-            "mild_success": "You win a few games, then get called a cheat. You keep the winnings, though.",
+            "mild_success": "You win a few games, then someone calls you a cheat. You keep the money you won, though.",
             "mild_failure": "Seeing in all directions at once makes you dizzy. You throw a dart at the landlord.",
-            "failure": "You're banned from three pubs for 'unnatural awareness'.",
-            "critical_failure": "You win so much that a gang of card sharks chases you into the canal. You can see them laughing in every direction.",
+            "failure": "You're banned from three pubs for noticing far more than a person should.",
+            "critical_failure": "You win so much that a gang of card cheats chases you into the canal. You can see them laughing in every direction.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},

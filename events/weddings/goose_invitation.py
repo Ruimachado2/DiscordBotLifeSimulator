@@ -40,7 +40,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Word of your medal has got round. A guard of honour sees you to the pond, and you're thanked with a polished stone.",
+                    "success": "Word of your medal has got round. A line of geese walks you proudly to the pond, and you're thanked with a polished stone.",
                     "failure": "You clap. Not even your medal can save you. You leave at speed.",
                 }
             ],
@@ -62,9 +62,9 @@ EVENT = {
         {
             "label": "Send a present",
             "description": "A nice sack of grain.",
-            "critical_success": "They are so pleased that a single white feather arrives by return, and nobody in town will queue in front of you again.",
+            "critical_success": "They are so pleased that a single white feather is sent straight back to you, and nobody in town will queue in front of you again.",
             "success": "A thank-you note arrives, in goose, with a polished stone on top.",
-            "mild_success": "The sack is accepted without comment, which is good going.",
+            "mild_success": "The sack is accepted without a word, which is a good result.",
             "mild_failure": "It's the wrong grain. It comes back.",
             "failure": "The sack splits on their doorstep and they hold you to account for the mess.",
             "critical_failure": "You've sent sage and onion stuffing mix. Nothing more needs saying.",

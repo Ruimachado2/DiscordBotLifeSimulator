@@ -11,7 +11,7 @@ EVENT = {
     "once": True,
     "conditions": {"flags": ["fulfilled_family"]},
     "title": "The Photograph",
-    "description": "The photographer in the high street window wants a **proper family** for the display, and he's heard that's your department. He has a velvet chair, a painted waterfall and very little patience.",
+    "description": "The photographer in the high street window wants a **proper family** for the display, and he's heard you're the expert. He has a velvet chair, a painted waterfall and very little patience.",
     "options": [
         {
             "label": "Gather everyone and pose",
@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "Somebody has their eyes shut, but it's the right somebody.",
             "mild_failure": "Everyone argues about the chair, and the picture shows it.",
             "failure": "The waterfall falls on you. He photographs that too.",
-            "critical_failure": "The window shows you all mid-shout, four feet high, until spring.",
+            "critical_failure": "The window shows you all shouting, four feet tall, until spring.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
@@ -44,8 +44,8 @@ EVENT = {
             "critical_success": "He puts up a picture of a very large marrow, and thanks you for the idea. It wins a prize, and he splits it.",
             "success": "He finds another family. You have a quiet afternoon.",
             "mild_success": "He sulks, briefly. You nap.",
-            "mild_failure": "He takes your picture anyway, through the bins.",
-            "failure": "He tells the high street you're camera shy, and the high street tries to help.",
+            "mild_failure": "He takes your picture anyway, from behind the bins.",
+            "failure": "He tells the high street you're too shy for cameras, and the high street tries to help.",
             "critical_failure": "He fills the window with a drawing of you from memory.",
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},

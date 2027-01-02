@@ -11,8 +11,7 @@ EVENT = {
     "stages": ["senior"],
     "title": "Your Own Things at the Jumble Sale",
     "description": (
-        "The church hall jumble sale is in full swing. You are browsing the second-hand books when you notice a table of familiar things: your teapot, your slippers and a framed photo of your younger self.\n\n"
-        "Someone has been very helpful with the house clearance."
+        "The church hall jumble sale is very busy. You are looking at the second-hand books when you notice a table of familiar things: your teapot, your slippers and a framed photo of your younger self.\n\nSomeone has been very helpful with clearing out your house."
     ),
     "options": [
         {
@@ -22,7 +21,7 @@ EVENT = {
             "success": "A fair price for your own things. You carry it all home in a shopping trolley.",
             "mild_success": "You buy the teapot and the picture, and leave the slippers.",
             "mild_failure": "The prices have gone up since you arrived. You buy the picture only.",
-            "failure": "A rival bidder snaps up the teapot. You are devastated.",
+            "failure": "Another bidder buys the teapot first. You are very upset.",
             "critical_failure": "The picture is sold to a man who says it matches his sofa. He will not discuss it.",
             "text_variants": [
                 {
@@ -40,7 +39,7 @@ EVENT = {
             "label": "Find out who donated them",
             "description": "A quiet word with the organiser.",
             "critical_success": "It was a well-meaning neighbour, who apologises. You are handed back everything, and a hug.",
-            "success": "Someone you know owns up. It is an awkward chat, but the things come home.",
+            "success": "Someone you know admits it was them. It is an awkward chat, but the things come home.",
             "mild_success": "You get half the story and half the things back.",
             "mild_failure": "The organiser does not know. A very long conversation about the tombola follows.",
             "failure": "The organiser says it was you who donated them. You do not remember that at all.",
@@ -49,7 +48,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["declared_dead"]},
                     "success": "It turns out the house was cleared that time you were officially dead. The vicar apologises and hands everything back.",
-                    "mild_success": "The organiser shows you the form: 'Effects of the deceased'. You get half of it back on proof of pulse.",
+                    "mild_success": "The organiser shows you the form: 'Belongings of the dead person'. You get half of them back once you prove you're alive.",
                     "mild_failure": "The form says you're deceased, and nobody will give a dead person a teapot.",
                     "failure": "The organiser says it was left over from when you were dead, and the sale is final.",
                 },
@@ -75,7 +74,7 @@ EVENT = {
             "label": "Pretend they are nothing to do with you",
             "description": "A very quiet browse.",
             "critical_success": "Nobody notices you at all. You end up with a rare book and a free coffee.",
-            "success": "You walk straight past, and nobody is any the wiser.",
+            "success": "You walk straight past, and nobody notices.",
             "mild_success": "You browse the books in peace, but your eyes keep drifting to the teapot.",
             "mild_failure": "A neighbour says 'Isn't that your teapot?' loudly.",
             "failure": "A neighbour says 'Isn't that your teapot?' even more loudly.",
@@ -91,8 +90,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You did say you'd spend it all first. You walk past without a backward glance and let the teapot go to a good home.",
-                    "failure": "'Isn't that your teapot?' says a neighbour. 'Sold up, have we, after all that splashing out?' The whole hall turns.",
+                    "success": "You did say you'd spend it all first. You walk past without looking back and let the teapot go to a good home.",
+                    "failure": "'Isn't that your teapot?' says a neighbour. 'Selling everything, are we, after all that spending?' The whole hall turns.",
                 }
             ],
             "checks": {"social": 1},

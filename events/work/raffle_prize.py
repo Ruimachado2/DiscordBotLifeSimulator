@@ -5,12 +5,12 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "conditions": {"flags": ["has_job"]},
     "title": "The Raffle Has Gone Wrong",
-    "description": "You were put in charge of the office raffle. The draw is in ten minutes, everyone has bought a ticket and the prize, a very fine hamper, has been eaten down to the straw.\nThe only clue is a cracker crumb.",
+    "description": "You were put in charge of the office raffle. The draw is in ten minutes, everyone has bought a ticket and the prize, a very fine hamper, has been eaten. Only the straw is left.\nThe only clue is a cracker crumb.",
     "options": [
         {
             "label": "Confess",
             "description": "Just tell them.",
-            "critical_success": "You are so frank that they all bring something from their desks and build a better hamper than the first.",
+            "critical_success": "You are so honest that they all bring something from their desks and build a better hamper than the first.",
             "success": "People laugh, take it well and agree to draw again next week.",
             "mild_success": "There is grumbling, but nobody asks for their money back.",
             "mild_failure": "There is a silence long enough to hear the crumb drop.",
@@ -25,11 +25,11 @@ EVENT = {
         {
             "label": "Make a new hamper",
             "description": "From the back of your drawer.",
-            "critical_success": "Your hamper of sachets, a single sock and a signed stapler is bid on fiercely and becomes legend.",
+            "critical_success": "Everyone wants your hamper of sachets, a single sock and a signed stapler, and people talk about it for years.",
             "success": "With ribbon and confidence it looks splendid, and the winner is delighted.",
             "mild_success": "It passes, as long as nobody unwraps it.",
             "mild_failure": "The winner holds up a sachet of brown sauce and stares at you.",
-            "failure": "The basket collapses in mid presentation.",
+            "failure": "The basket falls apart as you hand it over.",
             "critical_failure": "The winner is your manager, and the main item is his own missing lunchbox.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "social": "+S"},

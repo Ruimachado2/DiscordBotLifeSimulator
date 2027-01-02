@@ -58,7 +58,7 @@ EVENT = {
                             {"event": "rebel_phase", "option": "sneak_out", "outcome": "loss"}
                         ]
                     },
-                    "success": "Your mum answers on the first ring. 'At least you rang this time,' she says, and comes to get you.",
+                    "success": "Your mum answers straight away. 'At least you rang this time,' she says, and comes to get you.",
                     "mild_success": "She collects you, after asking twice whether there was a concert involved.",
                     "failure": "'Did you climb out of a window to get there?' You didn't, this time. It's a long drive home.",
                 }
@@ -79,13 +79,13 @@ EVENT = {
         },
         {
             "label": "Ring {friend}",
-            "description": "They'd do it for you. Probably.",
-            "critical_success": "{friend} arrives on a borrowed tandem with chips. It's the best night of the year, and you were only asleep for most of it.",
+            "description": "They'd help you. Probably.",
+            "critical_success": "{friend} arrives on a borrowed bike for two with chips. It's the best night of the year, and you were only asleep for most of it.",
             "success": "{friend} talks to you the whole way home while you walk. It's hardly any distance like that.",
             "mild_success": "{friend} can't come, but stays on the line until your battery goes.",
             "mild_failure": "{friend} gets the wrong terminus. You both wait, at opposite ends of town.",
             "failure": "{friend} gets on the 42 to fetch you and falls asleep.",
-            "critical_failure": "{friend} tells your mum, the school and most of the bus. You are Terminus for a year.",
+            "critical_failure": "{friend} tells your mum, the school and most of the bus. People call you Terminus for a year.",
             "conditions": {"flags": ["best_friend"]},
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+M"},

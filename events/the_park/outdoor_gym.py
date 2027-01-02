@@ -28,7 +28,7 @@ EVENT = {
             "success": "The squeak is gone and pensioners thank you.",
             "mild_success": "You fix one squeak and uncover a second.",
             "mild_failure": "You get oil all over your best top.",
-            "failure": "The machine much preferred squeaking and jams out of spite.",
+            "failure": "The machine much preferred squeaking, and stops working just to annoy you.",
             "critical_failure": "You oil it, hop on to test it and the pedals reach a speed never before seen in a park. You leave it somewhere near the top, heading for the bandstand roof.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+S"},

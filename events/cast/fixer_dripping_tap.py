@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Tap That Wouldn't Stop",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"cast": {"fixer": "unmet"}},
-    "description": "The kitchen tap has been dripping for a week. There is a knock, and there stands a very large woman in dungarees with a tool bag older than the house.\n\n'{fixer}. Heard it from the road. I can fix anything,' she says. 'Can't promise what it'll do after.'",
+    "description": "The kitchen tap has been dripping for a week. There is a knock, and there stands a very large woman in work overalls with a tool bag older than the house.\n\n'{fixer}. Heard it from the road. I can fix anything,' she says. 'Can't promise what it'll do after.'",
     "options": [
         {
             "label": "Let her fix it",

@@ -10,11 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Most Boring Ghost",
     "description": (
-        "Your mates dared you to hold a séance at the sleepover. It worked. "
-        "The glass on the homemade spirit board is sliding about, and the "
-        "ghost you've summoned is Norman, a tax accountant who died in 1974.\n\n"
-        "Norman would like to talk about pension allowances. He has a lot "
-        "to say, and an eternity to say it in."
+        "Your friends dared you to try talking to ghosts at the sleepover. It worked. The glass on the homemade letter board is sliding about, and the ghost you've called is Norman, a tax accountant who died in 1974.\n\nNorman would like to talk about pensions. He has a lot to say, and for ever to say it in."
     ),
     "options": [
         {

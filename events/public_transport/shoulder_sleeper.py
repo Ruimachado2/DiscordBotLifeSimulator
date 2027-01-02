@@ -39,7 +39,7 @@ EVENT = {
             "critical_success": "He wakes refreshed for the first time in years, turns out to be a pastry chef and feeds you for a week.",
             "success": "He wakes two stops later, thanks you and insists on buying you a tea.",
             "mild_success": "He wakes eventually. Your arm does not.",
-            "mild_failure": "You ride to the terminus and back. He thinks you're the one who nodded off.",
+            "mild_failure": "You ride to the end of the line and back. He thinks you're the one who nodded off.",
             "failure": "You miss your evening entirely.",
             "critical_failure": "He sleeps until the depot, where you are both locked in overnight.",
             "checks": {

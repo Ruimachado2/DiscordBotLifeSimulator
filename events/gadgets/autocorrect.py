@@ -9,7 +9,7 @@
 EVENT = {
     "id": "tech_autocorrect",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "Autocorrect Has Views",
+    "title": "Your Phone Changes Your Words",
     "description": (
         "Your phone has started correcting what you mean rather than what you type. You wrote "
         "'lovely to see you' and it changed it to 'please go'."

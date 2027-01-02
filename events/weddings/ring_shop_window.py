@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "They say yes, though the ring still looks a lot like a spoon. You're married.",
             "mild_failure": "It comes out as a lump.",
             "failure": "You ruin the whole drawer of spoons.",
-            "critical_failure": "It gets stuck on your own finger and the fire brigade attend.",
+            "critical_failure": "It gets stuck on your own finger and the fire brigade come.",
             "sets": {
                 "partner": "married",
             },
@@ -59,7 +59,7 @@ EVENT = {
         },
         {
             "label": "Steer them to the cake shop",
-            "description": "A change of window.",
+            "description": "Look in a different window.",
             "critical_success": "The buns are so good that both of you forget rings entirely, happily.",
             "success": "A sweet escape.",
             "mild_success": "They know what you did, but eat the bun.",

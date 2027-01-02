@@ -77,7 +77,7 @@ EVENT = {
         },
         {
             "label": "Race them down the hill",
-            "description": "Burn off the nerves.",
+            "description": "Run until you're less nervous.",
             "critical_success": "You arrive together, laughing, and collapse in the grass.",
             "success": "You win, narrowly.",
             "mild_success": "You lose, happily.",

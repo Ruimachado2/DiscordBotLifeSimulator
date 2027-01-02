@@ -42,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Offer to make the tea",
-            "description": "Play to your strengths",
+            "description": "Do what you're good at",
             "critical_success": "Your tea is so good that he calls you the finest assistant in forty years and fills your arms with tomatoes.",
             "success": "Everyone's happier with you near a kettle.",
             "mild_success": "He likes the tea, though it's not on the course.",

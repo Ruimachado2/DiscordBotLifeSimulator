@@ -27,10 +27,11 @@ EVENT = {
             "money_lost": {"mild_failure": "-XS", "success": "-XS"},
         },
         {
-            "label": "Double down",
+            "label": "Stick to your point",
+            "key": "double_down",
             "description": "Language matters.",
             "critical_success": "A national dictionary invites you to talk about punctuation and you leave the stage with a standing ovation.",
-            "success": "You post a stirring thread. The grammar crowd crowns you their champion.",
+            "success": "You write some exciting posts. The grammar crowd crowns you their champion.",
             "mild_success": "A few hundred people agree with you, and a few hundred more explain that you are wrong.",
             "mild_failure": "You spell one word wrongly in your thread and are stuck in it for days.",
             "failure": "Your own post has a typo, which goes round faster than the original.",
@@ -47,7 +48,7 @@ EVENT = {
             "mild_success": "Someone has already screenshotted it, but the screenshot is blurry.",
             "mild_failure": "It's gone, but several people ask why you deleted it. You say 'reasons'.",
             "failure": "The screenshots are everywhere and one has your name on it in red circles.",
-            "critical_failure": "Deleting it makes the news. 'Grammar Vigilante Retreats' is a headline.",
+            "critical_failure": "Deleting it makes the news. 'Grammar Hero Gives Up' is a headline.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
@@ -57,13 +58,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_pun_review_bakery"}]},
-                    "success": "The baker stocks your stickers by the till, out of respect for a worthy pun opponent. Your side hustle is born.",
+                    "success": "The baker puts your stickers by the till, because you're a good rival at puns. Your little business is born.",
                     "failure": "The printer misses an apostrophe. The baker replies with a pun about it, and Nigel is delighted.",
                 }
             ],
             "description": "Fix apostrophes, for a small fee.",
             "critical_success": "Your sticker 'Apostrophe Rescue Kit' becomes a surprise hit. Shops order them by the hundred.",
-            "success": "A few shops buy a pack of your stickers and your side hustle is born.",
+            "success": "A few shops buy a pack of your stickers and your little business is born.",
             "mild_success": "You sell about twenty, mostly to a retired teacher and her friends.",
             "mild_failure": "The stickers are the wrong way up and every apostrophe looks like a comma.",
             "failure": "The printer misses an apostrophe in the sticker's own slogan. Nigel is delighted.",

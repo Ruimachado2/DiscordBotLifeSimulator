@@ -7,24 +7,21 @@
 
 EVENT = {
     "id": "moods_the_meme",
-    "title": "You Are the Meme",
+    "title": "Everyone Is Sharing You",
     "description": (
-        "Your worst moment now has a caption, a theme tune and a dance. People are "
-        "doing it at weddings.\n\n"
-        "A man in a suit is waiting outside your door. He has a business card that "
-        "just says 'MERCHANDISE'."
+        "Your worst moment is now a joke all over the internet, with words under the picture, a song and a dance. People do the dance at weddings.\n\nA man in a suit is waiting outside your door. His business card just says 'THINGS TO SELL'."
     ),
     "conditions": {"flags": ["mood_meme"]},
     "weight": 4,
     "options": [
         {
             "label": "Sell the T-shirts",
-            "description": "If you can't beat them, profit.",
-            "critical_success": "Your face sells a million T-shirts. You buy a small boat and name it after the meme. The meme is now a brand.",
+            "description": "You can't stop it, so make money.",
+            "critical_success": "Your face sells a million T-shirts. You buy a small boat and name it after the joke. The joke is now a famous brand.",
             "success": "The T-shirts sell out twice. You laugh all the way to the bank, wearing one.",
             "mild_success": "The T-shirts sell, but the man in the suit takes eighty percent. Still, it's money for being embarrassed.",
             "mild_failure": "The shirts are printed upside down. A few sell, ironically.",
-            "failure": "Nobody buys them. A rival meme comes out the same day, and yours is old news by lunch.",
+            "failure": "Nobody buys them. Another internet joke comes out the same day, and yours is old news by lunch.",
             "critical_failure": "The man in the suit vanishes with the money and leaves you with four thousand T-shirts of your own face.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},
@@ -34,13 +31,13 @@ EVENT = {
                     "conditions": {"flags": ["signed_rockstar"]},
                     "success": "Your record label puts the meme on the tour merchandise. It sells out twice.",
                     "mild_success": "The fans buy a few, though they'd rather have one about the music.",
-                    "failure": "The label says it's 'off brand' and pulps the lot.",
+                    "failure": "The label says it does not fit the band and destroys them all.",
                 }
             ],
         },
         {
             "label": "Do the dance at the wedding",
-            "description": "Own it. Completely.",
+            "description": "Be proud of it. Completely.",
             "critical_success": "You turn up at a stranger's wedding, do your own dance, and the room goes wild. The bride cries. You're invited to every wedding this year.",
             "success": "You do the dance with total commitment. The crowd adores you. You are a legend, not a joke.",
             "mild_success": "You do the dance, slightly wrong. The crowd corrects you, lovingly.",
@@ -69,13 +66,13 @@ EVENT = {
         },
         {
             "label": "Explain the context",
-            "description": "In a long, heartfelt thread.",
-            "critical_success": "Your thread is so funny and honest that people love you for real now. The meme becomes a fond nickname.",
+            "description": "In a long, honest message online.",
+            "critical_success": "Your message is so funny and honest that people really love you now. The joke becomes a friendly nickname.",
             "success": "People read the thread and are kind about it. A few even say sorry.",
             "mild_success": "The thread gets a few nice replies, and a few people asking where to buy the T-shirt.",
-            "mild_failure": "Nobody reads past the first line. Someone screenshots your thread and turns it into a meme too.",
+            "mild_failure": "Nobody reads past the first line. Someone takes a picture of your message and turns that into a joke too.",
             "failure": "The thread makes it worse. It's quoted in a newspaper under 'people who should log off'.",
-            "critical_failure": "Your thread has a typo that becomes the new catchphrase. It's on mugs by Friday.",
+            "critical_failure": "Your message has a spelling mistake that everyone starts repeating. It is printed on mugs by Friday.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

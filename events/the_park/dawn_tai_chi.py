@@ -4,7 +4,7 @@ EVENT = {
     "id": "park_slow_club",
     "stages": ["adult", "senior"],
     "title": "The Very Slow Club",
-    "description": "A group on the grass is moving so slowly that a snail has overtaken one of them. A space has been left, pointedly, at the back.",
+    "description": "A group on the grass is moving so slowly that a snail has overtaken one of them. A space has been left at the back, clearly for you.",
     "options": [
         {
             "label": "Join in",
@@ -32,7 +32,7 @@ EVENT = {
             "success": "You finish early and feel marvellous.",
             "mild_success": "You finish early.",
             "mild_failure": "The leader gives you a slow, long look.",
-            "failure": "You bowl over the man in front.",
+            "failure": "You knock over the man in front.",
             "critical_failure": "The whole row goes down like dominoes, very slowly.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M"},

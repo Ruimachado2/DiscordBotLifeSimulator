@@ -9,7 +9,7 @@ EVENT = {
     "options": [
         {
             "label": "Follow every rule",
-            "description": "Model citizen.",
+            "description": "Be perfect.",
             "critical_success": "Your parents are stunned and tear up the list by teatime.",
             "success": "It's easier than it looks.",
             "mild_success": "You manage most of them.",
@@ -39,8 +39,8 @@ EVENT = {
             "critical_success": "A flawless midnight operation. You have never tasted anything better.",
             "success": "Toast, undetected.",
             "mild_success": "Cold toast, barely worth it.",
-            "mild_failure": "The smoke alarm has doubts.",
-            "failure": "The smoke alarm has no doubts.",
+            "mild_failure": "The smoke alarm is not sure.",
+            "failure": "The smoke alarm is very sure.",
             "critical_failure": "The fire brigade is called and your dad meets them in a face mask.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},

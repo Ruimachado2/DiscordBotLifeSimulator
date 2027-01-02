@@ -24,7 +24,7 @@ EVENT = {
             "label": "Agree with both",
             "description": "Nod a great deal.",
             "critical_success": "Each thinks you've taken their side and they're too happy to compare.",
-            "success": "The row fizzles out.",
+            "success": "The row slowly stops.",
             "mild_success": "The row carries on more gently.",
             "mild_failure": "They notice you nodding at everything.",
             "failure": "They unite against you.",
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Fetch ice creams",
             "description": "Cool them down.",
-            "critical_success": "The ice creams are so good that they share one, gazing.",
+            "critical_success": "The ice creams are so good that they share one, looking into each other's eyes.",
             "success": "Peace is restored in three licks.",
             "mild_success": "Peace, apart from a dispute about flakes.",
             "mild_failure": "The ice creams melt on the way.",

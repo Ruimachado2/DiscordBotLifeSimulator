@@ -10,7 +10,7 @@ EVENT = {
     "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Now Serving Number Four",
-    "description": "You pull a ticket at the council office. It says 862. The board says 4, and it has the look of a board that's in no hurry.",
+    "description": "You pull a ticket at the council office. It says 862. The board says 4, and it does not look like it will change soon.",
     "options": [
         {
             "label": "Wait it out",
@@ -37,7 +37,7 @@ EVENT = {
             "success": "You trade a good story for a much better number.",
             "mild_success": "You get number 600. It's something.",
             "mild_failure": "You trade for a ticket that turns out to be from a different building.",
-            "failure": "You're caught haggling and the whole room tuts in unison.",
+            "failure": "You're caught haggling and the whole room tuts at the same time.",
             "critical_failure": "The clerk confiscates both tickets and gives you one with a letter in it.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
@@ -65,7 +65,7 @@ EVENT = {
             "mild_success": "You leave, and keep the ticket just in case.",
             "mild_failure": "The same letter arrives again, in red.",
             "failure": "You miss a deadline you didn't know existed.",
-            "critical_failure": "The council records you as 'absconded' and charges you for the wasted ticket.",
+            "critical_failure": "The council writes down that you ran away and charges you for the wasted ticket.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
@@ -83,7 +83,7 @@ EVENT = {
             "mild_success": "It's comfy, though a man keeps asking for a go.",
             "mild_failure": "It wobbles. You did ask for more chairs, not good ones.",
             "failure": "Someone's already in it and won't hear about your suggestion.",
-            "critical_failure": "You tell everyone it's your chair and are asked to produce the deeds.",
+            "critical_failure": "You tell everyone it's your chair and are asked to prove that you own it.",
             "conditions": {
                 "happened": [
                     {

@@ -12,7 +12,8 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Double down",
+            "label": "Stick to your opinion",
+            "key": "double_down",
             "text_variants": [
                 {
                     "conditions": {
@@ -24,7 +25,7 @@ EVENT = {
                         ]
                     },
                     "success": "Someone who stole bread from geese is taken very seriously on crusts. The movement adopts you as their leader.",
-                    "failure": "Someone posts footage of you legging it from the pond with a bag of seeded. The march past your house is enormous.",
+                    "failure": "Someone posts a video of you running away from the pond with a bag of seeded bread. The march past your house is enormous.",
                 },
                 {
                     "conditions": {
@@ -37,7 +38,7 @@ EVENT = {
                         ]
                     },
                     "success": "SoupLord, who has eaten your bread, posts in your defence with full punctuation. The pro-crust movement adopts you both and you're invited to open a bakery.",
-                    "failure": "SoupLord weighs in to help, with views on dunking. Now there are two arguments, and the anti-crust lobby is marching past your house.",
+                    "failure": "SoupLord joins in to help, with opinions on dunking. Now there are two arguments, and the people who hate crusts are marching past your house.",
                 },
             ],
             "description": "Crusts forever. No surrender.",
@@ -45,20 +46,21 @@ EVENT = {
             "success": "The pro-crust movement adopts you as their leader. You're invited to open a bakery.",
             "mild_success": "Half the internet loves you, half hates you. That's a good day online.",
             "mild_failure": "Someone finds an old post where you cut the crusts off. Hypocrite, says the internet.",
-            "failure": "The anti-crust lobby organises a march past your house. They throw sandwiches. Crustless ones.",
-            "critical_failure": "A sandwich chain releases a 'You' sandwich: all crust, no filling. It's a joke. It's at your expense. It sells out.",
+            "failure": "The people who hate crusts organise a march past your house. They throw sandwiches. Crustless ones.",
+            "critical_failure": "A sandwich shop releases a 'You' sandwich: all crust, no filling. It's a joke about you. It sells out.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": 20},
         },
         {
-            "label": "Issue a grovelling apology",
+            "label": "Say you're very, very sorry",
+            "key": "issue_a_grovelling_apology",
             "description": "'I regret my crust remarks.'",
-            "critical_success": "Your apology is so moving and well written that both sides call a truce. Bread peace at last. You're nominated for a prize.",
+            "critical_success": "Your apology is so moving and well written that both sides stop fighting. Bread peace at last. You might even win a prize for it.",
             "success": "The apology works. The internet moves on to arguing about jam.",
             "mild_success": "Mostly accepted, though some say it 'lacked sincerity, like a crustless sandwich'.",
-            "mild_failure": "The apology is mocked as 'half-baked'. There are puns. So many puns.",
+            "mild_failure": "The apology is mocked as 'half-baked'. There are bread jokes. So many bread jokes.",
             "failure": "Both sides hate the apology. The pigeons leave in disgust.",
             "critical_failure": "You accidentally post the apology to your nan's knitting group. They also hate crusts. You've lost Nan.",
             "checks": {"intelligence": 1},
@@ -81,8 +83,8 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Kevin takes the point. Behind him the pigeons form the word 'CRUST' in the sky. The video is everywhere. You've won.",
-                    "failure": "Kevin, who has his own merchandise to think about, sides against you. The pigeons turn. You're the one with the bread.",
+                    "success": "Kevin agrees with you. Behind him the pigeons form the word 'CRUST' in the sky. The video is everywhere. You've won.",
+                    "failure": "Kevin, who has his own things to sell, sides against you. The pigeons turn. You're the one with the bread.",
                 }
             ],
             "description": "They're already outside. They're ready.",

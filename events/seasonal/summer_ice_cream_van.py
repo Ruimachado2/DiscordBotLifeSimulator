@@ -24,9 +24,9 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["ran_a_10k"]},
-                    "success": "You've run ten kilometres for a medal; two streets for a ninety-nine is nothing. Victory tastes of flake.",
+                    "success": "You've run ten kilometres for a medal; two streets for an ice cream is nothing. Victory tastes of chocolate flake.",
                     "critical_success": "You overtake the van. The driver has never seen anything like it and gives you free cones all summer.",
-                    "failure": "You pace it like a 10K. It is a recycling lorry playing music, and you've run three very disciplined streets.",
+                    "failure": "You run it like a 10 kilometre race. It is a recycling lorry playing music, and you've run three very serious streets.",
                 },
             ],
             "checks": {"health": 1},
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Rally the street into an ambush",
             "description": "If the van won't come to us, we'll block the road.",
-            "critical_success": "The whole street lines up with deckchairs across the road. The driver laughs, stops, and the afternoon turns into a spontaneous summer party. Everybody remembers who organised it.",
+            "critical_success": "The whole street lines up with deckchairs across the road. The driver laughs, stops, and the afternoon turns into a surprise summer party. Everybody remembers who organised it.",
             "success": "Your neighbours join the cause and the van is surrounded by polite but determined people waving coins. Everyone gets a cone and a new friend.",
             "mild_success": "A few neighbours join in. The van stops, but only long enough to serve three of you. Morale is still high.",
             "mild_failure": "The ambush works, but on the wrong van. A very confused plumber is surrounded by people asking for sprinkles.",
@@ -69,7 +69,7 @@ EVENT = {
         {
             "label": "Let it go",
             "description": "Some dreams are meant to stay two streets away.",
-            "critical_success": "You let the van go and find, at the very back of your freezer, a forgotten tub of fancy ice cream. The universe provides.",
+            "critical_success": "You let the van go and find, at the very back of your freezer, a forgotten tub of fancy ice cream. What luck.",
             "success": "You sit in the shade with a glass of cold squash and accept your fate gracefully. It's a lovely afternoon anyway.",
             "mild_success": "You make peace with it, mostly, though you hum the van's tune for the rest of the day.",
             "mild_failure": "The tune gets stuck in your head. It stays there all evening. It's in your dreams.",

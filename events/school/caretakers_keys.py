@@ -11,7 +11,7 @@ EVENT = {
             "description": "Find him at once.",
             "critical_success": "He's so grateful that he shows you the boiler room, the best view in town and his secret biscuit tin.",
             "success": "He thanks you and lets you skip the lunch queue.",
-            "mild_success": "He grunts, which is high praise.",
+            "mild_success": "He grunts. For him, that is high praise.",
             "mild_failure": "He thinks you took them.",
             "failure": "You carry them jingling past the head, who wants a word.",
             "critical_failure": "You can't find him, try the whole bunch on the staffroom door and set off the alarm.",

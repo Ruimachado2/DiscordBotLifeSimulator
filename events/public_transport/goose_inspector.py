@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Offer yesterday's ticket boldly",
-            "description": "Confidence is everything.",
+            "description": "Act very sure of yourself.",
             "critical_success": "The goose salutes you for your nerve, stamps it and lets you ride free for the rest of the week.",
             "success": "It peers at the date, then at you, and moves on.",
             "mild_success": "It clips a large hole in your ticket, and a small one in your sleeve.",

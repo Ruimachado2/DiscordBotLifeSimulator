@@ -21,8 +21,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "A Commission in Biro",
-    "description": "Your **hand-drawn map got the little maroon saucer home**. Now the driver's entire driving club would like maps too, and they've sent a very long roll of paper.",
+    "title": "Maps to Order",
+    "description": "Your **hand-drawn map got the little dark red saucer home**. Now the driver's whole driving club would like maps too, and they've sent a very long roll of paper.",
     "options": [
         {
             "label": "Draw the whole galaxy",
@@ -52,8 +52,8 @@ EVENT = {
         },
         {
             "label": "Quote them a price",
-            "description": "A proper cartographer doesn't work for keyrings.",
-            "critical_success": "They pay a king's ransom in coins that are, happily, real.",
+            "description": "A real map maker doesn't work for keyrings.",
+            "critical_success": "They pay a huge amount in coins that are, happily, real.",
             "success": "A fair fee for a few evenings' work.",
             "mild_success": "They offer half and a comet sticker.",
             "mild_failure": "They say the first one was free so why not all of them.",

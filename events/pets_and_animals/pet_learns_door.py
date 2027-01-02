@@ -64,7 +64,7 @@ EVENT = {
             "mild_success": "{pet} finds them, but only eats one.",
             "mild_failure": "{pet} watches you hide them.",
             "failure": "You hide them so well that you can't find them either.",
-            "critical_failure": "{pet} finds them and is extremely unwell on the rug.",
+            "critical_failure": "{pet} finds them and is very sick on the rug.",
             "effects": {
                 "happiness": "+S",
             },
@@ -79,7 +79,7 @@ EVENT = {
             "label": "Accept the new order",
             "description": "It's their house now.",
             "critical_success": "{pet} begins bringing you snacks from the fridge, neatly, on request.",
-            "success": "You live in open-plan harmony.",
+            "success": "You live happily with no closed doors at all.",
             "mild_success": "It's draughty but friendly.",
             "mild_failure": "Something from the fridge ends up in your bed.",
             "failure": "The heating bill goes through the roof.",

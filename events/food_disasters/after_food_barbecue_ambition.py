@@ -32,7 +32,7 @@ EVENT = {
             "success": "It writes a warm, smoky thank-you. It is staying the course.",
             "mild_success": "The parcel arrives a bit squashed. It is the thought.",
             "mild_failure": "Sausages are not allowed. There is a form.",
-            "failure": "The parcel goes to the wrong base and you never hear the end of it.",
+            "failure": "The parcel goes to the wrong base and the barbecue keeps complaining about it for ever.",
             "critical_failure": "The sausages levitate out of the box in the sorting office and you get the bill.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},

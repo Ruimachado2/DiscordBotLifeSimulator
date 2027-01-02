@@ -7,7 +7,7 @@ EVENT = {
     # Creatures that live outside money (zombies) and frogs don't job hunt.
     "forms": ["human", "werewolf", "vampire"],
     "title": "Work",
-    "description": "The bills won't pay themselves. Time to do something about work.",
+    "description": "The bills won't pay themselves. Time to sort out your work.",
     "options": [
         {
             "label": "Look for a job",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_success": "Your boss is so impressed by your list that they give you a raise and a nicer chair, and ask you to train the new starters.",
             "success": 'Your boss nods slowly, says "fair enough" and gives you a raise. You walk out a little taller.',
             "mild_success": 'You get a small raise and a long speech about "the current climate". You take the raise and nod through the climate.',
-            "mild_failure": 'Your boss says they\'ll "look into it". They look into it the way you look into your gym bag: never.',
+            "mild_failure": "Your boss says they'll 'look into it'. They look into it the way you look inside your gym bag: never.",
             "failure": "Your boss laughs, then realises you were serious, then laughs again, more quietly. No raise.",
             "critical_failure": "You knock on the wrong door and ask the cleaner for a raise. They're very kind about it. Your boss heard everything.",
             "conditions": {"flags": ["has_job"], "income": {"max": 14}},

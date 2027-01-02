@@ -19,7 +19,7 @@ EVENT = {
             "label": "Join the dance-off",
             "description": "How hard can a foxtrot be?",
             "critical_success": "You win the dance-off with a quickstep so beautiful their dad retires on the spot and hands you his sequinned jacket. You're the heir now.",
-            "success": "You are a natural. Their mum weeps. Their dad gives you his lucky cummerbund. You are family now.",
+            "success": "You are a natural. Their mum weeps. Their dad gives you his lucky fancy waist sash. You are family now.",
             "mild_success": "You hold your own, apart from a dip that ends with their mum's heel in your shoe. They call you 'promising'. From them, that's love.",
             "mild_failure": "You survive the foxtrot, but tread on their dad's foot eleven times. Their dad keeps a tally on the fridge.",
             "failure": "You foxtrot directly into the trophy cabinet. Forty years of glitter-covered memories are on the floor.",
@@ -32,7 +32,7 @@ EVENT = {
                         ]
                     },
                     "critical_success": "Your own parents' roller disco finally pays off. You do the whole routine without skates and their mum has to lie down. You are family now.",
-                    "success": "Anyone who survived their parents' roller disco vows can survive this. Their dad gives you his lucky cummerbund.",
+                    "success": "Anyone who survived their parents' roller disco vows can survive this. Their dad gives you his lucky fancy waist sash.",
                     "mild_failure": "Your body remembers roller skates you aren't wearing, and you slide into the umbrella stand.",
                 }
             ],

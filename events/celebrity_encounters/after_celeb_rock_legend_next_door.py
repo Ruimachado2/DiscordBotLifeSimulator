@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "Grizzle Wants a Word",
-    "description": "Since you **jammed with Grizzle Thornbury** in the small hours, he considers you one of the band. He's at the door with a bagpipe case: he's been asked to play the village fete, and he's nervous.",
+    "description": "Since you **played music with Grizzle Thornbury** late at night, he thinks you are one of his band. He's at the door holding a bagpipe case: he's been asked to play the village fete, and he's nervous.",
     "options": [
         {
             "label": "Play the fete with him",
@@ -32,8 +32,8 @@ EVENT = {
             "success": "A roaring success, with a share of the takings.",
             "mild_success": "It's loud, and most of the marquee stays up.",
             "mild_failure": "You lose the beat and he follows you off it.",
-            "failure": "The pyrotechnics meet the bunting.",
-            "critical_failure": "The feedback flattens the cake tent and you're both billed.",
+            "failure": "The stage fireworks set fire to the party flags.",
+            "critical_failure": "A terrible screech from the speakers knocks down the cake tent and you both get the bill.",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Calm his nerves",
             "description": "Tea and a pep talk",
-            "critical_success": "He plays like a young god and tells the whole fete you're the reason. A signed plectrum is yours.",
+            "critical_success": "He plays as well as when he was young and tells the whole fete it's thanks to you. You get a signed guitar pick.",
             "success": "He settles, smiles and plays nicely.",
             "mild_success": "He settles after the third biscuit.",
             "mild_failure": "Your pep talk mentions how many people will be there.",
@@ -55,11 +55,11 @@ EVENT = {
         },
         {
             "label": "Suggest something quieter",
-            "description": "An acoustic set, perhaps",
+            "description": "Soft music, without electric guitars",
             "critical_success": "His gentle tune makes the vicar cry and the whole street sleeps soundly. They thank you for weeks.",
             "success": "A sweet, soft set and grateful ears.",
             "mild_success": "It's quiet until the last number.",
-            "mild_failure": "He thinks you've called him past it.",
+            "mild_failure": "He thinks you've called him too old.",
             "failure": "He plays quietly, but from your roof.",
             "critical_failure": "He is deeply offended and practises at full volume under your window.",
             "effects": {"stress": "-M", "happiness": "+S"},

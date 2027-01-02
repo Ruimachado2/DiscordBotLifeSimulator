@@ -34,7 +34,7 @@ EVENT = {
         },
         {
             "label": "Say it was a radio play",
-            "description": "All characters fictitious.",
+            "description": "All the people were made up.",
             "critical_success": "They believe it so completely that the station asks for episode two, and pays.",
             "success": "They decide it was very clever and each thinks it was about somebody else.",
             "mild_success": "Only the adult behind the glass believes you.",

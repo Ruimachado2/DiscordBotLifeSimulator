@@ -12,10 +12,7 @@ EVENT = {
     "conditions": {"partner": "single"},
     "title": "Playing the Field",
     "description": (
-        "Three dating apps, three matches, one weekend. Friday is drinks, "
-        "Saturday is crazy golf, Sunday is 'a walk', which is either lovely "
-        "or a murder.\n\n"
-        "All three of them seem genuinely great. That is the problem."
+        "Three dating apps, three matches, one weekend. Friday is drinks, Saturday is crazy golf, Sunday is 'a walk', which is either lovely or a trick by a murderer.\n\nAll three of them seem really great. That is the problem."
     ),
     "options": [
         {
@@ -42,7 +39,7 @@ EVENT = {
             "mild_success": "Both agree, with a few rules and some raised eyebrows. You're in an open relationship and also have a lover.",
             "mild_failure": "Both say they'd rather be the only one, thanks. You end the weekend with nobody.",
             "failure": "Both say no, and one of them gives you a long talk about commitment at the crazy golf.",
-            "critical_failure": "Both say no. One of them writes a thread about it. It goes viral in your town.",
+            "critical_failure": "Both say no. One of them writes a long angry post about it. Everyone in your town reads it.",
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "+S"},
@@ -56,7 +53,7 @@ EVENT = {
             "critical_success": "You pick the one with the dog, and the dog picks you too. You're dating, and you've never been happier.",
             "success": "You pick one and cancel the others politely. You're dating now.",
             "mild_success": "You pick one. They're lovely, if a bit obsessed with crazy golf. You're dating.",
-            "mild_failure": "You pick one, but they've picked someone else. Back to swiping.",
+            "mild_failure": "You pick one, but they've picked someone else. Back to searching the apps.",
             "failure": "You can't decide, take too long, and all three move on.",
             "critical_failure": "You can't decide, so you flip a coin. It rolls down a drain, along with your love life.",
             "checks": {"social": 1},

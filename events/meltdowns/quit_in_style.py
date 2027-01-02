@@ -18,7 +18,8 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "options": [
         {
-            "label": "Quit in a blaze of glory",
+            "label": "Quit in a big, loud way",
+            "key": "quit_in_a_blaze_of_glory",
             "description": "Stand on the desk. Say everything.",
             "critical_success": "Your resignation speech is so magnificent that half the office quits with you. You walk out into the sunshine, unemployed and glorious.",
             "success": "You stand on your desk, say everything you've ever wanted to say, and leave to a slow clap. Unemployed, but free.",
@@ -38,7 +39,7 @@ EVENT = {
             "description": "Reply-all. Caps lock on.",
             "critical_success": "Your email is so honest and so well written that the boss is moved. You get an apology and a day off. Nobody knows how.",
             "success": "The email lands. There's a long silence, then the boss walks over and says 'fair point'. Things change, a bit.",
-            "mild_success": "Your email causes a scene, but HR decides you were 'under strain'. You keep your job and a lot of side-eye.",
+            "mild_success": "Your email causes a scene, but your managers decide you were 'under stress'. You keep your job and get a lot of funny looks.",
             "mild_failure": "The email gets you a meeting. The meeting gets you a warning. The warning gets you more stress.",
             "failure": "The email gets you fired, and also forwarded around three other companies as an example.",
             "critical_failure": "The email gets you fired, and the boss frames it on the wall as a warning to others.",
@@ -59,7 +60,7 @@ EVENT = {
         {
             "label": "Hide in the stationery cupboard",
             "description": "With the staplers. The staplers are calm.",
-            "critical_success": "You spend an hour in the cupboard, breathing and alphabetising the pens. You come out serene. Nobody even noticed you were gone.",
+            "critical_success": "You spend an hour in the cupboard, breathing and putting the pens in ABC order. You come out calm. Nobody even noticed you were gone.",
             "success": "Twenty minutes among the paper clips and you feel much better. You go back to your desk and change the blue.",
             "mild_success": "It's peaceful in the cupboard, until a colleague comes in for envelopes and you both have to pretend this is normal.",
             "mild_failure": "The cupboard door locks behind you. You are rescued two hours later by the IT department.",
@@ -72,12 +73,12 @@ EVENT = {
         {
             "label": "Go home and sleep for fourteen hours",
             "description": "Pretend to be ill. Become actually rested.",
-            "critical_success": "You sleep like a baby, wake up to the sun and find the boss has sent a sorry email. Life is good again.",
+            "critical_success": "You sleep very well, wake up to the sun and find the boss has sent a sorry email. Life is good again.",
             "success": "You sleep for fourteen hours. When you wake up, the blue doesn't seem to matter any more.",
             "mild_success": "You sleep for most of the day. You feel better, though you dream about the colour blue.",
             "mild_failure": "You can't sleep. You lie there writing furious emails in your head.",
             "failure": "You sleep through three alarms and a meeting you'd forgotten about. The boss is not pleased.",
-            "critical_failure": "You sleep for two days. You wake up to forty missed calls and a letter that starts 'Further to'.",
+            "critical_failure": "You sleep for two days. You wake up to forty missed calls and a very serious letter from work.",
             "performance_lost": {"failure": "-S", "critical_failure": "-M"},
             "checks": {"health": 1},
             "effects": {"stress": "-L", "health": "+S"},

@@ -21,8 +21,8 @@ EVENT = {
     "options": [
         {
             "label": "Sell them plain hats",
-            "description": "You know a man with a box.",
-            "critical_success": "The boom is colossal. You sell out, and the fans forget all about Kaz Moonbeam.",
+            "description": "You know a man who has a box of them.",
+            "critical_success": "Sales go wild. You sell out, and the fans forget all about Kaz Moonbeam.",
             "success": "A tidy little trade in very dull hats.",
             "mild_success": "A few sell. The rest you wear.",
             "mild_failure": "They want signed ones.",
@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Wear something loud",
             "description": "If plain is in, go the other way.",
-            "critical_success": "In your orange cape you are totally invisible to them. Bliss.",
+            "critical_success": "In your orange cape they don't notice you at all. Bliss.",
             "success": "They walk straight past you.",
             "mild_success": "Most walk past.",
             "mild_failure": "They decide capes are the next thing.",

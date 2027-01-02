@@ -36,7 +36,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The last of the barber's balm holds it up like scaffolding. Doorways will simply have to manage.",
+                    "success": "The last of the barber's balm holds it up like a builder's frame. Doorways will simply have to manage.",
                     "failure": "The balm attracts company, and the whole tower sags under the weight of bees.",
                 },
                 {
@@ -49,7 +49,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "A magnificent tower, built by one who has had a tenant and fears nothing.",
+                    "success": "A magnificent tower, built by someone who has had a bird living in their hair and fears nothing.",
                     "failure": "The tower collapses. A familiar-looking pigeon at the window seems very disappointed.",
                 },
             ],
@@ -75,7 +75,7 @@ EVENT = {
             "critical_success": "You move like royalty. People step aside without knowing why.",
             "success": "Upright and careful, you get through the whole day intact.",
             "mild_success": "You manage it, but can only look straight ahead.",
-            "mild_failure": "A crick in the neck sets in by lunch.",
+            "mild_failure": "By lunch your neck is stiff and sore.",
             "failure": "You bow to someone by accident and can't get back up.",
             "critical_failure": "The whole thing topples into a trifle.",
             "checks": {"fitness": 1},

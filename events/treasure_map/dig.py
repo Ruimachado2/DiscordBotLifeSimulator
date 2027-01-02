@@ -11,7 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Dig at Little Bracing pier",
-            "description": "Under the third plank, mind the gulls.",
+            "description": "Under the third plank. Watch out for the gulls.",
             "critical_success": "The spade hits wood, and the wood hits back. It's a chest, full to the lid, and somebody has packed it with sherbet to keep it dry.",
             "success": "It's there, under the sand, where the map said. The gulls stand in a line and watch you count it.",
             "mild_success": "You find it just as the tide does. You save most of it.",
@@ -61,7 +61,7 @@ EVENT = {
         {
             "label": "Dig at the beer garden of the Dog and Duck",
             "description": "By the wobbly table.",
-            "critical_success": "It's under the wobbly table, and it's WHY it wobbles. The whole pub comes out to cheer, and the table is mourned.",
+            "critical_success": "It's under the wobbly table, and it's WHY it wobbles. The whole pub comes out to cheer, and everyone misses the table.",
             "success": "There's a chest, by the back wall, under the beer mats. You buy a round and there's plenty left.",
             "mild_success": "You find it, and so does everybody else in the garden, but you do get your half.",
             "mild_failure": "You dig up a dartboard with the dart still in.",
@@ -103,8 +103,8 @@ EVENT = {
             "success": "It's among the roots, wrapped in something soft. The trees lean in to look.",
             "mild_success": "You find it, and it's half full of acorns, but only half.",
             "mild_failure": "You dig up a smaller hole.",
-            "failure": "You dig up a small stone face. It asks you what time you call this.",
-            "critical_failure": "Grizelda has watched the whole thing. She'd like you to know that it's a very petty sort of hole.",
+            "failure": "You dig up a small stone face. It asks why you're so late.",
+            "critical_failure": "Grizelda has watched the whole thing. She'd like you to know that it's a very mean, silly sort of hole.",
             "key": "woods",
             "answer": "woods",
             "effects": {"money": "+XL", "happiness": "+M"},

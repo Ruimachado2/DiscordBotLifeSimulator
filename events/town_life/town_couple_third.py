@@ -2,7 +2,7 @@ EVENT = {
     "id": "town_couple_third",
     "title": "Three's a Crowd",
     "description": (
-        "{couple_a} and {couple_b} have invited you to the pictures. They have bought three tickets and one bucket of popcorn."
+        "{couple_a} and {couple_b} have invited you to the cinema. They have bought three tickets and one bucket of popcorn."
     ),
     "conditions": {"town": {"couple": {"min": 1}}},
     "options": [
@@ -13,8 +13,8 @@ EVENT = {
             "success": "A good film and a nice evening.",
             "mild_success": "A decent film, from between two people holding hands.",
             "mild_failure": "They pass notes across you throughout.",
-            "failure": "They have a row in whispers, using you to relay it.",
-            "critical_failure": "They break up and make up twice before the adverts end, at volume.",
+            "failure": "They have a row in whispers, using you to pass messages.",
+            "critical_failure": "They break up and make up twice before the adverts end, very loudly.",
             "checks": {},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},

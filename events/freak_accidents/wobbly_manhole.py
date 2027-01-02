@@ -10,16 +10,13 @@ EVENT = {
     "id": "freak_wobbly_manhole",
     "title": "The Manhole Cover Wobbles",
     "description": (
-        "There's a manhole cover on the high street that has started to spin like a coin "
-        "when stepped on. {name} has stepped on it. It's spinning. You're on it. From below, "
-        "something in the sewer sighs, deep and patient.\n\n"
-        "A small crowd gathers. Someone puts on music."
+        "There's a manhole cover on the high street that has started to spin like a coin when stepped on. {name} has stepped on it. It's spinning. You're on it. From below, something in the sewer lets out a slow, deep sigh.\n\nA small crowd gathers. Someone puts on music."
     ),
     "options": [
         {
             "label": "Leap off it",
             "description": "Jump clear while it's still spinning.",
-            "critical_success": "You spring off like a ballet dancer and land in perfect fifth position. Rapturous applause.",
+            "critical_success": "You spring off like a ballet dancer and land in a perfect ballet pose. Huge applause.",
             "success": "You hop clear and the cover clangs flat. A tiny bow and you're on your way.",
             "mild_success": "You stumble clear with a twisted ankle. Not bad.",
             "mild_failure": "You leap, the cover tips and you go in up to your waist.",
@@ -32,8 +29,8 @@ EVENT = {
         },
         {
             "label": "Keep spinning and make it a dance",
-            "description": "You're spinning anyway. Commit.",
-            "critical_success": "You dance on the spinning cover for an hour. The crowd throws money. You go viral.",
+            "description": "You're spinning anyway. Go for it.",
+            "critical_success": "You dance on the spinning cover for an hour. The crowd throws money. A video of you spreads all over the internet.",
             "success": "Your manhole dance draws a crowd and a hat full of coins.",
             "mild_success": "A few people clap. You're very dizzy.",
             "mild_failure": "You spin off and into a bollard.",
@@ -65,7 +62,7 @@ EVENT = {
             "critical_success": "The council fixes it the same day and gives you a little badge for civic duty.",
             "success": "The council says it'll be fixed in six to eight weeks. Progress.",
             "mild_success": "The council sends a form. You fill it in. You feel useful.",
-            "mild_failure": "The council says it's a feature.",
+            "mild_failure": "The council says it is meant to do that.",
             "failure": "The council fines you for stepping on it without a permit.",
             "critical_failure": "The council puts your name on the manhole cover as the person responsible.",
             "checks": {"intelligence": 1},

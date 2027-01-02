@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Carry on being out",
-            "description": "Lie low through judging",
+            "description": "Hide until the judging is over",
             "critical_success": "You are so absent that you win outright. The prize is left quietly on the step: a hamper and complete peace.",
             "success": "They admire the silence, award a rosette and go.",
             "mild_success": "Runner-up. A doorstep two roads over was emptier.",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_success": "Refusing the prize is so humble that they're lost for words and leave you a whole tin of flapjacks.",
             "success": "They accept your refusal with admiration and depart.",
             "mild_success": "They nod, then ask if you've any little worries for the basket.",
-            "mild_failure": "They decide you're declining to seem humble and confer for a long while.",
+            "mild_failure": "They decide you're only saying no to look humble, and talk it over for a long while.",
             "failure": "You decline too grandly, with a speech.",
             "critical_failure": "They come in to discuss it and stay until your kettle gives up.",
             "effects": {"social": "+S", "happiness": "+S"},
@@ -48,10 +48,10 @@ EVENT = {
         {
             "label": "Smarten the step",
             "description": "Go for glory",
-            "critical_success": "Your doormat is so perfectly shabby it moves a judge to tears. A small cash prize is pressed on you.",
-            "success": "A tasteful scruffiness wins you third place and a bun.",
-            "mild_success": "They like it, but suspect effort.",
-            "mild_failure": "The new plant pot is judged showy.",
+            "critical_success": "Your doormat is so perfectly shabby it moves a judge to tears. They make you take a small cash prize.",
+            "success": "Your nicely scruffy step wins you third place and a bun.",
+            "mild_success": "They like it, but think you tried too hard.",
+            "mild_failure": "The new plant pot is judged to be showing off.",
             "failure": "A polished door knocker causes real upset.",
             "critical_failure": "Your gleaming step is declared an insult to the llama, and a leaflet campaign begins.",
             "effects": {"happiness": "+M"},

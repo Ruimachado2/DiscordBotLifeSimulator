@@ -38,7 +38,7 @@ EVENT = {
             "mild_success": "A nice evening, though one friend spent an hour talking about their new air fryer. You know a lot about air fryers now.",
             "mild_failure": "Everyone's tired and the conversation dies twice. You all go home early, pretending that was the plan.",
             "failure": "You end up at a table next to a hen party who adopt you. You are given a sash. You don't get to talk to your friends.",
-            "critical_failure": 'You lose the pub quiz to a team called "Quiz Team Aguilera" and take it far too personally. Words are said.',
+            "critical_failure": "You lose the pub quiz to a team called 'Quiz Team Aguilera' and get far too upset about it. Nasty things are said.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "text_variants": [
@@ -83,7 +83,7 @@ EVENT = {
             "mild_success": "A nice game, if a slow one.",
             "mild_failure": "One turn takes until three.",
             "failure": "You move his counter by mistake and it goes very cold in there.",
-            "critical_failure": "You lose seven times and doze off at the table. He draws a moustache on you, tastefully.",
+            "critical_failure": "You lose seven times and fall asleep at the table. He draws a moustache on your face, very neatly.",
             "checks": {
                 "happiness": 1,
             },

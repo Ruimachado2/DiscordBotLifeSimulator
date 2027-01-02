@@ -24,12 +24,12 @@ EVENT = {
     "options": [
         {
             "label": "Unveil a catchy slogan",
-            "description": "Short. Punchy. Rhymes, ideally.",
+            "description": "Short and strong. It should rhyme, if possible.",
             "critical_success": "'FEWER GOATS, MORE BOATS.' Nobody knows what it means. Everybody chants it. It's on a mug by teatime.",
             "success": "'A Human for the Humans.' Simple, true and printed on two hundred badges. The hall claps.",
             "mild_success": "'Vote for Me, I'm Not a Goat.' It's not poetry, but people remember it.",
-            "mild_failure": "Your slogan is so long it needs two banners and an interval. Nobody remembers the end.",
-            "failure": "The banner is printed with a typo: 'VOTE FOR ME, I'M NOT A GOAT?' It raises questions.",
+            "mild_failure": "Your slogan is so long it needs two banners and a break in the middle. Nobody remembers the end.",
+            "failure": "The banner is printed with a mistake: 'VOTE FOR ME, I'M NOT A GOAT?' People start to wonder.",
             "critical_failure": "You unveil the banner and the goat is standing behind it, eating it. The photo is on every front page.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -54,18 +54,18 @@ EVENT = {
                         ]
                     },
                     "success": "Half the hall has thrown a wet sponge at you and liked how you took it. The slogan goes on two hundred badges.",
-                    "failure": "'Weren't you the one in the stocks?' asks the reporter, and that becomes the story, under your typo.",
+                    "failure": "'Weren't you the one in the stocks?' asks the reporter, and that becomes the story, under the mistake on your banner.",
                 },
             ],
         },
         {
             "label": "Win over the knitting circle",
-            "description": "The most feared voting bloc in town.",
+            "description": "The most feared group of voters in town.",
             "critical_success": "The knitting circle endorses you, knits you a campaign jumper and threatens anyone who disagrees. You are unstoppable.",
             "success": "After two hours of scones and a pattern you didn't follow, the knitting circle endorses you. That's forty votes.",
             "mild_success": "The knitting circle endorses you, a bit grudgingly. One of them still has a goat tea cosy.",
             "mild_failure": "You drop a stitch. The room goes silent. The knitting circle stays neutral, coldly.",
-            "failure": "You call it 'a bit of a hobby'. The knitting circle turns its back on you as one.",
+            "failure": "You call it 'a bit of a hobby'. The whole knitting circle turns its back on you together.",
             "critical_failure": "You sit on Mr Pemberton's needles. The knitting circle knits the goat a sash that says 'NOT THEM'.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
@@ -105,7 +105,7 @@ EVENT = {
         },
         {
             "label": "Withdraw quietly",
-            "description": "It was a lovely idea. Was.",
+            "description": "It was a lovely idea. It really was.",
             "critical_success": "You withdraw with such dignity that the goat sends you a card. It's mostly eaten, but the thought is there.",
             "success": "You take your name off the ballot. The clerk understands. The goat doesn't look up.",
             "mild_success": "You withdraw. A bit of you is relieved. A bit of you will always wonder.",
@@ -140,8 +140,8 @@ EVENT = {
             "label": "Turn the launch into a gig",
             "description": "Policies are better with drums.",
             "critical_failure": "You smash the tea urn like a guitar. It's in the paper.",
-            "failure": "The feedback empties the hall.",
-            "mild_failure": "They love the old hit and boo the policies.",
+            "failure": "A horrible screech from the speakers empties the hall.",
+            "mild_failure": "They love your old popular song and boo the policies.",
             "mild_success": "A decent gig. Someone remembers there's an election.",
             "success": "The hall is packed and dancing. Nobody hears a policy, and they all back you.",
             "critical_success": "Three hundred people, one encore, and the goat crowd-surfing. Nobody hears a word and everybody's voting.",
@@ -173,13 +173,13 @@ EVENT = {
         },
         {
             "label": "Take on Madam Elvira as your adviser",
-            "description": "She's been rooted in this town longer than the council.",
+            "description": "She's been growing in this town longer than the council has existed.",
             "critical_failure": "She tells the hall what you said about them in private.",
             "failure": "She speaks for two hours and it's about moss.",
             "mild_failure": "Her advice is to stand still and wait ten years.",
             "mild_success": "A sensible tip or two.",
             "success": "She knows everybody's secrets and uses them kindly.",
-            "critical_success": "The hall is spellbound. Backers queue at her trunk.",
+            "critical_success": "The hall can't stop listening. Supporters queue up by her trunk.",
             "conditions": {
                 "cast": {
                     "tree": {

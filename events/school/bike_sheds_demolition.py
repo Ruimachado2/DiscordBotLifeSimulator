@@ -24,7 +24,7 @@ EVENT = {
         },
     ],
     "title": "They're Knocking Down the Bike Sheds",
-    "description": "Your old school wants a car park. The Sovereign Nation of the Bike Sheds does not. A bicycle reflector arrives through your letterbox with a message flashed in Morse: your robot, its government and its flag have until Friday.",
+    "description": "Your old school wants a car park. The Sovereign Nation of the Bike Sheds does not. A bicycle reflector arrives through your letterbox and flashes a message in Morse code: your robot, its government and its flag have until Friday.",
     "options": [
         {
             "label": "Argue its case to the governors",
@@ -32,7 +32,7 @@ EVENT = {
             "critical_success": "You speak about friendship, photocopying and a science fair. The car park is moved. The governors are in tears.",
             "success": "The sheds are listed as a site of special interest. The robot plays its anthem in full.",
             "mild_success": "The sheds are saved, apart from one end, which becomes a disputed territory.",
-            "mild_failure": "The governors 'note your comments' and put it off till spring.",
+            "mild_failure": "The governors say they will 'note your comments' and decide in the spring.",
             "failure": "A governor asks if you are the pupil who caused all this. You are. It does not help.",
             "critical_failure": "You get carried away, declare war on the car park and are escorted off the premises.",
             "checks": {"intelligence": 1, "social": 1},
@@ -44,12 +44,12 @@ EVENT = {
         },
         {
             "label": "Take the robot in at home",
-            "description": "Grant it asylum in the shed.",
+            "description": "Let it live safely in the shed.",
             "critical_success": "It redesigns your shed, insulates it and pays rent in exact change.",
             "success": "It moves in with its flag and is no bother, except for the anthem.",
             "mild_success": "It moves in. So do its filing cabinets.",
             "mild_failure": "It doesn't think much of your shed and says so, daily.",
-            "failure": "It annexes the kitchen on the second night.",
+            "failure": "It takes over the kitchen on the second night.",
             "critical_failure": "It runs an extension lead to next door's. The bill is yours.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+S"},

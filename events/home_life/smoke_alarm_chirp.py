@@ -67,9 +67,9 @@ EVENT = {
         },
         {
             "label": "Out-chirp it",
-            "description": "Chirp back. Assert dominance.",
+            "description": "Chirp back. Show it who is boss.",
             "critical_success": "You chirp so perfectly that the alarm goes quiet in respect. You sleep like a baby.",
-            "success": "You and the alarm reach a truce. It chirps once more, quietly, and gives up.",
+            "success": "You and the alarm agree to stop fighting. It chirps once more, quietly, and gives up.",
             "mild_success": "The chirps slow down, but now you can't stop chirping. It's a habit. It's fine.",
             "mild_failure": "The alarm chirps back louder. You're in a chirping war now.",
             "failure": "Every alarm in the house joins in. It's a chirping choir. The neighbours bang on the wall.",

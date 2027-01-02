@@ -14,7 +14,7 @@ EVENT = {
         "adult",
     ],
     "title": "The Lucky Tooth",
-    "description": "The museum lends out 'handling items' to the public. Among them is a large yellow tooth on a string, labelled LUCKY (UNVERIFIED).",
+    "description": "The museum lends out some old things that people may touch and borrow. One of them is a large yellow tooth on a string, with a label saying LUCKY (UNVERIFIED), which means nobody has checked.",
     "options": [
         {
             "label": "Wear it all day",
@@ -62,7 +62,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["degree"]},
                     "success": "All that studying, and you know a horse tooth on sight. You write the label with your letters after your name.",
-                    "mild_failure": "You begin a proper study of it and drop it down the back of a radiator for an hour.",
+                    "mild_failure": "You start to study it properly and drop it down the back of a radiator for an hour.",
                 }
             ],
             "deadly": "Bitten by a museum exhibit",

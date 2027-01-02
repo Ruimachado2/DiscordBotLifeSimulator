@@ -11,19 +11,17 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "The Motivational Poster",
     "description": (
-        "Head office has sent a poster to every desk. It shows a lighthouse in a storm, with the "
-        "words 'SYNERGY IS A JOURNEY, NOT A DESTINATION'. The lighthouse appears to be on fire.\n\n"
-        "Management would like each team to 'engage with it' by Thursday."
+        "Head office has sent a poster to every desk. It shows a lighthouse in a storm, with the words 'TEAMWORK IS A JOURNEY, NOT A DESTINATION'. The lighthouse appears to be on fire.\n\nManagement would like each team to 'engage with it' by Thursday."
     ),
     "options": [
         {
             "label": "Write a thoughtful response",
             "description": "Take it seriously. Don't be funny.",
-            "critical_success": "Your response is so earnest that head office puts it in the newsletter and sends you a branded mug as a thank-you.",
+            "critical_success": "Your response is so serious and heartfelt that head office puts it in the newsletter and sends you a company mug as a thank-you.",
             "success": "Your note is clear and warm, and the boss reads it out at the team meeting with a straight face.",
             "mild_success": "The note is fine, if a bit long. Someone says 'nice one' without looking up.",
             "mild_failure": "You wrote three paragraphs on the burning lighthouse and nobody read past the first.",
-            "failure": "You accidentally reveal in your note that the lighthouse is clearly on fire. This is treated as negative.",
+            "failure": "You accidentally reveal in your note that the lighthouse is clearly on fire. Management say this is negative.",
             "critical_failure": "Your thoughtful response is forwarded to head office as an example of 'unhelpful engagement'. There is a form.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -31,7 +29,7 @@ EVENT = {
         {
             "label": "Draw a moustache on the lighthouse",
             "description": "Improve it.",
-            "critical_success": "The moustache is so good the whole team follows suit. By Friday the poster is a hit, and head office puts out a statement calling it 'viral'.",
+            "critical_success": "The moustache is so good that the whole team copies you. By Friday the poster is a hit, and head office puts out a statement calling it 'viral'.",
             "success": "The moustache is excellent and half the floor joins in. It becomes the brightest corner of the office.",
             "mild_success": "A few people smile. One person draws a monocle.",
             "mild_failure": "You can't quite get the shape right and it looks like a smudge. The lighthouse looks ill.",
@@ -59,7 +57,7 @@ EVENT = {
                             {"event": "rebel_fake_moustache", "option": "try_the_moustache"}
                         ]
                     },
-                    "success": "You know moustaches. This one would have got past Maureen. Half the floor joins in.",
+                    "success": "You know moustaches. This one would have fooled Maureen. Half the floor joins in.",
                     "mild_success": "It's a fine moustache, though the lighthouse still looks under eighteen.",
                     "failure": "The marker is permanent. At least the last moustache came off. You are asked to pay for a new poster.",
                 },
@@ -69,7 +67,7 @@ EVENT = {
                             {"event": "rebel_fake_moustache", "option": "two_in_a_trench_coat"}
                         ]
                     },
-                    "success": "You know moustaches. This one would have got past Maureen. Half the floor joins in.",
+                    "success": "You know moustaches. This one would have fooled Maureen. Half the floor joins in.",
                     "mild_success": "It's a fine moustache, though the lighthouse still looks under eighteen.",
                     "failure": "The marker is permanent. A trench coat won't get you out of paying for a new poster.",
                 },
@@ -82,7 +80,7 @@ EVENT = {
             "success": "Nobody mentions the poster again and you have a pleasant, quiet week.",
             "mild_success": "It stays up for a day before a cleaner moves it to somewhere even less visible.",
             "mild_failure": "Someone from head office visits and spends five minutes finding the poster before looking at you.",
-            "failure": "It's discovered on the Friday walkaround. Your manager asks 'why does this smell like fish?'",
+            "failure": "It's found on the Friday office tour. Your manager asks 'why does this smell like fish?'",
             "critical_failure": "The poster, now stuck to a bin, is carried out of the building by the bin men. It is replaced, within the hour, by six more.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -95,7 +93,7 @@ EVENT = {
             "mild_success": "The game is fun for ten minutes, then someone brings up the fire again.",
             "mild_failure": "Half the team refuses to play and the other half argues about the rules.",
             "failure": "The list is accidentally emailed to head office, with the words 'and the font'.",
-            "critical_failure": "The list gets read out at the all-staff call. The font is changed, and so is your desk.",
+            "critical_failure": "The list gets read out on a call with all the staff. The font is changed, and so is your desk.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "+XS"},
         },

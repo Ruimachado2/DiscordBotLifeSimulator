@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Dawn Lap of Deck Seven",
     "place": "endless_cruise",
     "weight": 2,
-    "description": "Your trousers have stopped meeting in the middle. On the noticeboard, under forty posters for buffets, there's a small card: 'Deck Seven, dawn. Bring water. Tell no one.'\n\nIt's run by an old lady in a headband. There are only three of you, and one's here by mistake.",
+    "description": "Your trousers won't do up any more. On the noticeboard, under forty posters for buffets, there's a small card: 'Deck Seven, dawn. Bring water. Tell no one.'\n\nIt's run by an old lady in a headband. There are only three of you, and one's here by mistake.",
     "options": [
         {
             "label": "Run it",

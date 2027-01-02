@@ -29,7 +29,7 @@ EVENT = {
             "mild_success": "You accept. Mayor {mayor} shakes your hand and wipes his own afterwards.",
             "mild_failure": "You accept with your mouth full of cough sweet. It's taken as a yes, and possibly as the song.",
             "failure": "You say yes, and your voice cracks on the word. The band exchanges a look. It's too late now, for everyone.",
-            "critical_failure": "You accept into the band's microphone, which feeds back until a window goes. You're still in. The window is on your account.",
+            "critical_failure": "You accept into the band's microphone, which makes such a loud screech that a window breaks. You're still in. You have to pay for the window.",
             "checks": {
                 "social": 1,
             },
@@ -45,11 +45,11 @@ EVENT = {
             "label": "Ask what you'd be paid",
             "description": "Art is art. Bus fare is bus fare.",
             "conduct": "selfish",
-            "critical_success": "Nobody has ever asked before, and it turns out there's thirty years of unclaimed fee. You're going, in some comfort.",
-            "success": "You're given an artist's fee from the biscuit budget. The council will be dunking nothing until spring. You're going.",
+            "critical_success": "Nobody has ever asked before, and it turns out there are thirty years of fees that nobody took. You're going, in some comfort.",
+            "success": "You're given an artist's fee from the biscuit money. The council will have no biscuits until spring. You're going.",
             "mild_success": "You get your bus fare, in an envelope less gold than the first. You're going.",
             "mild_failure": "You're offered a second cough sweet. You find you've accepted.",
-            "failure": "'Paid,' repeats Mayor {mayor}, as if it were a foreign coin. You're going for the honour.",
+            "failure": "'Paid,' repeats Mayor {mayor}, as if it were a strange new word. You're going for the honour.",
             "critical_failure": "Mayor {mayor} reads your question aloud to the street, slowly. You're paid nothing, and you're still going.",
             "checks": {
                 "intelligence": 1,
@@ -98,7 +98,7 @@ EVENT = {
             "success": "You refuse kindly. The town sends a bollard, and it does no worse than anyone else has.",
             "mild_success": "You refuse. The town sends a bollard, which comes last with dignity.",
             "mild_failure": "You refuse, and the band has to be asked twice to leave. The town sends a bollard instead.",
-            "failure": "You refuse. Mayor {mayor} says he isn't angry, and has it minuted that he is. The town sends a bollard instead.",
+            "failure": "You refuse. Mayor {mayor} says he isn't angry, and has it written in the meeting notes that he is. The town sends a bollard instead.",
             "critical_failure": "You hand it back, and the band plays you a slow march all the way to your own kitchen. The town sends a bollard instead.",
             "checks": {
                 "stress": 1,

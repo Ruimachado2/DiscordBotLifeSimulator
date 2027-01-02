@@ -12,11 +12,7 @@ EVENT = {
     "place": "galactic_services",
     "weight": 2,
     "description": (
-        "The corridor to the only shop that sells anything you can eat is a freezer "
-        "aisle, and the freezer is set to absolute zero. A little sign says 'MIND YOUR "
-        "BREATH'. Your breath is, in fact, a small, solid object that falls on the floor.\n\n"
-        "On the far side, in a glowing cabinet, are the ready meals. They look hot. "
-        "You can't be sure, from here."
+        "The corridor to the only shop that sells food you can eat is a freezer aisle, and the freezer is as cold as anything can ever be. A little sign says 'CAREFUL WITH YOUR BREATH'. Your breath freezes solid and drops on the floor.\n\nOn the far side, in a glowing cabinet, are the ready meals. They look hot. You can't be sure, from here."
     ),
     "options": [
         {
@@ -24,7 +20,7 @@ EVENT = {
             "description": "Glorp's gift. It's still warm, even here.",
             "conditions": {"flags": ["forever_warm_pebble"]},
             "difficulty": "easy",
-            "critical_success": "The pebble glows, and a small, warm bubble forms round you. You stroll down the aisle like a king, and everyone cold stares as you walk by.",
+            "critical_success": "The pebble glows, and a small, warm bubble forms round you. You walk down the aisle like a king, and all the freezing people stare as you go by.",
             "success": "The pebble keeps you warm, and you cross the aisle in comfort. The ready meal is also warm, from the pebble.",
             "mild_success": "The pebble helps, though your nose and ears are very cold. You get there, and back.",
             "mild_failure": "The pebble is warm, but your fingers are not. You drop the meal, on the way back.",
@@ -37,12 +33,12 @@ EVENT = {
         {
             "label": "Run across it",
             "description": "It's forty metres. It's cold. It's just forty metres.",
-            "critical_success": "You run so fast that you generate your own warmth. You arrive in the ready meals aisle with a glow, and a very small steam cloud.",
+            "critical_success": "You run so fast that you make your own heat. You arrive at the ready meals warm and glowing, in a very small cloud of steam.",
             "success": "You sprint across, grab a meal and sprint back. Your fingers are numb, but you did it.",
             "mild_success": "You make it, but you're blue by the end. A kind passer-by lends you a scarf.",
             "mild_failure": "You make it halfway, and slide the rest of the way on your front. It's actually quite fast.",
             "failure": "You freeze, mid-stride, for ten minutes. A very polite staff member thaws you with a hairdryer.",
-            "critical_failure": "You freeze solid in a lovely running pose and nobody thinks to defrost you. You're priced up and shelved between the peas and a moon pie.",
+            "critical_failure": "You freeze solid in a lovely running pose and nobody thinks to warm you up. You're given a price tag and put on a shelf between the peas and a moon pie.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+XS"},
             "failure_effects": {"health": "-M", "stress": "+S"},
@@ -86,8 +82,8 @@ EVENT = {
             "label": "Borrow the delivery saucer",
             "description": "It's parked by the frozen peas with the keys in. You've got a licence.",
             "conditions": {"experiences": ["saucer_pilot"]},
-            "critical_success": "You fly the whole week's deliveries on the way, land in your own street and keep a tub of space ice cream as a tip.",
-            "success": "You slide into the pilot's seat, mirror, signal, hyperspace, and you're home before the peas thaw.",
+            "critical_success": "You do the whole week's deliveries on the way, land in your own street and keep a tub of space ice cream as a tip.",
+            "success": "You get into the pilot's seat, check your mirror, signal and jump to hyperspace. You're home before the peas melt.",
             "mild_success": "You get home, after a wrong turn at the Moon roundabout. The supermarket sends a polite note.",
             "mild_failure": "The saucer is in reverse. You back into a stack of trolleys, and the manager takes the keys.",
             "failure": "The saucer won't start without a staff lanyard. You sit in it going 'vroom' until you're asked to leave.",

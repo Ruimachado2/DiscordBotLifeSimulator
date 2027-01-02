@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "hench_poached",
-    "title": "A Villain Is Trying to Poach {hench}",
+    "title": "A Villain Wants to Steal {hench}",
     "description": (
         "A long black car has been parked outside for an hour. In the back sits "
         "Baroness Gloria Smythe-Pickering, a proper villain with a proper volcano, "
@@ -61,13 +61,13 @@ EVENT = {
                 {
                     "conditions": {"flags": ["elected_councillor"]},
                     "success": "You mention planning permission for her volcano. She drives off very quickly. {hench} is impressed. More loyal.",
-                    "failure": "The Baroness has more councillors than you've had hot dinners. Her driver puts you back indoors, and {hench} saw.",
+                    "failure": "The Baroness has a huge number of councillors on her side. Her driver puts you back indoors, and {hench} saw.",
                 }
             ],
             "label": "March out and tell the Baroness off",
             "description": "On your own doorstep? In your own street?",
             "critical_success": "The Baroness is so shocked anyone's spoken to her like that that she apologises and leaves. {hench} watched it all from the window, starry-eyed. Much more loyal.",
-            "success": "You give the Baroness a piece of your mind and she drives off in a huff. {hench} is impressed. More loyal.",
+            "success": "You tell the Baroness exactly what you think and she drives off angry. {hench} is impressed. More loyal.",
             "mild_success": "You tell her off, a bit squeakily. She leaves anyway. {hench} is touched. More loyal.",
             "mild_failure": "The Baroness rolls the window up halfway through your speech. {hench} saw. Less loyal.",
             "failure": "The Baroness's driver gently picks you up and puts you back indoors. {hench} saw that too. Less loyal.",

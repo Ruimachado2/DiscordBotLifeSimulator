@@ -14,7 +14,8 @@ EVENT = {
     "weight": 3,
     "options": [
         {
-            "label": "Don't move your head",
+            "label": "Keep your head still",
+            "key": "don_t_move_your_head",
             "description": "Not a nod. Not a twitch.",
             "critical_success": "You are a statue. He decides the real heir would have nodded, and takes the string down.",
             "success": "You hold perfectly still. He looks very disappointed.",
@@ -70,7 +71,7 @@ EVENT = {
                     "failure": "He finds your death certificate. 'HEIR FAKES OWN PASSING,' says the headline.",
                 },
             ],
-            "description": "In for a penny.",
+            "description": "You've started, so why not?",
             "critical_success": "Your theory about the lollipop lady is so good that he drops yours and follows that one. You are free of it for an afternoon and very proud.",
             "success": "The two of you have a lovely time. It is mostly about ducks.",
             "mild_success": "You add one bit of string. He adds nine.",

@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Go and make a speech",
             "description": "You barely know them.",
-            "critical_success": "Your speech is so warm that the whole Pennywhistle clan adopts you for birthdays, and an envelope is passed along.",
+            "critical_success": "Your speech is so warm that the whole Pennywhistle family adopts you for birthdays, and they hand you an envelope.",
             "success": "A few kind words and a great cheer. The jelly is excellent.",
             "mild_success": "It goes well, though you get the age wrong.",
             "mild_failure": "You mention the results, which were private.",
@@ -43,13 +43,13 @@ EVENT = {
         },
         {
             "label": "Take a present and sit quietly",
-            "description": "Bath salts are safe.",
+            "description": "Bath salts are a safe choice.",
             "critical_success": "It's exactly what they wanted. You're sent home with half the cake.",
             "success": "A nice, quiet hour with jelly.",
             "mild_success": "The present is put with three identical ones.",
             "mild_failure": "The present is what they gave somebody else last year.",
             "failure": "You sit on the trifle.",
-            "critical_failure": "You sit in Pennywhistle's late uncle's chair and the room goes silent.",
+            "critical_failure": "You sit in Pennywhistle's dead uncle's chair and the room goes silent.",
             "effects": {
                 "happiness": "+M",
             },

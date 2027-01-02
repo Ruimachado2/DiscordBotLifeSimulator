@@ -30,7 +30,7 @@ EVENT = {
             "critical_success": "It's the finest sit of your life, and the photograph hangs in the town hall.",
             "success": "Very comfortable. You're in the paper looking thoroughly at home.",
             "mild_success": "Comfy enough, though the varnish is a bit tacky.",
-            "mild_failure": "The varnish is wet. You leave a little of your dignity and most of a trouser seat.",
+            "mild_failure": "The varnish is wet. You leave behind a little of your pride and most of the back of your trousers.",
             "failure": "You sit before the ribbon is cut and are moved along by the band.",
             "critical_failure": "The bench wasn't bolted down. You and it go over backwards in front of Mayor {mayor}.",
             "effects": {"stress": "-M", "happiness": "+S"},

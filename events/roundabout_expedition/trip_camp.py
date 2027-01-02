@@ -11,7 +11,7 @@
 EVENT = {
     "id": "trip_camp",
     "title": "Morale",
-    "description": "Day two. It's been raining since you stopped wanting it to.\n\nYou can smell bacon from the services across the road. It's sixty metres away, and there's no way of getting there. Nobody's said 'whose idea was this' yet, but it's in the air.",
+    "description": "Day two. It has been raining for far too long.\n\nYou can smell bacon from the services across the road. It's sixty metres away, and there's no way of getting there. Nobody has asked 'whose idea was this?' yet, but everybody wants to.",
     "followup_only": True,
     "faction": None,
     "after": {
@@ -66,9 +66,9 @@ EVENT = {
                 ],
             },
             "critical_success": "They tell you why they really came. You won't repeat it. You'd both walk through a wall for each other now, or at least a hedge.",
-            "success": "They say they knew you were lost, and came anyway. You go on a bit taller.",
-            "mild_success": "It clears the air. There wasn't much else in it but rain.",
-            "mild_failure": "They're very nice about it. They've got a thing. They follow the smell of bacon, and you're on your own.",
+            "success": "They say they knew you were lost, and came anyway. You walk on feeling proud.",
+            "mild_success": "Now you understand each other better. It's still raining.",
+            "mild_failure": "They're very nice about it. They say they have something else to do. They follow the smell of bacon, and you're on your own.",
             "failure": "You say 'I don't know where we are', and that's as far as you get. You're on your own.",
             "critical_failure": "You're so honest about how lost you are that your companion shakes your hand, walks ten steps and is at home. You're on your own.",
             "checks": {
@@ -104,7 +104,7 @@ EVENT = {
             "success": "The third time round, something in the trees comes in on the chorus. It's flat, but it's trying.",
             "mild_success": "It's a good song for walking to. It has a lot of verses.",
             "mild_failure": "You sing the walking song, and the rain joins in on the wrong beat. Anybody still with you says they'll 'catch you up'. They won't.",
-            "failure": "You only know one song, and it's an advert. If you had company, they've remembered something they left on.",
+            "failure": "You only know one song, and it's an advert. If you had company, they've remembered something they left switched on at home.",
             "critical_failure": "You sing for an hour. If anybody was with you, they aren't now. The rain has got heavier, on purpose.",
             "checks": {
                 "happiness": 1,

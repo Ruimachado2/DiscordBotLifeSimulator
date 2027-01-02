@@ -14,8 +14,8 @@ EVENT = {
         {
             "label": "Deny it with a straight face",
             "conduct": "shifty",
-            "description": "Werewolves? In this day and age?",
-            "critical_failure": "You end your denial with a long, heartfelt howl. It spreads like wildfire.",
+            "description": "Werewolves? In modern times?",
+            "critical_failure": "You end your denial with a long, heartfelt howl. The rumour spreads very fast.",
             "failure": "You scratch behind your ear with your foot halfway through. It spreads.",
             "mild_failure": "You deny it a bit too much. People start counting the days to the full moon. It spreads.",
             "mild_success": "They're not sure, but they drop it. The rumour fades.",
@@ -41,13 +41,13 @@ EVENT = {
         },
         {
             "label": "Start a sillier rumour about yourself",
-            "description": "Nobody can believe two daft things at once.",
+            "description": "Nobody can believe two silly things at once.",
             "critical_failure": "You say you're also a vampire. People believe both. It spreads.",
-            "failure": "Your story about being a mermaid convinces nobody, and draws attention to the hair. It spreads.",
+            "failure": "Your story about being a mermaid convinces nobody, and makes people notice your hair. It spreads.",
             "mild_failure": "They believe the new one and keep the old one too. It spreads.",
-            "mild_success": "'A werewolf who does ballet' is too much, and the whole thing fizzles out.",
+            "mild_success": "'A werewolf who does ballet' is too much, and people stop believing any of it.",
             "success": "You're now thought to be secretly a chartered accountant. The wolf is forgotten.",
-            "critical_success": "The new rumour is that you're lovely. It catches on, and the other one dies of boredom.",
+            "critical_success": "The new rumour is that you're lovely. It catches on, and people soon forget the other one.",
             "checks": {
                 "intelligence": 1,
             },
@@ -74,7 +74,7 @@ EVENT = {
             "mild_failure": "Someone says it's a trap. Nobody books you, and it spreads.",
             "mild_success": "A few neighbours accept it and stop whispering. It's old news.",
             "success": "You're the best dog walker the street has had. Nobody cares what you are. The rumour is dead.",
-            "critical_success": "The dogs adore you, the owners adore you and there's a waiting list. It isn't a rumour now, it's a selling point.",
+            "critical_success": "The dogs adore you, the owners adore you and there's a waiting list. It isn't a rumour now, it's why people want you.",
             "checks": {
                 "happiness": 1,
             },

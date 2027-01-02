@@ -4,7 +4,7 @@ EVENT = {
     "id": "pub_shove_halfpenny",
     "stages": ["senior"],
     "title": "Shove Ha'penny",
-    "description": "The regulars need a fourth for shove ha'penny. The last fourth retired after an incident nobody will discuss. There's a pot on the table.",
+    "description": "The regulars need a fourth player for shove ha'penny, a game of sliding coins up a board. The last fourth player left after an incident nobody will talk about. There's a pot of money on the table.",
     "options": [
         {
             "label": "Play",
@@ -13,7 +13,7 @@ EVENT = {
             "success": "A respectable win.",
             "mild_success": "You hold your own.",
             "mild_failure": "Your coin goes in somebody's pint.",
-            "failure": "You lose your stake.",
+            "failure": "You lose the money you put in.",
             "critical_failure": "Your coin takes out a pair of spectacles.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S", "money": "+S"},

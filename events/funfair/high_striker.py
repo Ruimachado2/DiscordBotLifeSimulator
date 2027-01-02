@@ -55,7 +55,7 @@ EVENT = {
             "description": "There's a knack to it.",
             "critical_success": "A tiny tap, a perfect ding. The strongman himself asks to be taught.",
             "success": "You find the knack and ring the bell without breaking sweat.",
-            "mild_success": "Nearly. The puck kisses the bell without a sound.",
+            "mild_success": "Nearly. The metal weight just touches the bell without a sound.",
             "mild_failure": "The knack is elsewhere today.",
             "failure": "Your gentle tap moves nothing at all, and the crowd says aww.",
             "critical_failure": "You lecture the crowd on technique, then drop the mallet on your own foot.",
@@ -66,7 +66,7 @@ EVENT = {
         {
             "label": "Hand the mallet on",
             "description": "Give it to the quietest person there.",
-            "critical_success": "A tiny old lady rings the bell clean off and splits her winnings with her talent scout, you.",
+            "critical_success": "A tiny old lady rings the bell clean off and shares her winnings with you for choosing her.",
             "success": "They hit the bell and look at you as though you've changed their life.",
             "mild_success": "They do moderately well and seem pleased.",
             "mild_failure": "They didn't want the mallet and now they're stuck with it.",

@@ -4,13 +4,13 @@ EVENT = {
     "id": "friend_new_hobby",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Hobby of the Month",
-    "description": "A friend has a new hobby again. Last month it was cheese. This month it's ferret yoga, and there's a spare mat with your name chalked on it.",
+    "description": "A friend has a new hobby again. Last month it was cheese. This month it's yoga with ferrets, and there's a spare mat with your name on it in chalk.",
     "options": [
         {
             "label": "Give it a go",
             "description": "Mat down.",
             "critical_success": "You turn out to be a natural, and a ferret sleeps on your stomach for an hour, which is the highest honour.",
-            "success": "It's relaxing and only a bit nippy.",
+            "success": "It's relaxing, and the ferrets only bite a little.",
             "mild_success": "You manage two poses.",
             "mild_failure": "A ferret goes up your sleeve.",
             "failure": "A ferret goes up your trouser leg.",
@@ -21,7 +21,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["quirk_that_week"]},
-                    "success": "You breathe before moving, which the ferrets respect. It's relaxing and only a bit nippy.",
+                    "success": "You breathe before moving, which the ferrets respect. It's relaxing, and they only bite a little.",
                 }
             ],
         },
@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "Your commentary is so funny that it's the best part of the class.",
             "success": "A very entertaining hour.",
             "mild_success": "A fairly entertaining hour.",
-            "mild_failure": "You're told to hush.",
+            "mild_failure": "You're told to be quiet.",
             "failure": "A ferret gets the biscuits from your bag.",
             "critical_failure": "You knock the flask over the instructor.",
             "effects": {"happiness": "+S", "social": "+XS"},

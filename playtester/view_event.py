@@ -55,7 +55,7 @@ def show_event(event: Event, character: Character) -> list[Option]:
     wrap(event["description"])
     because = engine.because_text(engine.event_cause(event, character))
     if because:
-        print(cyan(f"\n  Because: {because.replace('*', '')}"))
+        print(cyan(f"\n  This links to your past: {because.replace('*', '')}"))
     if omen:
         print(
             yellow(

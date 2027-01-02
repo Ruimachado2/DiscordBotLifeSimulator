@@ -41,7 +41,7 @@ EVENT = {
                     },
                     "success": "You tell them about the biscuit tin, the nine pounds forty and Gary. The cheeses hang on every word and mature beautifully.",
                     "mild_success": "Tales of the Cheddar Appreciation Society keep most of them awake and improving.",
-                    "failure": "You mention you were Treasurer of the Cheddar Appreciation Society. The cheeses know exactly what 'appreciation' means.",
+                    "failure": "You mention you were Treasurer of the Cheddar Appreciation Society. The cheeses know that people who 'appreciate' cheese eat it.",
                 },
             ],
         },

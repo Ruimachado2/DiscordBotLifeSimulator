@@ -11,7 +11,7 @@ EVENT = {
         {
             "label": "Ask him to say that again",
             "description": "Slowly, if he wouldn't mind.",
-            "critical_success": "He's so moved to be listened to that he draws you a map, and presses a little green stamp on the back of your hand while nobody's looking.",
+            "critical_success": "He's so happy to be listened to that he draws you a map, and presses a little green stamp on the back of your hand while nobody's looking.",
             "success": "He says it again, and it's the same, but now you've written it down.",
             "mild_success": "He says it again, a bit faster.",
             "mild_failure": "He slides you a form for repeats.",
@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Sit down until somebody comes",
             "description": "There are chairs. That must mean something.",
-            "critical_success": "Somebody does. She's got a trolley, a bun and the time of day. You feel ready for anything.",
+            "critical_success": "Somebody does. She's got a trolley, a bun and a friendly word. You feel ready for anything.",
             "success": "You have a good long think, and nobody bothers you. It's the quietest place you've ever been.",
             "mild_success": "It's a hard chair, but it's a chair.",
             "mild_failure": "You're given a number. It's got a decimal point.",

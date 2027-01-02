@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "Professional Mattress Tester",
     "description": (
-        "Snoozeworth Beds Ltd. has hired you as their new Senior Mattress "
-        "Tester. Your job is to sleep. Professionally. In a shop window. "
-        "While customers watch.\n\n"
-        "On your first day, a clipboard-wielding supervisor named Nigel "
-        "informs you that the last tester 'simply wasn't sleepy enough'."
+        "Snoozeworth Beds Ltd. has hired you as their new Senior Mattress Tester. Your job is to sleep. Professionally. In a shop window. While customers watch.\n\nOn your first day, a supervisor with a clipboard, named Nigel, tells you that the last tester 'simply wasn't sleepy enough'."
     ),
     "options": [
         {
@@ -17,8 +13,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_apostrophe_crusade"}]},
-                    "success": "Nigel looks up from his clipboard. 'Actually,' he says, 'you're the greengrocer's apostrophe person.' You sleep so beautifully that he forgives you and makes you Head of Naps.",
-                    "failure": "Your snoring cracks the shop window. 'Actually,' says Nigel, who has not forgotten your apostrophe post, and he writes it up in your review, correctly punctuated.",
+                    "success": "Nigel looks up from his clipboard. 'Actually,' he says, 'you're the person who fixed the greengrocer's apostrophe.' You sleep so beautifully that he forgives you and makes you Head of Naps.",
+                    "failure": "Your snoring cracks the shop window. Nigel has not forgotten your apostrophe post. 'Actually,' he says, and writes up the damage in your review with perfect punctuation.",
                 }
             ],
             "description": "Eight hours. Full pyjamas. Nightcap.",
@@ -45,9 +41,7 @@ EVENT = {
             "description": "Every spring deserves your opinion.",
             "critical_success": "Your reviews are so beloved you get your own column in the Snoozeworth catalogue, a bonus and a mattress named after you.",
             "success": (
-                "Your review of the 'Cloud Emperor 3000' ('like being hugged "
-                "by a polite marshmallow') becomes the official slogan. You "
-                "get a bonus."
+                "Your review of the 'Cloud Emperor 3000' ('like being hugged by a polite marshmallow') becomes the official advert line. You get a bonus."
             ),
             "mild_success": "Your review makes it onto the box, but only the first half: 'like being hugged'. The rest is quietly changed to 'by a cloud'.",
             "mild_failure": "Your review of the 'Dream Duke' is honest, but 'adequate for a medium-sized dog' doesn't make the box. Nigel makes a note.",
@@ -62,9 +56,9 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "job_sofa_crash_tester"}]},
-                    "success": "Clive at Plumpington taught you a good report. 'Should be fine,' you write of the Cloud Emperor, and Nigel calls it the best line in the trade.",
-                    "mild_success": "You review the mattress as if fired at it from a cannon. Nigel cuts that part.",
-                    "failure": "You review the mattress by sofa standards. Nigel will not have sofa talk in his window.",
+                    "success": "Clive at Plumpington taught you how to write a good report. 'Should be fine,' you write of the Cloud Emperor, and Nigel calls it the best review in the business.",
+                    "mild_success": "You review the mattress as if you had been fired at it from a cannon. Nigel cuts that part.",
+                    "failure": "You judge the mattress as if it were a sofa. Nigel does not allow sofa talk in his window.",
                 }
             ],
         },
@@ -86,10 +80,11 @@ EVENT = {
             "critical_failure": "You bounce through the shop window, over the roofs and very nearly out of sight. You miss every mattress on the way down. Nigel marks you as damaged stock.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "health": "+S", "social": "+S"},
-            "deadly": "Bounced out of a mattress shop and never came down",
+            "deadly": "Bounced out of a bed shop and never came down",
         },
         {
-            "label": "Unionise the display beds",
+            "label": "Start a union for the beds",
+            "key": "unionise_the_display_beds",
             "description": "Workers' rights. Also, beds' rights.",
             "critical_success": "The union wins nap breaks, cocoa, a mattress allowance and a mandatory lullaby. Nigel joins and is the first to fall asleep at meetings.",
             "success": (
@@ -97,7 +92,7 @@ EVENT = {
                 "free hot cocoa. Nigel signs the agreement in his sleep."
             ),
             "mild_success": "You win longer naps, but the agreement also says everyone must wear matching nightcaps. Itchy, but it's a start.",
-            "mild_failure": "Two testers come to the meeting. You vote to strike, but the picket mattress is so comfy that nobody notices the strike.",
+            "mild_failure": "Two testers come to the meeting. You vote to strike, but the mattress you protest on is so comfy that nobody notices the strike.",
             "failure": (
                 "Nobody comes to the meeting because everyone fell asleep. "
                 "Including you. Nigel finds you face-down on a bunk bed "

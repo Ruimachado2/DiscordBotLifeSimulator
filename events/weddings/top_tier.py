@@ -10,8 +10,8 @@
 EVENT = {
     "id": "wed_top_tier",
     "stages": ["teen", "young_adult"],
-    "title": "The Top Tier",
-    "description": "Because you guarded their cake so well, the newlyweds have asked you to keep the top tier safe until their first anniversary. It smells wonderful.",
+    "title": "The Top of the Cake",
+    "description": "Because you guarded their cake so well, the newlyweds have asked you to keep the top layer safe until their first anniversary. It smells wonderful.",
     "after": {
         "event": "wed_guard_the_icing",
         "option": "stand_to_attention",
@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Freeze it properly",
             "description": "Three bags and a label.",
-            "critical_success": "You wrap it so perfectly that it could outlast the marriage, and the couple give you a handsome thank-you in an envelope.",
+            "critical_success": "You wrap it so perfectly that it could last longer than the marriage, and the couple give you a generous thank-you in an envelope.",
             "success": "Wrapped, labelled and safe. The couple are delighted.",
             "mild_success": "Safe, but it now tastes faintly of peas.",
             "mild_failure": "The bag splits and it sticks to a fish finger.",
@@ -55,9 +55,9 @@ EVENT = {
             "description": "They'll never count.",
             "critical_success": "A month in, it somehow still looks whole. Nobody understands, least of all you.",
             "success": "A clever bit of icing hides the gap. So far, so good.",
-            "mild_success": "They'll get a slightly smaller tier and a very good story.",
+            "mild_success": "They'll get a slightly smaller cake and a very good story.",
             "mild_failure": "You're down to half and it's only the first week.",
-            "failure": "You finish it in a single weak evening.",
+            "failure": "You give in and finish it in a single evening.",
             "critical_failure": "They drop in to visit it while your mouth is full.",
             "difficulty": "hard",
             "checks": {"intelligence": 1},

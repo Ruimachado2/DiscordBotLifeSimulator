@@ -11,9 +11,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Tip Screen",
     "description": (
-        "You buy a coffee. The card machine turns round and asks, in large friendly letters, if you'd like to add "
-        "a tip of twenty, twenty-five or thirty per cent. For a flat white. Handed to you across a counter.\n\n"
-        "The barista smiles. The queue behind you sighs in unison."
+        "You buy a coffee. The card machine turns round and asks, in big friendly letters, if you would like to add a tip of twenty, twenty-five or thirty per cent. For a coffee. That someone just handed to you across a counter.\n\nThe coffee maker smiles. The queue behind you all sighs at the same time."
     ),
     "options": [
         {
@@ -31,11 +29,11 @@ EVENT = {
         {
             "label": "Select 'No tip' and meet their eyes",
             "description": "Brave. Possibly regrettable.",
-            "critical_success": "The barista nods, completely unbothered, and you realise nobody was ever judging you at all. You leave feeling free.",
+            "critical_success": "The barista does not mind at all, and you realise nobody was ever judging you. You leave feeling free.",
             "success": "You tap 'No tip' and say thank you with a smile. Nobody minds, and your coffee is fine.",
-            "mild_success": "You feel their eyes in your back all the way to the door, but it's your money, and you keep it.",
+            "mild_success": "You feel their eyes on your back all the way to the door, but it is your money, and you keep it.",
             "mild_failure": "Your coffee comes out a little lukewarm. You decide that this is a coincidence and bravely drink it.",
-            "failure": "The barista sighs so quietly and so loudly that the whole queue hears it. You wear a hat for a week.",
+            "failure": "The barista's sigh is tiny but somehow very loud, and the whole queue hears it. You wear a hat for a week to hide.",
             "critical_failure": "The barista writes a name on your cup that isn't yours, and that name is 'Scrooge'. The whole cafe calls it out.",
             "checks": {"social": 1},
             "effects": {"money": "+XS", "stress": "+S"},
@@ -43,24 +41,24 @@ EVENT = {
         {
             "label": "Pay with cash instead",
             "description": "Machines can't ask you anything if you hold coins.",
-            "critical_success": "You find the exact change in your coat, lay it down with a clink and walk out like a tiny hero.",
-            "success": "You pay in coins and round up a little. The barista is happy, the machine sulks, and you feel dashing.",
+            "critical_success": "You find the exact money in your coat, put it down with a clink and walk out like a tiny hero.",
+            "success": "You pay in coins and add a little extra. The barista is happy, the machine sulks, and you feel very stylish.",
             "mild_success": "It takes a while to count the coppers, but it works. The queue is mostly sympathetic.",
             "mild_failure": "You are forty pence short and the barista waves you off with a kindly, patient smile that hurts.",
-            "failure": "The only cash you have is a note from a different decade. The shop does not take decades.",
+            "failure": "The only cash you have is a very old banknote. The shop does not take old money.",
             "critical_failure": "You drop your entire purse. A coin rolls under the display and a very kind child has to be paid to retrieve it.",
             "checks": {"money": 1},
             "effects": {"money": "-XS", "stress": "+XS"},
         },
         {
             "label": "Make the barista a speech about service",
-            "description": "A conversation about modern wages in the queue.",
+            "description": "A talk about modern pay, in the queue.",
             "critical_success": "The barista agrees passionately, the queue joins in and the owner gives all staff a rise. You are given a free scone.",
             "success": "Your speech starts a friendly chat about how everything costs too much. Everyone leaves feeling understood.",
             "mild_success": "People nod politely and some even listen. You get your coffee, and it is slightly overfilled.",
             "mild_failure": "Your speech goes on a bit. The barista is polite, the queue is not, and the coffee is cold by the end.",
-            "failure": "You lose your thread halfway through and finish by saying 'anyway, thanks'. It is not a rousing finish.",
-            "critical_failure": "The speech goes viral in the worst way: a bystander films it. You are now the Person Who Spoke About Tips.",
+            "failure": "You forget what you were saying halfway through and finish with 'anyway, thanks'. It is not an exciting ending.",
+            "critical_failure": "Someone films your speech and it spreads online in the worst way. You are now the Person Who Spoke About Tips.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+S"},
             "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},

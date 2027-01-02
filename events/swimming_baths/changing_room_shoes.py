@@ -83,7 +83,7 @@ EVENT = {
         {
             "label": "Go home barefoot",
             "description": "It's good for the soles.",
-            "critical_success": "The walk is so bracing that you feel wonderful, and you find a pound at every kerb.",
+            "critical_success": "The walk is so fresh that you feel wonderful, and you find a pound at every kerb.",
             "success": "A healthy, tingling stroll.",
             "mild_success": "Only a little gravel.",
             "mild_failure": "The pavement is freezing.",

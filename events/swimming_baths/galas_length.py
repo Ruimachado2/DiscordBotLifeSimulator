@@ -13,12 +13,12 @@ EVENT = {
     "options": [
         {
             "label": "Swim all forty",
-            "description": "You've been volunteered. Commit.",
+            "description": "You've been volunteered. Do it properly.",
             "critical_success": "You do sixty without noticing. The crowd chants and the roof fund overflows.",
             "success": "Forty lengths, job done, and you feel like a dolphin with a certificate.",
             "mild_success": "You manage twenty-six and count the rest generously.",
             "mild_failure": "Cramp at length twelve. You're towed in with a long pole.",
-            "failure": "You do four, very slowly, and the clipboard woman writes something sharp.",
+            "failure": "You do four, very slowly, and the clipboard woman writes something rude.",
             "critical_failure": "You swim the whole thing in the wrong lane and none of it counts.",
             "checks": {
                 "fitness": 1,
@@ -108,9 +108,9 @@ EVENT = {
             "conditions": {"flags": ["member_frogs"]},
             "critical_success": "Two hundred frogs do a length each. The roof fund can't count that high, and they name the shallow end after you.",
             "success": "The frogs do your forty between them without drawing breath.",
-            "mild_success": "They manage thirty-odd, stopping to discuss each one.",
+            "mild_success": "They manage about thirty, stopping to discuss each one.",
             "mild_failure": "The clipboard woman won't count anything under a foot long.",
-            "failure": "The chlorine disagrees with them and you're left doing the apologising.",
+            "failure": "The chlorine makes them ill and you're left doing the apologising.",
             "critical_failure": "They get into the filter. The sponsored swim becomes a sponsored rescue.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},

@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Ask a favour while he's here",
             "description": "Now or never.",
-            "critical_success": "He grants it with a flourish: your lawn is declared off limits for goose business.",
+            "critical_success": "He grants it grandly: geese are no longer allowed to do business on your lawn.",
             "success": "He will look into it, and, astonishingly, does.",
             "mild_success": "He grants half a favour.",
             "mild_failure": "He says favours are asked on alternate Fridays.",

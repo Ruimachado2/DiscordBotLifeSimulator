@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "werewolf_dog_respect",
-    "title": "A New Pecking Order",
+    "title": "A New Leader",
     "description": "{pet} has been watching you since the change. This morning they brought you their favourite toy, laid it at your feet and rolled over.",
     "forms": ["werewolf"],
     "weight": 3,
@@ -20,7 +20,7 @@ EVENT = {
             "mild_failure": "{pet} has second thoughts when you ask them to sit.",
             "mild_success": "A pleasant day of being looked up to.",
             "success": "You're obeyed for the first time ever.",
-            "critical_success": "{pet} recruits every animal on the street. You have a following.",
+            "critical_success": "{pet} brings every animal on the street to join you. You have followers.",
             "checks": {
                 "health": 1,
             },

@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Ear of Puddle FM",
-    "description": "You **studied the recording** and did yourself proud on the biscuit competition. Now Puddle FM wants your ears again: a mystery squeak has been playing all morning.",
+    "description": "You **studied the recording** and did very well in the biscuit competition. Now Puddle FM wants your ears again: a mystery squeak has been playing all morning.",
     "options": [
         {
             "label": "Study this one too",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Offer to make sounds",
             "description": "Join the programme",
-            "critical_success": "Your mystery noises are so fiendish that listeners adore you and the station pays per squeak.",
+            "critical_success": "Your mystery noises are so tricky that listeners adore you and the station pays per squeak.",
             "success": "You're a hit, rustling and clinking for a modest fee.",
             "mild_success": "Your noises are good but everyone guesses 'spoon'.",
             "mild_failure": "Your rustle sounds exactly like you saying 'rustle'.",

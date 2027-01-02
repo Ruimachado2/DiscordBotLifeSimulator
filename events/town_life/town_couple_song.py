@@ -4,7 +4,7 @@ EVENT = {
     "id": "town_couple_song",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "A Song for the Beloved",
-    "description": "{couple_a} means to serenade {couple_b} tonight and needs an accompanist. You're holding a kazoo before you can object.",
+    "description": "{couple_a} wants to sing a love song to {couple_b} tonight and needs someone to play along. You're holding a kazoo before you can object.",
     "conditions": {"town": {"couple": {"min": 1}}},
     "options": [
         {

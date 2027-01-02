@@ -6,12 +6,7 @@ EVENT = {
     "conditions": {"partner": ["dating", "married"]},
     "title": "The Flat-Pack Wardrobe",
     "description": (
-        "You and {partner} are building a flat-pack wardrobe together. The "
-        "instructions are wordless drawings of a smiling cartoon person. "
-        "By page four, the cartoon person is no longer smiling.\n\n"
-        "There are 340 pieces, one Allen key, and a single screw left over "
-        "that nobody can explain. {partner} is holding the screw like a "
-        "grudge."
+        "You and {partner} are building a flat-pack wardrobe together. The instructions are pictures with no words, showing a smiling cartoon person. By page four, the cartoon person is no longer smiling.\n\nThere are 340 pieces, one little metal key for the screws, and a single screw left over that nobody can explain. {partner} is holding the screw and looking very cross about it."
     ),
     "options": [
         {
@@ -39,7 +34,7 @@ EVENT = {
         },
         {
             "label": "Use the big power drill",
-            "description": "Why use an Allen key when you have power?",
+            "description": "Why use a tiny key when you have power?",
             "critical_success": "You drill the whole wardrobe together in ten minutes flat. {partner} gives you a round of applause and a cold beer.",
             "success": "The drill makes short work of it. A few extra holes, but it's standing. {partner} is impressed.",
             "mild_success": "It's standing, more or less. There's a hole through the wall into next door's bathroom, but it's small.",

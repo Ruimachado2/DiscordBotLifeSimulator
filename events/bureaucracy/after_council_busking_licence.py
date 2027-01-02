@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Write it up properly",
             "description": "A polite paper on whistling",
-            "critical_success": "The clerk says it's the best thing on her desk in years and drafts the exemption herself.",
+            "critical_success": "The clerk says it's the best thing on her desk in years and writes a special rule to allow whistling herself.",
             "success": "Your paper is accepted and whistlers send biscuits.",
             "mild_success": "It's accepted for whistling on weekdays.",
             "mild_failure": "It's filed under 'kettles'.",
@@ -67,7 +67,7 @@ EVENT = {
             "critical_success": "The whistlers respect your purity and form their own movement, naming you patron.",
             "success": "They nod and go off to practise their arguments.",
             "mild_success": "They leave, whistling something pointed.",
-            "mild_failure": "They call you a turncoat in a high C.",
+            "mild_failure": "They call you a traitor, on a very high note.",
             "failure": "They whistle under your window all night.",
             "critical_failure": "They report your humming out of spite, and you're fined.",
             "effects": {"stress": "-S"},

@@ -22,8 +22,8 @@ EVENT = {
         {
             "label": "Take them tea",
             "description": "It's cold out there.",
-            "critical_success": "By the third pot they're laughing with you, and somebody starts taking the petition apart for a fire lighter.",
-            "success": "They thaw, and agree the fence can stay if it's painted.",
+            "critical_success": "By the third pot they're laughing with you, and somebody starts tearing up the petition to light a fire.",
+            "success": "They become friendlier, and agree the fence can stay if it's painted.",
             "mild_success": "They drink the tea and keep frowning.",
             "mild_failure": "Someone says there's too much milk.",
             "failure": "The tray goes over the chairman.",
@@ -41,8 +41,8 @@ EVENT = {
         },
         {
             "label": "Lower the fence",
-            "description": "A saw and some humility.",
-            "critical_success": "A neat job. You sell the offcuts for a tidy sum and the committee disbands.",
+            "description": "A saw, and admitting you were wrong.",
+            "critical_success": "A neat job. You sell the leftover wood for a tidy sum and the committee disbands.",
             "success": "The committee packs up its chairs.",
             "mild_success": "It's a bit wobbly now, but acceptable.",
             "mild_failure": "You cut it unevenly and they debate that instead.",

@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Fill in the form",
-            "description": "Play it straight.",
+            "description": "Do it properly.",
             "critical_success": "Your answers are so neat that he grants you a licence, and it turns out licensed shouters get paid.",
             "success": "All in order. The form is stamped and filed.",
             "mild_success": "Accepted, with a warning about your volume on Sundays.",
@@ -52,9 +52,9 @@ EVENT = {
             "label": "Shout at the form",
             "description": "See what happens.",
             "critical_success": "The form folds itself into a neat boat and sails off. He is too impressed to argue.",
-            "success": "It flutters out of his hand and he calls it a day.",
+            "success": "It flutters out of his hand and he gives up for the day.",
             "mild_success": "It curls at one corner. He leaves in a hurry.",
-            "mild_failure": "The form is made of sterner stuff.",
+            "mild_failure": "The form is tougher than that.",
             "failure": "His glasses fall off and he writes that down.",
             "critical_failure": "Every filing cabinet in the town hall springs open, and they know it was you.",
             "effects": {"happiness": "+M"},

@@ -9,7 +9,7 @@ EVENT = {
     },
     "weight": 4,
     "title": "The Theory Test",
-    "description": "The booklet of road rules is as thick as a sandwich, and your test is on Friday. So is the practical, by some miracle of booking.",
+    "description": "The booklet of road rules is as thick as a sandwich, and your test is on Friday. So is the driving test, thanks to a very lucky booking.",
     "options": [
         {
             "label": "Revise all week",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Get Mum to test you",
             "description": "Over supper.",
-            "critical_success": "Mum turns out to know every page and you sail through.",
+            "critical_success": "Mum turns out to know every page and you pass easily.",
             "success": "You pass both, and Mum takes the credit.",
             "mild_success": "You pass, after many suppers.",
             "mild_failure": "You and Mum disagree about box junctions, and she was wrong.",
@@ -56,7 +56,7 @@ EVENT = {
             "label": "Trust your instincts",
             "description": "You've seen cars.",
             "critical_success": "Every guess is right. Nobody can explain it.",
-            "success": "You pass on pure nerve.",
+            "success": "You pass just by being brave.",
             "mild_success": "You pass, and frankly shouldn't have.",
             "mild_failure": "You fail quickly.",
             "failure": "You fail both.",
@@ -86,7 +86,7 @@ EVENT = {
             "money_lost": {
                 "mild_failure": "-XS",
             },
-            "failure": "It pours.",
+            "failure": "It rains very hard.",
             "critical_failure": "You trip over the booklet on the way out.",
             "effects": {
                 "fitness": "+M",

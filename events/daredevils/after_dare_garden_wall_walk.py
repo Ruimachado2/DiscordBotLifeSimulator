@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Slow bicycle race",
             "description": "Last over the line wins.",
-            "critical_success": "You take nine minutes to go ten feet, without touching down once, and collect the purse.",
+            "critical_success": "You take nine minutes to go ten feet, without touching down once, and collect the prize money.",
             "success": "A magnificent crawl. You come first by coming last.",
             "mild_success": "You wobble into a respectable third.",
             "mild_failure": "You're disqualified for briefly speeding.",

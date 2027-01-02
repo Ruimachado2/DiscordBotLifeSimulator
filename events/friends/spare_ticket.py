@@ -17,13 +17,13 @@ EVENT = {
     "options": [
         {
             "label": "Pick the one who loves the band most",
-            "description": "Fair and fan-based.",
+            "description": "Fair: the biggest fan gets it.",
             "critical_success": "Your friend cries when they get it, and the other two respect the logic. You have never felt so wise and so loved.",
             "success": "The big fan is overjoyed. The other two grumble, then admit it was fair.",
             "mild_success": "It goes to the biggest fan. The others pretend not to mind and are sulky for an afternoon.",
             "mild_failure": "The fan turns out to know only one song. The other two know that and say so.",
             "failure": "Your pick is revealed as a fan of a different band. They bring a banner for the wrong act.",
-            "critical_failure": "Your pick brings a megaphone. You are all asked to leave before the support act.",
+            "critical_failure": "Your pick brings a megaphone. You are all asked to leave before the first band has even finished setting up.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
@@ -54,9 +54,9 @@ EVENT = {
             "critical_success": "A very happy stranger pays double and also buys you a drink. Your friends thank you for staying out of it, and for the pizza.",
             "success": "You sell at a fair price. The money pays for a nice night in, and nobody is cross.",
             "mild_success": "A tidy sale, and a short sulk from one friend who feels left out.",
-            "mild_failure": "The buyer haggles you down to a fiver and a packet of mints.",
+            "mild_failure": "The buyer argues the price down to a fiver and a packet of mints.",
             "failure": "The 'stranger' is a friend of a friend and everyone knows by teatime. You are the story.",
-            "critical_failure": "The ticket turns out to be for the wrong date. You have sold a stranger a very expensive paperweight.",
+            "critical_failure": "The ticket turns out to be for the wrong date. You have sold a stranger a very expensive piece of paper.",
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "+S", "social": "-S"},
             "money_gained": {"mild_failure": 5},

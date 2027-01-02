@@ -14,10 +14,11 @@ EVENT = {
     "after": {"event": "path_fork", "option": "crime", "in_days": [2, 5]},
     "conditions": {"flags": ["path_crime"]},
     "title": "A Lorry Of Garden Gnomes",
-    "description": "Forty gnomes have **come into your possession**. One of them is looking at you.",
+    "description": "Forty garden gnomes have **ended up with you**. They are stolen. One of them is looking at you.",
     "options": [
         {
-            "label": "Sell them at the car boot",
+            "label": "Sell them from your car",
+            "key": "sell_them_at_the_car_boot",
             "description": "Quick.",
             "critical_success": "A collector buys the lot and asks for more.",
             "success": "They're gone by ten.",
@@ -50,7 +51,7 @@ EVENT = {
             "success": "A clean break, and a good night's sleep.",
             "mild_success": "They let you go, sulkily.",
             "mild_failure": "You leave, but forget your coat and have to go back.",
-            "failure": "Leaving takes four meetings.",
+            "failure": "It takes four meetings before you're allowed to leave.",
             "critical_failure": "They take it badly and follow you about for a week.",
             "choice_sets": {"flags": ["-path_crime"]},
             "effects": {"stress": "-M"},

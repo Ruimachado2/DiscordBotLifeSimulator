@@ -24,12 +24,12 @@ EVENT = {
         "adult",
     ],
     "title": "The Luck Runs On",
-    "description": "Ever since you wore the museum's **LUCKY (UNVERIFIED) tooth**, you have had the strong impression that it verified something: that it isn't. The bad luck seems to have come home with you.",
+    "description": "Since you wore the museum's **LUCKY (UNVERIFIED) tooth**, which means nobody has checked that it is lucky, you have had the strong feeling that somebody should have. The bad luck seems to have come home with you.",
     "options": [
         {
             "label": "Ask the museum to take it off you",
             "description": "Surely there is a form for bad luck.",
-            "critical_success": "The handling desk performs a small, solemn stamping, and you feel luck flood back. They even give you a voucher.",
+            "critical_success": "The woman at the museum desk stamps something very seriously, and you feel your luck flood back. They even give you a voucher.",
             "success": "A stamp, a signature and you are declared ordinary.",
             "mild_success": "They remove most of it and keep a copy on file.",
             "mild_failure": "The form has a mistake and you must start again.",
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Stay in bed until it passes",
             "description": "Nothing can trip you in bed.",
-            "critical_success": "You sleep magnificently and wake up fresh as paint, luck restored.",
+            "critical_success": "You sleep wonderfully and wake up feeling fresh, and your luck is back.",
             "success": "A safe, snug day.",
             "mild_success": "Safe, apart from one spilt cocoa.",
             "mild_failure": "The bed makes a noise you don't like.",

@@ -43,7 +43,7 @@ EVENT = {
         },
     ],
     "once": True,
-    "description": "You've bought a ticket like everybody else. You could find the bit of wall where you used to hang with your eyes shut.\n\nThe duchess is looking straight ahead, as she's meant to. But her fan is shaking.",
+    "description": "You've bought a ticket like everybody else. You could find the place on the wall where you used to hang with your eyes shut.\n\nThe duchess is looking straight ahead, as she's meant to. But her fan is shaking.",
     "options": [
         {
             "label": "Tell her the news from outside",
@@ -64,7 +64,7 @@ EVENT = {
             "key": "stand_in_front_of_the_pale_square",
             "description": "It's a good wall.",
             "critical_success": "You stand so well that a crowd gathers. Then you walk off, and they *clap*.",
-            "success": "It's odd how small it was, and how much there was in it.",
+            "success": "It's strange how small your place was, and how much happened in it.",
             "mild_success": "You stand very straight for a bit. It does your back good.",
             "mild_failure": "You catch yourself holding in your stomach.",
             "failure": "Two people walk round you to read the label, and are disappointed.",
@@ -80,7 +80,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "He's still up there in your place, with his shoulders down. It's odd how small it was, and how much there was in it.",
+                    "success": "He's still up there in your place, with his shoulders down. It's strange how small your place was, and how much happened in it.",
                     "failure": "Two people walk round you to read his label, and are delighted with him.",
                 }
             ],
@@ -92,7 +92,7 @@ EVENT = {
             "label": "Check on the lemon",
             "description": "You never said goodbye.",
             "critical_success": "The label's been changed. It says 'Lemon, Contented'. Nobody on the staff remembers doing it.",
-            "success": "You could swear it has turned its good side towards the bench where you sit.",
+            "success": "You're almost sure it has turned its good side towards the bench where you sit.",
             "mild_success": "It's still there, still half, still cross. That's something.",
             "mild_failure": "It won't look at you.",
             "failure": "It's been lent to a museum in Belgium. You feel worse about this than you expected.",

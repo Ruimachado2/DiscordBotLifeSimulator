@@ -16,7 +16,7 @@ EVENT = {
             "mild_success": "It slumps a little but tastes right.",
             "mild_failure": "The jelly hasn't set.",
             "failure": "You drop it on the step.",
-            "critical_failure": "It gives the whole club a funny afternoon, and not the laughing kind.",
+            "critical_failure": "It makes the whole club very ill that afternoon.",
             "effects": {
                 "social": "+L",
                 "happiness": "+M",
@@ -33,12 +33,12 @@ EVENT = {
         {
             "label": "Bring a shop one in your own dish",
             "description": "Who's to know?",
-            "critical_success": "It goes down so well that you win the monthly prize money.",
+            "critical_success": "Everyone likes it so much that you win the monthly prize money.",
             "success": "Nobody suspects a thing.",
             "mild_success": "One member raises an eyebrow and says nothing.",
             "mild_failure": "There's a label stuck to the bottom of the dish.",
             "failure": "They have the same one at home and say so.",
-            "critical_failure": "You are struck from the list in indelible ink.",
+            "critical_failure": "You are crossed off the list in ink that can't be rubbed out.",
             "effects": {
                 "social": "+M",
                 "money": "-XS",
@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "You manage one and a half of everything.",
             "mild_failure": "The bread and butter pudding defeats you.",
             "failure": "You spend the night upright in a chair.",
-            "critical_failure": "Something in the seventh pudding disagrees with you violently.",
+            "critical_failure": "Something in the seventh pudding makes you very, very ill.",
             "effects": {
                 "happiness": "+L",
             },
@@ -79,7 +79,7 @@ EVENT = {
             "label": "Stay on the waiting list",
             "description": "There's dignity in it.",
             "critical_success": "The list moves for a happy reason, for once: a member runs off to get married and leaves you her best pudding basin.",
-            "success": "A member sends you the leftovers to keep you keen.",
+            "success": "A member sends you the leftovers to keep you interested.",
             "mild_success": "You move from fourth to third.",
             "mild_failure": "Nothing moves.",
             "failure": "You slip down a place, for reasons nobody will explain.",

@@ -45,7 +45,7 @@ EVENT = {
             "success": "You finish together, red and proud.",
             "mild_success": "You manage six kilometres and meet them at the end.",
             "mild_failure": "You slow them down and the watch complains.",
-            "failure": "A stitch at kilometre one, and a long walk.",
+            "failure": "A sharp pain in your side at kilometre one, and a long walk.",
             "critical_failure": "You go the wrong way and they spend their race looking for you.",
             "effects": {"fitness": "+M", "health": "+S"},
             "failure_effects": {"health": -15},

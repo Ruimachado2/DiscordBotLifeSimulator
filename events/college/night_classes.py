@@ -3,7 +3,7 @@
 EVENT = {
     "id": "college_night_classes",
     "title": "Night Classes",
-    "description": "You've moved to the evening timetable. The lecturer draws the blinds, takes one look at you and smiles with very familiar teeth.",
+    "description": "You've changed to evening classes. The lecturer closes the blinds, takes one look at you and smiles with very familiar teeth.",
     "forms": ["vampire"],
     "weight": 3,
     "conditions": {
@@ -12,9 +12,9 @@ EVENT = {
     "options": [
         {
             "label": "Sit at the front",
-            "description": "Professional courtesy.",
+            "description": "Be polite, one to another.",
             "critical_failure": "You're made to demonstrate on the board, as the diagram.",
-            "failure": "They set you three hundred years of back reading.",
+            "failure": "They give you three hundred years of old reading to catch up on.",
             "mild_failure": "They keep calling you 'young one'.",
             "mild_success": "A useful lecture.",
             "success": "You're top of the class by midnight.",
@@ -32,7 +32,7 @@ EVENT = {
         },
         {
             "label": "Join the after-class society",
-            "description": "They meet at three.",
+            "description": "They meet at three in the morning.",
             "critical_failure": "It's a choir. It's a very long choir.",
             "failure": "You're treasurer before you can leave.",
             "mild_failure": "The drinks are tomato juice.",

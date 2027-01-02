@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Race him",
             "description": "Gadget against man",
-            "critical_success": "You build a new sensor overnight and it beats him by a whisker. A rival shop buys the design at once.",
+            "critical_success": "You build a new sensor overnight and it only just beats him. A rival shop buys the design at once.",
             "success": "A fine contest and a narrow win. There's a small bet in it for you.",
             "mild_success": "A dead heat. You shake hands.",
             "mild_failure": "Dave wins easily. He knows who's buying coupons.",

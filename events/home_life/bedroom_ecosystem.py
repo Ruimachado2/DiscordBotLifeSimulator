@@ -22,7 +22,7 @@ EVENT = {
             "label": "Venture under the bed",
             "description": "That's where the problem starts.",
             "critical_success": "Under the bed you find £40, your old games console and a lost civilisation of dust bunnies who crown you their ruler and tidy up for you.",
-            "success": "You find the source of the smell (a sandwich from Easter) and emerge victorious with a full bin bag.",
+            "success": "You find the source of the smell (a sandwich from Easter) and come out a winner, with a full bin bag.",
             "mild_success": "You find half the mess and a lot of odd socks. You lose one shoe in there, but it's progress.",
             "mild_failure": "You get stuck under the bed for an hour. Your mum leaves your tea on the carpet next to your feet.",
             "failure": "Something under the bed bites you. The doctor isn't sure what. Neither is anyone.",

@@ -53,7 +53,7 @@ EVENT = {
             "failure": "The bath overflows into the wrong room.",
             "mild_failure": "Slow going.",
             "mild_success": "A steady supply and a dying fire.",
-            "success": "A well run pond brigade.",
+            "success": "The frogs make a very good fire team.",
             "critical_success": "They're so pleased with the bath that they'd do anything for you.",
             "checks": {
                 "intelligence": 1,

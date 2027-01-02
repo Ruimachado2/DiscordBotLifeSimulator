@@ -11,20 +11,16 @@ EVENT = {
     "conditions": {"partner": "single"},
     "title": "The Waiter's Specials",
     "description": (
-        "You've finally got a date at a nice restaurant. Your waiter arrives "
-        "to read the specials. He has been heartbroken, recently, and the "
-        "specials are now a three-act poem.\n\n"
-        "Tonight's soup is 'the colour of a closed door'. Your date is "
-        "gripping the menu like a rail on a ferry."
+        "You've finally got a date at a nice restaurant. Your waiter arrives to read the specials. He has been heartbroken, recently, and the specials are now a three-act poem.\n\nTonight's soup is 'the colour of a closed door'. Your date is holding the menu very tightly."
     ),
     "options": [
         {
             "label": "Order the soup",
-            "description": "Get stuck in. Closed door and all.",
+            "description": "Go for it. Closed door and all.",
             "critical_success": "The soup is the best you've ever tasted. The waiter weeps with gratitude and your date is charmed by your bravery and your appetite.",
             "success": "The soup is lovely, and so is your date's reaction. You both end up telling the waiter he's doing very well.",
-            "mild_success": "The soup is mostly fine. A little sad on the finish, but fine.",
-            "mild_failure": "The soup is cold and mournful. Your date asks if that's normal. It isn't.",
+            "mild_success": "The soup is mostly fine. A bit sad at the end, but fine.",
+            "mild_failure": "The soup is cold and sad. Your date asks if that's normal. It isn't.",
             "failure": "The soup comes with a small, damp, handwritten sonnet. Your date reads it aloud. It is about you.",
             "critical_failure": "The waiter sits at your table and cries into your soup while your date quietly leaves through the kitchen.",
             "checks": {"health": 1, "social": 1},
@@ -39,7 +35,7 @@ EVENT = {
             "success": "You listen to the waiter's whole story. Your date is impressed and the dessert is on the house.",
             "mild_success": "The waiter feels a bit better and your date thinks you're sweet. The starters are cold.",
             "mild_failure": "The waiter gets so cheerful he shows you eleven photographs. The date is half over.",
-            "failure": "You say something clumsy about 'plenty more fish', and the waiter fetches a fish tank to prove a point.",
+            "failure": "You say something clumsy about 'plenty more fish in the sea', and the waiter fetches a fish tank to prove a point.",
             "critical_failure": "The waiter breaks down completely and the manager asks you to leave. The date follows, six paces behind.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},

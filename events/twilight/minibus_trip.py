@@ -16,7 +16,7 @@ EVENT = {
         "in_days": [5, 12],
     },
     "title": "The Minibus",
-    "description": "The date you set at the slide show has arrived, and so has the minibus. It has one working door. The over-seventies are aboard with flasks, including several who only came last time to fold their arms. Someone has to decide where it goes.",
+    "description": "The date you set at the slide show has arrived, and so has the minibus. It has one working door. The over-seventies are on board with flasks, including several who only came last time to look unimpressed. Someone has to decide where it goes.",
     "options": [
         {
             "label": "To the sea, all of it",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_success": "The whole bus sings in four parts. The driver weeps and won't take any money.",
             "success": "A very good singalong. Nobody notices the journey.",
             "mild_success": "One song, twelve times.",
-            "mild_failure": "Two factions sing two different songs, loudly, for an hour.",
+            "mild_failure": "Two groups sing two different songs, loudly, for an hour.",
             "failure": "The driver puts you off at a lay-by until you stop.",
             "critical_failure": "A high note shatters the working door's window.",
             "checks": {"social": 1},
@@ -63,7 +63,7 @@ EVENT = {
             "description": "Someone sensible should.",
             "critical_success": "You get the best view, first off at every stop, and the last slice of cake.",
             "success": "A peaceful ride with a good cup of tea.",
-            "mild_success": "A draughty ride, but the tea holds up.",
+            "mild_success": "A cold, windy ride, but the tea is still good.",
             "mild_failure": "You're shut in the door twice.",
             "failure": "Your flask empties itself into your lap on a bend.",
             "critical_failure": "The door opens on a hill and your sandwiches leave for good.",

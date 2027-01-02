@@ -21,7 +21,7 @@ EVENT = {
         "adult",
     ],
     "title": "Launch Day",
-    "description": "Your **care parcel to the training base** arrived, and your barbecue has stuck at its studies. A second letter has come from the space agency. It launches on Friday, and it has asked for you to do the countdown.",
+    "description": "Your **care parcel to the training base** arrived, and your barbecue has carried on with its studies. A second letter has come from the space agency. It goes into space on Friday, and it has asked for you to do the countdown.",
     "options": [
         {
             "label": "Do the countdown",
@@ -54,7 +54,7 @@ EVENT = {
             "critical_success": "There isn't, but they make you Honorary Ground Crew and hand you a fine jacket.",
             "success": "They let you sit in the seat before launch, which is nearly as good.",
             "mild_success": "You get a sticker and a very polite no.",
-            "mild_failure": "The medical stops at your knees.",
+            "mild_failure": "You fail the health check because of your knees.",
             "failure": "You're found hiding in the sausage locker.",
             "critical_failure": "You press something while asking. The launch is a day late and the agency sends an invoice.",
             "effects": {"happiness": "+M", "intelligence": "+S"},

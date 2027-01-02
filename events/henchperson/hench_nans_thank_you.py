@@ -56,8 +56,8 @@ EVENT = {
             "description": "It would be rude not to.",
             "critical_success": "A carriage clock, and behind the back panel, Nan's emergency savings with a note: 'For looking after my little one.'",
             "success": "A very nice clock. {hench} beams every time it chimes.",
-            "mild_success": "A clock that only chimes at three in the morning. It's the thought.",
-            "mild_failure": "An egg timer and half a lighthouse cake, past its best.",
+            "mild_success": "A clock that only chimes at three in the morning. Still, it was a kind thought.",
+            "mild_failure": "An egg timer and half a lighthouse cake, no longer fresh.",
             "failure": "The cuckoo comes out at speed and gets you in the eye.",
             "critical_failure": "It's a metronome and it cannot be stopped. Nobody sleeps.",
             "effects": {
@@ -101,7 +101,7 @@ EVENT = {
             "mild_success": "{hench} takes it, a little hurt on Nan's behalf.",
             "mild_failure": "{hench} says Nan will ask. Nan asks.",
             "failure": "{hench} thinks you didn't like it, and tells Nan.",
-            "critical_failure": "Nan rings. You will not be forgetting what she called you.",
+            "critical_failure": "Nan rings. You will never forget what she called you.",
             "checks": {
                 "social": 1,
             },

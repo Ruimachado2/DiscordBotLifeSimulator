@@ -38,7 +38,7 @@ EVENT = {
             "critical_success": "It returns with a coin in its beak, then another.",
             "success": "You settle on two buttons a week.",
             "mild_success": "It adds one crumb and calls that final.",
-            "mild_failure": "It goes to view other hat stands, pointedly.",
+            "mild_failure": "It goes to look at other hat stands, making sure you notice.",
             "failure": "It reports you to a gathering on the roof.",
             "critical_failure": "A rent strike. The whole gutter joins in and you pay to have it cleaned.",
             "checks": {"intelligence": 1},

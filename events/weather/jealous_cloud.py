@@ -23,10 +23,9 @@ EVENT = {
         {
             "label": "Invent an even grander one",
             "description": "Field Marshal of the Upper Damp.",
-            "critical_success": "It is so overcome that it brings you three days of perfect "
-            "sunshine and keeps the others away.",
+            "critical_success": "It is so happy that it brings you three days of perfect sunshine and keeps the other clouds away.",
             "success": "It puffs up, bows and floats off to tell the others.",
-            "mild_success": "It takes the title under protest.",
+            "mild_success": "It takes the title, but complains.",
             "mild_failure": "It asks what a Field Marshal does. You don't know.",
             "failure": "The first cloud hears, and it pours.",
             "critical_failure": "Now there are five of them in the garden, all waiting.",
@@ -50,9 +49,8 @@ EVENT = {
         },
         {
             "label": "Stay indoors until it's over",
-            "description": "Sulks blow over.",
-            "critical_success": "It gets bored in ten minutes and leaves you a rainbow by way of "
-            "apology.",
+            "description": "It will calm down in the end.",
+            "critical_success": "It gets bored in ten minutes and leaves you a rainbow to say sorry.",
             "success": "It drifts off before lunch.",
             "mild_success": "It drizzles at the letterbox, then goes.",
             "mild_failure": "Your washing stays out.",

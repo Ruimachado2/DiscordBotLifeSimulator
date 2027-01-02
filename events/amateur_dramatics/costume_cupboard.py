@@ -13,13 +13,13 @@ EVENT = {
         "adult",
     ],
     "title": "The Costume Cupboard",
-    "description": "You're sent to find a Victorian frock coat. The cupboard is much deeper than the building it's in.",
+    "description": "You're sent to find a long Victorian coat. The cupboard is much deeper than the building it's in.",
     "options": [
         {
             "label": "Go all the way in",
-            "description": "Past the togas.",
+            "description": "Past the Roman robes.",
             "critical_success": "At the very back hangs a coat that fits you perfectly, with money in the pocket and your initials in the lining.",
-            "success": "You emerge with a magnificent coat and only a small amount of moth.",
+            "success": "You come out with a magnificent coat and only a few moth holes.",
             "mild_success": "You find a coat. It has one sleeve.",
             "mild_failure": "You come out three hours later with a bee costume.",
             "failure": "You're lost among the pirate trousers until someone calls your name.",
@@ -58,7 +58,7 @@ EVENT = {
             "critical_success": "It's the coat of a great actor long gone, and you play far above yourself in it.",
             "success": "It'll do nicely.",
             "mild_success": "It's a dressing gown, worn with confidence.",
-            "mild_failure": "It's itchy beyond reason.",
+            "mild_failure": "It's terribly itchy.",
             "failure": "It's still got a wasp in.",
             "critical_failure": "It splits up the back in the middle of the proposal scene.",
             "effects": {
@@ -69,9 +69,9 @@ EVENT = {
         },
         {
             "label": "Sew your own",
-            "description": "Curtains have served before.",
+            "description": "Curtains have worked before.",
             "critical_success": "A costume designer from a proper theatre asks for your number.",
-            "success": "It looks a treat and only slightly like curtains.",
+            "success": "It looks lovely and only a little like curtains.",
             "mild_success": "It looks like curtains, on purpose.",
             "mild_failure": "You sew the sleeve shut.",
             "failure": "They were the hall's only curtains, and they'd like new ones.",

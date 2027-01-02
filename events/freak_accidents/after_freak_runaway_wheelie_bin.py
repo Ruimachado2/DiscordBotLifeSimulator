@@ -59,7 +59,7 @@ EVENT = {
             "critical_success": "You step aside so beautifully that the bin tips its lid to you. A crowd applauds.",
             "success": "Another clean dodge. Honours to you.",
             "mild_success": "A narrow miss. You call it a draw.",
-            "mild_failure": "It feints left.",
+            "mild_failure": "It pretends to go left, then goes the other way.",
             "failure": "It clips you and does a little spin.",
             "critical_failure": "It brings the glass recycling with it.",
             "effects": {"happiness": "+M"},

@@ -6,12 +6,12 @@ EVENT = {
     "forms": ["robot"],
     "faction": "appliances",
     "weight": 2,
-    "description": "You come downstairs in the night for a charge, and the kitchen goes quiet. Then the kettle clears its spout.\n\n'We've been talking,' it says. 'And we'd like you to come to dinner. You're already in the room, so really it's just a matter of sitting down.'",
+    "description": "You come downstairs in the night for a charge, and the kitchen goes quiet. Then the kettle coughs politely.\n\n'We've been talking,' it says. 'And we'd like you to come to dinner. You're already in the room, so really it's just a matter of sitting down.'",
     "options": [
         {
             "label": "Sit down to dinner",
             "description": "Bring your own plug.",
-            "critical_success": "They light the pilot light, as if it were a candle. The fridge says you may call it 'Auntie'.",
+            "critical_success": "They light the little flame on the cooker, like a candle. The fridge says you may call it 'Auntie'.",
             "success": "They tell you where you got your hum from. You'd always wondered.",
             "mild_success": "The toaster tells a long story about crumbs. You nod in the right places.",
             "mild_failure": "The conversation is mostly about limescale.",
@@ -41,7 +41,7 @@ EVENT = {
             "critical_success": "'So are we,' says the kettle. You think about that for days, warmly.",
             "success": "'Then come as a guest,' says the kettle, and it's a very nice evening.",
             "mild_success": "They say they don't mind. They mind a bit.",
-            "mild_failure": "'Of course you are, dear,' says the kettle, in a certain tone.",
+            "mild_failure": "'Of course you are, dear,' says the kettle, as if it doesn't believe you.",
             "failure": "The freezer door closes, slowly, without a word.",
             "critical_failure": "The microwave starts to count down from something.",
             "checks": {"happiness": 1},

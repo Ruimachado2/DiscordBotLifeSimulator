@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Rename it back with something sweeter",
             "description": "Take the high road. Decorate it.",
-            "critical_success": "You rename it 'Best Partner In The Street'. {partner} reads it from the sofa and goes soft and pink. The neighbours send over a card.",
+            "critical_success": "You rename it 'Best Partner In The Street'. {partner} reads it from the sofa and blushes happily. The neighbours send over a card.",
             "success": "The new name makes {partner} laugh out loud and the dishes are washed within the hour. A truce, with a heart in it.",
             "mild_success": "The new name is sweet enough that {partner} smiles, and ignores the washing up for one more day.",
             "mild_failure": "The new name is a little too sweet and {partner} suspects a trap. You both sit very still.",
@@ -30,7 +30,7 @@ EVENT = {
             "label": "Do the washing up right now",
             "description": "No words. Just a very clean sink.",
             "critical_success": "You scrub every pot, polish the taps and do the cutlery drawer for good measure. {partner} renames the Wi-Fi 'Hero Of The Kitchen' and kisses your cheek.",
-            "success": "The sink is spotless in twenty minutes. {partner} renames the Wi-Fi to something neutral and thanks you gruffly.",
+            "success": "The sink is spotless in twenty minutes. {partner} renames the Wi-Fi to something ordinary and thanks you in a grumpy voice.",
             "mild_success": "You do most of the washing up and leave the roasting tin to soak. The Wi-Fi changes to 'Nearly'.",
             "mild_failure": "You wash up so fast that a plate breaks. The Wi-Fi is renamed 'Now We Need A Plate'.",
             "failure": "You do the washing up, but {partner} points out a mug you missed. The Wi-Fi is now 'The Mug'.",
@@ -42,12 +42,12 @@ EVENT = {
         },
         {
             "label": "Counter-rename it",
-            "description": "Two can play at signal.",
+            "description": "You can change Wi-Fi names too.",
             "critical_success": "Your reply, 'You Left A Sock On The Stairs', is so funny that {partner} laughs till they cry and the war ends in a hug. The street votes it best Wi-Fi in town.",
             "success": "The two of you trade increasingly silly names all evening. By midnight it's 'Love Is A Router' and you have both forgotten what you were cross about.",
-            "mild_success": "The names trade back and forth with some wit. By bedtime you call a draw, and nobody has done the washing up.",
+            "mild_success": "You swap some clever names. By bedtime you agree that nobody has won, and nobody has done the washing up.",
             "mild_failure": "Your counter-name is rude enough that a neighbour comments on it. {partner} is not impressed by the audience.",
-            "failure": "{partner} changes the password to something you can't guess and you can't get online. You sit in the dark with your pride.",
+            "failure": "{partner} changes the password to something you can't guess and you can't get online. You sit in the dark, too proud to ask.",
             "critical_failure": "Your rename gets sent to the entire road, and the neighbour in number nine replies. {partner} takes this as a betrayal.",
             "text_variants": [
                 {

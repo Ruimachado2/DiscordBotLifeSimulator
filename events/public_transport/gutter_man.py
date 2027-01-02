@@ -40,7 +40,7 @@ EVENT = {
             "mild_success": "He follows every other step.",
             "mild_failure": "The crisps drown out your best advice.",
             "failure": "He puts you on hold and forgets for an hour.",
-            "critical_failure": "He falls in the water butt and names you to the whole street.",
+            "critical_failure": "He falls in the rain barrel and shouts your name to the whole street.",
             "effects": {"intelligence": "+S", "social": "+M"},
         },
         {

@@ -62,7 +62,7 @@ EVENT = {
             "label": "Let someone else have it",
             "description": "Be the bigger person, on a smaller lunch.",
             "critical_success": "{cook} sees everything. She slips you a warm jam tart and whispers that you're her favourite.",
-            "success": "{cook} gives you an approving nod and an extra roll. People think you're sound.",
+            "success": "{cook} gives you a nod and an extra bread roll. People think you're a good person.",
             "mild_success": "You get a nod. You can't eat a nod, but it's nice.",
             "mild_failure": "{cook} thinks you've gone off her crumble and is a bit short with you.",
             "failure": "You give it away with a face so tragic that {cook} takes offence.",

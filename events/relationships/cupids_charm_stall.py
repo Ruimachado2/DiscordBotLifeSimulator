@@ -9,11 +9,7 @@ EVENT = {
     "id": "rel_cupids_charm_stall",
     "title": "The Arrow in the Tombola",
     "description": (
-        "At the church fete, between the jam and the second-hand paperbacks, there's a tombola "
-        "with a sign: 'Every ticket wins.' The top prize is a tiny golden arrow, slightly chewed, "
-        "on a bed of cotton wool.\n\n"
-        "'Cupid's,' says the lady running it, as if that were a normal thing to say. 'He left it "
-        "behind. Nobody's ever been able to lose with it.'"
+        "At the church fete, between the jam and the second-hand paperbacks, there's a prize draw with a sign: 'Every ticket wins.' The top prize is a tiny golden arrow, slightly chewed, on a bed of cotton wool.\n\n'Cupid's,' says the lady running it, as if that were a normal thing to say. 'He left it behind. Nobody's ever been able to lose with it.'"
     ),
     "weight": 0.3,
     "conditions": {"flags": ["-item_cupids_charm"]},
@@ -33,13 +29,14 @@ EVENT = {
             "sets": {"flags": ["item_cupids_charm"]},
         },
         {
-            "label": "Charm the tombola lady",
+            "label": "Charm the prize draw lady",
+            "key": "charm_the_tombola_lady",
             "description": "She's the one with the arrow, after all.",
             "critical_success": "She blushes, laughs and hands it over with a wink. 'Go on, then.' The charm is yours.",
             "success": "She likes you. The arrow goes into your pocket, with a small bag of fudge. The charm is yours.",
             "mild_success": "She rolls her eyes and gives it to you, mostly to make you go away. The charm is yours.",
             "mild_failure": "She's flattered, but the arrow is 'for the raffle'. You leave with fudge.",
-            "failure": "She tells you flirting at a tombola is 'not a good look'. People nod.",
+            "failure": "She tells you that flirting at a church stall is 'not a good look'. People nod.",
             "critical_failure": "She turns out to be the vicar's mother. The vicar would like a word. No arrow.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
@@ -54,7 +51,7 @@ EVENT = {
             "mild_success": "You get the arrow, but you also get the cotton wool, stuck to your cardigan. The charm is yours.",
             "mild_failure": "A child spots you and says 'Mum, that person is touching the arrow.' You put it back.",
             "failure": "The lady catches your hand and gives you a long, silent look. You buy a jam to make up for it.",
-            "critical_failure": "You knock over the whole tombola. Ten thousand raffle tickets and a very angry vicar. You are banned from the fete.",
+            "critical_failure": "You knock over the whole stall. Ten thousand raffle tickets and a very angry vicar. You are banned from the fete.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+M"},

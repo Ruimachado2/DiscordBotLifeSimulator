@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["adult", "senior"],
     "once": True,
     "title": "The Chads Have Heard About Brenda",
-    "description": "Winston has been told that you took Brenda's aqua aerobics class. He is standing in the shallow end with every chad there is, each holding a very small noodle.",
+    "description": "Winston has been told that you took Brenda's aqua aerobics class. He is standing in the shallow end with every chad there is, each holding a very small pool noodle.",
     "followup_only": True,
     "after": {
         "event": "swim_brendas_noodle",
@@ -22,9 +22,9 @@ EVENT = {
     "options": [
         {
             "label": "Put them through it",
-            "description": "No leavers.",
-            "critical_success": "They weep at the Jolly Frog, lift you out of the pool shoulder high and name the noodle.",
-            "success": "A magnificent, tidal hour. Bernadette says she felt something.",
+            "description": "Nobody gets to leave.",
+            "critical_success": "They weep at the Jolly Frog, lift you out of the pool on their shoulders and name the noodle.",
+            "success": "A magnificent hour with very big waves. Bernadette says she felt something.",
             "mild_success": "They do it, but so enthusiastically that the pool loses a third of its water.",
             "mild_failure": "They sink. Muscle does that.",
             "failure": "The waves they make wash you into the flip-flops.",
@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "Fine, until she and the noodle have a disagreement.",
             "mild_failure": "She snaps the noodle with her elbow. It was Brenda's.",
             "failure": "She makes you demonstrate everything.",
-            "critical_failure": "Brenda hears that her noodle has passed on again. There are two phone calls.",
+            "critical_failure": "Brenda hears that something has happened to her noodle again. There are two phone calls.",
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

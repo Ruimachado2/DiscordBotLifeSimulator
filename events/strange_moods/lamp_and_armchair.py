@@ -19,13 +19,13 @@ EVENT = {
     "options": [
         {
             "label": "Sit down and catch up",
-            "description": "One cup of tea. For old times.",
+            "description": "One cup of tea. Just like the old days.",
             "critical_success": "A warm, sensible half hour. It tells you where the spare key went, and it's right.",
             "success": "You sit, it creaks, and you feel oddly looked after.",
             "mild_success": "It's just a chair today. A comfortable one.",
             "mild_failure": "You find yourself asking how the footstool is.",
             "failure": "Your visitor walks in while you're mid-sentence.",
-            "critical_failure": "Two hours later the sofa joins in, and you have to open a window and have a word with yourself.",
+            "critical_failure": "Two hours later the sofa joins in, and you have to open a window and tell yourself to stop.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+XS"},
@@ -35,7 +35,7 @@ EVENT = {
             "description": "Kindly. It's been good to you.",
             "critical_success": "It takes it beautifully and gives you the fifty pence it has been keeping.",
             "success": "A last long creak, and then it's a chair.",
-            "mild_success": "It sulks, with a spring.",
+            "mild_success": "It sulks, and pokes you with a spring.",
             "mild_failure": "You talk for three hours about why you no longer talk.",
             "failure": "It tips you forward every time you sit, for a week.",
             "critical_failure": "You cry into a cushion, which starts the whole thing again with the cushion.",
@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Leave it on the pavement",
-            "description": "A clean break.",
+            "description": "End it for good.",
             "critical_success": "A student takes it away, thrilled. You feel light.",
             "success": "It's gone by lunch. You sit on a kitchen chair, which says nothing.",
             "mild_success": "It's still there a week later, looking at the window.",

@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Come clean",
             "description": "It was a different you.",
-            "critical_success": "They're so impressed by your honesty, and by the whole duplicate business, that you're stood lunch all week.",
+            "critical_success": "They're so impressed by your honesty, and by the whole business of the copy, that people buy you lunch all week.",
             "success": "They take it in their stride. This is that sort of town.",
             "mild_success": "Some believe you. Some think you're being modest.",
             "mild_failure": "They feel cheated and want the thanks back.",

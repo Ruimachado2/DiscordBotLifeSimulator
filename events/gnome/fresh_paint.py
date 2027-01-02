@@ -8,7 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Hold a good pose",
-            "description": "It's not as if you've a choice, but there's posing and there's posing.",
+            "description": "It's not as if you've got a choice, but you can pose well or badly.",
             "critical_success": "They paint you a tiny friend on your sleeve, so you won't be lonely. You think about it every night.",
             "success": "Red hat, blue coat, and a smile that's a bit wider than your old one. You feel cheerful to match.",
             "mild_success": "The colours aren't right, but there are lots of them.",

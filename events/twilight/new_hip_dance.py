@@ -6,11 +6,11 @@ EVENT = {
         "senior",
     ],
     "title": "The Tea Dance",
-    "description": "Thursday's tea dance is short of partners, and the woman with the clipboard has spotted you. The band is one accordion and a man with strong views on tempo.",
+    "description": "Thursday's tea dance is short of partners, and the woman with the clipboard has spotted you. The band is one accordion and a man with strong opinions about speed.",
     "options": [
         {
             "label": "Take to the floor",
-            "description": "A foxtrot, or something like it.",
+            "description": "An old ballroom dance, or something like it.",
             "critical_success": "The floor clears to watch you, and the accordion weeps.",
             "success": "You glide, you turn and you don't tread on a soul.",
             "mild_success": "You manage a dignified shuffle in time, mostly.",
@@ -53,7 +53,8 @@ EVENT = {
             },
         },
         {
-            "label": "Argue about the tempo",
+            "label": "Argue about the speed",
+            "key": "argue_about_the_tempo",
             "description": "It is too slow.",
             "critical_success": "The band speeds up, the dancers come alive and you're made honorary conductor.",
             "success": "He grudgingly agrees and it's much better.",

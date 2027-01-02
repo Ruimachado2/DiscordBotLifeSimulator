@@ -9,18 +9,14 @@ EVENT = {
     "id": "celeb_opera_diva_high_note",
     "title": "The Diva in Aisle Seven",
     "description": (
-        "World-famous soprano Madame Ottoline Shrillwater is doing her "
-        "weekly shop. She hits a high note when she finds the last jar of "
-        "pickled onions, and every bottle in the wine aisle explodes.\n\n"
-        "She turns to you, glowing. 'You! You look like a baritone. "
-        "Sing with me!' The store manager is crying quietly behind the tills."
+        "The world-famous opera singer Madame Ottoline Shrillwater is doing her weekly shop. When she finds the last jar of pickled onions, she sings a very high note and every bottle in the wine aisle explodes.\n\nShe turns to you, shining with joy. 'You! You look like you have a deep voice. Sing with me!' The shop manager is crying quietly behind the tills."
     ),
     "stages": ["adult", "senior"],
     "options": [
         {
             "label": "Sing the duet",
             "description": "Open your lungs. All the way.",
-            "critical_success": "Your voices together levitate a trolley. Ottoline signs you on the spot for her world tour, in a cape.",
+            "critical_success": "Your voices together make a trolley float in the air. Ottoline asks you at once to join her world tour, in a cape.",
             "success": "You hold the note for nine seconds. Shoppers applaud. Ottoline kisses you on both cheeks and calls you 'darling thunder'.",
             "mild_success": "You hold the note, but in a slightly different key. It's quite modern. Ottoline allows it.",
             "mild_failure": "Your voice cracks so badly that a baby in the trolley next to you bursts into tears, then laughter.",
@@ -38,8 +34,8 @@ EVENT = {
             "critical_success": "Ottoline loves a gracious audience. She sends you two free front-row tickets and a jar of her personal pickled onions.",
             "success": "You get away with your shopping and an excellent story for the pub.",
             "mild_success": "You escape, but with a ringing in your left ear for the rest of the day.",
-            "mild_failure": "She follows you to the checkout, singing your name operatically. Everyone looks.",
-            "failure": "She takes your backing away as a personal insult and sings a tragic aria about you in the car park.",
+            "mild_failure": "She follows you to the till, singing your name like opera. Everyone looks.",
+            "failure": "She is very offended that you backed away and sings a sad opera song about you in the car park.",
             "critical_failure": "She hits a note of pure fury and your front window shatters. You live three streets away.",
             "checks": {"stress": -1},
             "difficulty": "easy",
@@ -74,13 +70,13 @@ EVENT = {
         },
         {
             "label": "Answer with your jingle voice",
-            "description": "You have sung for Puddle FM.",
+            "description": "You have sung on Puddle FM radio.",
             "critical_success": "Old men take off their hats by the frozen peas. Ottoline takes off hers, and she was not wearing one.",
             "success": "She knows that voice. 'From the wireless!' she cries, and the aisle applauds you both.",
             "mild_success": "Lovely, apart from the word 'Puddle', which you still sing to everything.",
             "mild_failure": "You go flat and she carries on at you until you find the note.",
             "failure": "Your voice cracks, and so does a jar she had her eye on.",
-            "critical_failure": "The shop tannoy takes against you and whines until everyone leaves.",
+            "critical_failure": "The shop's loudspeakers don't like your voice and screech until everyone leaves.",
             "conditions": {
                 "happened": [
                     {"event": "radio_jingle", "option": "sing_it_yourself", "outcome": "win"}

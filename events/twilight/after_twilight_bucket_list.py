@@ -20,14 +20,14 @@ EVENT = {
         "senior",
     ],
     "title": "Item One",
-    "description": "**The list you shoved back in the drawer** will not leave you alone. You wake at five with item one in your head. It says, underlined three times: 'DO SOMETHING THAT WOULD SHOCK ME.'",
+    "description": "**The list you pushed back in the drawer** will not leave you alone. You wake at five with item one in your head. It says, underlined three times: 'DO SOMETHING THAT WOULD SHOCK ME.'",
     "options": [
         {
             "label": "Have something pierced",
             "description": "One ear. Maybe two.",
             "critical_success": "You look magnificent. The sixteen-year-old in you faints with joy.",
             "success": "A tiny gold stud and a great big grin.",
-            "mild_success": "You have one done and call that artistic.",
+            "mild_success": "You have one done and say it looks artistic.",
             "mild_failure": "It goes a bit red and you go a bit quiet.",
             "failure": "You faint in the shop and come round with a leaflet.",
             "critical_failure": "It swells to the size of a plum, and you have to explain it to everybody.",

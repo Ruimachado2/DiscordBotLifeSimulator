@@ -42,7 +42,7 @@ EVENT = {
             "label": "Work out what the note means",
             "description": "'C the C'.",
             "critical_success": "The sea. You remember, now, the picture on the calendar, just opposite the fridge. It looked at that for years. You run.",
-            "success": "The sea. It's written with such longing, for a note with no vowels to speak of. You get your coat, and a towel.",
+            "success": "The sea. The note sounds so full of longing, even with half the letters missing. You get your coat, and a towel.",
             "mild_success": "The sea. They've gone to see the sea. You put on your coat.",
             "mild_failure": "'Gone to see the cee.' You say it out loud eleven times, and then all at once you've got your coat on.",
             "failure": "You ring the council. They've a leaflet about 'the C'. It doesn't help, and you go after them anyway.",
@@ -70,7 +70,7 @@ EVENT = {
             "mild_success": "Crumbles says it's only the sea they want. It'll come with you, if you'll carry the suitcase.",
             "mild_failure": "Crumbles tells you everything, in crumbs, and a draught comes in. You set out together anyway.",
             "failure": "Crumbles won't tell. It promised the kettle. But it's coming with you, and it keeps looking left.",
-            "critical_failure": "Crumbles is so torn that it pops for ten minutes without stopping. When it's done there's toast everywhere, and you go after them together.",
+            "critical_failure": "Crumbles is so upset about what to do that it pops for ten minutes without stopping. When it's done there's toast everywhere, and you go after them together.",
             "checks": {
                 "social": 1,
             },

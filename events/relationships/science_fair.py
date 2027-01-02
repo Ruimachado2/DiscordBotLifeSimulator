@@ -27,11 +27,11 @@ EVENT = {
     "options": [
         {
             "label": "Build the best volcano ever",
-            "description": "Papier-mache. Lights. A fog machine.",
+            "description": "Wet paper and glue. Lights. A fog machine.",
             "critical_success": "The volcano erupts on cue, the fog rolls across the hall and the judges invent a new prize just for it. {child} tells everyone you're a genius.",
             "success": "The volcano erupts on cue to gasps from the judges. First prize. {child} thinks you're a genius.",
             "mild_success": "The volcano erupts beautifully, a bit early, onto the judges' shoes. Second prize. {child} is thrilled. The judges are damp.",
-            "mild_failure": "The volcano is magnificent but won't erupt. {child} explains it's 'resting'. You get a participation ribbon and a fog machine you can't return.",
+            "mild_failure": "The volcano is magnificent but won't erupt. {child} explains it's 'resting'. You get a ribbon just for taking part and a fog machine you can't return.",
             "failure": "The volcano erupts on the bus. The number 12 now smells of vinegar forever.",
             "critical_failure": "The volcano erupts on the bus, in the rush hour, through every window. You make the local news under 'Lava Chaos on the Ring Road'.",
             "text_variants": [

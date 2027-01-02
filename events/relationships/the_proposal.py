@@ -13,11 +13,7 @@ EVENT = {
     "weight": 6,
     "title": "The Proposal",
     "description": (
-        "You've been together a while now. You catch yourself looking at "
-        "rings in shop windows. {partner} catches you too, and pretends "
-        "not to.\n\n"
-        "Is it time to pop the question? And if so, how do you top every "
-        "proposal video on the internet?"
+        "You've been together a while now. You catch yourself looking at rings in shop windows. {partner} catches you too, and pretends not to.\n\nIs it time to propose? And if so, how do you do it better than every proposal video on the internet?"
     ),
     "options": [
         {

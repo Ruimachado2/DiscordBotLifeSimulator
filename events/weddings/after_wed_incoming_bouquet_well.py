@@ -28,8 +28,8 @@ EVENT = {
         {
             "label": "Get painted",
             "description": "Stand on a box and think of nothing.",
-            "critical_success": "You don't move for three hours. The crowd is spellbound and your hat overflows.",
-            "success": "A very respectable statue with a jingling hat.",
+            "critical_success": "You don't move for three hours. The crowd can't stop watching and your hat fills up with coins.",
+            "success": "A very good statue with a hat full of jingling coins.",
             "mild_success": "You last an hour, with one sneeze.",
             "mild_failure": "A wasp finds you.",
             "failure": "Your leg goes to sleep and takes the rest of you off the box.",

@@ -26,7 +26,7 @@ EVENT = {
         },
         {
             "label": "Write a beautiful letter",
-            "description": "Let the words do the heavy lifting.",
+            "description": "Let the words do the work.",
             "critical_success": "The letter is so lovely that three people ask who wrote it. You are booked for a month.",
             "success": "The letter is warm and witty. Gwen frames it.",
             "mild_success": "Gwen likes the letter but says the handwriting is 'frightening'.",
@@ -45,12 +45,12 @@ EVENT = {
         },
         {
             "label": "Hire a choir to apologise",
-            "description": "A bit much, but memorable.",
-            "critical_success": "The choir sings a heart-rending sorry on Gwen's lawn. The whole street comes out to weep and clap.",
-            "success": "The choir does a moving rendition of 'Sorry About The Swan'. Gwen laughs till she cries.",
+            "description": "It's a lot, but people will remember it.",
+            "critical_success": "The choir sings a very sad sorry on Gwen's lawn. The whole street comes out to weep and clap.",
+            "success": "The choir gives a moving performance of 'Sorry About The Swan'. Gwen laughs till she cries.",
             "mild_success": "The choir is flat but earnest. Gwen is touched and slightly alarmed.",
             "mild_failure": "The choir arrives at the wrong house and apologises to a retired plumber.",
-            "failure": "The choir costs more than the whole job paid. You and the choir part on cold terms.",
+            "failure": "The choir costs more than the whole job paid. You and the choir do not part as friends.",
             "critical_failure": "The choir sings so loudly the police are called. Gwen presses charges, though only for noise.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "-S", "social": "+M", "happiness": "+S"},
@@ -61,8 +61,8 @@ EVENT = {
                             {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"}
                         ]
                     },
-                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
-                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                    "success": "The choir is one short, so you sing the main tune yourself, as you did on the ferry. Gwen laughs till she cries.",
+                    "failure": "You insist on the key change you sang on the ferry. The choir leaves, and Gwen has only you.",
                 },
                 {
                     "conditions": {
@@ -70,8 +70,8 @@ EVENT = {
                             {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"}
                         ]
                     },
-                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
-                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                    "success": "The choir is one short, so you sing the main tune yourself, as you did on the ferry. Gwen laughs till she cries.",
+                    "failure": "You insist on the key change you sang on the ferry. The choir leaves, and Gwen has only you.",
                 },
                 {
                     "conditions": {
@@ -79,8 +79,8 @@ EVENT = {
                             {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"}
                         ]
                     },
-                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
-                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                    "success": "The choir is one short, so you sing the main tune yourself, as you did on the ferry. Gwen laughs till she cries.",
+                    "failure": "You insist on the key change you sang on the ferry. The choir leaves, and Gwen has only you.",
                 },
             ],
         },

@@ -27,7 +27,7 @@ EVENT = {
             "critical_success": "'I always know,' says {cook}, and gives you extra custard for having the manners to wonder.",
             "success": "'You've got the face for it,' says {cook}. Somehow that's a comfort.",
             "mild_success": "{cook} taps her nose. You get your dinner and a mystery.",
-            "mild_failure": "{cook} says there's a queue, love, and there is.",
+            "mild_failure": "{cook} says 'there's a queue, love', and there is.",
             "failure": "{cook} thinks you're saying she's got it wrong, and takes the pudding back.",
             "critical_failure": "You keep on until the queue boos. {cook} serves you a single cold carrot.",
             "checks": {"social": 1},

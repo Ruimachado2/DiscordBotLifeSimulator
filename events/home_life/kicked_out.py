@@ -7,7 +7,7 @@ EVENT = {
     "conditions": {"living": "parents"},
     "weight": 0.4,
     "once": True,
-    "title": "The Last Straw",
+    "title": "Your Parents Have Had Enough",
     "description": (
         "It started with the blue cat. Then the chemistry set in the "
         "bath. Today, the fire brigade returned your mum's car from the "
@@ -43,8 +43,8 @@ EVENT = {
         },
         {
             "label": "Move in with a friend",
-            "description": "Their parents are probably more chill.",
-            "critical_success": "Your friend's family treat you like royalty. Their gran teaches you poker, soup and how to win at life, in that order.",
+            "description": "Their parents are probably more relaxed.",
+            "critical_success": "Your friend's family treat you like royalty. Their gran teaches you poker, soup and how to do well in life, in that order.",
             "success": "Your friend's family takes you in. Their gran teaches you poker and how to make soup.",
             "mild_success": "Your friend's family takes you in, but you share a bunk bed with your friend and their very loud snoring.",
             "mild_failure": "You move in, but their parents insist on family karaoke every night. You must perform. There is a points table.",
@@ -57,7 +57,8 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
         },
         {
-            "label": "Get a job and pay board",
+            "label": "Get a job and pay rent",
+            "key": "get_a_job_and_pay_board",
             "conditions": {"flags": ["-has_job"]},
             "description": "Offer your parents rent to stay.",
             "critical_success": "Your parents are so impressed they let you stay, and the chip shop makes you employee of the month on day one. You smell of vinegar and success.",
@@ -75,7 +76,7 @@ EVENT = {
         {
             "label": "Build a treehouse in the park",
             "description": "Who needs parents? You have a hammer.",
-            "critical_success": "Your treehouse is so magnificent it gets its own postcode. The council lets you keep it, and squirrels queue round the block for tours. You take a room in the flatshare opposite, purely for the toilet.",
+            "critical_success": "Your treehouse is so magnificent it gets its own postcode. The council lets you keep it, and squirrels queue down the street for tours. You take a room in the flatshare opposite, just for the toilet.",
             "success": "Your treehouse is so impressive the council lets you keep it. You charge squirrels for tours, and sleep in a flatshare over the road, which has a toilet.",
             "mild_success": "The treehouse stands, but it leans. All your soup ends up on one side of the bowl. By Friday you've taken a room in a flatshare, where the floor is level.",
             "mild_failure": "The treehouse half-collapses on day two. A pigeon claims the half that's still up. You move into a flatshare, with splinters.",

@@ -13,7 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Sit down first",
-            "description": "Possession is everything.",
+            "description": "First to sit wins.",
             "critical_success": "You land with such authority that he salutes, hands you the spare cup from his flask and retires to the shade for the afternoon. The bench is yours.",
             "success": "You get the sunny end. He gets the end with the splinter.",
             "mild_success": "You sit down together, hip to hip, and neither of you gives an inch. It's warm, at least.",
@@ -48,16 +48,16 @@ EVENT = {
             "success": "You share the bench and a pleasant silence.",
             "mild_success": "You share the bench, but he narrates every passing pigeon.",
             "mild_failure": "He accepts, then spreads out a newspaper the size of a tablecloth over your half.",
-            "failure": "He says he has 'arrangements' with this bench and stares until you leave.",
+            "failure": "He says he has an 'agreement' with this bench and stares until you leave.",
             "critical_failure": "He complains to the park keeper, who draws a chalk line down the middle and puts you on the wrong side.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
         },
         {
             "label": "Take the grass",
-            "description": "Be the bigger person, lower down.",
+            "description": "Be the nicer person, lower down.",
             "critical_success": "The grass is perfect, the sun follows you, and the man with the flask looks on with open envy.",
-            "success": "You have a lovely lie down on the grass. Benches are overrated.",
+            "success": "You have a lovely lie down on the grass. Benches are not so special.",
             "mild_success": "The grass is nice, if a bit lumpy.",
             "mild_failure": "You lie in something. You choose not to find out what.",
             "failure": "A sprinkler comes on directly underneath you.",

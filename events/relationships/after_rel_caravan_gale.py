@@ -32,7 +32,7 @@ EVENT = {
             "success": "A happy evening. Dice are just dice again.",
             "mild_success": "You cope, gripping the table whenever a window rattles.",
             "mild_failure": "You suggest the table is tipping. It isn't.",
-            "failure": "Someone queries your word and you go all wobbly.",
+            "failure": "Someone says your word isn't a real word and your legs turn to jelly.",
             "critical_failure": "You leap up at a gust, the board flies and you're handed a laminated card.",
             "critical_success_effects": {"money": 150},
             "effects": {"happiness": "+M", "social": "+M"},

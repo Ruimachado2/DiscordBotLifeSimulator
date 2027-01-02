@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "You get it home, though not before it has bruised both your shins.",
             "mild_failure": "You get as far as the next stop before your arms give up. A stranger helps you leave it at the depot.",
             "failure": "You wedge yourself in the bus doors with it. The driver makes you leave it behind, and the whole queue watches.",
-            "critical_failure": "You drop it down the bus steps. The dent is large and the depot would like you to make it good.",
+            "critical_failure": "You drop it down the bus steps. The dent is large and the depot wants you to pay to mend it.",
             "checks": {
                 "fitness": 1,
             },

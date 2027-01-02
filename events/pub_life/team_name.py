@@ -9,7 +9,7 @@ EVENT = {
     "id": "pub_team_name",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Name That Team",
-    "description": "You've been roped into a quiz team at the Drowned Ferret. The sheet needs a team name, and the last one was disqualified on grounds of taste.",
+    "description": "You've been pulled into a quiz team at the Drowned Ferret. The sheet needs a team name, and the last one was thrown out for being too rude.",
     "options": [
         {
             "label": "A dreadful pun",
@@ -30,7 +30,7 @@ EVENT = {
             "critical_success": "Rivals weep before question one. You win by a mile and can't stop mentioning it.",
             "success": "A fearsome name and a strong finish.",
             "mild_success": "You frighten one team of pensioners, who beat you anyway, narrowly.",
-            "mild_failure": "Nobody is frightened. A man laughs into his mild.",
+            "mild_failure": "Nobody is frightened. A man laughs into his beer.",
             "failure": "You score two, both on the picture round.",
             "critical_failure": "You score nothing. The Brain Reapers are still discussed at the bar.",
             "checks": {"intelligence": 1},
@@ -60,7 +60,7 @@ EVENT = {
             "success": "A tidy, pleasant evening and a decent score.",
             "mild_success": "Mid-table, and one of your names was spelt wrong.",
             "mild_failure": "The quizmaster reads your full names slowly and people snigger.",
-            "failure": "An old debtor hears your name and follows you to the bar.",
+            "failure": "Someone you owe money hears your name and follows you to the bar.",
             "critical_failure": "Your names go up on the wall of shame for confidently answering 'Belgium' to everything.",
             "difficulty": "easy",
             "effects": {"social": "+S"},

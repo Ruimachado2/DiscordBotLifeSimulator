@@ -23,7 +23,7 @@ EVENT = {
             "description": "You have rights. Also, you didn't eat those peanuts.",
             "critical_success": "You argue so well the minibar admits it was wrong, apologises and gives you free crisps for the rest of your stay.",
             "success": "You win the argument. The minibar grumbles and unlocks the bathroom.",
-            "mild_success": "You get the bill halved, though the minibar now calls you 'peanut thief' under its breath.",
+            "mild_success": "You get the bill halved, though the minibar now quietly calls you 'peanut thief'.",
             "mild_failure": "The minibar produces a photo of you eating peanuts. Blurry, but convincing.",
             "failure": "The minibar calls the hotel manager, who sides with the minibar.",
             "critical_failure": "The minibar contacts every other minibar in the world. You're banned from every hotel in Europe.",
@@ -33,7 +33,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "travel_hotel_key_card"}]},
-                    "success": "You've already been through it with a locked door and a voice in room 214. The minibar doesn't stand a chance.",
+                    "success": "You've already dealt with a locked door and a voice in room 214. The minibar doesn't stand a chance.",
                     "failure": "The minibar has been talking to the voice in room 214. It knows your methods.",
                 }
             ],

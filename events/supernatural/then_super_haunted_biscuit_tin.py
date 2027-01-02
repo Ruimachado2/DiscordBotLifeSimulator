@@ -28,7 +28,7 @@ EVENT = {
             "label": "Let it make amends",
             "description": "One more tip",
             "critical_success": "'Back of the winter coat,' it says. There's a forgotten roll of notes, and it cheers right up.",
-            "success": "It leads you to your missing keys. All square.",
+            "success": "It leads you to your missing keys. Now it has made up for it.",
             "mild_success": "It finds you a biscuit. Just the one, but a good one.",
             "mild_failure": "It sends you after something you threw out last spring.",
             "failure": "Its tip is to check under the stairs.",

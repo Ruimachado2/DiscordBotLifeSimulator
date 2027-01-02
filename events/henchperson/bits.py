@@ -16,8 +16,8 @@ EVENT = {
             "critical_failure": "Your ear goes on your knee and stays there.",
             "failure": "The glue was the wrong glue.",
             "mild_failure": "Two fingers swapped. You'll manage.",
-            "mild_success": "Everything back, roughly.",
-            "success": "Good as dead. A lovely job.",
+            "mild_success": "Everything is back, more or less.",
+            "success": "Good as new, for someone dead. A lovely job.",
             "critical_success": "You've never been so well assembled. {hench} takes a bow.",
             "checks": {
                 "intelligence": 1,
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Tell them to keep the bag",
-            "description": "You've got spares.",
+            "description": "You've got spare parts.",
             "critical_failure": "They leave it on a bus.",
             "failure": "A dog finds it.",
             "mild_failure": "They look hurt and a bit green.",

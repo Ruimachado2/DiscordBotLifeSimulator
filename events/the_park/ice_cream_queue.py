@@ -22,7 +22,7 @@ EVENT = {
         },
         {
             "label": "Give it to the child",
-            "description": "Big of you.",
+            "description": "That's kind of you.",
             "critical_success": "The van man is so moved he gives you a double for nothing.",
             "success": "A warm feeling and a grateful face.",
             "mild_success": "A grateful face.",

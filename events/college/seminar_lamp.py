@@ -6,15 +6,12 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Seminar Room Lamp",
     "description": (
-        "In the corner of your seminar room there is a standard lamp that has been switched on "
-        "for the whole term. Nobody knows who turned it on. When anyone tries to switch it off, "
-        "the tutor says 'oh, leave that'.\n\n"
-        "Today the lamp is a slightly warmer colour. Everybody has noticed. Nobody has said so."
+        "In the corner of your classroom there is a tall lamp that has been on for the whole term. Nobody knows who switched it on. When anyone tries to switch it off, the teacher says 'oh, leave that'.\n\nToday the lamp's light is a little warmer. Everybody has noticed. Nobody has said so."
     ),
     "options": [
         {
             "label": "Ask the tutor about it",
-            "description": "Brave, in a seminar.",
+            "description": "Brave, in front of the class.",
             "critical_success": "The tutor says 'that is an excellent question' and cancels the rest of the seminar to discuss it. You get an A for curiosity.",
             "success": "The tutor gives a long, vague answer that sounds clever. Everybody nods.",
             "mild_success": "The tutor says 'it's a lamp' and looks pleased that you asked.",
@@ -38,13 +35,13 @@ EVENT = {
         },
         {
             "label": "Write an essay about it",
-            "description": "Academic procrastination at its finest.",
-            "critical_success": "Your essay on 'The Lamp as Social Contract' is passed round the faculty and one lecturer asks to cite it.",
+            "description": "The clever way to avoid your real work.",
+            "critical_success": "Your essay about the lamp and society is passed round the university and one lecturer asks to quote it.",
             "success": "You get a good mark and a note saying 'unexpected, but sound'.",
             "mild_success": "The essay is decent and mostly about shadows.",
             "mild_failure": "You get fifteen hundred words in and realise you have just described a lamp.",
             "failure": "The tutor returns your essay with the single word 'no' and a small drawing of a bulb.",
-            "critical_failure": "The essay is flagged as plagiarised, because somebody wrote the same essay in 1983 and signed it 'the lamp'.",
+            "critical_failure": "The computer says you copied it, because somebody wrote the same essay in 1983 and signed it 'the lamp'.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "+S", "happiness": "+XS"},
         },
@@ -55,7 +52,7 @@ EVENT = {
             "success": "It is a very comfortable corner. You do good work and feel oddly calm.",
             "mild_success": "You feel faintly watched, but warm.",
             "mild_failure": "You fall asleep, and wake to find everyone has gone and the lamp is turned towards you.",
-            "failure": "The lamp is hot and you get a slightly sunburned ear.",
+            "failure": "The lamp is hot and burns your ear a little.",
             "critical_failure": "You are told by three different students that the corner is 'taken'. Nobody says by whom.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},

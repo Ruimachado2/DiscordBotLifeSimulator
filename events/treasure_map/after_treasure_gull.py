@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "A Gull's Respect",
-    "description": "The gull you **let keep the map** clearly rates you. It's on your windowsill with an invitation, written in chips: the gulls are holding a dinner, and you're the only person ever asked.",
+    "description": "The gull you **let keep the map** clearly thinks very well of you. It's on your windowsill with an invitation, written in chips: the gulls are holding a dinner, and you're the only person ever asked.",
     "options": [
         {
             "label": "Attend the dinner",

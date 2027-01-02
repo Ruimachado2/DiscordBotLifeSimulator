@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Talk her round",
-            "description": "Every genius has off days",
+            "description": "Every genius has bad days",
             "critical_success": "She leaps up, sketches something brilliant on your doorstep and insists you take the first profits.",
             "success": "She cheers up and takes the wheel home with purpose.",
             "mild_success": "She'll give it one more week.",

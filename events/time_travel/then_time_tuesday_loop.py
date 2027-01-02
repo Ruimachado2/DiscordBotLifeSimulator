@@ -46,7 +46,7 @@ EVENT = {
             "mild_success": "He accepts, with amendments.",
             "mild_failure": "He replies within the hour, at length.",
             "failure": "Your envelope picks up gravy and he takes it as a threat.",
-            "critical_failure": "You date it on a Tuesday, and he's beside himself.",
+            "critical_failure": "You date it on a Tuesday, and he gets very upset.",
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Stay in on Tuesdays",
             "description": "Can't meet if you're not out",
-            "critical_success": "You have the cosiest Tuesdays of your life, with books, blankets and not a crumb of bother.",
+            "critical_success": "You have the cosiest Tuesdays of your life, with books, blankets and no trouble at all.",
             "success": "Quiet Tuesdays. Lovely.",
             "mild_success": "Quiet, apart from the smell of pastry at the window.",
             "mild_failure": "You mistake Wednesday for safe.",

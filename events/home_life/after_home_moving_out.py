@@ -29,7 +29,7 @@ EVENT = {
             "description": "There's room for a small one",
             "critical_success": "You have the best talks of your life by fairy light. He slips you some money towards a heater.",
             "success": "A cosy few nights of cards and cocoa.",
-            "mild_success": "He's good company, but he snores like a strimmer.",
+            "mild_success": "He's good company, but he snores as loudly as a lawnmower.",
             "mild_failure": "He rearranges everything by size.",
             "failure": "He brings all his magazines and the radio.",
             "critical_failure": "He knocks over the heater and you both spend the night putting out a beanbag.",
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Charge him rent",
-            "description": "Turnabout is fair play",
+            "description": "It's only fair",
             "critical_success": "He pays a month up front and says he's never been prouder of you.",
             "success": "He pays, grumbling in a fond sort of way.",
             "mild_success": "He pays in biscuits and a bit of change.",
@@ -57,8 +57,8 @@ EVENT = {
         },
         {
             "label": "Send him back with a plan",
-            "description": "Help him make it up with the house",
-            "critical_success": "Your advice works a treat. Your mum sends out a whole lasagne by way of thanks.",
+            "description": "Help him make peace at home",
+            "critical_success": "Your advice works perfectly. Your mum sends out a whole lasagne to say thank you.",
             "success": "He goes in, says the right thing and all is calm.",
             "mild_success": "He goes in, but comes back for his flask and stays an hour.",
             "mild_failure": "He practises his apology on you until dawn.",

@@ -4,7 +4,7 @@ EVENT = {
     "id": "radio_aerial",
     "stages": ["young_adult", "adult"],
     "title": "The Aerial on the Roof",
-    "description": "Puddle FM has gone fuzzy. The aerial on the carpet shop roof is leaning, and the station's entire technical department has a bad knee.",
+    "description": "Puddle FM has gone fuzzy. The aerial on the carpet shop roof is leaning, and the only person at the station who fixes things has a bad knee.",
     "options": [
         {
             "label": "Climb up and straighten it",
@@ -29,7 +29,7 @@ EVENT = {
             "money_lost": {
                 "failure": "-S",
             },
-            "deadly": "Gave their life so that Puddle FM could reach the bypass.",
+            "deadly": "Died so that Puddle FM radio could be heard as far as the bypass.",
             "text_variants": [
                 {
                     "conditions": {
@@ -77,7 +77,7 @@ EVENT = {
             "success": "It works for the whole of the afternoon show.",
             "mild_success": "It works only if you stand on one leg.",
             "mild_failure": "You make it worse.",
-            "failure": "You pick up the shipping forecast in your fillings.",
+            "failure": "You can hear the weather report for ships in your teeth.",
             "critical_failure": "You can't stop receiving. You've known the cricket score ever since.",
             "critical_failure_effects": {"stress": 30},
             "effects": {

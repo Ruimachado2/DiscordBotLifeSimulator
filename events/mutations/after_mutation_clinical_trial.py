@@ -21,7 +21,7 @@ EVENT = {
         "adult",
     ],
     "title": "Side Effects You Haven't Got",
-    "description": "You never swallowed a thing at that portakabin, but the side effects have haunted you ever since. Every itch is **surely the start of something**.",
+    "description": "You never swallowed anything at that lab cabin, but you have worried about the side effects ever since. Every itch is **surely the start of something**.",
     "options": [
         {
             "label": "See the doctor",
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Take your mind off it",
             "description": "Brisk walk, loud singing",
-            "critical_success": "You walk for miles, sleep like a log and forget you had elbows to worry about.",
+            "critical_success": "You walk for miles, sleep very deeply and forget you had elbows to worry about.",
             "success": "Fresh air does wonders.",
             "mild_success": "You only check your neck for gills twice.",
             "mild_failure": "Every puddle looks tempting, and that worries you.",

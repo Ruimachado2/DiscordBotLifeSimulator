@@ -20,7 +20,7 @@ EVENT = {
         {
             "label": "Go round and join in",
             "description": "If you can't beat them, dance.",
-            "critical_success": "You do the dance properly and bring the house down. At the end of the night you and {ex} agree that it's all water under the bridge, and mean it.",
+            "critical_success": "You do the dance properly and everyone loves it. At the end of the night you and {ex} agree that the past is the past, and mean it.",
             "success": "You have a surprisingly lovely evening. {ex} says it's good to see you happy.",
             "mild_success": "You stay for one drink and leave before the song comes round again.",
             "mild_failure": "Everyone there has heard {ex}'s side of the story.",
@@ -52,7 +52,7 @@ EVENT = {
             "label": "Play something louder",
             "description": "You have speakers too.",
             "critical_success": "Your playlist is so good that the whole party climbs over the fence to your side. {ex} is left alone with 'your song'.",
-            "success": "You drown them out completely. Victory has a very strong bass line.",
+            "success": "You drown them out completely. Victory has a very loud bass.",
             "mild_success": "It's a draw. The street has never been so loud.",
             "mild_failure": "Your speaker is about as loud as a polite cough.",
             "failure": "Your shuffle lands on 'your song' too. {ex} takes it as a message.",

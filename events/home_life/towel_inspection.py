@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "loss",
     },
     "title": "Cupboard Inspection",
-    "description": "Word of the towel fib has spread. **Auntie Dot**, who is nobody's auntie, has arrived to inspect your airing cupboard for other secrets.",
+    "description": "People have heard about your lie about the towel. **Auntie Dot**, who is nobody's auntie, has arrived to inspect your airing cupboard for other secrets.",
     "options": [
         {
             "label": "Open it proudly",
@@ -49,8 +49,8 @@ EVENT = {
         },
         {
             "label": "Stand in front of the door",
-            "description": "None shall pass.",
-            "critical_success": "She's so impressed by your spirit that she takes you to lunch and leaves a fat tip under your plate.",
+            "description": "Nobody gets past.",
+            "critical_success": "She's so impressed by your spirit that she takes you to lunch and leaves lots of money under your plate.",
             "success": "She gives up.",
             "mild_success": "She gives up at teatime.",
             "mild_failure": "She gets past on the left.",

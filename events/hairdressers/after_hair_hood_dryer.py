@@ -21,7 +21,7 @@ EVENT = {
         "senior",
     ],
     "title": "Still Tuned In",
-    "description": "You ducked out early from under that big dryer, just as it was humming like a faraway radio station. Days later, you catch yourself **humming its jingle**. It isn't one you've ever heard.",
+    "description": "You left early from under that big dryer, just as it was humming like a faraway radio station. Days later, you catch yourself **humming its advert song**. It isn't one you've ever heard.",
     "options": [
         {
             "label": "Write the tune down",
@@ -39,11 +39,11 @@ EVENT = {
         },
         {
             "label": "Go back and listen again",
-            "description": "Book another set",
+            "description": "Book another visit",
             "critical_success": "You sit under the dryer for an hour of lovely music and leave with the best hair of your life.",
-            "success": "A nice set and a soothing hum. The jingle leaves you in peace.",
+            "success": "A nice hairstyle and a calming hum. The tune leaves you in peace.",
             "mild_success": "Nothing but static, but your hair looks good.",
-            "mild_failure": "Today it's only the shipping news from somewhere with no sea.",
+            "mild_failure": "Today it's only the weather news for ships, from a place with no sea.",
             "failure": "The dryer is silent and the stylist charges you anyway.",
             "critical_failure": "You nod off and come out with a perm you could store things in.",
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -61,7 +61,7 @@ EVENT = {
             "label": "Sing something louder",
             "description": "Drive it out with another song",
             "critical_success": "You sing so well on the high street that people throw coins.",
-            "success": "A rousing chorus, and the jingle is gone.",
+            "success": "A loud, happy song, and the tune is gone.",
             "mild_success": "It works until bedtime.",
             "mild_failure": "Now you're humming both at once.",
             "failure": "The man at the bus stop joins in, with the jingle, though you never hummed it to him.",

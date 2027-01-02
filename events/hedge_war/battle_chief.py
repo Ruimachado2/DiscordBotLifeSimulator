@@ -49,13 +49,13 @@ EVENT = {
     "options": [
         {
             "label": "Give a gracious speech",
-            "description": "No gloating. Well, a bit.",
+            "description": "No boasting. Well, a bit.",
             "critical_success": "They'll be quoting it for years. Somebody's already sewing you a second sash.",
             "success": "You're so generous about the losers that the losers cry.",
             "mild_success": "It's short and decent. There's clapping.",
             "mild_failure": "You thank the wrong people. They let it go, you being Chief.",
             "failure": "The sash slips over your mouth. You're still Chief.",
-            "critical_failure": "You gloat for half an hour. They're stuck with you, and they know it.",
+            "critical_failure": "You boast for half an hour. They're stuck with you, and they know it.",
             "checks": {
                 "social": 1,
             },
@@ -93,11 +93,11 @@ EVENT = {
         },
         {
             "label": "Appoint Mr Pemberton your deputy",
-            "description": "Keep your enemies on a rota.",
+            "description": "Keep your enemies busy.",
             "critical_success": "He takes off the ceremonial hat and offers it to you. Then he thinks better of it, but he did offer.",
             "success": "He's thrilled. A war's one thing, but being given a clipboard is another.",
             "mild_success": "He accepts. You get a salute, of a sort.",
-            "mild_failure": "He accepts under protest, in triplicate.",
+            "mild_failure": "He accepts, but writes a complaint, in three copies.",
             "failure": "He accepts, then measures your hedge.",
             "critical_failure": "He takes over so completely that you need an appointment. You've still got the sash.",
             "checks": {

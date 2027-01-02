@@ -8,7 +8,7 @@
 EVENT = {
     "id": "mutation_five_a_side_final",
     "title": "The Mutant Cup Final",
-    "description": "The five-a-side team you started at Mutants Anonymous has, against all medical advice, reached a final. The other side is the Parish Council Veterans, who are not mutated, merely vicious. The man with antlers is in goal and he's very nervous.",
+    "description": "The five-player football team you started at your group for mutants has reached a final, although all the doctors said not to play. The other side is the Parish Council Veterans, old players who are not mutants, just very nasty. The man with antlers is in goal and he's very nervous.",
     "conditions": {"mutations": {"min": 1}},
     "once": True,
     "after": {
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Manage from the touchline",
             "description": "Clipboard, big coat, lots of shouting.",
-            "critical_success": "Your half-time speech has the urn lady sobbing steam. They win by six and elect you manager for life.",
+            "critical_success": "Your half-time speech makes the tea lady cry. Your team wins by six and makes you manager for life.",
             "success": "Your tactics work. Mostly the tactic is 'pass it to the one with three legs'.",
             "mild_success": "You shout a lot. It's unclear whether it helps.",
             "mild_failure": "Nobody listens. The lad with the tail wanders off to get chips.",

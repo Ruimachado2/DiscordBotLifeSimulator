@@ -15,7 +15,7 @@ EVENT = {
             "description": "Well, {partner}?",
             "critical_success": "{partner} says yes over the hat. The wedding is splendid and the hat gets its own photograph.",
             "success": "You're married by summer. Mum wears the hat to every part of it.",
-            "mild_success": "You're married, though Mum is under the impression it was her idea, and will be for life.",
+            "mild_success": "You're married, though Mum thinks it was her idea, and always will.",
             "mild_failure": "{partner} says they won't be proposed to by a hat.",
             "failure": "{partner} goes home early. The hat stays.",
             "critical_failure": "You ask in such a panic that you appear to be proposing to Mum.",
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Wear the hat yourself",
-            "description": "Defuse the situation.",
+            "description": "Make everyone relax.",
             "critical_success": "Everyone cries laughing and the subject is closed for a year.",
             "success": "It suits you, annoyingly.",
             "mild_success": "It gets a laugh.",

@@ -14,7 +14,7 @@ EVENT = {
     },
     "weight": 0.8,
     "title": "A Letter From the Fund",
-    "description": "The hamster fund has sent its quarterly report. It has been chewed. The words that survive are 'exciting', 'sorry' and 'wheel'.",
+    "description": "The hamster money fund has sent you its report, which comes every three months. It has been chewed. The only words left are 'exciting', 'sorry' and 'wheel'.",
     "options": [
         {
             "label": "Demand a meeting",
@@ -43,7 +43,7 @@ EVENT = {
             "success": "You're out, at a nice moment.",
             "mild_success": "You're out, cleanly.",
             "mild_failure": "You're out, though the manager looks wounded.",
-            "failure": "You're out, amid hurtful squeaking.",
+            "failure": "You get your money out, while the hamster squeaks sadly at you.",
             "critical_failure": "The paperwork has been eaten. You're out, after three visits.",
             "effects": {
                 "stress": "-S",
@@ -58,9 +58,9 @@ EVENT = {
             "label": "Trust the hamster",
             "description": "It has never lied to you.",
             "critical_success": "A second, unchewed page turns up: all good news.",
-            "success": "Faith is its own reward.",
+            "success": "You keep believing, and that feels good enough.",
             "mild_success": "You sleep soundly.",
-            "mild_failure": "You decide 'exciting' outweighs 'sorry', just.",
+            "mild_failure": "You decide 'exciting' matters more than 'sorry', only just.",
             "failure": "You lie awake thinking about the word 'sorry'.",
             "critical_failure": "You frame the report upside down and only then see the word 'oh'.",
             "effects": {

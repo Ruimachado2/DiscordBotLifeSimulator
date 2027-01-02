@@ -18,7 +18,7 @@ EVENT = {
         {
             "label": "Go for the old duck",
             "description": "Ignore the easy ones.",
-            "critical_success": "You hook the legend. The stallholder removes her hat and hands you a goldfish called Admiral, who has been waiting for a worthy owner.",
+            "critical_success": "You hook the famous old duck. The stallholder takes off her hat and hands you a goldfish called Admiral, who has been waiting for a worthy owner.",
             "success": "You catch the old duck. The whole queue applauds and you walk off with a stuffed banana the size of a canoe.",
             "mild_success": "You get the old duck halfway out before it wriggles free. The stallholder gives you a small whistle for nerve.",
             "mild_failure": "The duck ducks. You win a plastic ring from a different, lesser duck.",
@@ -35,7 +35,7 @@ EVENT = {
             "label": "Take the nearest duck",
             "description": "A winner is a winner.",
             "critical_success": "Underneath your duck is the golden sticker. The stallholder weeps and gives you the top shelf.",
-            "success": "You win an inflatable hammer. It brings you more joy than is reasonable.",
+            "success": "You win a blow-up hammer. It makes you far happier than it should.",
             "mild_success": "You win a pencil with a troll on it. It's a good pencil.",
             "mild_failure": "Your duck's prize is another go, and the other go's prize is nothing.",
             "failure": "Your duck has no sticker at all. The stallholder says that's never happened, in a voice that says it happens hourly.",

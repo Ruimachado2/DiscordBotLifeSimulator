@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Accept the showdown",
             "description": "May the best account win",
-            "critical_success": "You win by a whisker and Nan hugs you on air. Sponsors queue up for you both.",
+            "critical_success": "You only just win, and Nan hugs you on air. Sponsors queue up for you both.",
             "success": "A thrilling contest, a narrow loss and a flood of new followers for you.",
             "mild_success": "It's declared a draw by the manager, who seems to have decided beforehand.",
             "mild_failure": "Nan says 'Well I never, did I?' once and takes every vote.",
@@ -55,7 +55,7 @@ EVENT = {
             "description": "Steal the magic",
             "critical_success": "Your version catches on even more, and Nan calls it 'cheeky' with tears of pride.",
             "success": "It gets big laughs and a heap of views.",
-            "mild_success": "It's almost right. Fans say you lack her eyebrow work.",
+            "mild_success": "It's almost right. Fans say she moves her eyebrows better.",
             "mild_failure": "It sounds like a question nobody wants to answer.",
             "failure": "Nan's fans report you in their thousands.",
             "critical_failure": "Nan stops sending you supportive comments, and everyone notices.",

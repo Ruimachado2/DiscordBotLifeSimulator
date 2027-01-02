@@ -9,27 +9,19 @@ EVENT = {
     "id": "money_buy_volcano",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"money": {"min": 250}},
-    "title": "Too Rich to Function",
+    "title": "Too Rich to Enjoy Anything",
     "description": (
-        "You have so much money that ordinary purchases no longer bring "
-        "you joy. Late one night, a website called LuxuryNonsense.biz "
-        "offers you the deal of a lifetime.\n\n"
-        "Today's options: a slightly used volcano, a solid-gold hamster "
-        "wheel, or a private island shaped exactly like your face."
+        "You have so much money that buying normal things no longer makes you happy. Late one night, a website called LuxuryNonsense.biz makes you an amazing offer.\n\nToday you can choose: a volcano that has been used a little, a solid gold hamster wheel, or a private island shaped exactly like your face."
     ),
     "options": [
         {
             "label": "Buy the volcano",
-            "description": "Every villain starts somewhere.",
+            "description": "Every evil villain starts somewhere.",
             "critical_success": (
-                "Your volcano is so stunning that an international society of "
-                "villains makes you an honorary member. The rim barbecues are "
-                "legendary."
+                "Your volcano is so beautiful that a worldwide club of evil villains lets you join. Your barbecues at the top become famous."
             ),
             "success": (
-                "Your volcano is dormant, cosy and has excellent views. You "
-                "host barbecues on the rim. Guests rate it 'hot, in every "
-                "sense'."
+                "Your volcano is asleep, cosy and has excellent views. You have barbecues at the top. Guests say it is 'hot, in every way'."
             ),
             "mild_success": (
                 "The volcano is lovely but grumbles every night like a hungry "
@@ -37,19 +29,13 @@ EVENT = {
                 "dessert, just in case."
             ),
             "mild_failure": (
-                "The volcano coughs up a small cloud of ash during dinner. "
-                "You get away with a light burn, but the sausages are now "
-                "geological."
+                "The volcano coughs out a small cloud of ash during dinner. You only get a small burn, but the sausages have turned to stone."
             ),
             "failure": (
-                "The volcano was not as dormant as advertised. It erupts "
-                "during your housewarming party. The lava destroys your "
-                "deckchairs and, more importantly, your dignity."
+                "The volcano was not as fast asleep as the advert said. It erupts during your party for the new house. The lava destroys your deckchairs and, worse, makes you look very silly."
             ),
             "critical_failure": (
-                "The volcano erupts as you sign the deed. You surf down the "
-                "mountain on a melting deckchair and wake up in hospital, "
-                "eyebrows missing."
+                "The volcano erupts as you sign the papers to buy it. You ride down the mountain on a melting deckchair and wake up in hospital, with no eyebrows."
             ),
             "checks": {"money": 1, "intelligence": 1},
             "difficulty": "hard",
@@ -67,9 +53,7 @@ EVENT = {
                 "never felt better."
             ),
             "success": (
-                "You adopt a hamster called Lord Whiskerton who runs on his "
-                "golden wheel with tremendous dignity. He becomes a social "
-                "media icon with his own fragrance line."
+                "You adopt a hamster called Lord Whiskerton who runs on his golden wheel very proudly. He becomes famous online and sells his own perfume."
             ),
             "mild_success": (
                 "Lord Whiskerton loves the wheel but only runs when someone "
@@ -118,9 +102,7 @@ EVENT = {
             "label": "The face-shaped island",
             "description": "Your face. In the ocean. Forever.",
             "critical_success": (
-                "Your island is voted the eighth wonder of the world. Cruise "
-                "ships queue to sail past your chin and everyone on deck "
-                "waves."
+                "Your island is voted the eighth wonder of the world. Holiday ships queue to sail past your chin and everyone on board waves."
             ),
             "success": (
                 "Sailors use your island's nose as a landmark. Tourists pay "
@@ -131,14 +113,10 @@ EVENT = {
                 "slowly sinking. Tourists still visit, mostly to watch it go."
             ),
             "mild_failure": (
-                "The island arrives mirrored. It looks like you, but wrong, "
-                "like a photo of you taken by a stranger. Visitors find it "
-                "unsettling."
+                "The island arrives the wrong way round, like in a mirror. It looks like you, but wrong, like a photo taken by a stranger. Visitors find it strange."
             ),
             "failure": (
-                "Erosion slowly gives your island a moustache, then a frown. "
-                "A geography textbook now labels it 'Grumpy Isle'. Children "
-                "everywhere learn your disappointed expression."
+                "The sea slowly wears your island away, giving it a moustache and then a frown. A school book now calls it 'Grumpy Isle'. Children everywhere learn your disappointed face."
             ),
             "critical_failure": (
                 "A storm reshapes your island into your dentist's face. Your dentist "
@@ -153,9 +131,7 @@ EVENT = {
             "label": "Give it all to a pigeon charity",
             "description": "Generosity, but make it weird.",
             "critical_success": (
-                "The pigeons name a city square after you and agree, by "
-                "unanimous coo, never to land on your head again. A true "
-                "legacy."
+                "The pigeons name a city square after you and all agree never to land on your head again. People will remember you for it."
             ),
             "success": (
                 "The pigeons build you a statue out of breadcrumbs. You feel "
@@ -177,9 +153,7 @@ EVENT = {
                 "taking questions."
             ),
             "critical_failure": (
-                "The charity was a front for a pigeon crime syndicate. Your "
-                "donation funds a city-wide statue-soiling campaign, and your "
-                "name is on the plaque."
+                "The charity was secretly a gang of pigeon criminals. Your money pays for birds to make a mess on statues all over the city, and your name is on the sign."
             ),
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-L", "social": "+M", "money": -100},

@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Serve it politely",
-            "description": "A half of mild, in a clean glass.",
+            "description": "A half of mild beer, in a clean glass.",
             "critical_success": "It leaves a tip in very old coins, and no goose ever hisses at your table again.",
             "success": "It drinks, nods and leaves a coin.",
             "mild_success": "It sends back the glass, then accepts the second.",

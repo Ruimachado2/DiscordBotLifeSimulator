@@ -4,7 +4,7 @@ EVENT = {
     "id": "roommate",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
-    "title": "The Roommate From Hell",
+    "title": "The Terrible Flatmate",
     "description": (
         "Your new roommate throws parties every night, eats your food "
         "and leaves dirty dishes in the sink for a week. Last night "
@@ -36,7 +36,7 @@ EVENT = {
             "description": "Let the professionals deal with it.",
             "critical_success": "The housing office moves your roommate to another building within a day. You get the flat to yourself and a written apology.",
             "success": "The housing office gives your roommate a final warning. Peace at last.",
-            "mild_success": "Your roommate gets a warning, and now leaves passive-aggressive notes instead of dirty dishes. It's an improvement.",
+            "mild_success": "Your flatmate gets a warning, and now leaves rude little notes instead of dirty dishes. It's better.",
             "mild_failure": "The office loses your complaint form. You fill it in again. The parties carry on in the meantime.",
             "failure": "The paperwork takes months, and your roommate finds out you complained.",
             "critical_failure": "The housing office sends the final warning to you by mistake. Your roommate frames it and hangs it in the kitchen.",
@@ -60,9 +60,9 @@ EVENT = {
         {
             "label": "Move out",
             "description": "Find a room somewhere else.",
-            "critical_success": "Your new room is quiet and sunny, and the neighbour bakes. You sleep like a log and finally have a fridge shelf to yourself.",
+            "critical_success": "Your new room is quiet and sunny, and the neighbour bakes. You sleep very deeply and finally have a fridge shelf to yourself.",
             "success": "Your new room is small but quiet. You finally sleep.",
-            "mild_success": "The new room is quiet, apart from a radiator that clanks at 4 a.m. like a ghost with a spanner. Still better.",
+            "mild_success": "The new room is quiet, apart from a radiator that bangs at 4 a.m. like a ghost with a tool. Still better.",
             "mild_failure": "You lose half the deposit, and the new room has a dripping tap that keeps you up at night.",
             "failure": "You lose your deposit and the new place has mould.",
             "critical_failure": "You lose your deposit, and your new neighbour turns out to be your old roommate's cousin. The parties have followed you.",

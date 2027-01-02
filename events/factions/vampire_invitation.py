@@ -43,7 +43,7 @@ EVENT = {
         },
         {
             "label": "Ask the Count for a favour",
-            "description": "Friends in high (dark) places.",
+            "description": "It helps to know powerful people.",
             "critical_success": "The Count makes one phone call. Your money worries vanish, along with the bank manager who caused them.",
             "success": "The Count lends you a small bag of very old gold coins. 'Pay me back in a hundred years,' he says.",
             "mild_success": "The Count writes you a letter of recommendation. It's in Latin, but it seems to impress people.",
@@ -63,7 +63,7 @@ EVENT = {
             "success": "You stay home and sleep well. The vampires don't mind: they have all eternity.",
             "mild_success": "You decline politely. A bat sits outside your window looking disappointed.",
             "mild_failure": "You forget to reply. The raven comes back every night to ask.",
-            "failure": "Your RSVP card gets lost. The vampires think you snubbed them.",
+            "failure": "Your reply card gets lost. The vampires think you ignored them on purpose.",
             "critical_failure": "Your regrets arrive in an envelope that smells of garlic. You didn't even notice.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},

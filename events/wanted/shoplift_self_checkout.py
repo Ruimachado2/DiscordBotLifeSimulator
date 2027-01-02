@@ -28,7 +28,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_shopkeepers_stick"]},
-                    "success": "You roll out past the till where he used to keep his stick. You've still got it. He saw you, and he's been waiting for a rematch.",
+                    "success": "You roll out past the till where he used to keep his stick. You're still as good as ever. He saw you, and he's been waiting for a rematch.",
                     "failure": "The shopkeeper catches you at the door with a new, longer stick. You pay double and your photo goes back up behind the till.",
                 }
             ],
@@ -48,7 +48,7 @@ EVENT = {
             "label": "Fix the machine yourself",
             "description": "You've seen people do this on the internet.",
             "critical_success": "You fix it, and it starts giving you change you never paid in. The shopkeeper offers you a job on the spot.",
-            "success": "A firm whack and a reboot later, the machine works. The queue behind you applauds.",
+            "success": "A hard hit and a restart later, the machine works. The queue behind you claps.",
             "mild_success": "It works, though it now speaks only French. Good enough.",
             "mild_failure": "The screen goes black. Then it starts playing a video of a cat. You back away slowly.",
             "failure": "You set off every alarm in the shop. Everyone stares at you while you pay.",
@@ -62,7 +62,7 @@ EVENT = {
         {
             "label": "Leave your shopping and walk away",
             "description": "You don't need food. Food needs you.",
-            "critical_success": "On the way home you find a twenty-pound note and a café with free samples. Fate rewards the patient.",
+            "critical_success": "On the way home you find a twenty-pound note and a café with free samples. Waiting paid off.",
             "success": "You get chips instead. A better evening, honestly.",
             "mild_success": "You go home and eat cereal for dinner. It's fine.",
             "mild_failure": "There's nothing at home but a lemon and some mustard. You eat them sadly.",

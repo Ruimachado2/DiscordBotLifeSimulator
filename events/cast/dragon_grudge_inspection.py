@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Apologise properly",
             "description": "Mean it, or look as if you do.",
-            "critical_success": "Your apology is so handsome that he asks for it in writing and frames it. All is forgiven.",
+            "critical_success": "Your apology is so lovely that he asks for it in writing and puts it in a frame. All is forgiven.",
             "success": "He sniffs, folds up the stool and admits he may have been a touch prickly.",
             "mild_success": "He accepts part of it and only inspects the one drawer.",
             "mild_failure": "He says apologies go on a form, and he has no forms with him.",
@@ -79,7 +79,7 @@ EVENT = {
         {
             "label": "Sit it out",
             "description": "He has to go home some time.",
-            "critical_success": "You out-wait a dragon. After three days he shakes your hand in professional respect.",
+            "critical_success": "You wait longer than a dragon can. After three days he shakes your hand with respect.",
             "success": "He runs out of sandwiches and goes home.",
             "mild_success": "He leaves eventually, with your afternoon and most of your patience.",
             "mild_failure": "He has more sandwiches than you thought.",

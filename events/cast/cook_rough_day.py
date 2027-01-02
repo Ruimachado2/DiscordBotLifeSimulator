@@ -4,7 +4,7 @@ EVENT = {
     "id": "cast_cook_rough_day",
     "title": "Hot Dinner, No Questions",
     "conditions": {"cast": {"cook": {"min": 2}}},
-    "description": "It's been one of those days. There's a knock, and there stands {cook} in her tabard with a covered plate. 'You looked like you needed your usual,' she says. She can't possibly have seen you.",
+    "description": "It's been one of those bad days. There's a knock, and there stands {cook} in her apron with a covered plate. 'You looked like you needed your usual,' she says. She can't possibly have seen you.",
     "options": [
         {
             "label": "Tuck in",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_success": "She stays all evening, hairnet on, and listens to every word. It's the best you've felt in ages.",
             "success": "{cook} sits and has a brew while you talk. She's a good listener.",
             "mild_success": "She stays ten minutes. It's a nice ten minutes.",
-            "mild_failure": "{cook} has sittings to get to. You ask twice, which is once too many.",
+            "mild_failure": "{cook} has other people to feed. You ask twice, which is once too many.",
             "failure": "You moan so long that her custard sets solid. She's not impressed.",
             "critical_failure": "You criticise the gravy while unburdening yourself. {cook} leaves with the plate, her nose in the air.",
             "checks": {"social": 1},
@@ -92,7 +92,7 @@ EVENT = {
                 },
             ],
             "critical_success": "{cook} takes one bite, goes very quiet and says nobody has cooked for her in years. She asks for the recipe.",
-            "success": "She clears the plate and gives you eight out of ten, which from her is a knighthood.",
+            "success": "She clears the plate and gives you eight out of ten, which from her is the highest honour.",
             "mild_success": "She eats most of it, bravely.",
             "mild_failure": "She asks, kindly but firmly, what it's meant to be.",
             "failure": "It's raw in the middle. {cook} gives you a talk on food hygiene.",

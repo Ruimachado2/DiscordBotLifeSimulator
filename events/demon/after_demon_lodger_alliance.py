@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"flags": ["demon_haunting", "goose_lodger"]},
     "title": "The Rent Book",
-    "description": "You tried **charging Pib and the goose rent**, and what you got back was not money in any useful sense. A second-hand rent book has now appeared on the table, filled in neatly, showing that you're the one in arrears.",
+    "description": "You tried **charging Pib and the goose rent**, and what you got back wasn't really money. A second-hand rent book has now appeared on the table, filled in neatly, showing that you're the one who owes rent.",
     "options": [
         {
             "label": "Audit the book",
@@ -36,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Start your own book",
-            "description": "Two can play at that.",
+            "description": "You can do that too.",
             "critical_success": "Your book is so thorough that they surrender and tidy the bathroom.",
             "success": "You log every eaten crumb and they go very quiet.",
             "mild_success": "Your book and theirs cancel out, roughly.",
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "They accept, but ask for a matching one.",
             "mild_failure": "They want the whole coat.",
             "failure": "They frame the button as a deposit on your bedroom.",
-            "critical_failure": "They take the button as an admission and send round a bigger bill, which you pay to get some peace.",
+            "critical_failure": "They take the button as proof that you owe them and send round a bigger bill, which you pay to get some peace.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": 20},
             "money_lost": {"critical_failure": "-S"},

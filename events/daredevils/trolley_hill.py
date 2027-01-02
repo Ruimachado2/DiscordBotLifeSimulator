@@ -4,18 +4,15 @@ EVENT = {
     "id": "dare_trolley_hill",
     "title": "The Trolley Run",
     "description": (
-        "Someone has liberated a shopping trolley from the supermarket and wheeled it to the "
-        "top of Gallows Lane, the steepest hill in town. There's a bend at the bottom, then a "
-        "wall, then a canal. The trolley has one wonky wheel. A crowd is chanting {name}'s name.\n\n"
-        "It is, everyone agrees, the worst idea anyone has ever had."
+        "Someone has taken a shopping trolley from the supermarket and wheeled it to the top of Gallows Lane, the steepest hill in town. There's a bend at the bottom, then a wall, then a canal. The trolley has one wonky wheel. A crowd is chanting your name, {name}.\n\nIt is, everyone agrees, the worst idea anyone has ever had."
     ),
     "stages": ["teen", "young_adult"],
     "options": [
         {
             "label": "Ride it down",
             "description": "Get in. Hold on. Scream.",
-            "critical_success": "You take the bend on two wheels, skid to a stop an inch from the wall and step out to thunderous cheers. Immortal.",
-            "success": "You fly down the hill, bail out at the bend and roll onto the grass. Legend status confirmed.",
+            "critical_success": "You take the bend on two wheels, skid to a stop an inch from the wall and step out to thunderous cheers. You'll be remembered for ever.",
+            "success": "You fly down the hill, jump out at the bend and roll onto the grass. You're a legend now.",
             "mild_success": "You make it down, mostly sideways. You're bruised but the crowd loves you.",
             "mild_failure": "The wonky wheel wins. You tip at the halfway point and skid down on your elbows.",
             "failure": "You reach the wall at roughly the speed of a moped.",
@@ -73,7 +70,7 @@ EVENT = {
             "label": "Steer it like you're taking your test",
             "description": "Mirror, signal, trolley.",
             "conditions": {"experiences": ["driving"]},
-            "critical_success": "You feather the wonky wheel through the bend and park neatly by the canal. The crowd has never seen anything so legal.",
+            "critical_success": "You gently steer the wonky wheel through the bend and park neatly by the canal. The crowd has never seen anything so careful and legal.",
             "success": "You take the bend on a perfect line and stop a foot short of the wall. Very smooth.",
             "mild_success": "You signal, which is lovely, and stop in the hedge, which is less so.",
             "mild_failure": "You check your mirrors. There are none. You bail out early.",

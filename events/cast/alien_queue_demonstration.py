@@ -65,7 +65,8 @@ EVENT = {
             },
         },
         {
-            "label": "Rope in the whole street",
+            "label": "Get the whole street to help",
+            "key": "rope_in_the_whole_street",
             "description": "Numbers look good on a form.",
             "critical_success": "Everyone on the street turns out, with flasks. It is the finest queue ever filed.",
             "success": "A dozen neighbours queue politely for nothing at all. {alien} weeps with pride.",
@@ -106,7 +107,7 @@ EVENT = {
             "description": "Cardboard doesn't push in.",
             "critical_success": "The cut-outs are so lifelike that the inspector apologises to one. {alien} thinks you're a genius.",
             "success": "From a distance it's a perfect queue. The inspector stays at a distance.",
-            "mild_success": "One cut-out blows over, politely.",
+            "mild_success": "One cardboard person blows over, politely.",
             "mild_failure": "The inspector tries to chat to the third one.",
             "failure": "It rains, and the whole queue sags.",
             "critical_failure": "The wind sends your cardboard queue into the road. {alien} has to fill in a form for each.",

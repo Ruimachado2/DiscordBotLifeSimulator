@@ -8,11 +8,11 @@ EVENT = {
         {
             "label": "Knock",
             "description": "Politely.",
-            "critical_success": "An old man opens up, delighted with the view, and pays a month's ground rent in advance.",
+            "critical_success": "An old man opens the door, delighted with the view, and pays a month's rent for the spot in advance.",
             "success": "He apologises, gives you a marrow and moves along by lunchtime.",
             "mild_success": "He promises to go at the next good wind.",
             "mild_failure": "Nobody answers, but the light goes off.",
-            "failure": "He invites you in and talks about creosote for six hours.",
+            "failure": "He invites you in and talks about wood paint for six hours.",
             "critical_failure": "He claims you've moved his shed and sends for the council.",
             "effects": {
                 "social": "+S",
@@ -67,14 +67,15 @@ EVENT = {
             },
         },
         {
-            "label": "Claim it as salvage",
-            "description": "Finders keepers.",
+            "label": "Keep it for yourself",
+            "key": "claim_it_as_salvage",
+            "description": "You found it, so it's yours.",
             "critical_success": "Nobody ever asks, and inside is a tin of savings marked 'whoever'.",
             "success": "You now have a very good shed.",
             "mild_success": "You get the shed, minus the window box.",
             "mild_failure": "The next gale takes it, along with your dustbin.",
-            "failure": "The owner turns up with a receipt and a temper.",
-            "critical_failure": "The owner is a goose, and the goose wants back rent.",
+            "failure": "The owner turns up with a receipt and in a very bad mood.",
+            "critical_failure": "The owner is a goose, and the goose wants rent for all the time you've had it.",
             "effects": {
                 "happiness": "+L",
             },

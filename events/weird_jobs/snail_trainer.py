@@ -18,7 +18,8 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "A strict training montage",
+            "label": "Train him very hard",
+            "key": "a_strict_training_montage",
             "description": "Lettuce sprints. Hill climbs. Motivational shouting.",
             "critical_success": "Thunderbolt smashes the world record by three centimetres. The colonel faints with joy. You're carried around the lawn.",
             "success": "Thunderbolt wins the Derby by a whole shell. The colonel pays you a bonus and gives you his old medal.",
@@ -38,7 +39,7 @@ EVENT = {
             "mild_success": "Thunderbolt finishes a respectable fourth. You're both very proud.",
             "mild_failure": "Thunderbolt listens to every word, then goes to sleep under a leaf.",
             "failure": "Your speech is so emotional that you cry, which makes the course salty. Thunderbolt refuses to cross it.",
-            "critical_failure": "Thunderbolt falls in love with the snail in lane four. They elope behind the shed.",
+            "critical_failure": "Thunderbolt falls in love with the snail in lane four. They run away together behind the shed.",
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-S"},
@@ -51,7 +52,7 @@ EVENT = {
             "mild_success": "The turbo works for a bit, then sputters. Thunderbolt still wins, smoking slightly.",
             "mild_failure": "The judges spot the turbo shell. Thunderbolt is disqualified and you're banned from the garden.",
             "failure": "The turbo fires backwards. Thunderbolt shoots into the hedge and the colonel's prize marrow is ruined.",
-            "critical_failure": "Thunderbolt goes into orbit. The space agency sends a stern letter.",
+            "critical_failure": "Thunderbolt goes into space. The space agency sends a very cross letter.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},

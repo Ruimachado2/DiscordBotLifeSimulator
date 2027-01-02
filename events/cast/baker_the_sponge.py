@@ -45,7 +45,7 @@ EVENT = {
         },
     ],
     "once": True,
-    "description": "{baker} is back, floured to the eyebrows. 'Remember my sponge?' she says. 'The big one's done. It's going to the village hall and it won't go through my door. You're in this now.'",
+    "description": "{baker} is back, covered in flour up to her eyebrows. 'Remember my sponge?' she says. 'The big one's done. It's going to the village hall and it won't go through my door. You're helping now.'",
     "options": [
         {
             "label": "Carry one end",
@@ -91,9 +91,9 @@ EVENT = {
             "critical_success": "The frame comes away like a dream and goes back better than before. She tells everyone you're a marvel.",
             "success": "Door off, sponge out, door on. Very neat.",
             "mild_success": "The door goes back a bit crooked.",
-            "mild_failure": "You find out why the door was load-bearing, a little.",
+            "mild_failure": "You find out that the door frame was holding up part of the house.",
             "failure": "The sponge gets through. The door never does again.",
-            "critical_failure": "You take out the frame, the fanlight and the top of the sponge.",
+            "critical_failure": "You take out the frame, the little window above it and the top of the sponge.",
             "checks": {
                 "intelligence": 1,
             },

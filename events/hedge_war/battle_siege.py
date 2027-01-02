@@ -29,13 +29,14 @@ EVENT = {
     ],
     "options": [
         {
-            "label": "Sit it out on crackers",
+            "label": "Wait and eat crackers",
+            "key": "sit_it_out_on_crackers",
             "description": "They'll get bored first. Surely.",
             "critical_success": "You hold out so cheerfully, singing, that their night shift joins in.",
             "success": "You ration like a polar explorer. It's them who give up first.",
             "mild_success": "You last until it rains and the deckchairs go home.",
             "mild_failure": "You last, but you're seeing sausages in the wallpaper.",
-            "failure": "The crackers run out on the first morning. They have a barbecue downwind.",
+            "failure": "The crackers run out on the first morning. They have a barbecue, and the smell blows your way.",
             "critical_failure": "You open the tin. It's cat food. You're some way into it before you read the small print.",
             "checks": {
                 "health": 1,
@@ -64,7 +65,7 @@ EVENT = {
             "label": "Slip out over the back wall for supplies",
             "description": "Black clothes. A string bag.",
             "critical_success": "You come back with a week's shopping and Mr Pemberton's own biscuit tin.",
-            "success": "Two full bags, and you wave to the sentry on the way in.",
+            "success": "Two full bags, and you wave to the guard on the way in.",
             "mild_success": "You get back with bread, milk and only a few scratches.",
             "mild_failure": "You get back with one onion.",
             "failure": "You're caught with a leg each side of the wall, and left there to think.",
@@ -114,7 +115,7 @@ EVENT = {
         {
             "label": "Break out with a sponge barrage",
             "description": "All barrels, then run for it.",
-            "critical_success": "You rout them so completely that they leave the gazebo behind. It's yours now.",
+            "critical_success": "You beat them so badly that they leave the gazebo behind. It's yours now.",
             "success": "The deckchairs fly. The siege is broken before lunch.",
             "mild_success": "You clear a gap in the deckchairs, and it stays clear.",
             "mild_failure": "You get as far as the gate and back.",
@@ -143,8 +144,8 @@ EVENT = {
             "success": "They flee with their hands over their ears, leaving a full tea urn.",
             "mild_success": "By three the gazebo has emptied.",
             "mild_failure": "You crack before they do.",
-            "failure": "They love it. They've got up a dance.",
-            "critical_failure": "The speaker falls out of the window and keeps playing on their side of the law.",
+            "failure": "They love it. They've made up a dance.",
+            "critical_failure": "The speaker falls out of the window and keeps playing, on their side.",
             "checks": {
                 "stress": -1,
             },

@@ -4,7 +4,7 @@ EVENT = {
     "id": "town_feud_bench",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Sides Must Be Taken",
-    "description": "The feud between {feud_a} and {feud_b} has reached the badge stage. Somebody is coming down the street with a tin of each.",
+    "description": "The feud between {feud_a} and {feud_b} is now so bad that people wear badges. Somebody is coming down the street with a tin of each.",
     "conditions": {"town": {"feud": {"min": 1}}},
     "options": [
         {
@@ -44,7 +44,7 @@ EVENT = {
             "success": "A tidy report that nobody can argue with.",
             "mild_success": "A report with one crossing out.",
             "mild_failure": "You lose count at nine.",
-            "failure": "Your figures are disputed with some heat.",
+            "failure": "People argue angrily about your numbers.",
             "critical_failure": "Your clipboard is seized as a weapon.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},

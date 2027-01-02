@@ -15,7 +15,7 @@
 EVENT = {
     "id": "song_juries",
     "title": "Good Evening, Little Bracing",
-    "description": "The juries are calling in by phone, one at a time, with a terrible delay.\n\n{jury_scores}\n\nThat's **{jury_total}** points out of {jury_most}. Now only the public vote is left, and it can turn everything over. It always has.\n\nThe camera is on you. It has been for some time.",
+    "description": "The juries are calling in by phone, one at a time, and the line is very slow.\n\n{jury_scores}\n\nThat's **{jury_total}** points out of {jury_most}. Now only the public vote is left, and it can change everything. It always has.\n\nThe camera is on you. It has been for some time.",
     "followup_only": True,
     "faction": None,
     "after": {
@@ -44,12 +44,12 @@ EVENT = {
                     "song_triumph",
                 ],
             },
-            "critical_success": "The board runs out of numbers. You've won by so much that Flumpania gives you a day of the week.",
+            "critical_success": "The board runs out of numbers. You've won by so much that Flumpania names a day of the week after you.",
             "success": "The public vote pours in and the town, *your* town, has won. Mayor {mayor} faints into the tuba.",
             "mild_success": "You win by a single point. It came from a lighthouse. You're having it anyway.",
             "mild_failure": "It's close until the last town calls in. You miss it by a handful, and by a man who dialled the wrong number.",
             "failure": "They loved it. They voted for the song before. You haven't won, and you're humming the winner.",
-            "critical_failure": "The public were on their feet to leave. The public vote is nil. The chairman reads it twice, to be sure. You've lost, completely.",
+            "critical_failure": "The public were standing up to leave. The public vote is zero. The chairman reads it twice, to be sure. You've lost, completely.",
             "checks": {
                 "happiness": 1,
             },
@@ -129,12 +129,12 @@ EVENT = {
         {
             "label": "Wave as if you've already won",
             "description": "Confidence is free.",
-            "critical_success": "Every line on the coast rings at once. You've won. The wave is on a stamp by Christmas.",
-            "success": "The last call puts you over the top. The town has won! You wave until your arm needs a sling.",
-            "mild_success": "You win it by a whisker. You were mid-wave, so it looks as if you knew.",
+            "critical_success": "Every phone on the coast rings at once. You've won. A picture of your wave is on a stamp by Christmas.",
+            "success": "The last call gives you enough to win. The town has won! You wave until your arm needs a sling.",
+            "mild_success": "You win by a tiny amount. You were mid-wave, so it looks as if you knew.",
             "mild_failure": "The wave costs you a little. You finish close, waving, and not first.",
             "failure": "You're caught on camera waving during somebody else's victory. It becomes the picture on the programme.",
-            "critical_failure": "You wave all through the public vote, which is nil. You're still waving when they turn off the lights.",
+            "critical_failure": "You wave all through the public vote, which is zero. You're still waving when they turn off the lights.",
             "checks": {
                 "social": 1,
             },
@@ -173,8 +173,8 @@ EVENT = {
             "success": "You're still clapping Muddle Junction when you hear your own name. You've won, and everyone else is clapping you.",
             "mild_success": "The public likes a good loser so much that you accidentally win.",
             "mild_failure": "You finish in the respectable middle, with sore hands.",
-            "failure": "You don't win, and you clap for whoever did. They look as if they could do with it.",
-            "critical_failure": "You clap everybody so warmly that the public votes for them too. All of them. You get nil. You clap that as well.",
+            "failure": "You don't win, and you clap for whoever did. They look as if they need it.",
+            "critical_failure": "You clap everybody so warmly that the public votes for them too. All of them. You get zero. You clap that as well.",
             "checks": {
                 "social": 1,
             },
@@ -207,14 +207,14 @@ EVENT = {
         },
         {
             "label": "Vote for yourself from forty phones",
-            "description": "You borrowed them. Ish.",
+            "description": "You borrowed them. Sort of.",
             "conduct": "shifty",
             "critical_success": "You win by hundreds. When you check, you forgot to press 'call'. It was all real.",
             "success": "You've won! You only needed six of them, as it turns out. You'll keep that to yourself.",
             "mild_success": "Forty votes, and you win by two. You feel a bit funny about it. You have the trophy, though.",
             "mild_failure": "Thirty-nine of the phones are out of credit. You don't win, but somebody's gran voted, so that's nice.",
             "failure": "You've voted forty times for Flumpania. They've won. The bill is yours, and the council has the call log.",
-            "critical_failure": "All forty votes are struck out, and so is everything else you had. Nil. The phone bill arrives before you're home, and the council would like a word.",
+            "critical_failure": "All forty votes are cancelled, and so are all your other points. You get zero. The phone bill arrives before you're home, and the council would like a word.",
             "checks": {
                 "intelligence": 1,
             },

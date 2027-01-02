@@ -24,11 +24,11 @@ EVENT = {
         "senior",
     ],
     "title": "A Friend at the Bank",
-    "description": "You talked the bank manager into **giving you a helping of his penny floor**. Now he wants you back: other customers keep asking, and he says you have a gift for negotiation.",
+    "description": "You talked the bank manager into **giving you some of his floor made of pennies**. Now he wants you back: other customers keep asking too, and he says you are very good at making deals.",
     "options": [
         {
             "label": "Negotiate for him",
-            "description": "Stand on the pennies and hold the line.",
+            "description": "Stand on the pennies and do not give in.",
             "critical_success": "You send forty hopefuls away smiling, and he pays you handsomely.",
             "success": "You do a fine morning's work and are paid in notes, not coins.",
             "mild_success": "You do well, though he pays you partly in pennies.",
@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Ask for a second helping",
             "description": "You did it once.",
-            "critical_success": "He cannot say no to you. A whole tile comes up, heaving with coppers.",
+            "critical_success": "He cannot say no to you. A whole tile comes up, piled high with coins.",
             "success": "Another jar of pennies joins the first.",
             "mild_success": "A modest scoop, and a firm look.",
             "mild_failure": "He offers you a single penny, slightly bent.",
@@ -58,13 +58,13 @@ EVENT = {
         },
         {
             "label": "Decline and wish him well",
-            "description": "Quit while you're a legend.",
+            "description": "Stop while everyone thinks you are brilliant.",
             "critical_success": "He is so relieved that he names the corner tile after you, and you feel splendid.",
             "success": "You part as friends.",
             "mild_success": "You part as acquaintances with a free pen.",
             "mild_failure": "He follows you out, asking for tips.",
             "failure": "He thinks you've gone to a rival bank and takes it hard.",
-            "critical_failure": "You leave with such dignity that you skid on a loose penny.",
+            "critical_failure": "You walk out looking very proud and slip on a loose penny.",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },

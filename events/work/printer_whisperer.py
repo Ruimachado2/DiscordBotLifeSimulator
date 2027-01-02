@@ -62,7 +62,7 @@ EVENT = {
             "success": "IT turns up within the hour, shakes the printer gently and it prints. You wait politely.",
             "mild_success": "IT talks you through it on the phone. It is a long call, and it works.",
             "mild_failure": "You are number eleven in the queue for IT and the report is due in ten minutes.",
-            "failure": "IT says the printer is 'out of warranty and out of sorts' and will send a ticket in the new year.",
+            "failure": "IT says the printer is 'out of warranty and in a bad mood' and will look at it in the new year.",
             "critical_failure": "IT closes your ticket as 'resolved' and goes to lunch. The printer is still making the walrus noise.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "social": "+XS"},

@@ -14,13 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Fly back to Flumpania",
-            "description": "A turnip-class ticket.",
+            "description": "A cheap seat, with the turnips.",
             "critical_success": "The border guard remembers you and salutes with the good spoon.",
             "success": "A smooth flight and a warm welcome.",
             "mild_success": "A bumpy flight, but you're there.",
             "mild_failure": "They seat you beside the goat.",
             "failure": "Your luggage goes elsewhere.",
-            "critical_failure": "You are searched for contraband soup, at length.",
+            "critical_failure": "Your bags are searched for a long time, for soup you shouldn't have.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
@@ -108,7 +108,7 @@ EVENT = {
         {
             "label": "Nap in the mushroom ring",
             "description": "Just a small nibble.",
-            "critical_success": "You drift off smiling and the socks cheer your return.",
+            "critical_success": "You fall asleep smiling and the socks cheer because you're back.",
             "success": "A soft, purple afternoon begins.",
             "mild_success": "You nod off on a root.",
             "mild_failure": "A beetle goes up your nose first.",

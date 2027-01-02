@@ -26,7 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Set up a charging station",
-            "description": "Extension leads for all.",
+            "description": "Extension cables for all.",
             "critical_success": "It becomes the friendliest spot in town and a café pays you to run it outside their door.",
             "success": "Everyone leaves fully charged and grateful.",
             "mild_success": "It works, with some squabbling over the fast socket.",
@@ -46,7 +46,7 @@ EVENT = {
             "success": "One saved afternoon. That'll do nicely.",
             "mild_success": "It's saved, after a debate about who was lowest.",
             "mild_failure": "The others watch you with great sorrow.",
-            "failure": "You pick the one who was fibbing.",
+            "failure": "You pick the one who was lying.",
             "critical_failure": "The line turns into a row and someone walks off with your charger.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},

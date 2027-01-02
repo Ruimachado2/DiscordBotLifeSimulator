@@ -56,7 +56,7 @@ EVENT = {
             "success": "It shrugs and flaps off to find another partner.",
             "mild_success": "It goes, but keeps an eye on your lunch.",
             "mild_failure": "It screams about contracts.",
-            "failure": "It takes your lunch as severance pay.",
+            "failure": "It takes your lunch as its goodbye payment.",
             "critical_failure": "It tells the others, and you eat indoors for a week.",
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},

@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"cast": {"reporter": "met"}},
     "title": "The Chip Paper",
-    "description": "You slipped out of Gary's 'award ceremony' with your chips and without a speech. Unwrapping the paper at home, you find **his own private notes** printed backwards in grease all over your supper.",
+    "description": "You left Gary's 'award ceremony' early, with your chips and without making a speech. When you unwrap the paper at home, you find **his own private notes** printed backwards in grease all over your supper.",
     "options": [
         {
             "label": "Read it in the mirror",
@@ -36,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Give it back",
-            "description": "A greasy olive branch.",
+            "description": "A greasy peace offering.",
             "critical_success": "Gary is overcome, swears off royal stories for a whole month and buys you a proper supper.",
             "success": "He thanks you, sounding surprised to have met a nice person.",
             "mild_success": "He takes it and asks what a commoner would want in return.",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Sell it to the library",
-            "description": "Local history, with vinegar.",
+            "description": "Local history, smelling of vinegar.",
             "critical_success": "Mrs Quill pays you very well for it, out of a tin marked 'Gary', and files it where he'll never get it back.",
             "success": "A modest fee, and a whisper of thanks.",
             "mild_success": "A very small fee, for a very small paper.",

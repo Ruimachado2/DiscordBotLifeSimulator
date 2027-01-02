@@ -4,7 +4,7 @@ EVENT = {
     "id": "rel_spoiled_episode",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "conditions": {"partner": ["dating", "married"]},
-    "title": "The Spoiled Episode",
+    "title": "The Last Episode, Spoiled",
     "description": (
         "You and {partner} have a rule: one episode a night of your show, "
         "together, no exceptions.\n\n"
@@ -20,7 +20,7 @@ EVENT = {
             "success": "{partner} admits it all, with sound effects. You forgive them, and the finale somehow sounds better live.",
             "mild_success": "They confess most of it. You decide to still watch the actual one, to see how bad they were at telling it.",
             "mild_failure": "{partner} only confesses the boring bits. You are still furious about the other bits.",
-            "failure": "{partner} accidentally blurts out who did it. You are now a person who knows who did it.",
+            "failure": "{partner} accidentally says out loud who did it. You are now a person who knows who did it.",
             "critical_failure": "{partner} spoils the ending, the next series and, somehow, the plot of a show you've not started. You sit in silence for an evening.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -31,7 +31,7 @@ EVENT = {
             "description": "Two can play at that game.",
             "critical_success": "You watch the whole finale, with snacks, in a blanket fort. {partner} cannot believe your cool. It's honestly a lovely evening and you both laugh.",
             "success": "You watch it alone, and it's brilliant. {partner} is jealous, and you gloat quietly.",
-            "mild_success": "You watch it. It's fine. You wish you'd had someone to say 'oh my days' to.",
+            "mild_success": "You watch it. It's fine. You wish you'd had someone to gasp at it with.",
             "mild_failure": "You fall asleep in the middle of the big twist and have to rewatch the next day.",
             "failure": "You watch the finale and it's rubbish. You feel cheated, and {partner} gloats from behind a cushion.",
             "critical_failure": "The finale is the worst episode ever made, and you now both have to live with it separately.",

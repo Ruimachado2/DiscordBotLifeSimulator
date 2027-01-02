@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Join Brenda's aqua class",
             "description": "Noodles at the ready.",
-            "critical_success": "Brenda makes you her demonstrator. You have never felt so buoyant.",
+            "critical_success": "Brenda picks you to show everyone the moves. You have never floated so well.",
             "success": "Splashing, laughing and a warm cup after.",
             "mild_success": "You are a beat behind.",
             "mild_failure": "You keep sinking the noodle.",

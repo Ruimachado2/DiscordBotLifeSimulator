@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"flags": ["depressed"]},
     "title": "The Duvet Makes an Offer",
-    "description": "That day you **let the duvet win** did you no harm at all. The duvet has noticed. This morning it has wrapped itself round your ankles and seems to be proposing a regular arrangement.",
+    "description": "That day you **let the duvet win** did you no harm at all. The duvet has noticed. This morning it has wrapped itself round your ankles and seems to want to make a regular deal.",
     "options": [
         {
             "label": "Get up anyway",
@@ -38,10 +38,10 @@ EVENT = {
             "description": "A sensible, written deal.",
             "critical_success": "Sundays become glorious, and the rest of the week is easier for having one to look forward to.",
             "success": "The duvet accepts, and you both stick to it.",
-            "mild_success": "It accepts, but tries its luck on Saturdays.",
+            "mild_success": "It accepts, but also tries to get Saturdays.",
             "mild_failure": "It wants Mondays too.",
             "failure": "You oversleep the very next morning.",
-            "critical_failure": "It takes the deal as written for every day, small print and all.",
+            "critical_failure": "It accepts the deal, but says it means every day.",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},

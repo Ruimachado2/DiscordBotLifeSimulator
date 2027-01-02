@@ -20,7 +20,7 @@ EVENT = {
             "critical_success": "The best doctors in the country fix you up and send you home with a fluffy robe of your own. The bill comes too, sadly.",
             "success": "Top doctors fix you up in a week. The robes were so fluffy you almost didn't want to leave.",
             "mild_success": "The clinic fixes you, but the meals are so fancy that you're hungry every evening. Tiny portions, enormous bill.",
-            "mild_failure": "The clinic patches you up, then discharges you early to make room for a celebrity with a sprained thumb.",
+            "mild_failure": "The clinic patches you up, then sends you home early to make room for a celebrity with a sprained thumb.",
             "failure": "The clinic patches you up, but the doctor spends most of the visit telling you about his yacht.",
             "critical_failure": "The clinic treats you in the wrong wing and you leave feeling better, with a nose job you never asked for.",
             "checks": {"money": 1},
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Grandma's healing soup",
             "description": "It's cured everything since 1952.",
-            "critical_success": "One spoonful and you could run a marathon. Grandma bottles the recipe, and the crow leaves in disgust.",
+            "critical_success": "One spoonful and you could run a marathon. Grandma bottles the recipe, and the crow leaves, very annoyed.",
             "success": "One spoonful and colour floods back into your face. Grandma says she knew all along.",
             "mild_success": "The soup works, slowly. You feel better, but Grandma makes you finish all six litres.",
             "mild_failure": "The soup helps a little, but it's so salty you spend the next day drinking water by the bucket.",
@@ -67,7 +67,7 @@ EVENT = {
                 {
                     # Older characters make it themselves, from the recipe.
                     "conditions": {"age": {"min": 65}},
-                    "critical_success": "You follow her card to the letter, even the bit that just says 'more'. One spoonful and you could run a marathon. The crow leaves in disgust.",
+                    "critical_success": "You follow her card exactly, even the bit that just says 'more'. One spoonful and you could run a marathon. The crow leaves, very annoyed.",
                     "success": "You make it from Grandma's card, gravy stains and all. One spoonful and colour floods back into your face. She always said she knew.",
                     "mild_success": "The soup works, slowly. You feel better, but her recipe only comes in one size, and it's six litres.",
                     "mild_failure": "Grandma's card says 'salt, plenty'. It helps a little, but you spend the next day drinking water by the bucket.",
@@ -102,8 +102,8 @@ EVENT = {
         },
         {
             "label": "Ring {hench}",
-            "description": "They're paid to take the fall.",
-            "critical_success": "{hench} carries you to the hospital on their back, jumps the queue with a forged clipboard and you're right as rain.",
+            "description": "They're paid to take the blame.",
+            "critical_success": "{hench} carries you to the hospital on their back, jumps the queue with a fake clipboard and soon you're perfectly well.",
             "success": "{hench} gets you to a doctor in record time.",
             "mild_success": "{hench} gets you seen, eventually, after practising your signature on the forms.",
             "mild_failure": "{hench} gets lost and you see most of the ring road.",

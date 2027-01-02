@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "It takes another hour but the wardrobe is better. One screw remains, and you call it a spare.",
             "mild_failure": "You take it apart and cannot remember how any of it went. Tea is made in silence.",
             "failure": "You rebuild it back to front. The doors now open into the wall.",
-            "critical_failure": "Taking it apart, you discover you built it into the carpet. The carpet is staying.",
+            "critical_failure": "You take it apart and discover you had built it into the carpet. The carpet is staying.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "+S", "social": "+S"},
             "text_variants": [
@@ -43,7 +43,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "It stands. That is enough.",
             "critical_success": "The wardrobe stands for ten years. You eventually find the screws in a biscuit tin and feel nothing.",
-            "success": "The wardrobe holds. Everyone nods and pretends it was a triumph.",
+            "success": "The wardrobe holds. Everyone nods and pretends it was a great success.",
             "mild_success": "It leans a little, but you wedge a folded beer mat under it and move on.",
             "mild_failure": "The wardrobe creaks at night in a way that sounds like a comment.",
             "failure": "The door falls off the next morning. You blame the hinges.",
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Order pizza and call it done",
-            "description": "Morale first, engineering second.",
+            "description": "Keep everyone happy first, build it properly second.",
             "critical_success": "The pizza is excellent, the mood is wonderful, and Mel says the wardrobe looks 'lived in'. It is a very good evening.",
             "success": "Everyone eats on the floor and agrees it was a team effort.",
             "mild_success": "The pizza is fine and the wardrobe is fine. Everyone is a bit fine.",
@@ -66,7 +66,7 @@ EVENT = {
         },
         {
             "label": "Take a photo and call it a feature",
-            "description": "Brand it: 'rustic'.",
+            "description": "Call the style 'rustic'.",
             "critical_success": "The photo goes round your friends and three of them ask where to buy one. You are briefly a furniture designer.",
             "success": "Your friends decide the lean is 'charming'. You agree wholeheartedly.",
             "mild_success": "A couple of people like the photo. One of them is your mum.",

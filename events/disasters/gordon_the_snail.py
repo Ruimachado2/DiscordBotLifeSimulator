@@ -22,16 +22,16 @@ EVENT = {
             18,
         ],
     },
-    "description": "Gordon's jar is empty. A silvery trail leads out of the window, down the path and towards the road. For a snail, he has covered an astonishing distance, which is to say he's by the gate.",
+    "description": "Gordon's jar is empty. A silvery trail leads out of the window, down the path and towards the road. For a snail, he has gone a very long way: he's already by the gate.",
     "options": [
         {
             "label": "Follow the trail",
             "description": "He can't have got far.",
             "critical_failure": "You follow it for three miles. It was a different snail. Gordon was on your hat.",
-            "failure": "You crawl after him with your nose to the path and meet the postman at knee height.",
+            "failure": "You crawl after him with your nose to the path and bump into the postman's knees.",
             "mild_failure": "You find him an hour later, pretending to be a pebble.",
             "mild_success": "There he is, having a little rest. Home you both go.",
-            "success": "You find him at the head of a tiny parade, and he comes home of his own accord.",
+            "success": "You find him leading a tiny parade, and he comes home by himself.",
             "critical_success": "He leads you to a lost purse under the hedge. Good boy, Gordon.",
             "checks": {
                 "intelligence": 1,
@@ -52,7 +52,7 @@ EVENT = {
             "mild_failure": "He comes back at four in the morning and acts as if you're the one out late.",
             "mild_success": "By teatime he's in the jar with a mouthful of salad.",
             "success": "He returns, fat, happy and clearly grateful.",
-            "critical_success": "He comes back with a friend who turns the whole garden's weeds into lace. It's never looked better.",
+            "critical_success": "He comes back with a friend who nibbles the garden's weeds until they look like lace. It's never looked better.",
             "checks": {
                 "happiness": 1,
             },
@@ -65,13 +65,14 @@ EVENT = {
             },
         },
         {
-            "label": "Let him find himself",
+            "label": "Let him go exploring",
+            "key": "let_him_find_himself",
             "description": "Snails have journeys too.",
             "critical_failure": "He returns leading an army. They remember that you didn't look.",
-            "failure": "You miss him dreadfully and talk to the empty jar.",
+            "failure": "You miss him terribly and talk to the empty jar.",
             "mild_failure": "He's away a week and comes back with a chipped shell and no explanation.",
             "mild_success": "He waves an eye from the wall and stays outdoors. It suits him.",
-            "success": "He visits the windowsill every evening. It's a grown-up arrangement.",
+            "success": "He visits the windowsill every evening. It works well for you both.",
             "critical_success": "A neighbour finds him and is so charmed that they start paying for visits.",
             "checks": {
                 "happiness": 1,

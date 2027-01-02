@@ -7,8 +7,8 @@
 
 EVENT = {
     "id": "work_yucca_appraisal",
-    "title": "Your Appraisal with the Yucca",
-    "description": "The yucca has been your boss for a while now, and it's appraisal time. You sit across from the pot in Meeting Room Two. There is a form. There is a long silence.\n\nHR says the yucca 'likes to let people fill the space'.",
+    "title": "Your Work Review with the Yucca",
+    "description": "The yucca has been your boss for a while now, and it's time for your yearly work review. You sit across from the pot in Meeting Room Two. There is a form. There is a long silence.\n\nHR says the yucca 'likes to let other people do the talking'.",
     "stages": [
         "young_adult",
         "adult",
@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Water it before you begin",
             "description": "A small kindness, professionally.",
-            "critical_success": "A new shoot unfurls in front of you. HR calls it the most positive appraisal ever recorded and doubles your bonus.",
+            "critical_success": "A new leaf opens in front of you. HR calls it the best work review ever recorded and doubles your bonus.",
             "success": "The yucca perks up. You're rated 'exceeds expectations'.",
             "mild_success": "The yucca looks pleased, or damp. You're rated 'meets'.",
             "mild_failure": "You overwater it, and it spends the meeting dripping at you.",
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "A leaf droops slightly. HR reads it as half a yes.",
             "mild_failure": "A leaf falls on the form. HR reads it as a clear no.",
             "failure": "The yucca's silence goes on until the room is booked by someone else.",
-            "critical_failure": "A spider comes out of the soil and HR says negotiations are over.",
+            "critical_failure": "A spider comes out of the soil and HR says the talk is over.",
             "checks": {
                 "intelligence": 1,
             },
@@ -73,12 +73,12 @@ EVENT = {
         {
             "label": "Fill the silence with honesty",
             "description": "Tell it everything.",
-            "critical_success": "You talk for an hour about your hopes. You leave lighter, taller and, according to HR, 'promotable'.",
+            "critical_success": "You talk for an hour about your hopes. You leave lighter, taller and, according to HR, 'ready for promotion'.",
             "success": "You feel properly heard. Nobody has listened that long in years.",
             "mild_success": "It's nice to say it out loud, though somebody was in the next room.",
             "mild_failure": "You admit to the stapler. That was not on the form.",
-            "failure": "Halfway through you realise the meeting is being minuted.",
-            "critical_failure": "You cry into the pot. The yucca puts you on a plan.",
+            "failure": "Halfway through you realise that someone is writing it all down.",
+            "critical_failure": "You cry into the pot. The yucca puts you on a plan to improve.",
             "effects": {
                 "stress": "-M",
                 "happiness": "+S",

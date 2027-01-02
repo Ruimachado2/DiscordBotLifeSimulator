@@ -20,15 +20,15 @@ EVENT = {
         "young_adult",
         "adult",
     ],
-    "title": "The Stand-In Suitcase",
-    "description": "Your suitcase clearly isn't coming home on the strength of your message. The airline has sent **a stand-in**: a small, nervous case that has never been anywhere.\n\nIt stands in the hall, waiting to see if you like it.",
+    "title": "The New Suitcase",
+    "description": "Your suitcase clearly isn't coming home because of your message. The airline has sent **a replacement**: a small, nervous case that has never been anywhere.\n\nIt stands in the hall, waiting to see if you like it.",
     "options": [
         {
             "label": "Make it welcome",
             "description": "It's not its fault.",
             "critical_success": "It blossoms. Inside its lining you find a fat envelope of airline compensation, with your name on.",
             "success": "It wheels after you contentedly. You're over the other one.",
-            "mild_success": "It's a nice case, if clingy.",
+            "mild_success": "It's a nice case, though it never leaves you alone.",
             "mild_failure": "You call it by the old one's name.",
             "failure": "It's so keen that it runs over your foot.",
             "critical_failure": "It weeps through its zip all night, and your socks are ruined.",
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Post photos together",
             "description": "Show the other one what it's missing.",
-            "critical_success": "Your picture at the launderette goes round the world. Sponsors pay, and the old case is beside itself.",
+            "critical_success": "Your picture at the launderette goes round the world. Sponsors pay, and the old case is very jealous.",
             "success": "A lovely set of photos. You're having a great time.",
             "mild_success": "A few likes, one from a rucksack.",
             "mild_failure": "The old case posts a laughing face.",
@@ -54,7 +54,8 @@ EVENT = {
             "money_gained": {"critical_success": "+M"},
         },
         {
-            "label": "Claim for the lot",
+            "label": "Claim for everything",
+            "key": "claim_for_the_lot",
             "description": "Fill in the airline's forms.",
             "critical_success": "Your claim is so thorough that they pay for everything, jumper included, twice over.",
             "success": "A decent cheque arrives. New clothes at last.",

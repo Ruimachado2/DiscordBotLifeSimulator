@@ -5,7 +5,7 @@ EVENT = {
     "title": "Your Own Personal Sleet",
     "conditions": {"cast": {"vendor": {"max": -2}}},
     "weight": 2,
-    "description": "It's a fine day everywhere but over you, where it's sleeting. The ice cream van crawls along behind at walking pace. {vendor} doesn't look at you. He just polishes a scoop.",
+    "description": "It's a fine day everywhere except over you, where icy rain is falling. The ice cream van drives slowly behind you, as slow as you walk. {vendor} doesn't look at you. He just polishes an ice cream scoop.",
     "options": [
         {
             "label": "Apologise at the hatch",

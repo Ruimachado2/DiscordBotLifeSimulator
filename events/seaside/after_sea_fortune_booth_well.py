@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "win",
         "in_days": [2, 8],
     },
-    "title": "Save the Clairvoyant",
+    "title": "Save the Fortune Teller",
     "description": "The pier company is going to scrap **the mechanical fortune teller** who gave you a card when she was supposed to be out of order. There's a skip waiting at the end of the boards.\n\nThe card is still in your pocket. It feels a bit warm.",
     "options": [
         {

@@ -16,7 +16,7 @@ EVENT = {
             "description": "Improvise with what you've got.",
             "critical_success": "You turn your PE kit, a ruler and a lunchbox into a perfect hero. You win the prize and a bookmark.",
             "success": "A ruler becomes a sword and a jumper a cloak. Everyone claps.",
-            "mild_success": "You are a 'tired student', which is a real book if you squint.",
+            "mild_success": "You are a 'tired student', which is a real book if you don't check too carefully.",
             "mild_failure": "Nobody guesses who you are. Even you aren't sure.",
             "failure": "You say you're a hero from a book that doesn't exist, and have to write the plot.",
             "critical_failure": "Your costume falls apart in assembly, and you are a heap of stationery.",
@@ -25,7 +25,7 @@ EVENT = {
         },
         {
             "label": "Say you're a 'man of mystery'",
-            "description": "Wear the uniform and look knowing.",
+            "description": "Wear the uniform and look as if you know a secret.",
             "critical_success": "You say nothing all day, and by lunchtime the school writes a mystery about you.",
             "success": "People believe it. You get a lot of respectful nods.",
             "mild_success": "A couple of teachers accept it. Most people think it's a bit lazy.",
@@ -39,7 +39,7 @@ EVENT = {
             "label": "Borrow something from the library",
             "description": "Book Day, after all.",
             "critical_success": "The librarian finds you a full outfit from an old production. You look magnificent.",
-            "success": "You borrow a hat and a cloak, and nobody is any the wiser.",
+            "success": "You borrow a hat and a cloak, and nobody notices anything wrong.",
             "mild_success": "You borrow a cloak that's a bit short. Your ankles are cold.",
             "mild_failure": "The librarian whispers a long lecture on returning things. You listen to all of it.",
             "failure": "The costume is for a much smaller person. You look like a sofa in a hat.",
@@ -57,7 +57,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You don't need the library. A yard of old curtain and you're a wizard in ten minutes.",
+                    "success": "You don't need the library. A bit of old curtain and you're a wizard in ten minutes.",
                 }
             ],
         },

@@ -55,7 +55,7 @@ EVENT = {
             "critical_success": "The robot learns to love, apologises to the bike sheds and becomes the school's kindest counsellor.",
             "success": "It cries oil at the end of the film. It's softer now. It hugs a bit too hard, though.",
             "mild_success": "It understands sadness but not happiness. It's a very gloomy nation now.",
-            "mild_failure": "It decides feelings are inefficient and deletes yours from its memory.",
+            "mild_failure": "It decides feelings are a waste of time and deletes yours from its memory.",
             "failure": "It learns anger first and practises on the vending machine.",
             "critical_failure": "It learns jealousy. It wants your life. It starts wearing your jumper.",
             "checks": {"social": 1},

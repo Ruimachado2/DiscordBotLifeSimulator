@@ -3,21 +3,19 @@
 EVENT = {
     "id": "money_car_boot_haggle",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "The Car Boot Haggling Championship",
+    "title": "The Car Boot Bargaining Contest",
     "description": (
-        "The Sunday car boot sale has become the county's fiercest marketplace. You have "
-        "a fiver, a carrier bag and a dream. On one table sits a dusty painting of a "
-        "disappointed horse that a man on the telly would probably call 'interesting'.\n\n"
-        "The seller is a woman called Doreen, who has never lost a haggle in her life."
+        "The Sunday car boot sale has become the toughest market in the county. You have a five pound note, a carrier bag and a dream. On one table is a dusty painting of a disappointed horse that a man on the telly would probably call 'interesting'.\n\nThe seller is a woman called Doreen, who has never lost an argument about a price."
     ),
     "options": [
         {
-            "label": "Haggle Doreen down",
-            "description": "Start at 50p. Hold your nerve.",
+            "label": "Bargain with Doreen",
+            "key": "haggle_doreen_down",
+            "description": "Start at 50p. Stay calm.",
             "critical_success": "You get the painting for 20p and a free teapot. It's a lost masterpiece. An auction house calls by teatime.",
-            "success": "After a twenty-minute stare-down, Doreen cracks. The painting sells on for a tidy profit.",
+            "success": "You stare at each other for twenty minutes and Doreen gives in. You sell the painting later and make a nice profit.",
             "mild_success": "You get it for a quid. It's worth about two. A small, sweet victory.",
-            "mild_failure": "Doreen haggles you up. You pay £8 for a painting marked £5. You're not sure how.",
+            "mild_failure": "Doreen argues the price up. You pay £8 for a painting marked £5. You are not sure how.",
             "failure": "Doreen sells you the painting, a broken lamp and a box of mystery cables for your whole fiver.",
             "critical_failure": "You leave with nothing, owing Doreen money, and having agreed to help her move house.",
             "checks": {"social": 1, "intelligence": 1},
@@ -47,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Just buy a bacon roll",
-            "description": "The real treasure was the breakfast.",
+            "description": "Breakfast is what really matters.",
             "critical_success": "The best bacon roll of your life, and the van gives you a free tea because you 'have a nice face'.",
             "success": "Hot, greasy, perfect. You wander the stalls happily, buying nothing and loving it.",
             "mild_success": "Good roll. Slightly too much brown sauce. No regrets.",

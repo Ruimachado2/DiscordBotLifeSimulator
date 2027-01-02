@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Prove you exist",
             "description": "Bring a birth certificate, a dental record and a strong argument.",
-            "critical_success": "Your case is so airtight the register marks you present for the rest of the decade and asks for your autograph.",
+            "critical_success": "Your proof is so strong that the register marks you present for the next ten years and asks for your autograph.",
             "success": "The register reviews your evidence, sniffs, and grants you a tick. You exist, officially.",
             "mild_success": "You're marked 'probably present'. It's a pencil tick, but it's a tick.",
             "mild_failure": "The register accepts you exist but insists you're in the wrong class. You spend a week in Year 7 French.",
@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Feed it to the shredder",
             "description": "Nobody marks you absent if there's no register.",
-            "critical_success": "The shredder eats it, the school goes paperless, and attendance records begin again with a clean slate. Hero.",
+            "critical_success": "The shredder eats it, the school stops using paper, and attendance records start again from nothing. Hero.",
             "success": "The register is confetti. Attendance is now done by a sensible spreadsheet.",
             "mild_success": "Half of it goes through. The other half now speaks with a lisp and won't look at you.",
             "mild_failure": "The register screams, the shredder jams, and the head teacher arrives to find you holding both.",

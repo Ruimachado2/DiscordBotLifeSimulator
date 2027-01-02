@@ -3,10 +3,11 @@
 EVENT = {
     "id": "sea_sandcastle_permit",
     "title": "Planning Permission",
-    "description": "An official in a hi-vis tabard has stopped you beside your sandcastle. It's over the permitted height, he says, and has 'a turret without consent'.",
+    "description": "An official in a bright yellow vest has stopped you beside your sandcastle. It's over the permitted height, he says, and has 'a turret without consent'.",
     "options": [
         {
-            "label": "Apply retrospectively",
+            "label": "Ask for permission now",
+            "key": "apply_retrospectively",
             "description": "Fill in the form on the beach.",
             "critical_success": "The form is so fine that the council lists your castle as a building of interest and awards a small grant.",
             "success": "Approved, turret and all.",
@@ -37,12 +38,12 @@ EVENT = {
         {
             "label": "Defend the castle",
             "description": "With a moat and a spade.",
-            "critical_success": "The whole beach rallies to you and the official retires in disorder, leaving his sandwiches.",
+            "critical_success": "The whole beach comes to help you and the official runs away in a muddle, leaving his sandwiches.",
             "success": "You hold him off until his shift ends.",
-            "mild_success": "You save the keep and lose the gatehouse.",
+            "mild_success": "You save the main tower and lose the gatehouse.",
             "mild_failure": "He simply steps over the moat.",
             "failure": "You flick sand into his flask and get fined.",
-            "critical_failure": "You're marched off the beach in your trunks, past everyone you know.",
+            "critical_failure": "You're marched off the beach in your swimming trunks, past everyone you know.",
             "effects": {
                 "happiness": "+L",
                 "fitness": "+S",

@@ -9,7 +9,7 @@ EVENT = {
         {
             "label": "Glare upwards",
             "description": "With everything you've got.",
-            "critical_success": "It leaves at once, and word gets round. Yours is the cleanest hat in the county.",
+            "critical_success": "It leaves at once, and the news spreads. Yours is the cleanest hat in the county.",
             "success": "It gets a funny feeling and goes to bother the bird bath.",
             "mild_success": "It moves to the shed after an hour, in its own time.",
             "mild_failure": "It glares back, upside down. It's better at it.",
@@ -20,7 +20,8 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
         },
         {
-            "label": "Be a good perch",
+            "label": "Be a good place to sit",
+            "key": "be_a_good_perch",
             "description": "Somebody has to be.",
             "critical_success": "It comes back every evening. On Sunday it brings you a chip.",
             "success": "It tells you everything that's going on in town. You've missed people.",

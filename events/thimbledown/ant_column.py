@@ -58,7 +58,7 @@ EVENT = {
             "description": "Everyone has a price.",
             "critical_success": "You and the queen agree a treaty over tea. The ants now deliver crumbs instead of stealing them.",
             "success": "She accepts a tenth of the crumbs and leaves the rest.",
-            "mild_success": "A shaky truce until spring.",
+            "mild_success": "An uneasy peace until spring.",
             "mild_failure": "She is too busy to see you.",
             "failure": "You call her 'your antship' and she is offended.",
             "critical_failure": "She declares war on you personally.",

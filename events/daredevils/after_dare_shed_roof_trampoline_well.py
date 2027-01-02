@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Sell it",
             "description": "Someone will want it",
-            "critical_success": "A circus-minded buyer pays a very handsome sum, hole and all, and says the hole is the best part.",
+            "critical_success": "A buyer who loves circuses pays a lot of money, hole and all, and says the hole is the best part.",
             "success": "Gone by teatime, with cash in hand.",
             "mild_success": "You get a small amount and keep a spring.",
             "mild_failure": "Nobody will take the hole.",

@@ -10,23 +10,19 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Food Switch",
     "description": (
-        "The shop has stopped making {pet}'s usual food. You have bought a "
-        "new brand, which is 'the same, but with more chicken'. {pet} "
-        "sniffs the bowl, looks at you, and sits down in front of it to "
-        "begin a quiet protest.\n\n"
-        "It is a very polite protest. It is also very loud."
+        "The shop has stopped making {pet}'s usual food. You have bought a new brand, which is 'the same, but with more chicken'. {pet} sniffs the bowl, looks at you, and sits down in front of it, refusing to eat.\n\nIt is a very polite refusal. It is also very loud."
     ),
     "conditions": {"pets": {"min": 1}},
     "options": [
         {
             "label": "Mix it in slowly",
-            "description": "A spoonful at a time. Tiny betrayals.",
+            "description": "A spoonful at a time. Tiny tricks.",
             "critical_success": "{pet} gets used to it without noticing and starts to prefer it. They have never looked shinier.",
             "success": "The slow mix works. By the end of the week {pet} clears the bowl and asks for more.",
             "mild_success": "{pet} eats around the new bits, like a child picking out peas. Progress, of a sort.",
             "mild_failure": "{pet} notices every single new bit and lines them up neatly at the side of the bowl.",
             "failure": "{pet} refuses the whole bowl on principle and goes to look in the bin with sad eyes.",
-            "critical_failure": "{pet} stages a hunger strike and then sulks in the airing cupboard. The vet is mentioned.",
+            "critical_failure": "{pet} refuses to eat at all and then sulks in the cupboard. You start to talk about the vet.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },

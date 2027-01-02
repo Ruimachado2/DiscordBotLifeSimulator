@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Write a new page",
             "description": "Who'd know?",
-            "critical_success": "Your page is so convincing that the council adopts it, and pays you a drafting fee.",
+            "critical_success": "Your page is so convincing that the council adopts it, and pays you for writing it.",
             "success": "Both sides accept it.",
             "mild_success": "One side accepts it.",
             "mild_failure": "The handwriting is questioned.",

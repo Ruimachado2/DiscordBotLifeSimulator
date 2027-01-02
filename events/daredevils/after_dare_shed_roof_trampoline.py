@@ -23,7 +23,7 @@ EVENT = {
         "young_adult",
     ],
     "title": "The Court of the Shed",
-    "description": "You told next door about the **shed roof jump**, and you have not heard the last of it. You have been summoned to a hearing on the trampoline. There is a judge in a tea towel wig.",
+    "description": "You told next door about the **shed roof jump**, and you have not heard the last of it. You have been told to come to a court meeting on the trampoline. There is a judge in a tea towel wig.",
     "options": [
         {
             "label": "Give a heartfelt speech",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Bring peace offerings",
             "description": "Sweets all round.",
-            "critical_success": "Your sweets are so good that the court adjourns for the whole summer.",
+            "critical_success": "Your sweets are so good that the court stops for the whole summer.",
             "success": "A bag of sweets buys a full pardon.",
             "mild_success": "The judge takes the sweets and considers it.",
             "mild_failure": "There are not enough sweets. There is nearly a riot.",
@@ -57,8 +57,8 @@ EVENT = {
             "description": "You owe nobody anything.",
             "critical_success": "The court collapses without you, along with one end of the trampoline. You were wise.",
             "success": "They lose interest by lunchtime.",
-            "mild_success": "You are tried in your absence and fined one crisp.",
-            "mild_failure": "You are tried in your absence and found very guilty.",
+            "mild_success": "They put you on trial without you and fine you one crisp.",
+            "mild_failure": "They put you on trial without you and find you very guilty.",
             "failure": "The court moves to your doorstep.",
             "critical_failure": "The verdict is chalked on the pavement in enormous letters for everyone to read.",
             "effects": {"stress": "-S"},

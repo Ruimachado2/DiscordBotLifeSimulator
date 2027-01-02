@@ -40,7 +40,7 @@ EVENT = {
             "mild_success": "You manage a whole minute about buses.",
             "mild_failure": "You do well until they ask you something back.",
             "failure": "You say 'mild' during a hailstorm.",
-            "critical_failure": "You give the temperature to four decimal places. They edge off the bus early.",
+            "critical_failure": "You give the temperature to four decimal places. They move away and get off the bus early.",
             "checks": {"social": 1},
             "effects": {"social": "+L"},
             "failure_effects": {"social": "-S"},

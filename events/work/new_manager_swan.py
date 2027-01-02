@@ -44,13 +44,13 @@ EVENT = {
         },
         {
             "label": "Bring it bread",
-            "description": "Management likes perks.",
+            "description": "Bosses like little gifts.",
             "critical_success": "It gives you a rise for a sourdough.",
-            "success": "You're its favourite. Your appraisal is glowing and damp.",
+            "success": "You're its favourite. Your yearly work review is glowing and damp.",
             "mild_success": "You're tolerated, loaf by loaf.",
             "mild_failure": "It eats the bread and forgets who brought it.",
-            "failure": "It takes the bread and the whole sandwich, and remains unmoved.",
-            "critical_failure": "It was the wrong bread. You're on a written warning, in beak.",
+            "failure": "It takes the bread and the whole sandwich, and does not change its mind about you.",
+            "critical_failure": "It was the wrong bread. You're given a written warning, written with a beak.",
             "effects": {
                 "money": "-XS",
                 "job_performance": "+M",

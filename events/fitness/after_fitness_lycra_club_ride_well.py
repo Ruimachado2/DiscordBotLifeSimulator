@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Plan a gentle café loop",
             "description": "Flat roads and frequent cake.",
-            "critical_success": "It's voted the finest ride in club history, and three Keiths weep over a lemon drizzle.",
+            "critical_success": "It's voted the finest ride in club history, and three Keiths weep over a lemon cake.",
             "success": "Flat, sunny and full of cake. You are very popular.",
             "mild_success": "A nice ride, though one man mutters about hills.",
             "mild_failure": "The cafe is shut and the mood turns.",
@@ -43,7 +43,7 @@ EVENT = {
             "success": "Everyone suffers, everyone loves it, and you're one of them now.",
             "mild_success": "You walk the last bit, but so does Keith.",
             "mild_failure": "The club climbs it. You watch from halfway.",
-            "failure": "Your chain comes off at the steepest point and you freewheel backwards.",
+            "failure": "Your chain comes off at the steepest point and you roll backwards.",
             "critical_failure": "You topple into a hedge in slow motion in front of the entire club.",
             "effects": {"fitness": "+L"},
             "failure_effects": {"health": -15, "stress": "+S"},

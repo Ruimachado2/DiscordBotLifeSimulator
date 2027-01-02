@@ -22,7 +22,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Neutral Practice",
+    "title": "Blank Face Practice",
     "description": "Arguing about your 'expression' got you nowhere, so it's back to the booth. This time you'll need **a face with nothing in it**.",
     "options": [
         {
@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "Accepted, though one eyebrow is clearly thinking.",
             "mild_failure": "You get bored halfway and smile.",
             "failure": "Trying not to smile produces a sort of snarl.",
-            "critical_failure": "You go so blank you nod off, and the booth takes four photos of your crown.",
+            "critical_failure": "You go so blank you nod off, and the booth takes four photos of the top of your head.",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {

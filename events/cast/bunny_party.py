@@ -39,7 +39,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "{bunny} takes a plate. Somewhere he has got hold of your usual, and he offers you the first bite. It's nice, and strange.",
+                    "success": "{bunny} takes a plate. Somehow he has got your favourite food, and he offers you the first bite. It's nice, and strange.",
                 },
             ],
             "description": "It's a party. Live a little.",

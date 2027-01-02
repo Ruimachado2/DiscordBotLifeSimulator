@@ -28,7 +28,7 @@ EVENT = {
             "label": "Cater the whole thing",
             "description": "Silent crisps, silent dip.",
             "critical_success": "Not a sound all night. At the end they applaud without touching their hands together, and pay you handsomely.",
-            "success": "A hushed triumph. An envelope is slid across the table.",
+            "success": "A very quiet success. An envelope is slid across the table.",
             "mild_success": "One crisp clicks. Everyone pretends not to have heard.",
             "mild_failure": "The dip makes a small noise. You're looked at.",
             "failure": "You drop a tray. The silence afterwards is somehow even quieter.",
@@ -57,7 +57,7 @@ EVENT = {
             "success": "You learn a great deal about everyone, all in murmurs.",
             "mild_success": "You catch every third word and nod at the others.",
             "mild_failure": "You sneeze during the toast.",
-            "failure": "Your stomach speaks up.",
+            "failure": "Your stomach makes a loud noise.",
             "critical_failure": "You tell a joke and somebody laughs out loud. They're never forgiven, and neither are you.",
             "checks": {
                 "social": 1,

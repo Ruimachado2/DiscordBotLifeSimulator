@@ -8,7 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Strike first",
-            "description": "Fortune favours the plate.",
+            "description": "Be first to the food.",
             "critical_success": "You leave with every last prawn and nobody sees a thing. You are unbearably pleased.",
             "success": "A magnificent plateful, secured with dignity.",
             "mild_success": "You get the sausage rolls but lose the good sandwiches.",
@@ -68,7 +68,7 @@ EVENT = {
             "critical_success": "Your manners are so fine that the cook brings you a secret hot plate.",
             "success": "There's plenty left, and it's lovely.",
             "mild_success": "You get some egg sandwiches and the end of a quiche.",
-            "mild_failure": "Only the garnish remains.",
+            "mild_failure": "Only the bits of parsley are left.",
             "failure": "You queue for forty minutes for what turns out to be the cloakroom.",
             "critical_failure": "You faint from hunger into the gift table.",
             "difficulty": "easy",
@@ -86,7 +86,7 @@ EVENT = {
                         ],
                     },
                     "success": "Having met a trestle table before, you keep well back. There's plenty left, and it's lovely.",
-                    "mild_failure": "You keep so far back from the trestles that only the garnish remains.",
+                    "mild_failure": "You keep so far back from the tables that only the bits of parsley are left.",
                 },
             ],
         },

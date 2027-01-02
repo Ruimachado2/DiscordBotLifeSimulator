@@ -92,7 +92,7 @@ EVENT = {
             "description": "Those footprints are very damp.",
             "conditions": {"flags": ["member_frogs"]},
             "critical_success": "It's a young frog of good family who got locked in too. Its grateful parents send a coin from the deep.",
-            "success": "A croak comes back, then a frog with a key. It pays to know people.",
+            "success": "A croak comes back, then a frog with a key. It's good to have friends.",
             "mild_success": "Somebody croaks back. You have a pleasant, puzzling chat until dawn.",
             "mild_failure": "The croak that comes back is much deeper than you'd like.",
             "failure": "Nothing croaks back. Something else does a sort of cough.",

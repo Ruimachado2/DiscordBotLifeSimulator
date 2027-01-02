@@ -24,7 +24,7 @@ EVENT = {
             "success": "You nail the sword dance. The crowd goes wild, and {partner} kisses you in front of the whole village.",
             "mild_success": "You get through it, minus your eyebrows. The troupe says that's tradition. {partner} draws them back on.",
             "mild_failure": "You trip on a hanky and set fire to a hay bale. The troupe puts it out by dancing on it.",
-            "failure": "A flaming sword catches your trousers. You finish the dance in your pants, smouldering.",
+            "failure": "A flaming sword catches your trousers. You finish the dance in your underwear, still smoking.",
             "critical_failure": "You morris dance too close to the swords. The bells ring for you one last time.",
             "text_variants": [
                 {
@@ -70,7 +70,7 @@ EVENT = {
             "success": "Your troupe is a hit. {partner} is annoyed, then proud, then wants to borrow your hats.",
             "mild_success": "Your troupe is small (you and two pensioners) but enthusiastic. {partner} finds it adorable.",
             "mild_failure": "Your troupe's first show clashes with theirs. It turns into a stick fight on the village green.",
-            "failure": "The Bells of Doom declare a blood feud. {partner} sleeps at the troupe's hut for a week.",
+            "failure": "The Bells of Doom say it means war. {partner} sleeps at the troupe's hut for a week.",
             "critical_failure": "Your troupe accidentally summons something from the old stone circle. Both troupes have to dance it back.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+L", "happiness": "+M"},

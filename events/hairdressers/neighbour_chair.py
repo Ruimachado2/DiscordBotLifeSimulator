@@ -10,14 +10,14 @@ EVENT = {
         }
     },
     "title": "The Chair Next Door",
-    "description": "Mid-rinse, you realise {neighbour} is in the next chair, wearing foils and looking straight at you. There is no escape for forty minutes.",
+    "description": "Halfway through your hair wash, you realise {neighbour} is in the next chair, with foil in their hair and looking straight at you. There is no escape for forty minutes.",
     "options": [
         {
             "label": "Make small talk",
             "description": "Start with the weather.",
             "critical_success": "You cover weather, hedges and the meaning of life. {neighbour} says it was the best afternoon in years.",
-            "success": "A perfectly pleasant chat about bin day. Bridges are built.",
-            "mild_success": "You manage hedges, then run dry and both stare at a shampoo poster.",
+            "success": "A perfectly pleasant chat about bin day. You get on better now.",
+            "mild_success": "You manage hedges, then run out of things to say and both stare at a shampoo poster.",
             "mild_failure": "You ask how the roses are. The roses died. It was in the newsletter.",
             "failure": "You compliment the foils in a way that sounds like sarcasm.",
             "critical_failure": "With water in your ears you agree loudly to something. You're now on a committee.",
@@ -48,9 +48,9 @@ EVENT = {
         },
         {
             "label": "Trade gossip",
-            "description": "Offer something juicy.",
+            "description": "Offer something exciting.",
             "critical_success": "You swap secrets so good that the hairdresser stops cutting to take notes.",
-            "success": "Your titbit about the missing gnome goes down a treat.",
+            "success": "Everyone loves your story about the missing gnome.",
             "mild_success": "They knew yours already, but appreciated the effort.",
             "mild_failure": "Your gossip turns out to be about their cousin.",
             "failure": "Your gossip turns out to be about them.",
@@ -80,7 +80,7 @@ EVENT = {
                         ]
                     },
                     "success": "You learned your trade leaning on a salon broom. {neighbour} is spellbound.",
-                    "failure": "Your best material dates from your Saturday job, and half of it is about their family.",
+                    "failure": "Your best stories come from your Saturday job, and half of them are about their family.",
                 },
             ],
             "critical_failure_effects": {"social": -40},

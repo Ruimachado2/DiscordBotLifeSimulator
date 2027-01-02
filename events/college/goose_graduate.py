@@ -9,7 +9,7 @@ EVENT = {
     "id": "college_goose_graduate",
     "faction": "geese",
     "title": "Dr Goose Will See You Now",
-    "description": "There's a new consultancy in town. The brass plate says 'H. GOOSE, BA (HONS)'. Framed in the window is a slightly damp scroll with your name crossed out in mud.",
+    "description": "There's a new business in town that gives expert advice. The brass sign by the door says 'H. GOOSE, BA (HONS)', which means he has a degree. In the window, framed, is a slightly wet degree certificate with your name crossed out in mud.",
     "stages": [
         "young_adult",
         "adult",
@@ -25,12 +25,13 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Ask for your scroll back, politely",
-            "description": "It's got your name on. Had.",
+            "label": "Politely ask for your degree back",
+            "key": "ask_for_your_scroll_back_politely",
+            "description": "It has your name on. It did have.",
             "critical_success": "He hands it back with a small bow and offers you a partnership's share of the takings. He has been doing very well.",
             "success": "He returns it, keeping only the ribbon.",
             "mild_success": "He lets you take a photocopy.",
-            "mild_failure": "He offers to sell it to you by instalments.",
+            "mild_failure": "He offers to sell it to you, a little payment at a time.",
             "failure": "He hisses, and two more geese come out from reception.",
             "critical_failure": "He reports you for impersonating a graduate.",
             "checks": {
@@ -68,14 +69,15 @@ EVENT = {
             "critical_failure_effects": {"health": -25},
         },
         {
-            "label": "Admire the brass plate and walk on",
+            "label": "Look at the sign and walk on",
+            "key": "admire_the_brass_plate_and_walk_on",
             "description": "Somebody's using that degree.",
             "critical_success": "He sees you through the window and raises a wing. Old classmates. You're weirdly proud.",
             "success": "Good for him. You walk home smiling.",
             "mild_success": "You walk on, wondering why he's doing better than you.",
             "mild_failure": "He taps the glass until you look back.",
             "failure": "You walk into the brass plate.",
-            "critical_failure": "He follows you home to discuss alumni donations.",
+            "critical_failure": "He follows you home to ask you to give money to your old university.",
             "effects": {
                 "happiness": "+S",
             },

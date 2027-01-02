@@ -57,7 +57,7 @@ EVENT = {
             "description": "And a hairdryer.",
             "critical_success": "Bone dry, and your tomatoes have never done so well.",
             "success": "Bone dry in three days.",
-            "mild_success": "Weeks of roasting and it finally gives up.",
+            "mild_success": "Weeks of heat and it finally gives up.",
             "mild_failure": "It dries, then returns the moment you unplug.",
             "failure": "The wall stays damp. The room is now a jungle.",
             "critical_failure": "The fuse box goes, and the bill arrives for both.",

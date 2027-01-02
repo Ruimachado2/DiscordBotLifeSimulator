@@ -16,7 +16,7 @@ EVENT = {
             "success": "There's a chime. You're a robot, and you can feel the correct time.",
             "mild_success": "You stand up as a robot. The seat has kept your trousers.",
             "mild_failure": "It gets to ninety-nine per cent and stays there until you're hungry.",
-            "failure": "It says your chin isn't supported in this region.",
+            "failure": "It says your type of chin doesn't work in this country.",
             "critical_failure": "It charges you a deposit, plays a jingle and falls over. You're the same as ever, but poorer.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "intelligence": "+M"},

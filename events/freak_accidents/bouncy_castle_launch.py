@@ -10,10 +10,7 @@ EVENT = {
     "id": "freak_bouncy_castle_launch",
     "title": "The Castle Takes Flight",
     "description": (
-        "The church fete is going lovely until a gust of wind gets under the bouncy castle. "
-        "The pegs pop out one by one, like buttons on a tight coat. {name} is inside it, mid-bounce, "
-        "and the castle is now gently leaving the ground.\n\n"
-        "The vicar is running after it with a tent peg and a prayer."
+        "The church fete is going very well until a gust of wind gets under the bouncy castle. The pegs pop out one by one, like buttons on a tight coat. {name} is inside it, mid-bounce, and the castle is now gently leaving the ground.\n\nThe vicar is running after it with a tent peg and a prayer."
     ),
     "options": [
         {

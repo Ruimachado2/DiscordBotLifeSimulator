@@ -22,13 +22,14 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Come clean",
+            "label": "Tell the truth",
+            "key": "come_clean",
             "conduct": "honest",
             "description": "Show them the stain.",
             "critical_success": "The owner says the stain makes it the best it's ever looked, and donates it to the society.",
             "success": "They laugh it off and book seats for the next show.",
-            "mild_success": "They accept it, lips pressed.",
-            "mild_failure": "They'd like it re-covered, and watch you agree.",
+            "mild_success": "They accept it, but they look cross.",
+            "mild_failure": "They'd like it to have a new cover, and wait until you agree.",
             "failure": "It's a family heirloom and the family would like money.",
             "critical_failure": "It was Great-Aunt Vera's. The whole family arrives, in black, with an invoice.",
             "checks": {

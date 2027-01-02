@@ -16,14 +16,14 @@ EVENT = {
         "outcome": "win",
         "in_days": [5, 14],
     },
-    "description": "Having had you to tea at the pond, the frog from the surgery feels it is only proper to be had back. It is on the mat in a small hat, with two relatives.",
+    "description": "The frog from the surgery had you to tea at the pond, so it thinks it's only polite to visit you too. It is on your doormat in a small hat, with two relatives.",
     "options": [
         {
             "label": "Run them a bath to sit in",
             "description": "A good host thinks ahead.",
             "critical_success": "They declare it the finest sitting room in the county. The pond will speak of you for years.",
             "success": "A splendid, splashy afternoon.",
-            "mild_success": "They're content, though they find the water a bit keen.",
+            "mild_success": "They're happy, though they find the water a bit cold.",
             "mild_failure": "You've left the bubbles in.",
             "failure": "It was the hot tap. There is a great deal of fuss.",
             "critical_failure": "The bath overflows and the frogs cheer as it comes through the ceiling.",
@@ -59,8 +59,8 @@ EVENT = {
                         "flags": ["pet_toaster"],
                         "pets": {"min": 1},
                     },
-                    "success": "Crumbles does toast soldiers as well. Both plates are cleared and compliments are paid.",
-                    "failure": "You only have the plain ones, and Crumbles refuses to be seen toasting for company.",
+                    "success": "Crumbles makes little strips of toast as well. Both plates are cleared and the guests say kind things.",
+                    "failure": "You only have the plain ones, and Crumbles refuses to make toast for guests.",
                 }
             ],
             "description": "They liked your taste.",
@@ -88,11 +88,11 @@ EVENT = {
         {
             "label": "Hide behind the sofa",
             "description": "You're not dressed.",
-            "critical_success": "They assume you're observing a solemn custom and join you.",
+            "critical_success": "They think you're doing a serious tradition and join you.",
             "success": "They leave a polite lily leaf and hop off.",
             "mild_success": "They wait ten minutes, then go.",
             "mild_failure": "They can see your feet.",
-            "failure": "They let themselves in through the flap.",
+            "failure": "They let themselves in through the cat flap.",
             "critical_failure": "They settle down to wait until you come home, and you're home.",
             "effects": {
                 "stress": "-S",

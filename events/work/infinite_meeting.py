@@ -11,20 +11,18 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "The Meeting That Never Ends",
     "description": (
-        "The 'quick sync' started at 9 a.m. It is now dark outside. Nobody has left. The "
-        "agenda has grown a second page, then a third. A man called Derek has just said "
-        "'let's circle back' for the forty-first time.\n\n"
-        "The clock on the wall appears to be going backwards."
+        "The 'quick meeting' started at 9 a.m. It is now dark outside. Nobody has left. The agenda has grown a second page, then a third. A man called Derek has just said 'let's come back to that' for the forty-first time.\n\nThe clock on the wall appears to be going backwards."
     ),
     "options": [
         {
-            "label": "Say 'shall we take this offline?'",
+            "label": "Say 'let's finish this later'",
+            "key": "say_shall_we_take_this_offline",
             "description": "The most powerful words in office magic.",
             "critical_success": "The words ring out like a church bell. Time restarts. Everyone goes home, and you're thanked in a company-wide email.",
             "success": "There's a stunned silence, then chairs scrape and everyone flees. You're home in time for tea.",
-            "mild_success": "Half the room leaves. The other half form a new meeting about whether to take it offline. You escape through the window.",
-            "mild_failure": "Derek agrees enthusiastically and books a follow-up meeting about taking it offline. It's tomorrow. All day.",
-            "failure": "Nobody hears you. You say it louder. Derek says 'great point, let's park that' and writes it on a flip chart.",
+            "mild_success": "Half the room leaves. The other half start a new meeting about whether to finish this one later. You escape through the window.",
+            "mild_failure": "Derek happily agrees and books another meeting about finishing this one later. It's tomorrow. All day.",
+            "failure": "Nobody hears you. You say it louder. Derek says 'great point, let's save that for later' and writes it on a flip chart.",
             "critical_failure": "Saying it was against the rules. You are made Chair. The meeting is now your responsibility, forever.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -46,11 +44,11 @@ EVENT = {
         {
             "label": "Embrace the meeting",
             "description": "Get comfy. Grow old here.",
-            "critical_success": "You reach meeting enlightenment. You understand the agenda. You see Derek's true form. You're promoted to Head of Syncing.",
+            "critical_success": "You reach meeting wisdom. You understand the agenda. You see Derek's true form. You're promoted to Head of Meetings.",
             "success": "You become one with the meeting. You build a small fort out of handouts and are oddly happy. Your manager calls it 'engagement'.",
-            "mild_success": "You doze off and wake at 4 a.m. The meeting has ended. Someone has left you a biscuit and an action point.",
+            "mild_success": "You doze off and wake at 4 a.m. The meeting has ended. Someone has left you a biscuit and a job to do.",
             "mild_failure": "Days pass. You grow a short beard, or the beginnings of one. Derek circles back again.",
-            "failure": "You miss a birthday, a bin day and an entire season of your favourite programme. The minutes say you 'contributed nothing'.",
+            "failure": "You miss a birthday, a bin day and a whole series of your favourite programme. The meeting notes say you 'contributed nothing'.",
             "critical_failure": "You are written into the agenda as a permanent item. Item 7: 'You'. Every meeting now discusses you for an hour.",
             "checks": {"stress": -1},
             "difficulty": "easy",
@@ -62,9 +60,9 @@ EVENT = {
                     "conditions": {
                         "happened": [{"event": "work_floor_thirteen", "option": "press_the_button"}]
                     },
-                    "success": "You recognise the beige stillness from Floor 13 and settle in like a local. Your manager is amazed.",
+                    "success": "You know this quiet beige feeling from Floor 13, and you feel right at home. Your manager is amazed.",
                     "mild_success": "Someone passes round posh biscuits you've only seen upstairs. You ask nothing.",
-                    "failure": "The minutes are being taken by someone in a Floor 13 lanyard. There may be no end to this.",
+                    "failure": "The meeting notes are being written by someone in a Floor 13 lanyard. There may be no end to this.",
                 },
                 {
                     "conditions": {
@@ -77,8 +75,8 @@ EVENT = {
                             }
                         ],
                     },
-                    "success": "You settle in with the mug that has your name on, spelled nearly right, and sip through every agenda item. Somebody calls it 'engagement'.",
-                    "failure": "You settle in with your new mug and miss a birthday, a bin day and a season of your favourite programme. The minutes mention 'slurping'.",
+                    "success": "You settle in with the mug that has your name on, spelled nearly right, and drink your way through every item. Somebody calls it 'engagement'.",
+                    "failure": "You settle in with your new mug and miss a birthday, a bin day and a series of your favourite programme. The meeting notes mention 'slurping'.",
                 },
             ],
         },

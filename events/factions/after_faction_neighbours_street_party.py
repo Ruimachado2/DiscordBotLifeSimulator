@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Accept the tongs",
-            "description": "With great power.",
+            "description": "With great power comes great responsibility.",
             "critical_success": "It's a feast. The family insists on paying you, and the baby claps.",
             "success": "A happy lunch with nothing burnt that matters.",
             "mild_success": "Some sausages are dark, but nobody goes hungry.",

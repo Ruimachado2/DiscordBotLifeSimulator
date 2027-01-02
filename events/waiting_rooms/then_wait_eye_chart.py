@@ -23,12 +23,13 @@ EVENT = {
         "senior",
     ],
     "title": "Not Seeing Straight",
-    "description": "**Your smuggled note at the optician's did you no good at all.** Since then you've wished a bollard good morning, bought cat food for lunch and waved warmly at a coat on a peg.",
+    "description": "**Your smuggled note at the optician's did you no good at all.** Since then you've wished a post in the street good morning, bought cat food for lunch and waved warmly at a coat on a peg.",
     "options": [
         {
-            "label": "Go back and come clean",
-            "description": "No notes, no nonsense",
-            "critical_success": "She's so pleased that she finds you perfect frames at no charge, and the world is dazzlingly sharp.",
+            "label": "Go back and tell the truth",
+            "key": "go_back_and_come_clean",
+            "description": "No notes, no tricks",
+            "critical_success": "She's so pleased that she finds you perfect frames for free, and the world is very clear and bright.",
             "success": "A proper test and a proper pair of glasses.",
             "mild_success": "New glasses, plus a short lecture.",
             "mild_failure": "You're so nervous that you guess anyway.",

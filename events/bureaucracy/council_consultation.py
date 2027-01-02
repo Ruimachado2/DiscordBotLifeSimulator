@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Argue for the teapot",
             "description": "Passionately.",
-            "critical_success": "The teapot wins by a landslide and pours real water. Coach trips come to see it.",
+            "critical_success": "The teapot wins easily and pours real water. Coach trips come to see it.",
             "success": "The teapot it is. You pass it feeling you've shaped history.",
             "mild_success": "It's to be a teapot, but a very small one.",
             "mild_failure": "They choose a teapot lid. Just the lid.",
@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Suggest something better",
             "description": "Why stop at three?",
-            "critical_success": "Your idea is taken up whole. Mayor {mayor} unveils it and, for once, everybody likes it.",
+            "critical_success": "The council uses your whole idea. Mayor {mayor} shows it to the town and, for once, everybody likes it.",
             "success": "The man reads it twice and says, 'Oh, that's good.' It goes forward.",
             "mild_success": "It's added to the list under 'other', in small letters.",
             "mild_failure": "They like half of it. The roundabout gets a giant leek in a teapot.",

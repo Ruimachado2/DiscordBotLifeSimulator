@@ -8,7 +8,7 @@
 EVENT = {
     "id": "llama_follower_potluck_dish",
     "title": "It's Your Turn for the Big Dish",
-    "description": "The potluck is tomorrow and you're down for the main dish. The rules are on a laminated card: nothing flashy, nothing expensive, and nothing shaped like the llama. Someone tried. We don't talk about it.",
+    "description": "The shared dinner is tomorrow and you're down for the main dish. The rules are on a laminated card: nothing flashy, nothing expensive, and nothing shaped like the llama. Someone tried. We don't talk about it.",
     "faction": "cult",
     "conditions": {"flags": ["llama_follower"]},
     "options": [
@@ -19,7 +19,7 @@ EVENT = {
             "success": "Seconds all round, politely.",
             "mild_success": "It gets eaten.",
             "mild_failure": "It's a bit too tasty, and people give you looks.",
-            "failure": "It welds itself to the dish.",
+            "failure": "It sticks to the dish and will not come off.",
             "critical_failure": "It's raw in the middle and the flock is unwell, humbly.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},

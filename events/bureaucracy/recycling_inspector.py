@@ -5,16 +5,15 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Recycling Inspector",
     "description": (
-        "A woman in a hi-vis tabard is standing by your bins with a clipboard and a torch. She lifts the lid of the blue one, sniffs, and writes something down.\n\n"
-        "'Marking out of ten,' she says. 'So far you are on a four. There is a pizza box in here and it is not even clean.'"
+        "A woman in a bright safety jacket is standing by your bins with a clipboard and a torch. She lifts the lid of the blue one, sniffs, and writes something down.\n\n'Marking out of ten,' she says. 'So far you are on a four. There is a pizza box in here and it is not even clean.'"
     ),
     "options": [
         {
             "label": "Explain your system",
-            "description": "You do have a system. It is mostly vibes.",
+            "description": "You do have a system. It is mostly guessing.",
             "critical_success": "Your system, once explained, turns out to be better than the council's. She asks to take notes and leaves with a pamphlet you did not know you had written.",
             "success": "You walk her through your system with great confidence. She gives you a seven and a small laminated badge.",
-            "mild_success": "She follows about half of it and raises you to a five, noting that confidence is not a recyclable material.",
+            "mild_success": "She follows about half of it and raises you to a five, saying that you can't recycle confidence.",
             "mild_failure": "Halfway through your explanation you pull out a jar that was not meant to be seen. She writes 'jar' and underlines it twice.",
             "failure": "Your system falls apart under questions. She gives you a two and a leaflet with a cartoon hedgehog who is disappointed.",
             "critical_failure": "You explain so badly that she sits on the kerb and sighs for a full minute. You get a zero, and the hedgehog leaflet is delivered by hand.",
@@ -27,7 +26,7 @@ EVENT = {
             "description": "Pizza box out, tuna can rinsed, dignity restored.",
             "critical_success": "You sort the lot in four minutes flat. She times you, applauds once, and awards a perfect ten with a sticker.",
             "success": "You get it all sorted and rinsed while she watches. She nods and bumps you up to an eight.",
-            "mild_success": "Most of it ends up in the right bin. She lets the yoghurt pot slide as a gesture of goodwill.",
+            "mild_success": "Most of it ends up in the right bin. She kindly forgives the yoghurt pot.",
             "mild_failure": "You sort fast but put a battery in the paper. She retrieves it with tongs and says nothing, which is worse.",
             "failure": "You tip the wrong bin over the pavement. Tins roll down the street while she tuts and notes the time.",
             "critical_failure": "You tip the glass bin and it goes everywhere. The whole street comes out to watch, and a neighbour films the lecture.",
@@ -77,10 +76,10 @@ EVENT = {
             "effects": {"stress": "-S"},
         },
         {
-            "label": "Talk shop",
+            "label": "Chat about work",
             "key": "member_talk_shop",
             "description": "You've sat through the same bin training.",
-            "critical_success": "You swap bin gossip until dusk. She gives your bins a ten and you a first look at the new caddies.",
+            "critical_success": "You swap bin gossip until dusk. She gives your bins a ten and you a first look at the new food bins.",
             "success": "One look at your lanyard and it's an eight, between colleagues.",
             "mild_success": "She gives you a six, and asks if you can sort out her parking.",
             "mild_failure": "She's still waiting for Room 4 to answer her email. She takes it out on your pizza box.",

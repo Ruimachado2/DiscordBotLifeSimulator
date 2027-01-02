@@ -7,24 +7,22 @@
 
 EVENT = {
     "id": "gym_chads_spotter",
-    "title": "Spot Me, Bro",
+    "title": "Need a Helper?",
     "description": (
-        "You are halfway under a barbell you shouldn't have loaded when a shadow falls across you. "
-        "It belongs to Big Winston, a bodybuilder the size of a wardrobe, in a vest that says "
-        "SQUAT HAPPENS.\n\n"
-        '"Spotter?" he asks, gently. Behind him, three more huge men nod like supportive trees.'
+        'You are halfway under a barbell you shouldn\'t have loaded when a shadow falls across you. It belongs to Big Winston, a bodybuilder the size of a wardrobe, in a vest that says SQUAT HAPPENS.\n\n"Need a helper?" he asks, gently. Behind him, three more huge men nod like supportive trees.'
     ),
     "conditions": {"flags": ["item_gym"]},
     "weight": 2,
     "options": [
         {
-            "label": "Let Winston spot you",
+            "label": "Let Winston help you",
+            "key": "let_winston_spot_you",
             "description": "He has big hands and an even bigger heart.",
             "critical_success": "You lift more than you ever have, and Winston cries openly, which sets off the other three. A group hug lifts you off the floor. You are, officially, one of the chads.",
             "success": "Winston hovers like a kind cloud and you lift a personal best. He whispers 'beautiful' every rep, and somehow it helps.",
             "mild_success": "You lift a bit more than usual. Winston narrates the whole thing in a hushed voice, like a nature documentary.",
-            "mild_failure": "Winston spots you so closely that his chin rests on your head. It's sweet, but you can't focus.",
-            "failure": "Winston gets so emotional about your first rep that he forgets to spot you. You hold the bar for a long, shaky minute until he remembers.",
+            "mild_failure": "Winston stands so close to help that his chin rests on your head. It's sweet, but you can't focus.",
+            "failure": "Winston gets so emotional about your first lift that he forgets to help you. You hold the bar for a long, shaky minute until he remembers.",
             "critical_failure": "Winston blinks away a happy tear at exactly the wrong moment. The bar comes down on you with every plate in the gym. He cries for a month.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
@@ -41,14 +39,13 @@ EVENT = {
                         ]
                     },
                     "success": "'You taught us to float,' whispers Winston, and you lift a personal best.",
-                    "failure": "Winston starts reminiscing about the shallow end, gets emotional and "
-                    "forgets to spot you.",
+                    "failure": "Winston starts remembering the shallow end, gets emotional and forgets to help you.",
                 },
                 {
                     "conditions": {"happened": [{"event": "gym_chads_many_hands"}]},
                     "success": "'You trusted us with your sofa,' says Winston, hovering like a kind cloud. You lift a personal best.",
                     "mild_success": "Winston chats about your sofa the whole set. It's distracting, but lovely.",
-                    "failure": "Winston asks how the sofa is, gets emotional about it and forgets to spot you.",
+                    "failure": "Winston asks how the sofa is, gets emotional about it and forgets to help you.",
                 },
             ],
             "deadly": "Spotted by a man with something in his eye",
@@ -56,12 +53,12 @@ EVENT = {
         {
             "label": "Ask them to teach you a lift",
             "description": "Four huge men, one eager student.",
-            "critical_success": "They line up and teach you a perfect deadlift, taking turns to say 'chest up' like a choir. Your form is so good they applaud.",
+            "critical_success": "They line up and teach you a perfect deadlift, taking turns to say 'chest up' like a choir. You do it so well that they clap.",
             "success": "A patient lesson in not hurting yourself. The chads call every correction a 'little tweak, champ'.",
             "mild_success": "You learn something. You also learn the names of all their protein tubs, which you didn't ask for.",
             "mild_failure": "Four coaches shout four different tips at once. You do a squat that is somehow all of them.",
             "failure": "The chads disagree about your grip and spend ten minutes politely arguing over you. You leave with your hands in the wrong place.",
-            "critical_failure": "In a joyful burst of teaching, Desmond lifts you up to show you the 'bar path'. You're carried round the gym like a trophy.",
+            "critical_failure": "Desmond is so happy to teach that he lifts you up to show you how the bar should move. You're carried round the gym like a trophy.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"fitness": "+S", "intelligence": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-S"},

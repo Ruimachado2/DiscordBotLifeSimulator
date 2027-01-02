@@ -23,7 +23,7 @@ EVENT = {
         "young_adult",
     ],
     "title": "The Duck's Terms",
-    "description": "Your duck photo did not go smoothly, because the duck was not at all pleased. It has now turned up outside, clearly expecting **a second sitting on its own terms**.",
+    "description": "Your duck photo did not go smoothly, because the duck was not at all pleased. It has now turned up outside, clearly expecting **a second photo, done its way**.",
     "options": [
         {
             "label": "Do it properly",
@@ -42,7 +42,8 @@ EVENT = {
             "deadly": "Reversed off a high wall by a duck who wanted their good side",
         },
         {
-            "label": "Offer a peace offering",
+            "label": "Offer a peace gift",
+            "key": "offer_a_peace_offering",
             "description": "Peas, and plenty of them.",
             "critical_success": "You are friends for life. It poses with you and the pair of you are adored.",
             "success": "It accepts the peas and the matter is settled.",

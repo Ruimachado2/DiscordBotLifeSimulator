@@ -25,14 +25,15 @@ EVENT = {
     "description": "You planned round a forecast from the future and came out looking very wise. Now **the neighbours want to know what next week holds**. There's a street party to plan, and three of them are at the door with a diary.\n\nThe radio has been entirely ordinary since.",
     "options": [
         {
-            "label": "Come clean",
+            "label": "Tell the truth",
+            "key": "come_clean",
             "description": "It was a lost forecast.",
             "critical_success": "They believe you completely, and take turns listening with you, with cake. It's lovely.",
             "success": "They're a bit disappointed but stay for a cup of tea.",
             "mild_success": "They believe half of it.",
             "mild_failure": "They think you're keeping the good days to yourself.",
             "failure": "One asks why you didn't share it at the time.",
-            "critical_failure": "The whole street decides you're a fibber and holds the party without you.",
+            "critical_failure": "The whole street decides you're a liar and holds the party without you.",
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
             "conduct": "honest",

@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Jeans and a nice top",
             "description": "Casual, but sensible.",
-            "critical_success": "In a sea of chaos, your sensible outfit makes you look like the only adult in the building. You're asked to lead the next project.",
+            "critical_success": "Everyone else looks mad, so your sensible outfit makes you look like the only adult in the building. You're asked to lead the next project.",
             "success": "You look smart and relaxed. Everyone compliments you, mainly because you're the only one not wearing a costume.",
             "mild_success": "You look fine. A bit plain. Someone asks if you're 'from the bank'.",
             "mild_failure": "Your jeans split on the stairs. Brenda's horse sees everything.",
@@ -27,7 +27,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "work_mandatory_fun_hat"}]},
-                    "success": "You've been through Hat Day. A nice top is a holiday. Everyone envies your restraint.",
+                    "success": "You've been through Hat Day. A nice top is easy. Everyone wishes they had dressed as simply as you.",
                     "mild_success": "Someone asks if you've brought a hat. You have not. You will not.",
                     "failure": "HR, scoring sheet still in hand from Hat Day, gives your outfit a two.",
                 }
@@ -37,7 +37,7 @@ EVENT = {
             "label": "Come in pyjamas",
             "description": "Maximum casual. Slippers included.",
             "critical_success": "You're so comfy you have the most productive day of your career. Pyjama Friday becomes official company policy.",
-            "success": "You're comfy, relaxed and nobody bats an eye. You nap at lunch in the meeting room. Bliss.",
+            "success": "You're comfy, relaxed and nobody minds. You nap at lunch in the meeting room. Bliss.",
             "mild_success": "Comfy, yes, but a client meeting is booked at the last minute. You do it under the table.",
             "mild_failure": "Your slippers slide on the polished floor. You arrive at the meeting by sliding into it.",
             "failure": "The CEO visits your floor. You meet them in pyjamas covered in cartoon ducks. They look at you for a long time.",
@@ -54,7 +54,7 @@ EVENT = {
                         ],
                     },
                     "success": "After the tangerine email, pyjamas are nothing. Somebody calls you fearless and means it.",
-                    "mild_success": "The CEO passes, clocks your pyjamas and your name, and keeps walking. Probably fine.",
+                    "mild_success": "The CEO passes, sees your pyjamas and your name, and keeps walking. Probably fine.",
                     "failure": "The CEO visits your floor. They remember the email. Now they have the ducks as well.",
                 }
             ],
@@ -63,7 +63,7 @@ EVENT = {
             "label": "Full medieval armour",
             "description": "Be yourself, but more.",
             "critical_success": "You clank in to a standing ovation. The CEO knights you on the spot. Your business cards now say 'Sir' or 'Dame'.",
-            "success": "You win Casual Friday by a landslide. Brenda's horse bows to you.",
+            "success": "You easily win Casual Friday. Brenda's horse bows to you.",
             "mild_success": "Everyone loves it, but you can't sit down, use a keyboard or go to the loo. A long day.",
             "mild_failure": "You can't fit in the lift. You climb twelve floors in armour and arrive at lunchtime.",
             "failure": "Your visor jams shut. You spend the day walking into walls while colleagues guide you by shouting.",
@@ -87,7 +87,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": -30},
-            "deadly": "Commuted by homemade jetpack on Casual Friday",
+            "deadly": "Flew to work on a home-made jetpack on casual clothes day",
         },
     ],
 }

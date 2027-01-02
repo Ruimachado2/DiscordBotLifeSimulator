@@ -6,13 +6,13 @@ EVENT = {
         "senior",
     ],
     "title": "The Time Capsule",
-    "description": "The library is burying a box for people to open in a hundred years. Residents of 'mature experience' are invited to contribute one item and a few wise words.",
+    "description": "The library is burying a box for people to open in a hundred years. Older residents are invited to add one item and a few wise words.",
     "options": [
         {
             "label": "Put in a recipe",
             "description": "The real one, with the secret.",
             "critical_success": "The librarian tastes a test batch and declares it a treasure of the town.",
-            "success": "It goes in, sealed and laminated, and you feel pleasantly immortal.",
+            "success": "It goes in, sealed and laminated, and you feel as if you'll live for ever.",
             "mild_success": "It goes in, though you leave one ingredient out to be safe.",
             "mild_failure": "You can't remember whether it's one spoon or one cup.",
             "failure": "You burn the test batch and the library smells of it for days.",
@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Give a speech at the burial",
             "description": "Keep it under an hour.",
-            "critical_success": "Not a dry eye. A plaque is promised with your name on it.",
+            "critical_success": "Everyone cries. A plaque is promised with your name on it.",
             "success": "Warm applause, and several people ask for a copy.",
             "mild_success": "It goes well up to the part about drains.",
             "mild_failure": "The box is buried while you're still talking.",

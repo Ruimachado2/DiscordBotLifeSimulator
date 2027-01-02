@@ -17,8 +17,8 @@ EVENT = {
         "in_days": [2, 6],
         "outcome": "win",
     },
-    "title": "The Lollipop Goose",
-    "description": "The goose with the lollipop sign has found you. It has a cold. It holds out **the sign**, looks at the main road, and looks at you.",
+    "title": "The Crossing Goose",
+    "description": "The goose with the stop sign has found you. It has a cold. It holds out **the sign**, looks at the main road, and looks at you.",
     "options": [
         {
             "label": "Take the sign",
@@ -36,10 +36,11 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
         },
         {
-            "label": "Offer a lozenge instead",
+            "label": "Offer a cough sweet instead",
+            "key": "offer_a_lozenge_instead",
             "description": "Get well soon.",
             "critical_success": "The goose is so touched that it brings you a wallet it found, nothing missing.",
-            "success": "It takes the lozenge and bows.",
+            "success": "It takes the cough sweet and bows.",
             "mild_success": "It takes it.",
             "mild_failure": "It was lemon. Wrong.",
             "failure": "It thinks you're after the sign.",

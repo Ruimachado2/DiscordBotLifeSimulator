@@ -13,9 +13,9 @@ EVENT = {
     "options": [
         {
             "label": "Test it with a full load",
-            "description": "No coward ever folded a shirt.",
+            "description": "Be brave. Let it fold.",
             "critical_success": "Every item comes out folded as if in a shop. A passing clothing company rings you and asks about the patent.",
-            "success": "The load comes out neatly folded, apart from one hat. You feel like a genius with a very tidy airing cupboard.",
+            "success": "The load comes out neatly folded, apart from one hat. You feel like a genius with a very tidy clothes cupboard.",
             "mild_success": "Most of the clothes are folded, and the rest are folded into interesting shapes. A good start.",
             "mild_failure": "The basket folds your clothes so tightly they will not unfold again. Your wardrobe is now a pile of tiny bricks.",
             "failure": "The basket jams and spits a pair of trousers into the ceiling light. You spend an hour on a chair retrieving them.",
@@ -27,7 +27,7 @@ EVENT = {
             "label": "Take it to a market stall",
             "description": "Demonstrate to the public.",
             "critical_success": "A crowd forms, people clap at every fold, and you sell every spare basket you have. A local radio station asks for an interview.",
-            "success": "You sell a few baskets and a hundred chats. It's a pleasant Saturday.",
+            "success": "You sell a few baskets and have a hundred chats. It's a pleasant Saturday.",
             "mild_success": "People stop to watch, politely, and one person buys a basket as a gift for a relative they dislike.",
             "mild_failure": "The basket folds the stall owner's apron by mistake. You are asked to move on.",
             "failure": "The basket eats a customer's scarf. Refunds and apologies follow, and you pay up.",
@@ -51,10 +51,10 @@ EVENT = {
         {
             "label": "Fold the washing by hand and keep it as a hobby",
             "description": "Maybe the basket doesn't need to work.",
-            "critical_success": "You discover you love folding. You get quick, neat and tranquil, and a friend asks you to teach a class.",
+            "critical_success": "You discover you love folding. You get quick, neat and calm, and a friend asks you to teach a class.",
             "success": "It is calming, orderly and a good use of an evening. The basket watches in respectful silence.",
             "mild_success": "You fold nearly everything, and it's relaxing. The basket sits in a corner holding your socks.",
-            "mild_failure": "You get a bit of a backache and your shirts look like they have lost an argument.",
+            "mild_failure": "You get a bit of a backache and your shirts look like they have lost a fight.",
             "failure": "You spend hours folding, then find a whole second load of washing and cry a little.",
             "critical_failure": "You fold one sock into an origami swan, then forget to fold anything else for a month. The pile grows, the basket judges you.",
             "checks": {"fitness": 1, "happiness": 1},

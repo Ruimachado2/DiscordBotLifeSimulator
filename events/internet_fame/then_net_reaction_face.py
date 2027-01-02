@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Run a support group",
             "description": "Biscuits and a circle of chairs",
-            "critical_success": "Every one of them leaves cured of worry, and they have a whip-round that is frankly generous.",
+            "critical_success": "Every one of them leaves cured of worry, and together they collect a very generous sum of money for you.",
             "success": "A warm evening. You're good at this.",
             "mild_success": "It helps most of them.",
             "mild_failure": "They compare faces all night.",

@@ -23,7 +23,7 @@ EVENT = {
     ],
     "conditions": {"partner": ["dating", "married"]},
     "title": "Half Salt, Half Sweep",
-    "description": "The **costume swap in the taxi** went so badly that word got round. A woman from the fancy dress shop has tracked you down. She'd like a photo of the disaster for her window, under the words 'DON'T LET THIS BE YOU'.",
+    "description": "The **costume swap in the taxi** went so badly that everyone has heard about it. A woman from the fancy dress shop has tracked you down. She'd like a photo of the disaster for her window, under the words 'DON'T LET THIS BE YOU'.",
     "options": [
         {
             "label": "Pose for the window",

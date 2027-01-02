@@ -17,8 +17,8 @@ EVENT = {
             "critical_success": "A huge, beautiful spark. You feel completely refreshed and your hair is fabulous for a week.",
             "success": "ZAP. You're thrown back a step, tingly, but fine. And the door's open.",
             "mild_success": "A painful snap and a smell of singed eyebrows, but you're out.",
-            "mild_failure": "The bolt throws you across the hall into the coat rack.",
-            "failure": "The bolt is visible from space. You wake up on the carpet.",
+            "mild_failure": "The spark throws you across the hall into the coat rack.",
+            "failure": "The spark can be seen from space. You wake up on the carpet.",
             "critical_failure": "Every light on the street flickers at once.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "You charge one phone, slightly. People are polite about it.",
             "mild_failure": "You fry someone's phone. They're less polite about it.",
             "failure": "You fry everyone's phones. The neighbours form a committee.",
-            "critical_failure": "You touch the electricity substation to 'top up'.",
+            "critical_failure": "You touch the big electricity station to get more charge.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["war_hero"]},

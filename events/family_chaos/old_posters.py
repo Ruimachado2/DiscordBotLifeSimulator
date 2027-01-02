@@ -9,7 +9,7 @@ EVENT = {
     "id": "family_old_posters",
     "once": True,
     "title": "Is That You?",
-    "description": "{child} has found the posters. The hair. The trousers. The pout. 'Please,' they say, very quietly, 'tell me nobody at school has seen these.'",
+    "description": "{child} has found the posters. The hair. The trousers. The pouting face. 'Please,' they say, very quietly, 'tell me nobody at school has seen these.'",
     "weight": 3,
     "conditions": {
         "children": {
@@ -30,12 +30,12 @@ EVENT = {
     "options": [
         {
             "label": "Do the pose",
-            "description": "You've still got it.",
-            "critical_failure": "Something in your back goes, mid-pose, in front of their friends.",
+            "description": "You can still do it.",
+            "critical_failure": "Something in your back clicks badly, mid-pose, in front of their friends.",
             "critical_failure_effects": {"health": -35},
             "failure": "The trousers don't survive.",
             "mild_failure": "They leave the room without a word.",
-            "mild_success": "A groan, but a fond one.",
+            "mild_success": "A groan, but a friendly one.",
             "success": "They film it, against their will, and it's a hit.",
             "critical_success": "Their friends think you're the coolest person alive. They're furious and proud.",
             "checks": {

@@ -18,7 +18,7 @@ EVENT = {
         {
             "label": "Do the steps",
             "description": "Ten thousand. Go.",
-            "critical_success": "You smash it and keep going. The watch blows a tiny whistle and cries with pride.",
+            "critical_success": "You do it easily and keep going. The watch blows a tiny whistle and cries with pride.",
             "success": "Target met. It gives you a gold star on a very small screen.",
             "mild_success": "You manage half, and it says half is a start.",
             "mild_failure": "You walk into a lamp post while checking the number.",

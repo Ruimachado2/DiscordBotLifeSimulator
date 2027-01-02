@@ -15,13 +15,13 @@ EVENT = {
     },
     "once": True,
     "title": "The Announcer Needs a Favour",
-    "description": "As you step onto platform two the speakers crackle. 'It's you,' says the announcer. 'The nice one. I've got to read out the engineering works for the whole of spring and I've lost my nerve.'\n\nThe whole platform turns to look for who the nice one is.",
+    "description": "As you step onto platform two the speakers crackle. 'It's you,' says the announcer. 'The nice one. I've got to read out the railway repair notices for the whole of spring and I've lost my nerve.'\n\nThe whole platform turns to look for who the nice one is.",
     "options": [
         {
             "label": "Coach them through it",
             "description": "Deep breaths, into the nearest speaker.",
             "critical_success": "The announcement is so fine that people miss their trains to hear the end. You get free tea at the kiosk for life.",
-            "success": "The engineering works are read out clearly and with feeling. A man in a suit shakes your hand.",
+            "success": "The repair notices are read out clearly and with feeling. A man in a suit shakes your hand.",
             "mild_success": "They get through most of it, and skip the bit about Sundays.",
             "mild_failure": "You both agree to try again after the 10:40.",
             "failure": "The announcer cries at 'replacement bus' and you're blamed for it.",

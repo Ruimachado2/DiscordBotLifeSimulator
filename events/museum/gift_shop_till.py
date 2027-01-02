@@ -7,7 +7,7 @@ EVENT = {
         "young_adult",
     ],
     "title": "Gift Shop Duty",
-    "description": "You've been left alone in the museum gift shop with a tray of novelty rubbers, a till from another century and a coach party pulling up.",
+    "description": "You've been left alone in the museum gift shop with a tray of funny erasers, a very old money drawer and a bus full of tourists arriving.",
     "options": [
         {
             "label": "Work the till",
@@ -49,7 +49,8 @@ EVENT = {
             ],
         },
         {
-            "label": "Hard sell",
+            "label": "Sell hard",
+            "key": "hard_sell",
             "description": "Everyone leaves with a fossil-shaped soap.",
             "critical_success": "You shift every soap in the building, including one from 2004. There's a bonus in it.",
             "success": "Sales soar. The curator calls you a natural.",
@@ -75,7 +76,7 @@ EVENT = {
         {
             "label": "Hide the Open sign",
             "description": "What coach party?",
-            "critical_success": "The coach leaves and the curator, who hates coaches, gives you a look of pure love.",
+            "critical_success": "The tourist bus leaves and the museum manager, who hates tourist buses, gives you a look of pure love.",
             "success": "They go to the tea rooms. You read a comic.",
             "mild_success": "Only the driver gets in. He just wants the loo.",
             "mild_failure": "They knock on the glass for twenty minutes, maintaining eye contact.",

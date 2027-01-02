@@ -52,7 +52,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've stacked chairs in worse conditions, at 3 a.m., for a chirp. The bulb is in first go.",
+                    "success": "You've stacked chairs in worse conditions, at 3 a.m., to stop a beep. The bulb is in first go.",
                 },
                 {
                     "conditions": {
@@ -101,7 +101,7 @@ EVENT = {
             "mild_success": "You adjust, slowly, and learn the exact place of every shoe.",
             "mild_failure": "You stub your toe on the same shoe four times in one evening.",
             "failure": "You meet a coat on the stairs in the dark and scream for longer than you would like.",
-            "critical_failure": "You step on something small, round and loud on the stairs, and fall the whole way down. Something goes crunch, and it isn't the something.",
+            "critical_failure": "You step on something small, round and loud on the stairs, and fall the whole way down. Something goes crunch, and it isn't the thing you stepped on.",
             "critical_failure_effects": {"health": -30},
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
@@ -110,12 +110,12 @@ EVENT = {
         {
             "label": "Buy a bulb on a stick",
             "description": "There is a gadget for this. Surely.",
-            "critical_success": "The bulb-on-a-stick works first time. You are insufferably proud for a week.",
+            "critical_success": "The bulb-on-a-stick works first time. You are annoyingly proud for a week.",
             "success": "The gadget grips the bulb and twists it in. A neat piece of engineering.",
             "mild_success": "After a few tries, the gadget finally agrees to cooperate.",
-            "mild_failure": "The gadget holds the bulb but not the socket. The two are never introduced.",
+            "mild_failure": "The gadget holds the bulb but can't reach the socket. The two never meet.",
             "failure": "The gadget costs more than the bulb and breaks in the first minute.",
-            "critical_failure": "The gadget shatters the bulb in its grip, and your glasses wear a bit of the evidence.",
+            "critical_failure": "The gadget crushes the bulb, and some bits end up on your glasses.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},

@@ -9,24 +9,20 @@ EVENT = {
     "id": "college_cursed_dissertation",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
-    "title": "The Dissertation Writes Itself",
+    "title": "Your Essay Writes Itself",
     "description": (
-        "You left your laptop open overnight and your dissertation has started "
-        "writing itself. It's now forty thousand words long. You only wrote "
-        "three hundred.\n\n"
-        "The new chapters are mostly about a duck called Professor Waddle. "
-        "Some of them are surprisingly good."
+        "You left your laptop on all night and your dissertation (your big final essay) has started writing itself. It's now forty thousand words long. You only wrote three hundred.\n\nThe new chapters are mostly about a duck called Professor Waddle. Some of them are surprisingly good."
     ),
     "options": [
         {
             "label": "Hand it in as it is",
             "description": "Professor Waddle deserves to be read.",
-            "critical_success": "Your examiners are stunned. The duck chapters are published, and Professor Waddle is given an honorary degree.",
-            "success": "A first-class mark. Your tutor's only note is 'More duck.'",
+            "critical_success": "Your examiners are amazed. The duck chapters are made into a book, and Professor Waddle is given a degree as a special honour.",
+            "success": "The top mark. Your tutor's only note is 'More duck.'",
             "mild_success": "A solid pass. The examiners ask who Professor Waddle is, but they don't take marks off.",
-            "mild_failure": "The examiners can't decide if it's a dissertation or a children's book. You resit a module.",
-            "failure": "The dissertation is flagged for having a co-author. The co-author is a duck.",
-            "critical_failure": "The university decides the duck deserves a degree for it. The duck gets a gown. You get a resit.",
+            "mild_failure": "The examiners can't decide if it's a serious essay or a children's book. You have to take one course again.",
+            "failure": "The university notices that someone else helped write it. The helper is a duck.",
+            "critical_failure": "The university decides the duck deserves a degree for it. The duck gets a graduation gown. You have to do the work again.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "happiness": "+M", "academics": "+L"},
@@ -71,11 +67,11 @@ EVENT = {
         {
             "label": "Sell the duck chapters to a publisher",
             "description": "There's money in ducks.",
-            "critical_success": "A bidding war breaks out. Professor Waddle becomes a bestseller and you buy a small boat.",
-            "success": "A small publisher takes it on. You get a cheque and a free tote bag.",
+            "critical_success": "Publishers fight to buy it. Professor Waddle becomes a best-selling book and you buy a small boat.",
+            "success": "A small publisher takes it. You get a cheque and a free cloth bag.",
             "mild_success": "A local paper prints one chapter. Your nan cuts it out.",
             "mild_failure": "The publisher wants it 'with fewer ducks'. You don't know where to begin.",
-            "failure": "The laptop sues you for royalties.",
+            "failure": "The laptop takes you to court for its share of the money.",
             "critical_failure": "A real duck turns up at the publisher's claiming to be Professor Waddle. He gets the money.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},

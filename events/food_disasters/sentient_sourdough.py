@@ -37,7 +37,7 @@ EVENT = {
             "critical_success": "Doughreen becomes the best thing in your life. It bakes you a little loaf every Sunday and hums lullabies when you can't sleep.",
             "success": "Doughreen becomes a gentle, supportive presence in your life. It gives warm hugs, always smells lovely and is, officially, one of the family.",
             "mild_success": "Doughreen is lovely, but grows a bit every time you hug it. Your hallway is now mostly Doughreen.",
-            "mild_failure": "Doughreen sulks. It refuses to come out of the airing cupboard and only communicates through passive-aggressive bubbles.",
+            "mild_failure": "Doughreen sulks. It refuses to come out of the airing cupboard and only answers with rude bubbles.",
             "failure": "Doughreen hits its teenage phase overnight, slams the fridge door and eats your entire cupboard out of spite.",
             "critical_failure": "Doughreen runs away, joins a gang of feral baguettes and comes back at 2 a.m. to eat your toaster. It doesn't even like toast.",
             "checks": {"happiness": 1, "stress": -1},
@@ -75,7 +75,7 @@ EVENT = {
         },
         {
             "label": "Knead it into line",
-            "description": "A master baker takes no cheek from dough.",
+            "description": "A master baker does not let dough be rude.",
             "conditions": {"experiences": ["master_baker"]},
             "critical_success": "The starter calls you 'master' and asks to be your apprentice. Its first loaf is perfect.",
             "success": "Ten firm kneads and it remembers its manners. You get a splendid loaf and a polite jar of starter.",

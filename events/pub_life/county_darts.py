@@ -55,7 +55,7 @@ EVENT = {
                 },
             ],
             "description": "Don't look at the crowd.",
-            "critical_success": "You finish on a bullseye and the village gets its first cup since the floods. She says 'good', which is a speech.",
+            "critical_success": "You finish on a bullseye and the village gets its first cup since the floods. She says 'good', which from her is a whole speech.",
             "success": "Steady and clever. Your side brings the cup home.",
             "mild_success": "Runners-up, and proud of it.",
             "mild_failure": "Your hand shakes on the last double.",
@@ -80,7 +80,7 @@ EVENT = {
             "success": "It works, and you win by a double.",
             "mild_success": "It works once, and then you get a look.",
             "mild_failure": "Your cough is so bad that you're sent outside.",
-            "failure": "The large, quiet woman saw. She says nothing, at length.",
+            "failure": "The large, quiet woman saw. She says nothing, for a very long time.",
             "critical_failure": "Your team is disqualified and there's a hearing.",
             "effects": {
                 "social": "+M",
@@ -112,7 +112,7 @@ EVENT = {
         },
         {
             "label": "Let Gary do the sums",
-            "description": "Two heads, one oche.",
+            "description": "Two heads, one throwing line.",
             "critical_success": "Gary calls every finish before you throw. The cup is yours and he gets his own applause.",
             "success": "Gary does the sums, you do the arm. You win.",
             "mild_success": "Gary's sums are right and your arm isn't.",

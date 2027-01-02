@@ -18,7 +18,8 @@ EVENT = {
     "description": "The barber's honey-and-lard balm has gone into jars. He has hired a market stall, and since you were so full of ideas, he'd like you behind it on Saturday.",
     "options": [
         {
-            "label": "Sell it with a flourish",
+            "label": "Sell it with style",
+            "key": "sell_it_with_a_flourish",
             "description": "Shout. Demonstrate on yourself.",
             "critical_success": "Sold out by ten. A man buys the empty crate.",
             "success": "A brisk morning. The barber counts the takings twice and gives you your share.",
@@ -38,7 +39,7 @@ EVENT = {
             "critical_success": "Your honesty is so refreshing that they buy it for the story.",
             "success": "Slow but steady, and nobody comes back angry.",
             "mild_success": "You sell three, all to the same loyal man.",
-            "mild_failure": "At the word 'lard' the queue thins.",
+            "mild_failure": "At the word 'lard', people start leaving the queue.",
             "failure": "At the word 'allotment' the man from the allotments wants a word.",
             "critical_failure": "The barber hears you and takes back the apron, the stall and the biscuit.",
             "checks": {"intelligence": 1},
@@ -52,7 +53,7 @@ EVENT = {
             "success": "A quiet morning on a folding chair, with a tip at the end.",
             "mild_success": "You count it right on the third go.",
             "mild_failure": "You give a customer change for a note they never handed over.",
-            "failure": "A goose inspects the tin and leaves with the float.",
+            "failure": "A goose inspects the tin and leaves with all your spare change.",
             "critical_failure": "The tin goes home with somebody else's picnic.",
             "effects": {"money": "+S"},
             "difficulty": "easy",

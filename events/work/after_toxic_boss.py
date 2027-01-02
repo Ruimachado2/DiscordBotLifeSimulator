@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "The Back Room Resistance",
-    "description": "You **stood up to that boss** and it did not go well. Still, people saw you try. One of the bystanders has asked you to a secret meeting behind the garden centre, to plan something.",
+    "description": "You **stood up to that boss** and it did not go well. Still, people saw you try. One of the people who watched has asked you to a secret meeting behind the garden centre, to plan something.",
     "options": [
         {
             "label": "Lead the resistance",
@@ -59,7 +59,7 @@ EVENT = {
             "critical_success": "You go home, sleep wonderfully and feel entirely free of the whole business.",
             "success": "You wish them luck and buy a bedding plant.",
             "mild_success": "You feel a bit of a coward, with a nice plant.",
-            "mild_failure": "They call you a legend, then a deserter.",
+            "mild_failure": "They call you a legend, then a traitor.",
             "failure": "They put your name down anyway.",
             "critical_failure": "The uprising is blamed on you in your absence, and you're sent the bill for the napkins.",
             "effects": {"stress": "-M"},

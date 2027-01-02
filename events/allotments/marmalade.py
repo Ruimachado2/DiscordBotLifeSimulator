@@ -8,8 +8,8 @@
 EVENT = {
     "id": "allot_marmalade",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "A Crate From the Orangery",
-    "description": "A crate of oranges is on your step. 'Back now,' says the note from the plot holder with the roomy shed. 'The trees asked after you.' The crate is bigger on the inside.",
+    "title": "A Box From the Orange Trees",
+    "description": "A box of oranges is on your step. 'Back now,' says the note from the allotment holder with the very big shed. 'The trees asked after you.' The box is bigger on the inside.",
     "after": {
         "event": "allot_shed_orangery",
         "option": "water_every_tree",
@@ -21,11 +21,11 @@ EVENT = {
         {
             "label": "Make marmalade",
             "description": "All of it.",
-            "critical_success": "It sets like amber and tastes of July. The village shop buys every jar.",
+            "critical_success": "It sets perfectly, golden and clear, and tastes of summer. The village shop buys every jar.",
             "success": "Twenty jars of very good marmalade.",
             "mild_success": "Six jars and a sticky floor.",
             "mild_failure": "It will not set. You have orange soup.",
-            "failure": "The pan boils over and welds itself to the cooker.",
+            "failure": "The pan boils over and sticks itself to the cooker for ever.",
             "critical_failure": "The crate keeps refilling until there's nowhere left to stand.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},

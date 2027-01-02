@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "He uses half of it. The other half was the good half.",
             "mild_failure": "He points out that it's the name of the fish shop.",
             "failure": "He doesn't get it, and you have to explain it, and then explain it again.",
-            "critical_failure": "It goes up in huge letters and means something dreadful in the next town. They send a delegation.",
+            "critical_failure": "It goes up in huge letters and means something dreadful in the next town. They send a group of people to complain.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+XS"},
@@ -76,11 +76,11 @@ EVENT = {
             "label": "Write him a leaflet instead",
             "description": "You've done one before, and people read it.",
             "critical_success": "His leaflet brings in customers from three towns, and he pays you properly.",
-            "success": "He leaves a pile by the door and slips you something for your trouble.",
+            "success": "He leaves a pile by the door and gives you a bit of money for your trouble.",
             "mild_success": "He likes it, and puts it where nobody looks.",
             "mild_failure": "It's mostly about waiting, out of habit.",
             "failure": "A customer reads it and decides to leave their hair alone.",
-            "critical_failure": "It reads like health advice about scissors, and the council pops in.",
+            "critical_failure": "It reads like health advice about scissors, and the council comes to check.",
             "conditions": {
                 "happened": [
                     {

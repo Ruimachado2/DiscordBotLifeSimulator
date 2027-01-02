@@ -23,12 +23,13 @@ EVENT = {
     },
     "weight": 0.8,
     "title": "A Word in the Kitchen",
-    "description": "Someone has seen a consultant measuring desks. By lunch the word is out: a restructure. Everyone will have to apply for their own job.",
+    "description": "Someone has seen a company adviser measuring desks. By lunch the news is everywhere: the company is being reorganised. Everyone will have to apply for their own job.",
     "options": [
         {
-            "label": "Put in late nights",
+            "label": "Work late every night",
+            "key": "put_in_late_nights",
             "description": "Be seen working.",
-            "critical_success": "The consultant writes your name down and draws a little star.",
+            "critical_success": "The adviser writes your name down and draws a little star.",
             "success": "The right people notice.",
             "mild_success": "Some good work gets seen, at the cost of your evenings.",
             "mild_failure": "Your boss notices you, mostly yawning.",
@@ -49,12 +50,12 @@ EVENT = {
         {
             "label": "Get the gossip",
             "description": "Knowledge is power.",
-            "critical_success": "The consultant's notes are on the printer. You read every page.",
+            "critical_success": "The adviser's notes are on the printer. You read every page.",
             "success": "You learn exactly what they're looking for.",
             "mild_success": "You learn the questions, roughly.",
-            "mild_failure": "You learn only that the biscuits are being cut.",
+            "mild_failure": "You learn only that there will be fewer biscuits.",
             "failure": "Every rumour you hear is wrong, and you pass them all on.",
-            "critical_failure": "You repeat the gossip to the consultant's cousin.",
+            "critical_failure": "You repeat the gossip to the adviser's cousin.",
             "effects": {
                 "social": "+S",
                 "job_performance": "+S",
@@ -73,8 +74,8 @@ EVENT = {
             "success": "A peaceful week. It suits you.",
             "mild_success": "Your calm is mistaken for confidence.",
             "mild_failure": "You seem calm. Too calm, someone says.",
-            "failure": "Normal turns out to include a very long lunch, which is noted.",
-            "critical_failure": "You're on holiday in your head when the consultant sits down beside you.",
+            "failure": "Normal turns out to include a very long lunch, and someone writes that down.",
+            "critical_failure": "You're daydreaming about holidays when the adviser sits down beside you.",
             "effects": {
                 "stress": "-S",
             },

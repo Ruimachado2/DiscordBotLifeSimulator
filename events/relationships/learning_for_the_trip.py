@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Make it you",
             "description": "Start this week.",
-            "critical_success": "You pass first go, and you set off with the windows down and singing.",
+            "critical_success": "You pass first time, and you set off with the windows down and singing.",
             "success": "You pass, and the red line gets its first tick.",
             "mild_success": "You pass, just in time for the drizzly season.",
             "mild_failure": "Failed. The map waits.",
@@ -39,7 +39,7 @@ EVENT = {
             "success": "You pass first and get your chips.",
             "mild_success": "You pass second, but you pass.",
             "mild_failure": "{partner} passes and you don't.",
-            "failure": "Neither of you passes, and there are words.",
+            "failure": "Neither of you passes, and you argue.",
             "critical_failure": "You both fail and are each convinced it was the other's fault.",
             "sets": {
                 "experiences": ["driving"],

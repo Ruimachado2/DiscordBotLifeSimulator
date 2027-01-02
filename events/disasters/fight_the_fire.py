@@ -4,10 +4,7 @@ EVENT = {
     "id": "disaster_fight_the_fire",
     "title": "The Fire Is Spreading",
     "description": (
-        "The fire hasn't gone out. If anything, it's settled in. It's eaten the tea towels "
-        "and it's looking hungrily at the sofa. Your smoke alarm has given up and is "
-        "just quietly sobbing.\n\n"
-        "Every night you leave it, it'll get further."
+        "The fire hasn't gone out. If anything, it's made itself comfortable. It's eaten the tea towels and it's looking hungrily at the sofa. Your smoke alarm has given up and is just quietly sobbing.\n\nEvery night you leave it, it'll get further."
     ),
     "conditions": {"flags": ["disaster_fire"]},
     "no_tokens": True,
@@ -36,7 +33,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "The fire brigade puts it out and somebody in your house still tries to claim it was warm enough. The fire is out.",
+                    "success": "The fire brigade puts it out, and somebody in your house still says it was only nice and warm. The fire is out.",
                 },
             ],
             "description": "It's what they're for. It'll cost you in callout fees and embarrassment.",
@@ -89,7 +86,7 @@ EVENT = {
             "description": "A bucket chain with biceps.",
             "critical_failure": "Big Winston hugs you so hard you can't point to the fire. It spreads while you're being comforted.",
             "failure": "They throw the bucket but not the water, very far, repeatedly. It spreads.",
-            "mild_failure": "Tiny Desmond counts every bucket as a rep and stops at twelve to rest.",
+            "mild_failure": "Tiny Desmond treats every bucket as a gym exercise and stops at twelve to rest.",
             "mild_success": "A long chain of enormous people passes a single washing-up bowl. It works.",
             "success": "Bernadette blows on it. The fire is out. Big Winston weeps with pride.",
             "critical_success": "They put it out, repaint the room and leave you a protein shake and a kind card.",
@@ -159,8 +156,8 @@ EVENT = {
             "failure": "{hench} goes in, makes a sandwich out of habit and comes out again. The fire spreads.",
             "mild_failure": "{hench} saves a photo frame with the shop's picture still in it. The fire spreads.",
             "mild_success": "{hench} saves the albums and beats the flames out with the biggest one. The fire is out.",
-            "success": "{hench} strolls out with the albums under one arm, having put the fire out on the way. 'No bother,' they say.",
-            "critical_success": "{hench} saves the albums, puts out the fire and dusts. You may never deserve them.",
+            "success": "{hench} walks out calmly with the albums under one arm, having put the fire out on the way. 'No problem,' they say.",
+            "critical_success": "{hench} saves the albums, puts out the fire and does the dusting. You may never deserve them.",
             "conditions": {
                 "flags": ["has_henchperson"],
             },

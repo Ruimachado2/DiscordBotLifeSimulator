@@ -18,7 +18,7 @@ EVENT = {
             "success": "You get the keys back with minor scratches.",
             "mild_success": "You get the keys but lose the keyring.",
             "mild_failure": "You get stuck on the second branch while the squirrel watches.",
-            "failure": "A branch gives way and takes your trousers' seat with it.",
+            "failure": "A branch breaks and tears the bottom out of your trousers.",
             "critical_failure": "You fall, and the squirrel drops the keys down the drain after you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
@@ -34,7 +34,7 @@ EVENT = {
                             {"event": "pet_squirrel_racket", "option": "pay_up", "outcome": "win"}
                         ]
                     },
-                    "success": "They know you as a reliable payer of nuts. One peanut, on account, and the keys are yours.",
+                    "success": "They know you always pay in nuts. You promise one peanut, and the keys are yours.",
                 },
             ],
             "description": "Everyone has a price.",
@@ -42,7 +42,7 @@ EVENT = {
             "success": "One peanut and the keys are yours.",
             "mild_success": "The squirrel takes the snack and returns most of the keys.",
             "mild_failure": "The squirrel takes the snack and keeps the keys as well.",
-            "failure": "Now there are five squirrels, and they have terms.",
+            "failure": "Now there are five squirrels, and they have demands.",
             "critical_failure": "The squirrels take your snacks, your keys and your loose change.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS"},
@@ -51,9 +51,9 @@ EVENT = {
         },
         {
             "label": "Stare it down",
-            "description": "Assert dominance.",
+            "description": "Show it who's boss.",
             "critical_success": "After an hour the squirrel blinks, climbs down and hands the keys over with a small bow.",
-            "success": "It drops the keys out of sheer awkwardness.",
+            "success": "It feels so awkward that it drops the keys.",
             "mild_success": "It drops the keys in a flowerbed somewhere. You find them eventually.",
             "mild_failure": "You blink first.",
             "failure": "You're still staring at closing time.",

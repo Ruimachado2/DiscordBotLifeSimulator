@@ -4,20 +4,17 @@ EVENT = {
     "id": "phoenix_humming",
     "title": "The Amulet Is Humming",
     "description": (
-        "At three in the morning the amulet starts to hum. Not a nice hum: the hum of "
-        "a fridge that knows something. It gets louder when you point it at the "
-        "kitchen, and very loud indeed near the old boiler.\n\n"
-        "It has never done this before. It has also never needed to."
+        "At three in the morning the amulet starts to hum. Not a nice hum: a worrying one, like a fridge that knows something. It gets louder when you point it at the kitchen, and very loud indeed near the old boiler.\n\nIt has never done this before. It has also never needed to."
     ),
     "weight": 0.4,
     "conditions": {"flags": ["item_phoenix_amulet"]},
     "options": [
         {
             "label": "Follow the hum",
-            "description": "Wave it about like a metal detector. Find what's wrong.",
-            "critical_success": "The amulet leads you to a gas leak, a loose stair rod and a jar of very old mayonnaise. You fix all three. You feel invincible, in a careful way.",
-            "success": "The amulet leads you to a dodgy plug behind the boiler. You switch it off and the hum stops. Well done.",
-            "mild_success": "You find a frayed wire and tape it up. The hum goes quieter. That'll do for now.",
+            "description": "Use it to search, and find what's wrong.",
+            "critical_success": "The amulet leads you to a gas leak, a loose step and a jar of very old mayonnaise. You fix all three. You feel that nothing can hurt you, if you're careful.",
+            "success": "The amulet leads you to a faulty plug behind the boiler. You switch it off and the hum stops. Well done.",
+            "mild_success": "You find a damaged wire and tape it up. The hum goes quieter. That'll do for now.",
             "mild_failure": "You follow the hum into the cupboard under the stairs and bang your head on the meter.",
             "failure": "The hum leads you to the top of the stairs, and then down them, quickly.",
             "critical_failure": "You find the problem by touching it. It was the boiler. Your eyebrows are gone, and you're not too good yourself.",
@@ -44,9 +41,9 @@ EVENT = {
                 },
             ],
             "critical_success": "The engineer finds a leak that would have been very bad news, shakes your hand, and gives you a discount for 'having good instincts'.",
-            "success": "The engineer finds a cracked pipe and fixes it. He asks how you knew. You say 'a hunch'. The amulet hums smugly.",
+            "success": "The engineer finds a cracked pipe and fixes it. He asks how you knew. You say 'just a feeling'. The amulet hums proudly.",
             "mild_success": "The engineer tightens something and charges you for it. The hum stops, so fair enough.",
-            "mild_failure": "The engineer finds nothing and charges you a call-out fee. The amulet keeps humming.",
+            "mild_failure": "The engineer finds nothing and charges you for the visit. The amulet keeps humming.",
             "failure": "The engineer hears the amulet, goes pale, and leaves without fixing anything. Still charges you.",
             "critical_failure": "The engineer tries to buy the amulet off you, then reports you to the gas board when you say no.",
             "checks": {"social": 1},
@@ -74,7 +71,7 @@ EVENT = {
                             {"event": "school_detention_choir", "option": "take_the_high_part"}
                         ]
                     },
-                    "success": "You take the high part, as you did in detention. The amulet takes the low one and calms right down.",
+                    "success": "You sing the high part, as you did in detention. The amulet sings the low one and calms right down.",
                     "mild_success": "It remembers no detention songs, but it's willing to learn.",
                     "failure": "You go for the old high note and every glass in the kitchen cracks.",
                 }
@@ -84,8 +81,8 @@ EVENT = {
             "label": "Put it in the freezer and go back to bed",
             "description": "Whatever it is, it can wait till morning.",
             "critical_success": "The cold calms the amulet down, and in the morning the boiler has fixed itself out of fear. You slept brilliantly.",
-            "success": "The freezer muffles it nicely. You sleep, and nothing explodes.",
-            "mild_success": "You sleep, mostly. The peas are humming now.",
+            "success": "The freezer makes it much quieter. You sleep, and nothing explodes.",
+            "mild_success": "You sleep, mostly. The frozen peas are humming now.",
             "mild_failure": "You lie awake listening to the freezer hum, while everything inside quietly thaws.",
             "failure": "You sleep through the boiler making a terrible noise, and wake up to a cold, wet kitchen.",
             "critical_failure": "In the morning the freezer is defrosted, the boiler is dead and the amulet is warm and humming 'I told you so'.",
@@ -95,7 +92,7 @@ EVENT = {
         },
         {
             "label": "Ask Big Sue to have a listen",
-            "description": "If it hums, she can thump it.",
+            "description": "If it hums, she can hit it.",
             "conditions": {
                 "cast": {
                     "fixer": "met",

@@ -13,7 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Audition for the lead",
-            "description": "Go big or go home.",
+            "description": "Try for the best part.",
             "critical_success": "You steal the show, the local paper calls you 'a star in the making', and a talent agent in the audience asks for your number.",
             "success": "You land the lead and get a standing ovation on opening night!",
             "mild_success": "You get the lead, but your trousers split during the big song. The audience loves it. You'll be remembered, just not for the singing.",
@@ -50,7 +50,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After going on for Gerry, a school audition is easy. You land the lead and get a standing ovation.",
+                    "success": "After taking Gerry's place on stage, a school audition is easy. You land the lead and get a standing ovation.",
                     "failure": "You freeze, and out comes one of Gerry's lines, cough and all.",
                 },
             ],
@@ -59,7 +59,7 @@ EVENT = {
             "label": "Join the stage crew",
             "description": "All the fun, none of the spotlight.",
             "critical_success": "Your set is so good the audience applauds it before the actors even come on. The drama teacher gives you a crew award.",
-            "success": "You build an amazing set and become part of a tight-knit crew.",
+            "success": "You build an amazing set and become part of a close team.",
             "mild_success": "The set looks great, but one door is only painted on and an actor walks straight into it. The crew find it hilarious. So do you.",
             "mild_failure": "Your castle wobbles all night and the actors stand very still to avoid touching it. Nothing collapses, but nobody breathes.",
             "failure": "A piece of scenery collapses mid-show. Everyone knows it was yours.",
@@ -70,9 +70,9 @@ EVENT = {
         {
             "label": "Rewrite the script",
             "description": "The play is boring. You can fix it.",
-            "critical_success": "Your rewrite brings the house down. The head asks for an extra performance and a real theatre company asks to stage your version.",
+            "critical_success": "Your rewrite is a huge hit. The head asks for an extra performance and a real theatre company asks to put on your version.",
             "success": "Your rewrite is hilarious. The audience laughs in all the right places.",
-            "mild_success": "Your rewrite is funny, but half the cast forget the new lines and improvise. It mostly works. Someone ends up playing a talking horse.",
+            "mild_success": "Your rewrite is funny, but half the cast forget the new lines and make up their own. It mostly works. Someone ends up playing a talking horse.",
             "mild_failure": "The teacher keeps only your new title. The play is exactly the same, except now it's called 'Dragon Explosion 3'. Nobody is happy.",
             "failure": "The teacher hates your changes and the cast has to relearn everything.",
             "critical_failure": "Your rewrite accidentally includes a scene mocking the head. It gets the biggest laugh of the night, followed by a week of detention.",
@@ -88,7 +88,7 @@ EVENT = {
             "mild_success": "You get some homework done, then spend most of the afternoon watching rehearsals through a window. Half productive.",
             "mild_failure": "You meant to study but napped through most of the free afternoons. Then everyone came back talking about the cast party.",
             "failure": "Everyone talks about the play for weeks and you feel left out.",
-            "critical_failure": "You skip the play, but someone falls ill and you're roped in anyway. You end up on stage, unrehearsed, dressed as a cow.",
+            "critical_failure": "You skip the play, but someone falls ill and you're made to join in anyway. You end up on stage, unrehearsed, dressed as a cow.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "intelligence": "+XS"},
@@ -101,7 +101,7 @@ EVENT = {
             "mild_success": "You're cast as a tree with a lot of freedom.",
             "mild_failure": "The teacher says it's 'brave' and puts you on lights.",
             "failure": "You take down the noticeboard during the finale of your audition.",
-            "critical_failure": "You're banned from the hall, the stage and the concept of rhythm.",
+            "critical_failure": "You're banned from the hall, the stage and anything to do with rhythm.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},

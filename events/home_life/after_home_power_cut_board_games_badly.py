@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Ghost Story Gets About",
-    "description": "Your **ghost story** in the power cut left nerves in tatters. Word has got about since, and a small group is on your step, wanting to know how it ends.",
+    "description": "Your **ghost story** in the power cut left people very scared. People have heard about it since, and a small group is on your step, wanting to know how it ends.",
     "options": [
         {
             "label": "Give it a happy ending",
@@ -39,8 +39,8 @@ EVENT = {
         {
             "label": "Sell tickets for part two",
             "description": "Candles, cushions, a hat",
-            "critical_success": "A full house, a standing ovation and a jar stuffed with takings. You are a sensation.",
-            "success": "Part two thrills them and the hat comes back pleasantly heavy.",
+            "critical_success": "A full house, everyone stands and claps, and you get a jar full of money. You are a sensation.",
+            "success": "Part two thrills them and there is a nice amount of money in the hat.",
             "mild_success": "A small crowd and a few coins. One person knows the twist.",
             "mild_failure": "Your big scare is ruined by the doorbell. People ask for their money back politely.",
             "failure": "Nobody is scared and you refund everyone, plus the price of squash.",

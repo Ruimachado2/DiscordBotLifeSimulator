@@ -51,7 +51,7 @@ EVENT = {
         {
             "label": "Look into it properly",
             "description": "What if you were right?",
-            "critical_success": "You find the pattern, write it up and the library pays for a copy. It was sense all along.",
+            "critical_success": "You find the pattern, write it up and the library pays for a copy. It made sense all along.",
             "success": "A good week of reading. You understand a little more, and that's rare.",
             "mild_success": "You learn a lot about plumbing.",
             "mild_failure": "You read until your eyes cross.",

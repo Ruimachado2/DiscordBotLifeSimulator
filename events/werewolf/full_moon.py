@@ -9,10 +9,7 @@ EVENT = {
     "weight": 3,
     "title": "Full Moon",
     "description": (
-        "The moon rises, fat and silver. Your skin itches. Your teeth feel "
-        "too big for your mouth. Your clothes, sadly, do not survive.\n\n"
-        "Anything that ached stops aching as you change.\n\n"
-        "Nobody gets a vote tonight. The wolf is in charge."
+        "The moon rises, fat and silver. Your skin itches. Your teeth feel too big for your mouth. Your clothes, sadly, are torn to bits.\n\nAnything that ached stops aching as you change.\n\nNobody gets a vote tonight. The wolf is in charge."
     ),
     "options": [
         {
@@ -65,12 +62,12 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["driving"]},
-                    "success": "You catch the bin lorry, and some part of you checks its tax disc. The bin men give you a biscuit.",
-                    "failure": "The bin lorry wins. Even as a wolf you know it had right of way. You spend the next day picking tea bags out of your fur.",
+                    "success": "You catch the bin lorry, and some part of you checks that its road tax is paid. The bin men give you a biscuit.",
+                    "failure": "The bin lorry wins. Even as a wolf you know it was allowed to go first. You spend the next day picking tea bags out of your fur.",
                 }
             ],
             "description": "Every one of them. Especially the bin lorry.",
-            "critical_success": "You overtake the bin lorry, a taxi and a speed camera. The police pin your photo on the station wall, out of sheer admiration.",
+            "critical_success": "You overtake the bin lorry, a taxi and a speed camera. The police are so impressed that they pin your photo on the station wall.",
             "success": "You catch the bin lorry. You have no idea what to do with it. The bin men give you a biscuit.",
             "mild_success": "You catch the bin lorry, but it was on its way to the tip. You get home at dawn, triumphant and smelling like a landfill.",
             "mild_failure": "You chase a moped into a hedge. You win, technically, but the hedge was holly.",
@@ -98,7 +95,7 @@ EVENT = {
                     "conditions": {"pets": {"min": 1}},
                     "success": "You sleep in front of the fire like a giant hairy dog, with {pet} curled up on top. Best sleep in months.",
                     "critical_success": "{pet} accepts you as one of their own. You both wake at noon in a heap of blankets, deeply happy.",
-                    "failure": "{pet} takes exception to sharing the fire. You shed, they grumble, and the sofa now has its own beard.",
+                    "failure": "{pet} does not want to share the fire. You shed, they grumble, and the sofa now has its own beard.",
                 },
             ],
             "checks": {"stress": -1},

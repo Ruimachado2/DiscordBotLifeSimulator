@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Taste it solemnly",
             "description": "Spoon up, face straight",
-            "critical_success": "It is the finest soup in living memory. She names it after you and your lunches are on the house.",
+            "critical_success": "It is the best soup anyone can remember. She names it after you and gives you free lunches.",
             "success": "Delicious. You sign, and she fills your flask.",
             "mild_success": "It's good, if heavy on the parsnip.",
             "mild_failure": "You're not sure what's in it and she won't say.",
@@ -46,7 +46,7 @@ EVENT = {
             "mild_success": "You serve a few bowls and spill only two.",
             "mild_failure": "You give out too much change.",
             "failure": "The urn boils over onto the price list.",
-            "critical_failure": "The handbrake goes and you meet a bollard. The bumper comes off.",
+            "critical_failure": "The handbrake slips and the van hits a post. The bumper comes off.",
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},

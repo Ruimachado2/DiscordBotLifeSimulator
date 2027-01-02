@@ -10,7 +10,7 @@ EVENT = {
     "title": "Peg's Property",
     "once": True,
     "stages": ["young_adult", "adult", "senior"],
-    "description": "The local museum has heard what you dug up under the old mill. A curator is at the door with a form. She says anything of Peg 'The Pie' Hargreaves belongs in the Peg Room, and that you look so like the wanted poster it's giving her a turn.",
+    "description": "The local museum has heard what you dug up under the old mill. A curator is at the door with a form. She says anything of Peg 'The Pie' Hargreaves belongs in the Peg Room, and that you look so like the wanted poster that it's given her a shock.",
     "after": {
         "event": "family_tree_secrets",
         "option": "track_down_her_hidden_pie_hoard",
@@ -37,7 +37,7 @@ EVENT = {
             "label": "Finders keepers",
             "description": "It's what Peg would have said.",
             "critical_success": "A collector of pie crime pays you very handsomely indeed, and asks if you have any of her crumbs.",
-            "success": "You keep it on the mantelpiece and feel wonderfully wicked.",
+            "success": "You keep it on the mantelpiece and feel wonderfully naughty.",
             "mild_success": "You keep it, and shut the curtains a lot.",
             "mild_failure": "The curator takes to watching from a parked car.",
             "failure": "She comes back with a court letter and you hand it over with a fee.",

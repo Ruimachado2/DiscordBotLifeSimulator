@@ -83,7 +83,7 @@ EVENT = {
             "description": "If they're so clever.",
             "critical_success": "They're so confused that they pay you to post it.",
             "success": "You lift instead of lean, and get half price. Smooth.",
-            "mild_success": "They suspect, but can't prove it.",
+            "mild_success": "They suspect something, but can't prove it.",
             "mild_failure": "'Is that an elbow?' they ask, loudly.",
             "failure": "You're charged for posting your own arm.",
             "critical_failure": "You go through the counter. The repairs are on you, and so is the elbow.",

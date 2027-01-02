@@ -20,7 +20,7 @@ EVENT = {
                             {"event": "diy_late_sander", "option": "ask_nicely", "outcome": "win"}
                         ]
                     },
-                    "success": "You know what becomes of late borrowers, having fetched from one. A smooth job, back early.",
+                    "success": "You once went to get a sander from a late borrower, so you know what happens to them. A smooth job, back early.",
                 },
                 {
                     "conditions": {
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Volunteer on the desk",
             "description": "Power over sanders.",
-            "critical_success": "You run it so well that they name a shelf after you, and there's an honorarium.",
+            "critical_success": "You run it so well that they name a shelf after you, and give you a small payment.",
             "success": "A pleasant shift of stamping and advising.",
             "mild_success": "You mostly sort screws.",
             "mild_failure": "You lend the same ladder to two people.",
@@ -62,7 +62,7 @@ EVENT = {
             "label": "Back slowly out",
             "description": "Not worth it.",
             "critical_success": "On the way out you find a perfectly good toolbox marked FREE.",
-            "success": "You leave with your record unblemished.",
+            "success": "You leave with your record still clean.",
             "mild_success": "She makes you sign the book just for visiting.",
             "mild_failure": "You trip over a wheelbarrow.",
             "failure": "The door sticks and she asks if you're stealing it.",

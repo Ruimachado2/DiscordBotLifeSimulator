@@ -12,12 +12,7 @@ EVENT = {
     "title": "The Wrong Flight",
     "weight": 0.2,
     "description": (
-        "You nod off at the gate and wake up on a plane landing in "
-        "the Grand Duchy of Flumpania, a country you are fairly sure "
-        "did not exist yesterday. The border guard is a man in a "
-        "feathered helmet holding a ceremonial spoon.\n\n"
-        "Your passport has already been stamped with a picture of a turnip. "
-        "The visa lasts eight days."
+        "You fall asleep at the gate and wake up on a plane landing in the Grand Duchy of Flumpania, a country you are fairly sure did not exist yesterday. The border guard is a man in a feathered helmet holding a ceremonial spoon.\n\nYour passport has already been stamped with a picture of a turnip. The visa lasts eight days."
     ),
     # The visa runs out (only if they're still there by then).
     "followup": {"event": "flumpania_visa", "in_days": 8},
@@ -45,7 +40,7 @@ EVENT = {
             "mild_success": "You learn two of the three words. You can ask for soup, but not stop it coming. Still, the locals nod at you now.",
             "mild_failure": "Your accent is so bad the waiter thinks you're being rude. You get soup, but it's cold, and served with a glare.",
             "failure": "You raise the wrong eyebrow and accidentally declare war on the neighbouring village. They accept. The war is fought entirely with soup.",
-            "critical_failure": "You say the third word wrong and accidentally abolish soup. Riots break out, and you hide from a mob with empty bowls inside a tureen until dark.",
+            "critical_failure": "You say the third word wrong and accidentally ban soup. Riots break out, and you hide from a mob with empty bowls inside a big soup pot until dark.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L", "social": "+S"},
             "sets": {"place": "flumpania", "flags": ["speaks_flumpanian"]},

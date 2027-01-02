@@ -10,7 +10,7 @@ EVENT = {
     "options": [
         {
             "label": "Book the full service",
-            "description": "Oil, bolts and a wax. The dear one, but it does the job.",
+            "description": "Oil, bolts and a wax. The expensive one, but it does the job.",
             "critical_success": "They bring the apprentices in to look at you. You leave gleaming, and people see themselves in you.",
             "success": "New oil, tight bolts, clean filters. The 'tock' has gone.",
             "mild_success": "You're running well, though they've left a rag in there somewhere.",
@@ -26,7 +26,7 @@ EVENT = {
             "label": "Fix it yourself with a manual",
             "description": "Page one: 'Do not attempt this yourself.'",
             "critical_success": "You fix the 'tock' and find a sandwich setting. You had no idea.",
-            "success": "A twist, a click, and you purr like a cat with a certificate.",
+            "success": "A twist, a click, and you purr like a very happy cat.",
             "mild_success": "You stop the 'tock' with chewing gum. It holds.",
             "mild_failure": "You can't reach the bit you need. Nobody could.",
             "failure": "You've got a screw left over. It looks important.",

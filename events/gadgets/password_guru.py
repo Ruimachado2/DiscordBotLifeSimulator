@@ -24,7 +24,7 @@ EVENT = {
             "label": "Help them all",
             "conduct": "kind",
             "description": "With great memory comes great duty.",
-            "critical_success": "You unlock thirty accounts, one wedding album and a pensioner's recipe collection. They insist on a whip-round for you.",
+            "critical_success": "You unlock thirty accounts, one wedding album and a pensioner's recipe collection. They insist on collecting money for you.",
             "success": "Everyone gets back in. You're thanked with biscuits and coins.",
             "mild_success": "You sort most of them. One man is beyond help.",
             "mild_failure": "Nobody knows their own mother's maiden name. It takes all day.",

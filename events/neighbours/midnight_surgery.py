@@ -3,7 +3,7 @@
 EVENT = {
     "id": "neighbours_midnight_surgery",
     "title": "Surgery at Midnight",
-    "description": "Your council surgery is now held at midnight. The queue is mostly night bakers, insomniacs and one very old gentleman who says he knows your family.",
+    "description": "As a councillor, you now hold your meetings for residents at midnight. In the queue are mostly night bakers, people who can't sleep and one very old gentleman who says he knows your family.",
     "forms": ["vampire"],
     "weight": 3,
     "conditions": {
@@ -15,7 +15,7 @@ EVENT = {
             "description": "You've got all night.",
             "critical_failure": "You nod off at dawn with the blinds open.",
             "failure": "You promise the same parking space to four people.",
-            "mild_failure": "Potholes until five.",
+            "mild_failure": "You talk about holes in the road until five.",
             "mild_success": "A useful night's work.",
             "success": "Every problem solved before sunrise.",
             "critical_success": "The night shift of the whole town would die for you. One offers.",
@@ -42,7 +42,7 @@ EVENT = {
             "mild_failure": "He objects to streetlamps.",
             "mild_success": "He goes away content.",
             "success": "He's charmed and tells the other vampires.",
-            "critical_success": "He backs you for life, and his life is very long.",
+            "critical_success": "He promises to support you for life, and his life is very long.",
             "checks": {
                 "intelligence": 1,
             },

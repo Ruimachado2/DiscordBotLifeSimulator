@@ -35,7 +35,7 @@ EVENT = {
                         ],
                     },
                     "success": "Anyone who has survived a magician's finale can manage three eggs. You do it, sort of, and {mentor} nods.",
-                    "failure": "You reach for stagecraft, find none and crash into the compost heap. {mentor} writes 'not ready'.",
+                    "failure": "You try to put on a stage act, can't, and crash into the compost heap. {mentor} writes 'not ready'.",
                 },
             ],
             "description": "Eggs, cabbage, balance. Wisdom.",

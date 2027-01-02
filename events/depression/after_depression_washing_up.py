@@ -17,8 +17,8 @@ EVENT = {
         "in_days": [2, 8],
     },
     "conditions": {"flags": ["depressed"]},
-    "title": "The Mountain Sends an Envoy",
-    "description": "The **paper plates didn't save you** from the washing-up mountain. This morning a single teaspoon is sitting on your pillow, bright and clean on one side, as if it has come to negotiate.",
+    "title": "The Mountain Sends a Messenger",
+    "description": "The **paper plates didn't save you** from the washing-up mountain. This morning a single teaspoon is sitting on your pillow, bright and clean on one side, as if it has come to make a deal.",
     "options": [
         {
             "label": "Wash the teaspoon",
@@ -47,8 +47,9 @@ EVENT = {
             "conduct": "honest",
         },
         {
-            "label": "Leave the envoy waiting",
-            "description": "Talks are postponed.",
+            "label": "Leave the spoon waiting",
+            "key": "leave_the_envoy_waiting",
+            "description": "Talk about it later.",
             "critical_success": "You roll over, sleep well and wake with the energy to begin.",
             "success": "You give yourself the morning off, and that's allowed.",
             "mild_success": "You ignore it until lunch, then put it on the side.",

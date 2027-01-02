@@ -34,7 +34,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You queue with championship posture. The man with the tent recognises the technique and waves you ahead.",
+                    "success": "You stand like a champion queuer. The man with the tent sees your skill and waves you ahead.",
                     "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former championship competitor.",
                     "mild_success": "Your tutting gets you a polite nod and, eventually, a ticket.",
                 },
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Queue-jump through the roof",
             "description": "Down the air vent, straight to the counter.",
-            "critical_success": "You drop from the ceiling onto the counter in a perfect three-point landing. The clerk is so impressed he serves you first and gives you a lollipop.",
+            "critical_success": "You drop from the ceiling and land perfectly on the counter. The clerk is so impressed he serves you first and gives you a lollipop.",
             "success": "You crawl through the vents and pop out next to the counter. Nobody can prove anything.",
             "mild_success": "You come out one window too far and have to queue behind just two people.",
             "mild_failure": "You get stuck in the vent for an hour. People in the queue below can hear you apologising.",
@@ -73,7 +73,7 @@ EVENT = {
         {
             "label": "Go home and pretend you never needed it",
             "description": "Whatever it was for can't be that important.",
-            "critical_success": "It turns out the ticket was never needed. The law changed while you were walking home. Smug for a week.",
+            "critical_success": "It turns out the ticket was never needed. The law changed while you were walking home. You feel pleased with yourself for a week.",
             "success": "You go home and have a nice cup of tea. Nothing bad happens. Yet.",
             "mild_success": "You go home, though you worry about it for the rest of the evening.",
             "mild_failure": "A letter arrives the next day reminding you that you need the ticket. It's in red.",
@@ -87,11 +87,11 @@ EVENT = {
             "label": "Send your office ghost up the queue",
             "description": "You're on the books. Rattle something.",
             "critical_success": "Your chains clear a path from here to the counter. Even the man with the tent steps aside. You're served before the clerk has finished screaming, and he thanks you for the visit.",
-            "success": "A few tasteful moans and the queue lets a colleague through. Professional courtesy: you're out in ten minutes.",
+            "success": "A few tasteful moans and the queue lets a fellow ghost through. You're out in ten minutes.",
             "mild_success": "You rattle half-heartedly. Some people move.",
             "mild_failure": "The man with the tent has been haunted before. He is not impressed and nor is anyone behind him.",
             "failure": "The Office has its own ghost, and you're on its patch. You're escorted to the back.",
-            "critical_failure": "Your own supervisor from Records is in the queue. Moonlighting. There's a form, and a docked fee.",
+            "critical_failure": "Your own boss from Records is in the queue, doing a second job. There's a form, and money is taken from your pay.",
             "conditions": {"flags": ["office_ghost"]},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M"},

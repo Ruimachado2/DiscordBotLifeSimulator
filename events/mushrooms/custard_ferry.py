@@ -45,7 +45,7 @@ EVENT = {
             "label": "Pay him with a song",
             "description": "Any song. He's not fussy. He might be a bit fussy.",
             "critical_success": "The custard sets in admiration and you simply stroll across. Mr Teaspoon, in bits, says he owes you.",
-            "success": "He hums along, taps the boat and says that was worth a return trip and a favour.",
+            "success": "He hums along, taps the boat and says that was worth a trip there and back, and a favour.",
             "mild_success": "You forget the second verse, but he liked the first enough to owe you something small.",
             "mild_failure": "He knows the song, and corrects you throughout.",
             "failure": "The river curdles. Mr Teaspoon rows in wounded silence.",

@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "The Tiny Locksmith",
-    "description": "**The trouble with your tiny lunch padlock** has reached a small-lock enthusiast called Ozzie. He's arrived with a roll of tools the size of toothpicks and a gleam in his eye.",
+    "description": "**The trouble with your tiny lunch padlock** has reached a man called Ozzie, who loves small locks. He's arrived with a roll of tools the size of toothpicks and an excited look in his eye.",
     "options": [
         {
             "label": "Let him have a go",
@@ -44,7 +44,7 @@ EVENT = {
             "label": "Race him to open it",
             "description": "You've had practice.",
             "critical_success": "You beat him with a hairgrip and the small-lock society gives you a cash prize.",
-            "success": "You win by a whisker and shake hands.",
+            "success": "You only just win, and shake hands.",
             "mild_success": "It's a tie.",
             "mild_failure": "You bend your only hairgrip.",
             "failure": "You pinch your finger in a lock the size of a pea.",
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Give him the padlock",
-            "description": "And be shot of it.",
+            "description": "Get rid of it.",
             "critical_success": "He's so delighted that he gives you an antique lunch tin worth far more.",
             "success": "He skips off, happy. So are you.",
             "mild_success": "He takes it and stays for tea.",

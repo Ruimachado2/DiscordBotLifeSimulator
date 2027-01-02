@@ -23,7 +23,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Redemption Sunday",
+    "title": "A Second Chance on Sunday",
     "description": "Your Sunday with the **main group** of the cycling club did not go your way. Big Keith has sent a kind message, which is the worst sort: 'Fancy another go? We'll be gentle.'",
     "options": [
         {
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Offer to drive the snacks",
             "description": "Support, on foot.",
-            "critical_success": "Your flapjacks are so good that the club makes you Honorary Quartermaster.",
+            "critical_success": "Your flapjacks are so good that the club puts you in charge of snacks, with a title.",
             "success": "You meet them at every lay-by and are adored.",
             "mild_success": "You catch them at one lay-by, which was the right one.",
             "mild_failure": "You walk to the wrong lay-by.",

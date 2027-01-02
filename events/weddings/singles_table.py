@@ -18,7 +18,7 @@ EVENT = {
             "mild_success": "The game is abandoned after the gravy incident, but you and the referee start seeing each other.",
             "mild_failure": "Everyone else gets their phone out.",
             "failure": "The salt cellar goes into the top table's soup.",
-            "critical_failure": "You flick a whole cruet set into the bride's aunt.",
+            "critical_failure": "You flick a whole salt and pepper set into the bride's aunt.",
             "sets": {
                 "partner": "dating",
                 "flags": ["mood_in_love"],
@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Swap the place cards",
-            "description": "Engineer your own luck.",
+            "description": "Make your own luck.",
             "critical_success": "You're now at the top table, eating the good puddings.",
             "success": "You end up next to the buffet, which was the plan all along.",
             "mild_success": "You end up by the buffet and the loo door.",
@@ -78,7 +78,7 @@ EVENT = {
         },
         {
             "label": "Eat everyone's bread roll",
-            "description": "Mingle with carbohydrates.",
+            "description": "Make friends with the bread.",
             "critical_success": "Six rolls, no regrets, and a compliment from the chef.",
             "success": "A very full, very contented evening.",
             "mild_success": "Four rolls and a slight ache.",

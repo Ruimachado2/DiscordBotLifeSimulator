@@ -34,7 +34,7 @@ EVENT = {
             "success": "A warm night of scotch eggs and very hairy hugs.",
             "mild_success": "It's lovely, but they keep sniffing you sadly.",
             "mild_failure": "You can't keep up and spend the evening guarding the blankets.",
-            "failure": "Someone forgets you're human and nips. Only your pride bleeds.",
+            "failure": "Someone forgets you're human and nips. Only your feelings are hurt.",
             "critical_failure": "They play fetch with you as the stick.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
@@ -67,7 +67,7 @@ EVENT = {
         },
         {
             "label": "Put it on the mantelpiece",
-            "description": "Some chapters are closed.",
+            "description": "That part of your life is over.",
             "critical_success": "You look at it now and then and feel lucky twice over: to have been one of them, and to have clean carpets.",
             "success": "A quiet full moon with a book. The card stays up all year.",
             "mild_success": "You keep scratching your ear for no reason.",

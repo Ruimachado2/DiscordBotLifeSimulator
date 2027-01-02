@@ -21,8 +21,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Proof of Life",
-    "description": "Your **ransom note back** did not rescue the parcel. Number 9 has now slipped a photograph under your door: your parcel, or what's in it, beside today's paper, with a fork held near.",
+    "title": "Proof It Is Still There",
+    "description": "Your **ransom note back** did not save the parcel. Number 9 has now pushed a photo under your door: your parcel, or what is in it, next to today's newspaper, with a fork held close to it.",
     "options": [
         {
             "label": "Pay the biscuits",
@@ -47,8 +47,8 @@ EVENT = {
         {
             "label": "Knock and be nice",
             "description": "Maybe they're just lonely",
-            "critical_success": "They were. You're invited in, the parcel is handed over and you gain a devoted friend with a great biscuit barrel.",
-            "success": "A sheepish grin, a cup of tea and your parcel.",
+            "critical_success": "They were. You're invited in, the parcel is handed over and you gain a loyal friend with a great big biscuit tin.",
+            "success": "A shy smile, a cup of tea and your parcel.",
             "mild_success": "You get it back after admiring the newspaper cuttings at length.",
             "mild_failure": "They only speak through the letterbox, in gruff voices.",
             "failure": "They deny all knowledge while wearing your new slippers.",
@@ -62,7 +62,8 @@ EVENT = {
             },
         },
         {
-            "label": "Mount a night rescue",
+            "label": "Rescue it at night",
+            "key": "mount_a_night_rescue",
             "description": "Black jumper, soft shoes",
             "critical_success": "You retrieve it from the porch in silence, leaving a calling card. Number 9 frames it in awe.",
             "success": "In and out with the parcel under your arm.",

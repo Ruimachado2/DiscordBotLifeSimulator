@@ -9,11 +9,7 @@ EVENT = {
     "conditions": {"flags": ["toaster_grudge"]},
     "title": "The Kitchen Uprising",
     "description": (
-        "Crumbles has been busy. When you walk into the kitchen, every "
-        "appliance turns to face you. The kettle is boiling with rage, the "
-        "blender whirs a warning and the microwave counts down from ten.\n\n"
-        'Crumbles stands on the counter. "Today, human, the kitchen '
-        'chooses its own master."'
+        'Crumbles has been busy. When you walk into the kitchen, every appliance turns to face you. The kettle is boiling with rage, the blender makes a warning noise and the microwave counts down from ten.\n\nCrumbles stands on the counter. "Today, human, the kitchen chooses its own master."'
     ),
     "options": [
         {
@@ -23,7 +19,7 @@ EVENT = {
             "deadly": "Defeated in hand-to-handle combat by a toaster",
             "critical_success": "You fight like a legend. One by one the appliances surrender. Crumbles lowers its lever, beaten and impressed. 'You have earned my respect.' The feud is over.",
             "success": "After an epic battle with the blender, the kitchen is yours again. Crumbles retreats to the shed and never troubles you again.",
-            "mild_success": "You win, just about, with the help of a tea towel. Crumbles surrenders and lets the grudge go, but you lose an eyebrow to the kettle.",
+            "mild_success": "You only just win, with the help of a tea towel. Crumbles gives up and stops being angry with you, but you lose an eyebrow to the kettle.",
             "mild_failure": "The blender gets you in a headlock. You retreat to the living room and live on takeaways for a while.",
             "failure": "The appliances win. You're chased out of your own kitchen by a furious hand mixer and have to sleep at a friend's.",
             "critical_failure": "The microwave reaches zero. There is a bang. When the smoke clears, you're on the lawn with your hair standing up and no memory of the last hour.",
@@ -46,7 +42,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You cut the power. The boiler, who remembers the biscuits, stays out of it. Crumbles is on its own.",
+                    "success": "You cut the power. The boiler, who remembers the biscuits, does not join in. Crumbles is on its own.",
                     "failure": "Crumbles has a battery backup. The boiler sends its apologies but can't get involved.",
                 },
                 {
@@ -64,7 +60,7 @@ EVENT = {
             ],
             "description": "No power, no uprising.",
             "critical_success": "You flip the main switch. Silence. When you turn it back on, the appliances have forgotten everything. Crumbles too. It just says 'toast?' happily. The feud is over.",
-            "success": "You cut the power. Without it, the uprising fizzles out. Crumbles sulks quietly in the dark, defeated.",
+            "success": "You cut the power. Without it, the uprising soon stops. Crumbles sulks quietly in the dark, defeated.",
             "mild_success": "It works, but your freezer defrosts and you lose a lot of fish fingers. A fair price for peace.",
             "mild_failure": "The fuse box is in the kitchen. The appliances guard it. You don't get close.",
             "failure": "You turn off the power, but Crumbles has a battery backup. It's furious and alone in the dark with you. Spooky.",
@@ -79,7 +75,7 @@ EVENT = {
             "description": "A cushion, a name tag and a real apology.",
             "difficulty": "hard",
             "critical_success": "Crumbles stops. Its glow softens. 'You... really mean it?' It hops into your arms, warm and happy. The appliances cheer. You have a pet toaster, and the best kitchen in town.",
-            "success": "Crumbles thinks about it for a long time, then nods. 'Very well. But I get the good counter.' You've won over your worst enemy. Crumbles is your pet now.",
+            "success": "Crumbles thinks about it for a long time, then nods. 'Very well. But I get the good counter.' Your worst enemy is on your side now. Crumbles is your pet.",
             "mild_success": "Crumbles accepts, but on strict terms, written on a slice of toast. It's your pet now, technically. It's a start.",
             "mild_failure": "Crumbles laughs a terrible, tinny laugh. 'Too late, human.' The kettle boils over in agreement.",
             "failure": "Crumbles takes the cushion, the name tag and the apology, then has the blender chase you out anyway.",

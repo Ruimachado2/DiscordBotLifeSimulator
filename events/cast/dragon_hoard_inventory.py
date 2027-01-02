@@ -11,7 +11,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "weight": 2,
     "conditions": {"cast": {"dragon": "met"}},
-    "description": "{dragon} arrives looking sheepish, for a dragon. The tax office has asked him to declare his own hoard, and he has lost count at eleven thousand spoons.\n\n'It must be exact,' he says. 'I, of all people.'",
+    "description": "{dragon} arrives looking shy, for a dragon. The tax office has asked him to list his own treasure, and he has lost count at eleven thousand spoons.\n\n'It must be exact,' he says. 'I, of all people.'",
     "options": [
         {
             "label": "Count it all with him",

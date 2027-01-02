@@ -45,8 +45,8 @@ EVENT = {
         {
             "label": "A sealed empty jar",
             "description": "Let them wonder.",
-            "critical_success": "The art teacher declares it a masterpiece and it goes on show in the foyer before it's buried.",
-            "success": "Your classmates find it deep.",
+            "critical_success": "The art teacher declares it a masterpiece and it goes on show in the entrance hall before it's buried.",
+            "success": "Your classmates think it has a deep meaning.",
             "mild_success": "They find it odd.",
             "mild_failure": "They think you forgot.",
             "failure": "The class is furious.",

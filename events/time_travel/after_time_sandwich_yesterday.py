@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "It's soup from a drizzly Monday. Comforting enough.",
             "mild_failure": "It's a salad from a January when you were trying.",
             "failure": "It's the leftovers of a meal you're going to regret.",
-            "critical_failure": "It's a prawn from a fortnight ago. Time has not been kind to the prawn.",
+            "critical_failure": "It's a prawn from two weeks ago. The prawn has gone very bad.",
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"health": -15, "stress": "+S"},
             "critical_failure_effects": {"health": -35},
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Open a sandwich business",
             "description": "Stock that restocks itself.",
-            "critical_success": "Customers adore your pre-enjoyed range and you do a roaring trade.",
+            "critical_success": "Customers love your sandwiches that have already been enjoyed, and you sell lots.",
             "success": "You sell the lot before it can go back.",
             "mild_success": "You make a little, between disappearances.",
             "mild_failure": "Half your stock returns to last week.",

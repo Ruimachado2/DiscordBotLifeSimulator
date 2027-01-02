@@ -22,7 +22,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
-                    "success": "From the maker of the Sneeze comes the Face. Your recreation goes round the world and the shopkeeper gives you a free sandwich.",
+                    "success": "First the Sneeze, now the Face. You do it again, it goes round the world and the shopkeeper gives you a free sandwich.",
                     "failure": "You pull the face too hard and a woman asks if it's another sneeze coming. Several people take cover.",
                 }
             ],
@@ -30,7 +30,7 @@ EVENT = {
             "critical_success": "Your deliberate face is even better than the original. A greetings card company licenses it and you are paid in a surprising amount of cash.",
             "success": "Your recreation goes round the world. People cheer when you pull the face in the queue, and the shopkeeper gives you a free pasty.",
             "mild_success": "People enjoy the face, but they keep saying the first one was more natural. You still feel a bit famous.",
-            "mild_failure": "The face comes out as a smirk. The internet decides you've sold out and posts the original instead.",
+            "mild_failure": "The face comes out as a smirk. The internet decides you're only doing it for attention and posts the first one instead.",
             "failure": "You pull the face too hard in public and a woman asks if you're having a stroke. You are not, but the story spreads.",
             "critical_failure": "You hold the face for a whole bus journey. Someone films it, and the caption says 'bus face has finally snapped'.",
             "checks": {"social": 1, "happiness": 1},
@@ -43,7 +43,7 @@ EVENT = {
             "critical_success": "The poster is mortified, deletes it and sends you a fruit basket. Several copies vanish by themselves, and the quiet is lovely.",
             "success": "The main account takes it down. A few copies linger, but the worst of it is over.",
             "mild_success": "They take down their version but write a long post about it, so people now make the face about you complaining.",
-            "mild_failure": "They reply with the face. Their followers reply with the face. It is faces all the way down.",
+            "mild_failure": "They reply with the face. Their followers reply with the face. There are faces everywhere, for ever.",
             "failure": "Your request is screenshotted and becomes a second meme: 'Face Asks For Peace'. It does very well.",
             "critical_failure": "Your angry message gets the face added to it in capital letters. A newspaper runs both pictures side by side.",
             "checks": {"intelligence": 1, "stress": -1},
@@ -68,9 +68,9 @@ EVENT = {
         {
             "label": "Sell the face",
             "description": "It's your face. Someone should pay for it.",
-            "critical_success": "A crisp brand pays handsomely to put your face on a limited-edition packet called 'Sour Cream and Disappointment'. They sell out.",
+            "critical_success": "A company that makes crisps pays you a lot to put your face on a special packet called 'Sour Cream and Disappointment'. They sell out.",
             "success": "You sell a run of mugs with your face on. They sell well, and you cry only a little.",
-            "mild_success": "A small sticker shop pays you a few quid and a box of stickers. Your face is now on the back of a lot of laptops.",
+            "mild_success": "A small sticker shop pays you a few pounds and a box of stickers. Your face is now on the back of a lot of laptops.",
             "mild_failure": "You print forty T-shirts and sell six. The rest become your new pyjamas.",
             "failure": "You find out the original video belonged to your cousin, who wants half. And the mugs.",
             "critical_failure": "The printing company misspells your face's caption and sends fifty mugs reading 'Disapointed Person'. The internet is merciless.",

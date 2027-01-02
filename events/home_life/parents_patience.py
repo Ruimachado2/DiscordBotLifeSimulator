@@ -6,7 +6,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "conditions": {"living": "parents"},
     "weight": 3,
-    "title": "The Eviction of Love",
+    "title": "A Loving Push Out",
     "description": (
         "Your parents have hired a mariachi band to follow you around "
         'the house singing "Time to Go". Your mum has started '
@@ -30,7 +30,7 @@ EVENT = {
         },
         {
             "label": "Start paying them rent",
-            "description": "Money talks. Mariachi walks.",
+            "description": "Pay up and the band goes away.",
             "critical_success": "Your parents accept the rent, fire the band and frame your first payment. Your mum now calls you 'our favourite lodger' and means it kindly.",
             "success": "Your parents accept. The band is dismissed, and your mum stops calling you the lodger. Mostly.",
             "mild_success": "Your parents accept the money, but the band stays on part-time. They now only sing at breakfast.",
@@ -58,8 +58,8 @@ EVENT = {
                 },
             ],
             "description": "Fight music with music.",
-            "critical_success": "Your counter-serenade is so stunning that the band begs to be your backing group. Your parents give up and you all tour the living room.",
-            "success": "Your counter-serenade is so beautiful the band joins your side. Your parents give up and join in.",
+            "critical_success": "Your song in reply is so amazing that the band begs to play along behind you. Your parents give up and you all dance round the living room.",
+            "success": "Your song in reply is so beautiful the band joins your side. Your parents give up and join in.",
             "mild_success": "You win the sing-off but lose your voice. Your parents let you stay, as long as you communicate entirely by maracas.",
             "mild_failure": "You lose the sing-off by one note. The band is very nice about it and carries your boxes to a flatshare, playing all the way.",
             "failure": "You lose the sing-off badly. The band writes a new song about it. It's a hit.",
@@ -74,7 +74,7 @@ EVENT = {
         {
             "label": "Pretend you've already left",
             "description": "Live in the loft. Very quietly.",
-            "critical_success": "You live in the loft so quietly that your parents let out your old room. The lodger thinks the house is haunted and slips you money to stop.",
+            "critical_success": "You live in the loft so quietly that your parents rent out your old room. The lodger thinks the house is haunted and slips you money to stop.",
             "success": "Nobody suspects a thing. You live like a ghost, eating leftovers at 3 a.m.",
             "mild_success": "Loft life works, but you have to come down for the bathroom. Your mum has spotted you twice, decided you're a ghost and started leaving offerings.",
             "mild_failure": "Your mum hears you sneeze in the loft. Nobody shouts. Your parents just help you pack and drop you at a flatshare with a sandwich.",

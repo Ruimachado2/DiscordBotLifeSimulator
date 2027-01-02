@@ -25,10 +25,10 @@ EVENT = {
         {
             "label": "Eat the red one",
             "description": "White spots. Very traditional.",
-            "critical_success": "You double in vigour. You carry a fallen tree home for no reason, and it feels like a twig.",
+            "critical_success": "You become twice as strong. You carry a fallen tree home for no reason, and it feels as light as a twig.",
             "success": "A warm, fizzing strength runs down your arms. You jog home and don't even notice the hill.",
             "mild_success": "You feel a bit stronger and a lot hiccuppy.",
-            "mild_failure": "Your stomach files a complaint. You walk home very carefully.",
+            "mild_failure": "Your stomach is very unhappy. You walk home very carefully.",
             "failure": "You spend the night on the bathroom floor, learning every tile by name.",
             "critical_failure": "The spots, it turns out, were a warning.",
             "deadly": "Ate the red mushroom with the white spots",

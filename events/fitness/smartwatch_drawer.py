@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Let it out and start again",
-            "description": "Everybody deserves a second chance. Even straps.",
+            "description": "Everybody deserves a second chance. Even watches.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"stress": "+S"},

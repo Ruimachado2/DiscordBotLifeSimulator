@@ -12,16 +12,13 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Goose Is the Referee",
     "description": (
-        "The local rugby club is one player short and you're the nearest "
-        "warm body. Their usual referee is off sick, so the match is being "
-        "refereed by a goose.\n\n"
-        "He has a tin whistle on a bootlace. He does not understand the rules. He is not interested in learning them."
+        "The local rugby club is one player short and you're the closest person they can find. Their usual referee is off sick, so the match is being refereed by a goose.\n\nHe has a tin whistle on a bootlace. He does not understand the rules. He is not interested in learning them."
     ),
     "options": [
         {
             "label": "Charge into the scrum",
             "description": "Heads down, push, hope.",
-            "critical_success": "You drive the scrum fifty metres and score under the posts. The referee honks approval and awards you a breadcrumb. Club legend.",
+            "critical_success": "You drive the scrum fifty metres and score under the posts. The referee honks approval and awards you a breadcrumb. You're a club legend.",
             "success": "You hold the scrum, steal the ball and score the winning try. The referee, for once, allows it.",
             "mild_success": "You survive the scrum and the team wins, although the referee penalises you three times for 'looking at him'.",
             "mild_failure": "The scrum collapses on you. You emerge with a black eye and somebody else's gum shield.",
@@ -50,11 +47,11 @@ EVENT = {
             "label": "Argue with the goose",
             "description": "Somebody has to challenge these decisions.",
             "critical_success": "You argue so persuasively that the referee resigns and hands you the job. You rule fairly and are carried off as a hero.",
-            "success": "You win the argument. The referee reverses three decisions and waddles off in a huff. The team buys you a hot chocolate.",
+            "success": "You win the argument. The referee changes three decisions and waddles off in a bad mood. The team buys you a hot chocolate.",
             "mild_success": "The referee hears you out, then gives you a yellow card. It's a leaf. You keep it.",
             "mild_failure": "You lose the argument to a goose in front of a crowd of two hundred. It's in the club newsletter.",
             "failure": "The referee bites you on the bottom and sends you off. The crowd agrees with the referee.",
-            "critical_failure": "The referee summons the rest of the flock from the duck pond. You're chased into the clubhouse and barricade yourself in the kitchen. The flock will remember this.",
+            "critical_failure": "The referee calls the rest of the geese from the duck pond. You're chased into the clubhouse and block yourself in the kitchen. The geese will remember this.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": -15, "happiness": "-S"},
@@ -63,7 +60,7 @@ EVENT = {
         },
         {
             "label": "Run the tea urn",
-            "description": "Half-time oranges are a sacred duty.",
+            "description": "Cutting the half-time oranges is a very important job.",
             "critical_success": "Your half-time oranges are so well cut that the team storms back to win. The referee accepts a slice. You've made a friend for life.",
             "success": "Tea, oranges, biscuits. Everyone loves you, including the referee, briefly.",
             "mild_success": "Good tea, slightly cold. Nobody minds, they're covered in mud.",
@@ -78,8 +75,8 @@ EVENT = {
             "description": "You've had your picture taken by one.",
             "critical_success": "The referee knows that honk. He awards you the match before it starts and lets you hold the whistle.",
             "success": "The referee honks back warmly. Every decision goes your way all afternoon.",
-            "mild_success": "He accepts the greeting and gives you one free knock-on.",
-            "mild_failure": "Your accent has slipped since photo day. He books you.",
+            "mild_success": "He accepts the greeting and lets you get away with one mistake.",
+            "mild_failure": "Your accent has slipped since photo day. He writes your name down to punish you.",
             "failure": "He thinks you're being sarcastic and sends you off before kick-off.",
             "critical_failure": "It's a different, older insult than you meant. The match becomes a goose matter.",
             "checks": {"social": 1},

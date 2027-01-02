@@ -13,7 +13,8 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Lean into it: become a celebrity",
+            "label": "Enjoy it: become a celebrity",
+            "key": "lean_into_it_become_a_celebrity",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "reaction_rival_filmed_meltdown"}]},
@@ -39,7 +40,7 @@ EVENT = {
             "critical_success": "You get every last poster before anyone's up, and you find {rival}'s receipt from the print shop. You frame it.",
             "success": "You get most of them. The rest are rained on by lunch. It blows over.",
             "mild_success": "You get the ones on your street. Other streets will have to cope.",
-            "mild_failure": "Every poster you take down, {rival} puts up two. It's like fighting a hydra made of paper.",
+            "mild_failure": "Every poster you take down, {rival} puts up two. It's like fighting a paper monster that grows new heads.",
             "failure": "You're caught tearing down posters by a police officer, who thinks you're the vandal.",
             "critical_failure": "You fall off a ladder taking down the highest poster. {rival} takes a photo of that too.",
             "checks": {"health": 1, "stress": -1},

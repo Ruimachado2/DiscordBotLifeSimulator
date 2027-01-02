@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Settle in",
             "description": "Never question a kind sofa.",
-            "critical_success": "You have the best nap of your life and find a tenner down the side.",
+            "critical_success": "You have the best nap of your life and find ten pounds down the side.",
             "success": "A long, warm, peaceful evening.",
             "mild_success": "Comfy enough, though it won't let go of your remote.",
             "mild_failure": "It hugs a bit too hard.",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_success": "Everyone agrees it's the finest sofa in town, and stays for a wonderful night.",
             "success": "A cosy gathering, five on a three-seater.",
             "mild_success": "A pleasant hour, apart from the elbows.",
-            "mild_failure": "The sofa only likes you and ejects your guests.",
+            "mild_failure": "The sofa only likes you and throws out your guests.",
             "failure": "A guest spills squash and the sofa takes it personally.",
             "critical_failure": "It folds up with two visitors inside.",
             "effects": {"social": "+M", "happiness": "+S"},

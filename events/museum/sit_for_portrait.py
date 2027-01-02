@@ -10,10 +10,11 @@ EVENT = {
     "title": "A Very Good Likeness",
     "conditions": {"form": "human"},
     "weight": 1.9,
-    "description": "The town museum has a visiting painter, and she'd like you to sit for her. She's famous for putting a lot of her sitters into her work.\n\n'Hardly any of them complain,' she says, mixing something that's exactly the colour of your ears.",
+    "description": "The town museum has a visiting painter, and she would like to paint a picture of you. She is famous for putting a lot of the real person into her paintings.\n\n'Hardly any of them complain,' she says, mixing a paint that is exactly the colour of your ears.",
     "options": [
         {
-            "label": "Sit for her",
+            "label": "Let her paint you",
+            "key": "sit_for_her",
             "description": "Chin up. Look at the vase.",
             "critical_success": "It's so like you that the attendant says good night to it. You walk home feeling well worth painting.",
             "success": "It's a lovely picture. You keep all of yourself, and she keeps the sketch.",

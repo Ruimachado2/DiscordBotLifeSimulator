@@ -21,12 +21,12 @@ EVENT = {
             "label": "Buy every umbrella in the village shop",
             "description": "'All of them. And the paddling pool.'",
             "conduct": "kind",
-            "critical_success": "They go dry into the dusk under two hundred umbrellas. People come out of their houses to see, and bring more.",
+            "critical_success": "They walk on, dry, into the evening under two hundred umbrellas. People come out of their houses to see, and bring more.",
             "success": "The whole road goes along under stripes and spots. You see a freezer sharing with a lamp.",
             "mild_success": "It's a tight fit, but everyone's got at least a corner of something.",
             "mild_failure": "You've enough for the front half. The back half say that they understand.",
             "failure": "The wind takes them all, in one go, like a flock. A good few of the irons get wet.",
-            "critical_failure": "They're cocktail umbrellas. You hold one over a cooker. It's the thought that rusts.",
+            "critical_failure": "They're cocktail umbrellas. You hold one over a cooker. It's a kind thought, but the cooker rusts.",
             "checks": {
                 "social": 1,
             },
@@ -83,7 +83,7 @@ EVENT = {
             "mild_success": "It drips, but it's better than the road. They hum, so as not to think about it.",
             "mild_failure": "It's dry under there until the wind gets up, and then you get last week's rain as well.",
             "failure": "There's one tree. It's a sapling. You all stand round it.",
-            "critical_failure": "You march them into the trees, which have been saving up. It's wetter under there than out. They followed you, and they'll remember it.",
+            "critical_failure": "You march them into the trees, which have been holding on to the rain. It's wetter under there than out. They followed you, and they'll remember it.",
             "checks": {
                 "intelligence": 1,
                 "social": 1,
@@ -105,7 +105,7 @@ EVENT = {
         {
             "label": "Get them singing",
             "description": "You can't stop rain. You can drown it out.",
-            "critical_success": "It's all hum, steam and castors. The cloud goes round. You'll swear to that for the rest of your life.",
+            "critical_success": "It's all hum, steam and little wheels. The cloud goes round. You'll swear to that for the rest of your life.",
             "success": "The boilers take the low part and give off so much heat that the rain never lands.",
             "mild_success": "They sing, and they keep moving, and moving's what keeps them dry.",
             "mild_failure": "It keeps their spirits up and nothing else. A few of the older ones are going orange.",

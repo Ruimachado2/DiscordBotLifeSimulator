@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Retire from science",
             "description": "Toast is for eating.",
-            "critical_success": "Breakfast has never tasted so good. You feel a great weight lift off your plate.",
+            "critical_success": "Breakfast has never tasted so good. You feel much lighter and happier.",
             "success": "You eat your toast without watching how it lands.",
             "mild_success": "You retire, but still glance at the floor when you drop one.",
             "mild_failure": "Every slice now falls in a way that begs to be written down.",

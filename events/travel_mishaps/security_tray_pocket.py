@@ -5,9 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Security Tray",
     "description": (
-        "You reach airport security with the swagger of a seasoned traveller. Belt off, laptop out, shoes in a tray. "
-        "Then you look in your coat pocket and find a jar of marmalade you do not remember packing.\n\n"
-        "The officer holds it up to the light like it's a rare jewel. The queue has gone silent."
+        "You walk up to airport security looking like someone who flies all the time. Belt off, laptop out, shoes in a tray. Then you look in your coat pocket and find a jar of marmalade you do not remember packing.\n\nThe officer holds it up to the light like it's a rare jewel. The queue has gone silent."
     ),
     "options": [
         {
@@ -46,11 +44,11 @@ EVENT = {
             "label": "Blame the previous owner of the coat",
             "conduct": "shifty",
             "description": "It's a second-hand coat. Technically true.",
-            "critical_success": "The officer finds this wholly plausible, tuts at the whole world and sends you on your way with sympathy and no jar.",
+            "critical_success": "The officer finds this very easy to believe, complains about the world today and sends you on your way with sympathy and no jar.",
             "success": "The officer nods slowly. 'Always check second-hand pockets,' they say, and take the jar.",
             "mild_success": "It nearly works. You lose the marmalade but the officer lets you keep the coat.",
             "mild_failure": "The officer asks where you bought the coat. You cannot remember, and it starts to sound suspicious.",
-            "failure": "The coat is taken for a swab test. You wait in a small room with a bag of crisps and a calendar of the Alps.",
+            "failure": "The coat is taken away to be tested. You wait in a small room with a bag of crisps and a calendar of the Alps.",
             "critical_failure": "They find the receipt in the other pocket. It's from a marmalade shop, and today's date.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "social": "-XS"},

@@ -10,20 +10,17 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Lighthouse Stair Challenge",
     "description": (
-        "The old lighthouse on the headland is holding a charity stair "
-        "climb: 412 spiral steps to the lamp room, timed. The one to beat "
-        "has always been the lighthouse keeper's cat, who was being chased at the time.\n\n"
-        "At the top there's a balcony with a very low railing and a very long way down."
+        "The old lighthouse by the sea is holding a charity stair climb: 412 spiral steps to the lamp room, timed. The one to beat has always been the lighthouse keeper's cat, who was being chased at the time.\n\nAt the top there's a balcony with a very low railing and a very long way down."
     ),
     "options": [
         {
             "label": "Sprint up for the record",
             "description": "Two steps at a time. Lungs optional.",
             "critical_success": "You beat the cat's record by a second. The cat looks at you with grudging respect. Your photo goes up in the gift shop.",
-            "success": "You reach the top in a blistering time, wheezing like a set of bagpipes. Second place behind the cat.",
+            "success": "You reach the top very fast, wheezing like a set of bagpipes. Second place behind the cat.",
             "mild_success": "A decent time, though you had to stop on step 300 to have a little sit-down and a think.",
             "mild_failure": "You go too fast, get dizzy on the spiral and arrive at the top facing the wrong way.",
-            "failure": "You lose count, lose your footing and slide down sixty steps on your back like a pinball.",
+            "failure": "You lose count, slip and slide down sixty steps on your back, bumping into everything.",
             "critical_failure": "You burst onto the balcony at full speed and keep going over the railing. A seagull's nest breaks your fall halfway down. The seagulls are furious.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
@@ -37,7 +34,7 @@ EVENT = {
             "critical_success": "You take your time, reach the top at sunset and see dolphins in the bay. The finest view of your life.",
             "success": "A steady climb, a sweaty top and a brilliant view. Medal for finishing.",
             "mild_success": "You make it, slowly, and have to be overtaken by a toddler on the way.",
-            "mild_failure": "You run out of puff on step 280 and sit there until the cleaners come.",
+            "mild_failure": "You get too tired on step 280 and sit there until the cleaners come.",
             "failure": "Your legs give up halfway and you have to come down backwards, one step at a time, holding the rail.",
             "critical_failure": "You get stuck in a queue behind a man carrying a tuba. Four hours. Nobody explains the tuba.",
             "checks": {"fitness": 1},
@@ -58,7 +55,8 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
         },
         {
-            "label": "Take a picnic on the headland",
+            "label": "Take a picnic to the cliff",
+            "key": "take_a_picnic_on_the_headland",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "fitness_lighthouse_cat"}]},

@@ -17,12 +17,12 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Do the Honk",
-    "description": "Your attempt to become a goose at the duck pond is the talk of the town. The compere of the Friday talent night has got hold of the story and billed you as **'the goose impression you won't believe'**.",
+    "description": "Your attempt to become a goose at the duck pond is the talk of the town. The host of the Friday talent night has heard the story and listed you as **'the goose impression you won't believe'**.",
     "options": [
         {
             "label": "Do the impression",
             "description": "Give the people what they want.",
-            "critical_success": "You're so convincing that a goose at the back stands to applaud. You win the pot.",
+            "critical_success": "You're so good that a goose at the back stands up to clap. You win the prize money.",
             "success": "A proper laugh and a free drink.",
             "mild_success": "Polite clapping and one honk.",
             "mild_failure": "It sounds like a bicycle horn.",
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Explain that it's over",
-            "description": "Take the microphone and retire the act.",
+            "description": "Take the microphone and say you're done with it.",
             "critical_success": "Your dignified speech moves the room, and the geese send a jar of pondweed chutney in respect.",
             "success": "Everyone accepts it and the juggler goes on early.",
             "mild_success": "There's a mild groan.",

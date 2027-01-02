@@ -20,12 +20,12 @@ EVENT = {
             16,
         ],
     },
-    "description": "Znarf asks, very formally, in triplicate, whether his small grey cousin Pip may stay the night. Pip is already on your step with a flask, a rolled-up blanket and last week's Radio Times.",
+    "description": "Znarf asks, very formally, on three copies of the same form, whether his small grey cousin Pip may stay the night. Pip is already on your step with a flask, a rolled-up blanket and last week's TV guide.",
     "options": [
         {
             "label": "Do a proper sleepover",
             "description": "Films, snacks, a den.",
-            "critical_failure": "Pip's den achieves lift-off with your duvet and most of your ceiling. The builder's bill is out of this world.",
+            "critical_failure": "Pip's den takes off like a rocket with your duvet and most of your ceiling. The builder's bill is huge.",
             "failure": "Pip doesn't sleep. Pip has never slept. Neither do you.",
             "mild_failure": "Pip eats the remote and is very sorry about it.",
             "mild_success": "A nice evening. Pip circles everything good in the listings.",
@@ -46,12 +46,12 @@ EVENT = {
         {
             "label": "Teach Pip cards",
             "description": "It passed the time in the shed.",
-            "critical_failure": "Pip is a shark. You lose your pocket money, your slippers and your dignity.",
+            "critical_failure": "Pip is a card cheat. You lose your pocket money, your slippers and your pride.",
             "failure": "Pip can see through the backs of cards, which Pip considers normal.",
             "mild_failure": "You argue about the rules of snap until midnight.",
             "mild_success": "A few friendly hands and bed by ten.",
             "success": "Pip teaches you a game with four suns and you're weirdly good at it.",
-            "critical_success": "You two clean up at the village whist drive the next day.",
+            "critical_success": "You two win everything at the village card night the next day.",
             "checks": {
                 "intelligence": 1,
             },

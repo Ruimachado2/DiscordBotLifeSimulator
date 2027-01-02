@@ -37,7 +37,7 @@ EVENT = {
             "description": "Bertha will be worried.",
             "critical_success": "Bertha greets you like family. The farmer loads you up with eggs and a purse for your trouble.",
             "success": "Home safe. The farmer is very grateful.",
-            "mild_success": "It takes all evening at chick pace.",
+            "mild_success": "It takes all evening, because chicks walk slowly.",
             "mild_failure": "It keeps following you back.",
             "failure": "It rains and you carry it inside your jumper.",
             "critical_failure": "Bertha thinks you stole it, chases you across three fields and settles the matter by sitting on you until spring.",
@@ -48,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Read by its light",
-            "description": "Waste not.",
+            "description": "Don't waste the light.",
             "critical_success": "You finish a whole book by chick-light and understand every word. It looks very proud.",
             "success": "A cosy, clever evening.",
             "mild_success": "It dims whenever you turn a page.",

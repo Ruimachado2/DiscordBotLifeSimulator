@@ -9,10 +9,10 @@ EVENT = {
     "options": [
         {
             "label": "Hike back to Thimbledown",
-            "description": "Pack a crumb.",
+            "description": "Pack a crumb to eat.",
             "critical_success": "The whole village turns out with bunting.",
             "success": "A fine march and old friends.",
-            "mild_success": "You get there, footsore.",
+            "mild_success": "You get there, with sore feet.",
             "mild_failure": "A snail holds you up for ages.",
             "failure": "You're caught in the sprinkler.",
             "critical_failure": "A sparrow carries you the wrong way first.",
@@ -27,7 +27,7 @@ EVENT = {
             "label": "Practise your march",
             "description": "Knees up.",
             "critical_success": "A passing ant salutes.",
-            "success": "A brisk drill.",
+            "success": "A quick, neat practice.",
             "mild_success": "Mostly in step.",
             "mild_failure": "You march into a daisy.",
             "failure": "You trip on a crumb.",

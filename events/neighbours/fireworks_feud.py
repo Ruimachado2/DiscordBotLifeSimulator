@@ -10,11 +10,7 @@ EVENT = {
     "id": "neighbour_fireworks_feud",
     "title": "The Fireworks Feud",
     "description": (
-        "The neighbours are celebrating their tortoise's 60th birthday "
-        "with a fireworks display. Every rocket is pointed at your house. "
-        "They insist this is 'a coincidence of angles'.\n\n"
-        "A Catherine wheel has just spun off its post and is rolling up "
-        "your path, looking for something to do."
+        "The neighbours are celebrating their tortoise's 60th birthday with fireworks. Every rocket is pointed at your house. They say this is just chance.\n\nA spinning firework has just come off its post and is rolling up your path."
     ),
     "options": [
         {
@@ -38,7 +34,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "disaster_snail_treaty"}]},
-                    "success": "The tortoise and you discover a shared respect for slow monarchs. The party is lovely and no more rockets come your way.",
+                    "success": "You and the tortoise both respect slow kings and queens. The party is lovely and no more rockets come your way.",
                     "failure": "You mention you know a snail king. The tortoise takes it badly and the whole party sees.",
                 }
             ],
@@ -67,20 +63,22 @@ EVENT = {
             "effects": {"stress": "-M"},
         },
         {
-            "label": "Hose down the Catherine wheel",
-            "description": "Put it out before it finds the bins.",
-            "critical_success": "One perfect blast and the Catherine wheel fizzles out. The firemen at the end of the road give you a little cheer.",
+            "label": "Hose down the spinning firework",
+            "key": "hose_down_the_catherine_wheel",
+            "description": "Put it out before it reaches the bins.",
+            "critical_success": "One perfect spray and the spinning firework goes out. The firefighters at the end of the road give you a little cheer.",
             "success": "You put out the wheel and save the bins. You feel very brave and slightly damp.",
             "mild_success": "You put it out, but also soak the neighbours. They take it as a challenge.",
-            "mild_failure": "The hose kinks at the worst moment. The wheel spins happily among the bins.",
-            "failure": "The Catherine wheel spins off and singes your eyebrows on its way to the shed.",
+            "mild_failure": "The hose gets bent and stops at the worst moment. The wheel spins happily among the bins.",
+            "failure": "The spinning firework flies off and burns your eyebrows a bit on its way to the shed.",
             "critical_failure": "You hose the neighbours' fuse box instead. The whole street goes dark, and they blame you.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
         },
         {
-            "label": "Run their mission control",
+            "label": "Be in charge of the launch",
+            "key": "run_their_mission_control",
             "description": "You have the clipboard for it.",
             "conditions": {
                 "happened": [
@@ -93,9 +91,9 @@ EVENT = {
             },
             "critical_success": "You count every rocket up and away from your house, in order. The tortoise's family hire you for his hundredth.",
             "success": "A flawless display, all pointed at the sky. Dolores watches and gives you a nod.",
-            "mild_success": "Most go up. One takes the scenic route past your shed.",
+            "mild_success": "Most go up. One goes the long way, past your shed.",
             "mild_failure": "You say 'we have liftoff' and they light them all at once.",
-            "failure": "You've got the running order upside down. So are some of the rockets.",
+            "failure": "You've got the list upside down. So are some of the rockets.",
             "critical_failure": "The finale goes off indoors. Theirs, happily, and then yours.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M"},
@@ -105,11 +103,11 @@ EVENT = {
             "label": "Blow the Chief's whistle",
             "description": "Three blasts. Everyone stops.",
             "critical_success": "They stop, turn the whole lot round and finish by spelling CHIEF over the sea.",
-            "success": "Three blasts and silence. Even the Catherine wheel lies down.",
+            "success": "Three blasts and silence. Even the spinning firework lies down.",
             "mild_success": "The display stops and is turned politely away from your house.",
-            "mild_failure": "They stop, all but one rocket, which has its own ideas.",
+            "mild_failure": "They stop, all but one rocket, which does what it likes.",
             "failure": "They can't hear it over the rockets.",
-            "critical_failure": "The whistle's full of fluff. The Catherine wheel takes this as encouragement.",
+            "critical_failure": "The whistle's full of fluff and makes no noise. The spinning firework carries on, faster.",
             "key": "member_call_ceasefire",
             "conditions": {
                 "flags": [

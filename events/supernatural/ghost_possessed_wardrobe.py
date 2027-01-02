@@ -31,9 +31,9 @@ EVENT = {
             "description": "Total surrender to the spirit of style.",
             "critical_success": "The ghost dresses you like a film star. Strangers ask for photos, a magazine wants an interview, and the wardrobe takes all the credit.",
             "success": "The ghost dresses you in a velvet suit and a cape. You look absolutely incredible. Strangers applaud in the street and someone asks for your tailor.",
-            "mild_success": "The outfit is gorgeous, but one sleeve is longer than the other. The ghost insists it's avant-garde. People are mostly kind.",
+            "mild_success": "The outfit is gorgeous, but one sleeve is longer than the other. The ghost insists it's high fashion. People are mostly kind.",
             "mild_failure": "The ghost picks a fur coat in July. You look marvellous and sweat all day. The wardrobe says suffering is part of style.",
-            "failure": "The ghost has not updated its taste since 1963. You spend the day in a ruffled shirt, a top hat and spats, and a pigeon tries to nest in your hat.",
+            "failure": "The ghost has not updated its taste since 1963. You spend the day in a frilly shirt, a top hat and old-fashioned shoe covers, and a pigeon tries to nest in your hat.",
             "critical_failure": "The ghost dresses you as Elizabeth I, ruff and all. You get stuck in the bus doors and end up in the local paper.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
@@ -62,7 +62,7 @@ EVENT = {
         {
             "label": "Argue with the wardrobe",
             "description": "Debate fashion with a dead critic.",
-            "critical_success": "Your speech on trainers is so stirring the ghost writes a five-star review of it, unlocks itself and lends you a lovely hat.",
+            "critical_success": "Your speech on trainers is so moving the ghost writes a five-star review of it, unlocks itself and lends you a lovely hat.",
             "success": "You make a passionate case for comfortable trainers. The ghost is moved to tears (which drip out of the keyhole) and agrees to a compromise.",
             "mild_success": "You win the argument on trainers but lose it on socks. You leave the house in odd socks, by agreement.",
             "mild_failure": "The argument ends in a draw. The wardrobe releases exactly one shoe. You go out in one shoe and one slipper.",
@@ -74,14 +74,14 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "season_spooky_matching_costume"}]},
-                    "success": "You bring up the skeleton chef costume. It was very well made. The ghost concedes you have range.",
+                    "success": "You bring up the skeleton chef costume. It was very well made. The ghost admits you can do more than one style.",
                     "failure": "'And that SKELETON CHEF,' says the wardrobe. It has been saving this since the party.",
                 }
             ],
         },
         {
             "label": "Buy a new, unhaunted wardrobe",
-            "description": "Flat-pack freedom.",
+            "description": "A new one, out of a box.",
             "critical_success": "The new wardrobe goes up in twenty minutes with no spare screws. The ghost moves next door and starts reviewing the neighbour's coats.",
             "success": "You build a new wardrobe with only two leftover screws. The old ghost moves into the neighbour's chest of drawers, and you can hear it criticising them through the wall.",
             "mild_success": "The new wardrobe works, but the door only opens at one precise angle. At least it doesn't comment on your trousers.",

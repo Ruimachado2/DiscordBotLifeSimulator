@@ -27,7 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Balloon volleyball",
-            "description": "Technically lawful",
+            "description": "Allowed by the rules",
             "critical_success": "Half the town turns out. The warden checks the sign twice, then asks to be on your team.",
             "success": "A joyful afternoon, and nothing anyone can do about it.",
             "mild_success": "Fun until the wind gets up.",
@@ -45,13 +45,13 @@ EVENT = {
         },
         {
             "label": "Protest by strolling",
-            "description": "Excessively",
+            "description": "Far too much of it",
             "critical_success": "Your slow parade of strollers makes the paper. The sign is down by the weekend.",
-            "success": "You stroll with great excess. Others join in.",
+            "success": "You stroll far more than anyone needs to. Others join in.",
             "mild_success": "You stroll alone but with feeling.",
             "mild_failure": "Your feet give up before the council does.",
             "failure": "You're timed and found to be merely average.",
-            "critical_failure": "Forty excessive strollers wear a trench in the grass, and you're sent the bill.",
+            "critical_failure": "Forty people strolling too much wear a ditch in the grass, and you're sent the bill.",
             "effects": {"fitness": "+S", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
             "checks": {"fitness": 1},

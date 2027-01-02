@@ -13,7 +13,7 @@ EVENT = {
             "label": "Eat the sandwich silently",
             "description": "One slow bite at a time.",
             "critical_success": "You eat the whole sandwich with no noise at all. The man opposite gives you a slow nod, the highest honour in the carriage.",
-            "success": "You finish the sandwich without a crinkle. A woman across the aisle mouths 'well done'.",
+            "success": "You finish the sandwich without a sound. A woman across the aisle silently says 'well done'.",
             "mild_success": "One crunchy lettuce leaf gives you away, but nobody says anything. You count it a win.",
             "mild_failure": "The crisps in your bag go off like fireworks. Eleven heads turn.",
             "failure": "The sandwich wrapper is the loudest object in the county. You are asked to leave the carriage by a stare.",
@@ -27,7 +27,7 @@ EVENT = {
             "description": "Whisper. Very fast. Nobody will notice.",
             "critical_success": "Your whisper is so quiet that the caller thinks you are dead and sends flowers. Nobody on the train notices at all.",
             "success": "You finish the call in a whisper in thirty seconds. The carriage lets it pass.",
-            "mild_success": "You are told to hush twice, but the call is done. It's a small victory.",
+            "mild_success": "You are told to be quiet twice, but the call is done. It's a small victory.",
             "mild_failure": "Your whisper carries all the way to the buffet. The man opposite writes something down.",
             "failure": "Your ringtone is a goose honking. The carriage turns as one and you whisper-apologise for four stations.",
             "critical_failure": "The call is your mother, on speakerphone, and she wants to talk about your dentist's appointment. For fifteen minutes.",
@@ -36,18 +36,18 @@ EVENT = {
         },
         {
             "label": "Move to the loud carriage",
-            "description": "Freedom, and a hen party.",
-            "critical_success": "The hen party adopts you, gives you a sash and a glass of fizz, and you end the journey as the bride's best friend.",
+            "description": "Freedom, and a bride's party.",
+            "critical_success": "The bride and her friends adopt you, give you a sash and a glass of fizz, and you end the journey as the bride's best friend.",
             "success": "The noise is lovely after all that hush. You chat to a stranger and make a friend.",
             "mild_success": "It is noisy, but you find a quiet seat at the end and a tea trolley.",
             "mild_failure": "There is no seat, so you stand next to the toilet for an hour.",
             "failure": "A child plays a recorder next to your ear until your stop. You arrive with a headache.",
-            "critical_failure": "The hen party mistakes you for the stripper. It takes forty minutes and an announcement to clear up.",
+            "critical_failure": "The bride's party thinks you're the stripper they ordered. It takes forty minutes and an announcement to clear up.",
             "critical_success_sets": {"flags": ["best_friend"]},
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "The hen party adopts you, gives you a sash and a glass of fizz, and you end the journey as the bride's favourite stranger.",
+                    "critical_success": "The bride and her friends adopt you, give you a sash and a glass of fizz, and you end the journey as the bride's favourite stranger.",
                 },
                 {
                     "conditions": {
@@ -56,7 +56,7 @@ EVENT = {
                         ]
                     },
                     "success": "The loud carriage is singing, and someone recognises you from the night ferry karaoke. You make a friend.",
-                    "failure": "Someone from the night ferry spots you and demands the big number, with a child on recorder. You arrive with a headache.",
+                    "failure": "Someone from the night ferry spots you and demands your big song, with a child on recorder. You arrive with a headache.",
                 },
                 {
                     "conditions": {
@@ -65,7 +65,7 @@ EVENT = {
                         ]
                     },
                     "success": "The loud carriage is singing, and someone recognises you from the night ferry karaoke. You make a friend.",
-                    "failure": "Someone from the night ferry spots you and demands the big number, with a child on recorder. You arrive with a headache.",
+                    "failure": "Someone from the night ferry spots you and demands your big song, with a child on recorder. You arrive with a headache.",
                 },
                 {
                     "conditions": {
@@ -74,7 +74,7 @@ EVENT = {
                         ]
                     },
                     "success": "The loud carriage is singing, and someone recognises you from the night ferry karaoke. You make a friend.",
-                    "failure": "Someone from the night ferry spots you and demands the big number, with a child on recorder. You arrive with a headache.",
+                    "failure": "Someone from the night ferry spots you and demands your big song, with a child on recorder. You arrive with a headache.",
                 },
             ],
             "checks": {"social": 1, "happiness": 1},

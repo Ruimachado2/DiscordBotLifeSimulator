@@ -62,7 +62,7 @@ EVENT = {
             "mild_success": "A neighbour waves. It is not an official witness, but it makes you feel better.",
             "mild_failure": "It starts to drizzle. You stand there a bit longer, then go in for a sandwich.",
             "failure": "You stand there all day and nobody comes. You are cold, damp and still not certified.",
-            "critical_failure": "You stand there so long that the pigeons start treating you as part of the architecture. Someone leaves you a ten pence tip.",
+            "critical_failure": "You stand there so long that the pigeons start treating you as part of the building. Someone leaves you a ten pence tip.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "social": "+XS"},
             "money_gained": {"critical_failure": 1},

@@ -18,14 +18,14 @@ EVENT = {
         "in_days": [5, 14],
     },
     "once": True,
-    "title": "A Delegation With Your Name On It",
-    "description": "A small delegation of geese is at your gate with a sealed envelope. Word has reached them that somebody at Buttercup Meadows gave up a pitch without a fuss.",
+    "title": "Geese With a Letter for You",
+    "description": "A small group of geese is at your gate with a sealed envelope. They have heard that somebody at Buttercup Meadows gave up a pitch without a fuss.",
     "options": [
         {
             "label": "Accept the envelope",
             "description": "With both hands, and a small bow.",
             "critical_success": "It's a lifetime pitch permit, stamped in gold, and a handsome sum for your trouble that day.",
-            "success": "Inside is a little money and a card reading ADEQUATE HUMAN. High praise.",
+            "success": "Inside is a little money and a card reading ADEQUATE HUMAN. This is very high praise from a goose.",
             "mild_success": "It's a voucher for bread, which you already have.",
             "mild_failure": "It's a form. They wait while you fill it in, twice.",
             "failure": "You open it upside down and they take it back.",
@@ -44,7 +44,7 @@ EVENT = {
         },
         {
             "label": "Invite them in",
-            "description": "Manners got you this far.",
+            "description": "Your good manners got you this far.",
             "critical_success": "They stay ten polite minutes, admire your kettle and declare your house under their protection for the afternoon.",
             "success": "Tea is taken. Nothing is broken. This is a triumph.",
             "mild_success": "They come as far as the mat.",
@@ -65,12 +65,12 @@ EVENT = {
         {
             "label": "Decline, politely",
             "description": "No gifts, no ties.",
-            "critical_success": "They're so impressed by your modesty that they salute, which you didn't know they could.",
-            "success": "They accept your refusal gravely and march off.",
+            "critical_success": "They're so impressed that you are so modest that they salute, which you didn't know they could do.",
+            "success": "They accept your no, very seriously, and march off.",
             "mild_success": "They leave the envelope on the wall anyway.",
             "mild_failure": "They ask you to decline again, more slowly.",
             "failure": "Refusing was rude. They honk about it at dawn.",
-            "critical_failure": "They remember this instead of the other thing.",
+            "critical_failure": "They will remember this rude answer, and forget the nice thing you did.",
             "effects": {
                 "stress": "-S",
             },

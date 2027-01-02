@@ -50,7 +50,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After twelve volcano wings this is ketchup. The vision is crisp, brave and clearly of you.",
+                    "success": "After twelve volcano wings this is as mild as ketchup. The vision is clear, brave and obviously about you.",
                     "failure": "Even a volcano wing champion has a limit. You lie on the pavement, steaming gently, as the van drives off.",
                 }
             ],

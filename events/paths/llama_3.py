@@ -12,7 +12,7 @@ EVENT = {
     "after": {"event": "path_llama_2", "in_days": [5, 12]},
     "conditions": {"flags": ["path_llama"]},
     "title": "The Keeper Of The Bell",
-    "description": "The elders will name a **Keeper of the Bell**. The bell is very small, and it's never been rung properly.",
+    "description": "The cult's leaders will choose a **Keeper of the Bell**. The bell is very small, and it's never been rung properly.",
     "options": [
         {
             "label": "Ring it softly",
@@ -21,7 +21,7 @@ EVENT = {
             "success": "A good small ring. You're Keeper.",
             "mild_success": "It's a sort of clink. It'll do.",
             "mild_failure": "No sound at all.",
-            "failure": "The clapper falls out.",
+            "failure": "The bit inside that makes the noise falls out.",
             "critical_failure": "It rings like a fire engine.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
@@ -49,7 +49,7 @@ EVENT = {
             "success": "A clean break, and a good night's sleep.",
             "mild_success": "They let you go, sulkily.",
             "mild_failure": "You leave, but forget your coat and have to go back.",
-            "failure": "Leaving takes four meetings.",
+            "failure": "It takes four meetings before you're allowed to leave.",
             "critical_failure": "They take it badly and follow you about for a week.",
             "choice_sets": {"flags": ["-path_llama", "-llama_follower"]},
             "effects": {"stress": "-M"},

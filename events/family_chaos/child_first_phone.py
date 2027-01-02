@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Negotiate",
             "description": "Meet at the table.",
-            "critical_success": "You settle in minutes, and {child} shakes your hand like a statesman.",
+            "critical_success": "You settle in minutes, and {child} shakes your hand like a world leader.",
             "success": "A fair deal: ten more minutes and one story.",
             "mild_success": "A deal, on their terms.",
             "mild_failure": "Talks collapse over the biscuits.",
@@ -63,10 +63,10 @@ EVENT = {
             "description": "Solidarity.",
             "critical_success": "The best night anyone's had. Nobody sleeps and nobody minds.",
             "success": "A midnight feast and a lot of giggling.",
-            "mild_success": "You flag first.",
+            "mild_success": "You get tired first.",
             "mild_failure": "You fall asleep, and they draw on you.",
             "failure": "Everyone is dreadful in the morning.",
-            "critical_failure": "Next door hear every word of it, and have views.",
+            "critical_failure": "Next door hear every word of it, and have complaints.",
             "standing": {
                 "critical_failure": {
                     "neighbours": "-1",
@@ -82,7 +82,8 @@ EVENT = {
             },
         },
         {
-            "label": "Hold firm",
+            "label": "Don't give in",
+            "key": "hold_firm",
             "description": "Bed is bed.",
             "critical_success": "{child} is so impressed by your resolve that they go up without a word.",
             "success": "You win, gently.",

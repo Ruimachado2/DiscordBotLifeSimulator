@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Practise until you're ready",
             "description": "Then book the real test.",
-            "critical_success": "You beat the high score, take your real test the next day and sail through.",
+            "critical_success": "You beat the high score, take your real test the next day and pass easily.",
             "success": "The pedals teach you well. You pass your test a few weeks later.",
             "mild_success": "You pass the real test, though you keep looking for the coin slot.",
             "mild_failure": "You're superb on the machine and hopeless in a car.",
@@ -72,8 +72,9 @@ EVENT = {
             },
         },
         {
-            "label": "Play the penny falls",
-            "description": "Lower stakes.",
+            "label": "Play the coin pusher",
+            "key": "play_the_penny_falls",
+            "description": "Less to lose.",
             "critical_success": "An avalanche of pennies and a plastic crown.",
             "success": "You come out ahead.",
             "mild_success": "You win a keyring.",

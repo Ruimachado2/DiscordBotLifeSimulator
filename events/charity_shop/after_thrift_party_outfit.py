@@ -21,13 +21,13 @@ EVENT = {
         "young_adult",
         "adult",
     ],
-    "title": "The Blazer's Revenge",
+    "title": "The Ticket in the Blazer",
     "description": "Trusting that charity shop blazer did you no favours at the party. You were about to give it back when you found **a raffle ticket** sewn into the collar, and the draw is today.",
     "options": [
         {
             "label": "Claim the prize",
             "description": "In the blazer, for luck.",
-            "critical_success": "First prize: a hamper the size of a wheelbarrow and an envelope stuffed with cash. All is forgiven.",
+            "critical_success": "First prize: a food basket the size of a wheelbarrow and an envelope stuffed with cash. All is forgiven.",
             "success": "You win a decent sum. The blazer looks pleased with itself.",
             "mild_success": "You win a bottle of bath salts.",
             "mild_failure": "You win the very blazer you're wearing.",
@@ -41,8 +41,8 @@ EVENT = {
         {
             "label": "Take it to the shop",
             "description": "It's theirs, really.",
-            "critical_success": "The volunteer splits the prize with you and throws in a coat that actually fits.",
-            "success": "They're delighted, and give you first pick of next week's rail.",
+            "critical_success": "The shop volunteer shares the prize with you and also gives you a coat that actually fits.",
+            "success": "They're delighted, and let you choose first from next week's new clothes.",
             "mild_success": "They thank you and put the blazer straight back out.",
             "mild_failure": "They say there are no returns, ticket or not.",
             "failure": "You're asked to take three more blazers to make up for it.",
@@ -54,9 +54,9 @@ EVENT = {
         },
         {
             "label": "Fix the blazer first",
-            "description": "New buttons, a good airing, another go.",
+            "description": "New buttons, some fresh air, another try.",
             "critical_success": "It comes up so well that you wear it out again and can't move for compliments.",
-            "success": "A tidy job. It almost suits you.",
+            "success": "You've fixed it neatly. It almost suits you.",
             "mild_success": "Better, though still a bit much.",
             "mild_failure": "You sew your own sleeve shut.",
             "failure": "The smell wins.",

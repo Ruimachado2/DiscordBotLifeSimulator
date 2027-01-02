@@ -9,7 +9,7 @@ EVENT = {
     "id": "radio_jingle_earworm",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Your Jingle, Everywhere",
-    "description": "Your Puddle FM jingle has escaped. The bin lorry plays it, the pelican crossing bleeps it, and a queue of people would like a word.",
+    "description": "Your Puddle FM jingle is everywhere. The bin lorry plays it, the pelican crossing beeps it, and a queue of people would like a word with you.",
     "after": {
         "event": "radio_jingle",
         "option": "write_a_banger",
@@ -24,7 +24,7 @@ EVENT = {
             "label": "Sign autographs",
             "description": "Accept your fame.",
             "critical_success": "You're asked to switch on the town's lights, with a fee and a cape.",
-            "success": "You're a star of the precinct and you love it.",
+            "success": "You're a star of the shopping street and you love it.",
             "mild_success": "A few autographs, one of them on a cabbage.",
             "mild_failure": "Your hand cramps and someone calls you big-headed.",
             "failure": "Half the queue has come to complain.",
@@ -53,7 +53,7 @@ EVENT = {
             "success": "Most are gracious. You get tea at three houses.",
             "mild_success": "Some forgive you. One hums it at you as the door closes.",
             "mild_failure": "Every apology gets it stuck in somebody's head again.",
-            "failure": "A man on the corner keeps you for an hour on the subject of royalties.",
+            "failure": "A man on the corner talks to you for an hour about money for songs.",
             "critical_failure": "You find yourself singing the apology to the same tune.",
             "effects": {
                 "stress": "-S",
@@ -72,7 +72,7 @@ EVENT = {
         {
             "label": "Hide indoors with earplugs",
             "description": "Wait it out.",
-            "critical_success": "In the quiet you sort your whole life out. The tune dies of natural causes.",
+            "critical_success": "In the quiet you sort your whole life out. The tune is forgotten all by itself.",
             "success": "A blissful, silent few days.",
             "mild_success": "Mostly silent, apart from the pipes humming it.",
             "mild_failure": "Your fridge has learnt it.",

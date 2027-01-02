@@ -9,7 +9,7 @@ EVENT = {
     "id": "thrift_quiet_winner",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "She's on a Roll",
-    "description": "The quiet one from the day centre has had a taste of winning. She's on your step with a raffle book, a lucky troll and the look of someone who has plans.",
+    "description": "The quiet woman from the day centre has found out that she likes winning. She's on your step with a book of raffle tickets, a lucky troll doll and big plans.",
     "after": {
         "event": "thrift_bingo_regulars",
         "option": "fix_it_for_the_quiet_one",
@@ -19,7 +19,8 @@ EVENT = {
     "once": True,
     "options": [
         {
-            "label": "Go halves on a ticket",
+            "label": "Share a ticket's cost",
+            "key": "go_halves_on_a_ticket",
             "description": "She's feeling lucky.",
             "critical_success": "Your ticket wins the big hamper and an envelope. She insists the troll did it.",
             "success": "You win a modest prize and she splits it to the penny.",
@@ -48,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Wish her luck from the door",
-            "description": "Some streaks are best left alone.",
+            "description": "Some lucky runs are best left alone.",
             "critical_success": "She leaves you the troll for safe keeping, and you sleep wonderfully.",
             "success": "She trots off happily.",
             "mild_success": "She trots off, looking back once.",

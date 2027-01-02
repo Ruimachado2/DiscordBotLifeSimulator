@@ -68,8 +68,7 @@ EVENT = {
                 "ago. Your bank account is suddenly enormous."
             ),
             "success": (
-                "Click-click. You relive yesterday with today's knowledge "
-                "and ace every conversation. You feel like a genius."
+                "Click-click. You live yesterday again, knowing what you know now, and do brilliantly in every conversation. You feel like a genius."
             ),
             "mild_success": (
                 "Click-click. You remember every answer to last night's "

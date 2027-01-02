@@ -23,7 +23,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Having once eaten your way through one, you know a ham to the ounce. You win another very large one.",
+                    "success": "You know exactly what a ham weighs, having once eaten your way through one. You win another very large one.",
                     "mild_failure": "You guess high. The last ham felt much heavier by the end.",
                 },
             ],
@@ -83,7 +83,7 @@ EVENT = {
             "critical_success": "Your heckles are so good that you're invited up to co-host.",
             "success": "The crowd loves it. So does the man with the van.",
             "mild_success": "One good line, then you choke slightly.",
-            "mild_failure": "The presenter has a comeback ready.",
+            "mild_failure": "The presenter has a clever answer ready.",
             "failure": "He has several, and a microphone.",
             "critical_failure": "He spends the rest of the broadcast describing your coat.",
             "checks": {
@@ -106,7 +106,7 @@ EVENT = {
         {
             "label": "Offer to drive the van",
             "description": "You have the licence for it.",
-            "critical_success": "You take the roadshow on a triumphant tour of three villages and are paid handsomely.",
+            "critical_success": "You take the roadshow on a very successful tour of three villages and are paid well.",
             "success": "Smooth driving. They slip you something for your trouble.",
             "mild_success": "You get there, though the speaker falls off once.",
             "mild_failure": "You stall in the middle of the precinct with the jingle playing.",

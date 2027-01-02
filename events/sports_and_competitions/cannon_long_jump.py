@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Long Jump (Assisted)",
     "description": (
-        "At the village fête, a man with a moustache and a clipboard is "
-        "running the 'Assisted Long Jump'. The assistance is a circus "
-        "cannon. The landing pit is a paddling pool full of sponges, some distance away. Roughly.\n\n"
-        "'Health and safety,' he says, tapping the cannon, 'is a state of mind.'"
+        "At the village fête, a man with a moustache and a clipboard is running the 'Assisted Long Jump'. The assistance is a circus cannon. The landing pit is a paddling pool full of sponges, some distance away. Roughly.\n\n'Health and safety,' he says, tapping the cannon, 'is all in your head.'"
     ),
     "options": [
         {
@@ -70,7 +67,7 @@ EVENT = {
             "label": "Hold the sponge pool steady",
             "description": "Volunteer catcher. What could go wrong?",
             "critical_success": "You catch a flying grandad clean out of the air. The crowd goes wild. He sends you a fruitcake every Christmas.",
-            "success": "You keep the pool in place all day and everybody lands safely. Unsung hero of the fête.",
+            "success": "You keep the pool in place all day and everybody lands safely. You're the hero of the fête that nobody thanks.",
             "mild_success": "Fine, mostly, although you're soaked through with sponge water.",
             "mild_failure": "One jumper lands right on you. You're both fine. You're slightly flatter.",
             "failure": "A man in a cape comes down on top of you at speed. You see stars and his cape.",

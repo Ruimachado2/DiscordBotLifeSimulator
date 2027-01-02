@@ -8,7 +8,7 @@
 EVENT = {
     "id": "work_old_boss_calls",
     "title": "About That Wrong Shade of Blue",
-    "description": "Your old boss is on the doorstep, holding two colour swatches and looking tired.\n\n'Since you left,' they say, 'nobody knows which blue it is.'",
+    "description": "Your old boss is on the doorstep, holding two colour cards and looking tired.\n\n'Since you left,' they say, 'nobody knows which blue it is.'",
     "stages": [
         "young_adult",
         "adult",
@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Name your price for the right blue",
             "description": "Knowledge is money.",
-            "critical_success": "You point. They gasp. The finance department pays a sum so large it needs its own swatch.",
+            "critical_success": "You point. They gasp. The finance department pays a sum so large it needs its own colour card.",
             "success": "You point at the left one and take the cash.",
             "mild_success": "You're paid half, because you hesitated over the left one.",
             "mild_failure": "You point at the wrong one. They believe you, briefly.",
@@ -45,13 +45,13 @@ EVENT = {
         },
         {
             "label": "Make them a cup of tea and talk",
-            "description": "No hard feelings. Some soft ones.",
-            "critical_success": "You talk for two hours. They apologise properly, and you both feel about a stone lighter.",
+            "description": "Try not to be angry. Mostly.",
+            "critical_success": "You talk for two hours. They apologise properly, and you both feel much lighter.",
             "success": "A decent chat. It's good to end it without anybody shouting.",
             "mild_success": "It's friendly, if you don't mention how you left. They mention how you left.",
             "mild_failure": "They came to talk about the blue and only the blue.",
             "failure": "The old argument starts up again halfway down the mug.",
-            "critical_failure": "You mean to say sorry and resign again instead, from the top, with gestures.",
+            "critical_failure": "You mean to say sorry and instead resign all over again, from the start, waving your arms.",
             "checks": {
                 "social": 1,
             },

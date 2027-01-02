@@ -8,7 +8,7 @@
 EVENT = {
     "id": "goose_lodger_postcard",
     "faction": "geese",
-    "title": "The Goose Sends Word",
+    "title": "News From the Goose",
     "conditions": {
         "flags": [
             "-goose_lodger",
@@ -38,12 +38,12 @@ EVENT = {
     "options": [
         {
             "label": "Send the sock",
-            "description": "Part on good terms.",
+            "description": "Say goodbye as friends.",
             "critical_failure": "It was not its sock. It arrives to discuss the insult, with luggage, takes one look at your bath and leaves by tea.",
             "failure": "You send the sock second class and it never forgives you.",
-            "mild_failure": "You can't find it, so you send one of yours. It's noted.",
-            "mild_success": "Sock sent. The matter rests.",
-            "success": "A second postcard: 'Good sock.' From a goose, that's a sonnet.",
+            "mild_failure": "You can't find it, so you send one of yours. It notices.",
+            "mild_success": "Sock sent. That's the end of it.",
+            "success": "A second postcard: 'Good sock.' From a goose, that's very high praise.",
             "critical_success": "It sends back an old coin for every week it didn't pay rent. There are a surprising number.",
             "checks": {
                 "social": 1,
@@ -80,10 +80,10 @@ EVENT = {
             "description": "Never look back.",
             "critical_failure": "The smoke goes up in a perfect V. Forty geese look in your direction.",
             "failure": "It won't burn. It just gets warm and smug.",
-            "mild_failure": "You miss the grate and singe the rug.",
+            "mild_failure": "You miss the fireplace and burn the rug a little.",
             "mild_success": "Gone. You have the bath to celebrate.",
             "success": "The longest, hottest, most private bath of your life.",
-            "critical_success": "A weight lifts that you hadn't noticed. The house feels entirely yours.",
+            "critical_success": "A worry you hadn't noticed goes away. The house feels entirely yours.",
             "checks": {
                 "happiness": 1,
             },

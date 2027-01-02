@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Give chase",
             "description": "Those are your good ones.",
-            "critical_success": "You leap, catch them mid-air and the watching crowd gives you a standing ovation and a whip-round.",
+            "critical_success": "You jump, catch them in mid-air, and the crowd stands up to clap and collects money for you.",
             "success": "You recover the lot, breathless and triumphant.",
             "mild_success": "You get most of it back. One sock is gone for ever.",
             "mild_failure": "You catch them as they land on the vicar.",

@@ -4,18 +4,15 @@ EVENT = {
     "id": "dare_frozen_pond",
     "title": "The Ice Is Probably Fine",
     "description": (
-        "It's been cold for a week and the park pond has frozen over. It looks solid. It "
-        "sounds solid. There's a duck standing in the middle of it looking smug. The dare is "
-        "to walk to the duck and back.\n\n"
-        "The ice makes a small noise, like someone clearing their throat."
+        "It's been cold for a week and the park pond has frozen over. It looks solid. It sounds solid. There's a duck standing in the middle of it looking very pleased with itself. The dare is to walk to the duck and back.\n\nThe ice makes a small noise, like someone clearing their throat."
     ),
     "stages": ["teen", "young_adult", "adult"],
     "options": [
         {
             "label": "Walk to the duck",
-            "description": "Slowly. Lightly. Think thin thoughts.",
+            "description": "Slowly. Lightly. Think light thoughts.",
             "critical_success": "You reach the duck, high-five its wing and glide back. The duck follows you home, impressed.",
-            "success": "You make it to the duck and back. The ice groans but holds. What a rush.",
+            "success": "You make it to the duck and back. The ice groans but holds. How exciting!",
             "mild_success": "You make it, with one foot through a crack on the way back. Cold, but fine.",
             "mild_failure": "The ice cracks and you go in up to your knees. Very, very cold.",
             "failure": "The ice gives way. You're under for a horrible second before you claw your way out.",
@@ -31,7 +28,7 @@ EVENT = {
         {
             "label": "Slide across on your belly",
             "description": "Spread your weight like a penguin.",
-            "critical_success": "You whizz across like a curling stone and spin to a stop right by the duck. Applause from the whole park.",
+            "critical_success": "You slide across very fast and spin to a stop right by the duck. Applause from the whole park.",
             "success": "You slide over and back, laughing all the way. Brilliant fun.",
             "mild_success": "You get halfway and stop. You slide back, very slowly, very cold.",
             "mild_failure": "You crack through on the way back and soak your front.",
@@ -50,7 +47,7 @@ EVENT = {
             "mild_success": "The stone sits there. You still don't go. Wise.",
             "mild_failure": "You hit the duck. The duck is not pleased.",
             "failure": "The stone bounces back and hits you in the face.",
-            "critical_failure": "The duck comes for you, across the ice, with intent.",
+            "critical_failure": "The duck comes for you, across the ice, and it means it.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "intelligence": "+XS"},
             "failure_effects": {"health": "-S"},
@@ -61,7 +58,7 @@ EVENT = {
             "critical_success": "The café has a two-for-one deal and you meet someone lovely in the queue.",
             "success": "A lovely hot chocolate. Warmer than a pond.",
             "mild_success": "A lukewarm hot chocolate. Still better than drowning.",
-            "mild_failure": "Your mates call you soft. Your hot chocolate is also soft.",
+            "mild_failure": "Your mates say you're a coward. Your hot chocolate isn't very hot either.",
             "failure": "You slip on the icy path to the café.",
             "critical_failure": "You slip on the path and slide all the way onto the pond.",
             "text_variants": [
@@ -96,7 +93,7 @@ EVENT = {
             "mild_success": "The pebble makes the ice a bit softer, which helps, and a bit thinner, which doesn't. You get across, but you're not going back that way.",
             "mild_failure": "The pebble warms the ice, and a very small crack runs through it. You stop, and think, and go back.",
             "failure": "The pebble warms the ice, and you step in a shallow, cold puddle. It's not deep, but it's very cold.",
-            "critical_failure": "The pebble melts a perfectly round hole in the ice. You and the duck stare at it. The duck has a view.",
+            "critical_failure": "The pebble melts a perfectly round hole in the ice. You and the duck stare at it. The duck is not happy.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},

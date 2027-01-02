@@ -47,12 +47,12 @@ EVENT = {
         {
             "label": "Camp in the garden",
             "description": "Romance on a budget.",
-            "critical_success": "Stars, cocoa and not one midge. Best holiday ever.",
+            "critical_success": "Stars, cocoa and not one biting insect. Best holiday ever.",
             "success": "A very sweet night.",
             "mild_success": "The ground is hard but the company is good.",
             "mild_failure": "The tent leans.",
             "failure": "It floods.",
-            "critical_failure": "A hedgehog moves into the sleeping bag and won't be told.",
+            "critical_failure": "A hedgehog moves into the sleeping bag and won't leave.",
             "effects": {
                 "happiness": "+M",
                 "fitness": "+S",
@@ -68,7 +68,7 @@ EVENT = {
             "critical_success": "The new shelves are so fine that {partner} calls them the most romantic thing you've done.",
             "success": "A sensible, satisfying job.",
             "mild_success": "It's a decent shelf.",
-            "mild_failure": "{partner} had their heart set on rock.",
+            "mild_failure": "{partner} really wanted a stick of seaside rock.",
             "failure": "The shelf falls down that night.",
             "critical_failure": "The drill finds a pipe, and the honeymoon is spent mopping.",
             "money_lost": {

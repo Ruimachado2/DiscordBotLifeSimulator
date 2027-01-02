@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Read a poem back",
             "description": "It seems only fair.",
-            "critical_success": "Your four lines bring the house down. He frames them by the till and you eat free for a month.",
+            "critical_success": "Everyone loves your four lines. He frames them by the till and you eat free for a month.",
             "success": "Your poem is honest and short, and he hugs you.",
             "mild_success": "You rhyme 'friend' with 'friend', and he says that's brave.",
             "mild_failure": "You lose your place and read your shopping list.",
@@ -56,7 +56,7 @@ EVENT = {
             "description": "A nice card and an early night.",
             "critical_success": "He writes a poem about your card, and it's the best thing he's done.",
             "success": "He's delighted with the card and pins it up.",
-            "mild_success": "He replies with a brief, cheerful haiku.",
+            "mild_success": "He replies with a tiny, cheerful poem.",
             "mild_failure": "The card arrives the day after.",
             "failure": "He reads your card aloud as a sad piece.",
             "critical_failure": "He turns up with the whole poetry circle to read to you at home.",

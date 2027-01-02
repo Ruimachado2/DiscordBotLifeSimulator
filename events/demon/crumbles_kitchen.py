@@ -8,7 +8,7 @@
 EVENT = {
     "id": "demon_crumbles_kitchen",
     "title": "Not in My Kitchen",
-    "description": "Crumbles has wedged itself in the kitchen doorway with its lever down. Pib stands in the hall, holding a fork in a suggestive manner.",
+    "description": "Crumbles has wedged itself in the kitchen doorway with its lever down. Pib stands in the hall, holding a fork in a threatening way.",
     "weight": 3,
     "conditions": {
         "flags": ["demon_haunting", "pet_toaster"],
@@ -21,7 +21,7 @@ EVENT = {
             "failure": "Both of them sulk at you.",
             "mild_failure": "Toast flies for an hour.",
             "mild_success": "Pib retreats to the airing cupboard.",
-            "success": "Crumbles sees him off with a volley of crusts.",
+            "success": "Crumbles chases him away by firing crusts.",
             "critical_success": "Pib surrenders formally, and the kitchen is safe all week.",
             "checks": {
                 "social": 1,
@@ -47,7 +47,7 @@ EVENT = {
             "mild_failure": "Nobody reads it.",
             "mild_success": "It holds until teatime.",
             "success": "An uneasy peace with excellent toast.",
-            "critical_success": "They become a double act. Breakfast has never been better.",
+            "critical_success": "They become a team. Breakfast has never been better.",
             "checks": {
                 "intelligence": 1,
             },

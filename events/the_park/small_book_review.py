@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Volunteer to patrol the pond",
-            "description": "Poacher turned gamekeeper.",
+            "description": "From rule breaker to guard.",
             "critical_success": "Not one crumb gets past you all afternoon. The keeper gives you an armband and the ducks, grudgingly, a salute.",
             "success": "You turn back three loaves and a crumpet. Your debt to the pond is paid.",
             "mild_success": "You stop most of the bread. A toddler gets through.",
@@ -53,7 +53,7 @@ EVENT = {
             "critical_success": "He reviews the empty chair, finds it blameless and closes the matter.",
             "success": "Nothing more is ever said about it.",
             "mild_success": "You go the long way round the pond for a while.",
-            "mild_failure": "A duck follows you home with a summons.",
+            "mild_failure": "A duck follows you home with an official letter.",
             "failure": "The review goes ahead without you. You do not do well.",
             "critical_failure": "Your name is copied into the big book.",
             "difficulty": "easy",

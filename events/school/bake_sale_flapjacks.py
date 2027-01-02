@@ -16,7 +16,7 @@ EVENT = {
             "description": "Oats, butter, syrup. How hard can it be?",
             "critical_success": "The flapjacks come out golden and perfect. The head teacher buys six and asks for the recipe.",
             "success": "They are chewy, sweet and sell out in ten minutes.",
-            "mild_success": "A bit burnt at the edges, but people call it 'rustic' and buy them anyway.",
+            "mild_success": "A bit burnt at the edges, but people say it looks 'home-made' and buy them anyway.",
             "mild_failure": "They are more of a crumble. You sell them by the spoonful.",
             "failure": "You use salt instead of sugar. Three people go home to lie down.",
             "critical_failure": "The syrup sets like concrete. The tin has to be returned to the kitchen by a team of teachers.",
@@ -32,8 +32,9 @@ EVENT = {
             ],
         },
         {
-            "label": "Buy a packet and decant it",
-            "description": "Nobody will know.",
+            "label": "Buy some and pretend",
+            "key": "buy_a_packet_and_decant_it",
+            "description": "Put them on a plate. Nobody will know.",
             "critical_success": "Nobody suspects a thing and they sell out. A parent asks if you'd like to cater their wedding.",
             "success": "The shop-bought biscuits look homemade on a nice plate and sell well.",
             "mild_success": "A few people spot the barcode on the back, but they buy anyway for the cause.",
@@ -65,7 +66,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You run it with the nerve that made your sherbet fortune. The stall takes more money than ever before.",
+                    "success": "You run it as boldly as when you made your money from sherbet. The stall takes more money than ever before.",
                     "mild_success": "Someone tries to pay in pastilles and, from habit, you almost take them.",
                 }
             ],
@@ -73,7 +74,7 @@ EVENT = {
         {
             "label": "Bring oats in a bowl",
             "description": "Call it 'muesli'.",
-            "critical_success": "Health-minded parents love it. 'Deconstructed flapjack' sells out at a pound a scoop.",
+            "critical_success": "Health-minded parents love it. 'Flapjack in pieces' sells out at a pound a scoop.",
             "success": "A few people buy a bowl and say it's 'refreshing'.",
             "mild_success": "One person buys a bowl and eats it politely.",
             "mild_failure": "The bowl is mostly used as a paperweight by the stall next door.",

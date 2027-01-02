@@ -20,7 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Point at random things on the menu",
-            "description": "A lucky dip.",
+            "description": "Just guess.",
             "critical_success": "You get a feast. The waiter claps and the cook comes out to see who ordered the whole thing.",
             "success": "You receive a delicious plate of something that tastes like roast chicken and sunshine.",
             "mild_success": "You get a bowl of soup and a small, silent trout. It is fine.",
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Say the one phrase you know, very loudly",
             "description": "Confidence is half the battle.",
-            "critical_success": "It turns out to be 'two beers, please' in the local tongue by pure fluke. The waiter beams.",
+            "critical_success": "By pure luck, it turns out to be 'two beers, please' in the local language. The waiter beams.",
             "success": "The phrase is 'good evening' in the wrong language, but the waiter is charmed by your enthusiasm.",
             "mild_success": "The phrase means 'the donkey is blue'. The waiter nods like a man who understands.",
             "mild_failure": "The phrase means 'I am a teapot'. The waiter pours you some water in sympathy.",
@@ -64,7 +64,7 @@ EVENT = {
             "critical_success": "You find a lovely kiosk and a sandwich so good you write home about it.",
             "success": "A cheese sandwich and a cup of tea sort you out. The shopkeeper is charming.",
             "mild_success": "You get a ham roll and a funny look, which is a fair deal.",
-            "mild_failure": "The sandwich shop is closed. The sandwich-shaped hole in your day remains.",
+            "mild_failure": "The sandwich shop is closed. You still really want a sandwich.",
             "failure": "You buy a sandwich that contains an alarming amount of pickled beetroot.",
             "critical_failure": "A seagull takes the sandwich, then your hat, then your will to continue.",
             "checks": {"intelligence": 1},
@@ -80,7 +80,7 @@ EVENT = {
             "success": "Improbably, 'soup' means soup here too. It is excellent soup.",
             "mild_success": "You get soup. You didn't particularly want soup.",
             "mild_failure": "He thinks you're ordering three soups. There are three soups.",
-            "failure": "Your eyebrow means something very different in this valley.",
+            "failure": "The way you move your eyebrow means something very different here.",
             "critical_failure": "The word you're proudest of is the one you must never say here. The whole village stands up.",
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"social": 1},

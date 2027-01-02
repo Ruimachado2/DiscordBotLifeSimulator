@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "win",
         "in_days": [4, 12],
     },
-    "description": "The swan wants a stocktake of the footbridge gift shop. There are tiny swans on every shelf, and it has counted them already. It would like to see whether you agree.",
+    "description": "The swan wants a count of everything in the footbridge gift shop. There are tiny swans on every shelf, and it has counted them already. It would like to see if you agree.",
     "options": [
         {
             "label": "Count honestly",
@@ -32,8 +32,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You count in bingo calls. One out, and 'two little ducks' turn out to be under the swan's foot.",
-                    "mild_failure": "You reach 'two fat ladies', lose your place and count the same shelf again.",
+                    "success": "You count in bingo calls. You're one out, and it turns out 'two little ducks', which means 22, are under the swan's foot.",
+                    "mild_failure": "You reach 'two fat ladies', which is bingo for 88, lose your place and count the same shelf again.",
                 }
             ],
             "description": "Every tiny swan.",
@@ -66,7 +66,7 @@ EVENT = {
             "mild_success": "It suspects you didn't look.",
             "mild_failure": "It gave a false number to test you.",
             "failure": "You agree to a figure that means you owe it thirty swans.",
-            "critical_failure": "An auditor arrives, a goose, and your name is on the sheet.",
+            "critical_failure": "Someone comes to check the numbers. It's a goose, and your name is on the paper.",
             "checks": {
                 "social": 1,
             },
@@ -83,9 +83,10 @@ EVENT = {
             },
         },
         {
-            "label": "Hand in your notice",
+            "label": "Quit your job",
+            "key": "hand_in_your_notice",
             "description": "Before the counting starts.",
-            "critical_success": "The swan is so sorry to lose you that it throws in a farewell crust, buttered, and a coin.",
+            "critical_success": "The swan is so sorry to lose you that it adds a goodbye crust, buttered, and a coin.",
             "success": "A formal bow. You're free.",
             "mild_success": "You're free after one more shift.",
             "mild_failure": "It asks for the apron back, and you're wearing it under your coat.",

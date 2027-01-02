@@ -34,7 +34,7 @@ EVENT = {
             "mild_success": "It is chair-shaped. They sit with caution.",
             "mild_failure": "You trap your own fingers, twice.",
             "failure": "It folds up with both of you in it.",
-            "critical_failure": "You snap a slat clean off and owe them a new chair.",
+            "critical_failure": "You snap a piece of wood clean off and owe them a new chair.",
             "effects": {"social": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S"},
             "checks": {"intelligence": 1},

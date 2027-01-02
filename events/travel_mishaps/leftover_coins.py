@@ -5,8 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "A Pocketful of Abroad",
     "description": (
-        "You are at the airport on the way home with a jar of foreign coins, none of which can be exchanged. There are eleven pounds' worth, in a currency nobody in this country has heard of.\n\n"
-        "The shops will not take them. The bureau says 'no coins'. Your flight boards in forty minutes."
+        "You are at the airport on the way home with a jar of foreign coins, none of which can be exchanged. There are eleven pounds' worth, in a currency nobody in this country has heard of.\n\nThe shops will not take them. The money exchange says 'no coins'. Your flight boards in forty minutes."
     ),
     "options": [
         {
@@ -56,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Try the slot machine",
-            "description": "Gambling with Monopoly money.",
+            "description": "Gambling with money nobody wants.",
             "critical_success": "The slot machine pays out in real money, which you do not understand until the cashier counts it. Go home richer.",
             "success": "A small win. You leave with a handful of the right currency.",
             "mild_success": "You win a free game, which you lose straight away. Fun while it lasted.",

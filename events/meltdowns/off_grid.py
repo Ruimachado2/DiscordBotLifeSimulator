@@ -31,7 +31,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"stress": "-XL", "health": "+S", "money": "-S"},
             "failure_effects": {"health": -20, "stress": 20},
-            "deadly": "Went off-grid during a meltdown and never quite came back",
+            "deadly": "Left normal life during a breakdown and never quite came back",
         },
         {
             "label": "Climb the hill and shout",
@@ -70,7 +70,7 @@ EVENT = {
             "label": "Turn your phone back on",
             "description": "Just to check. Just once.",
             "critical_success": "Your friends have noticed you're gone and sent the kindest messages. You cry happy tears on a log and go home to them.",
-            "success": "A friend calls straight away and talks you down gently. You catch the next bus home.",
+            "success": "A friend calls straight away and calms you down gently. You catch the next bus home.",
             "mild_success": "You have twenty messages. Nineteen are worried friends. One is a pizza offer. Both help.",
             "mild_failure": "You turn it on and the first thing you see is a work email. You turn it off again, worse.",
             "failure": "Your phone has no signal and four per cent battery. You use it all trying to find signal.",
@@ -82,7 +82,7 @@ EVENT = {
                 },
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "success": "{friend} has rung eleven times. They talk you down gently and stay on the line until the bus comes.",
+                    "success": "{friend} has rung eleven times. They calm you down gently and stay on the line until the bus comes.",
                     "mild_success": "{friend}'s messages are waiting, mostly pictures of their lunch. It's enough to get you home.",
                     "failure": "One message from {friend} loads, 'where are y', and then the battery dies.",
                 },

@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Ask him nicely",
             "description": "With a doughnut",
-            "critical_success": "He's a film buff. He edits it with music and the rider weeps with pride.",
+            "critical_success": "He loves films. He adds music to the video and the rider cries with pride.",
             "success": "He hands over a copy and a warning.",
             "mild_success": "He lets you film the screen. It's blurry but it's something.",
             "mild_failure": "He makes you watch eight hours of parked cars.",
@@ -40,9 +40,9 @@ EVENT = {
         {
             "label": "Draw it from memory",
             "description": "A flip book",
-            "critical_success": "Your flip book is a sensation. People pay to flip it.",
+            "critical_success": "Your flip book is a huge hit. People pay to flip it.",
             "success": "The rider loves it. It's better than a phone.",
-            "mild_success": "The legs are wrong but the spirit's there.",
+            "mild_success": "The legs are wrong, but you can see what it is.",
             "mild_failure": "It looks like a potato falling downstairs.",
             "failure": "The rider takes it as an insult.",
             "critical_failure": "You draw it on a parked car's dusty window and the owner comes back.",

@@ -50,7 +50,7 @@ EVENT = {
                         ]
                     },
                     "success": "You mention the flex-off and all that oil and courage. Every chad is in tears and Desmond has to sit down.",
-                    "mild_success": "Your flex-off story goes on a bit, but Winston mouths every word along with you.",
+                    "mild_success": "Your flex-off story goes on a bit, but Winston silently says every word along with you.",
                     "failure": "You call your own flex-off pose 'not my best work'. The room goes silent. Then Winston starts crying.",
                 },
                 {
@@ -71,7 +71,7 @@ EVENT = {
         {
             "label": "Take a slice home for later",
             "description": "In a napkin, like a thief.",
-            "critical_success": "They load you up with cake, towels and a protein tub the size of a barrel. You've never felt so adopted.",
+            "critical_success": "They load you up with cake, towels and a protein tub the size of a barrel. You've never felt so much like part of the family.",
             "success": "You go home with a slice and a warm glow, and the chads wave you off like a ship leaving harbour.",
             "mild_success": "You take a slice. It sits in your bag all day and smells faintly of vanilla and gym.",
             "mild_failure": "You try to sneak away and twenty chads see you. You are made to eat it there. It's lovely, but long.",

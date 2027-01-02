@@ -15,8 +15,8 @@ EVENT = {
     "options": [
         {
             "label": "Tell it as it was",
-            "description": "Warts and all.",
-            "critical_success": "You could hear a biscuit drop. They pass a hat round, twice.",
+            "description": "The bad bits too.",
+            "critical_success": "You could hear a biscuit drop. They collect money for you in a hat, twice.",
             "success": "They love it, and there's a fee in an envelope.",
             "mild_success": "A decent evening. Only the back row sleeps.",
             "mild_failure": "You lose your place somewhere in the middle of a swamp.",

@@ -15,7 +15,7 @@ EVENT = {
             "label": "Swim out to the buoy with them",
             "description": "If a ninety-three-year-old can do it...",
             "critical_success": "You reach the buoy and back, glowing pink and wildly alive. The Bobbles give you an honorary bobble hat. You've never felt younger.",
-            "success": "The cold is like being punched by a fridge, then marvellous. You swim to the buoy and back. Invigorated.",
+            "success": "The cold is like being punched by a fridge, then marvellous. You swim to the buoy and back. You feel wide awake.",
             "mild_success": "You make it halfway before turning back, gasping. The Bobbles cheer anyway.",
             "mild_failure": "You can't feel your legs after twenty metres. A Bobble tows you back by your swimsuit.",
             "failure": "Your body stops working and you float like a cork. The coastguard is called. The Bobbles carry on swimming.",
@@ -24,7 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"fitness": "+M", "health": "+S", "happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": -30},
-            "deadly": "Froze solid mid-smug at the dawn sea swim",
+            "deadly": "Froze solid while feeling pleased with themselves on a dawn sea swim",
             "text_variants": [
                 {
                     "conditions": {
@@ -71,7 +71,7 @@ EVENT = {
         },
         {
             "label": "Stay in bed",
-            "description": "Duvet: 30 degrees. Sea: 4. Easy maths.",
+            "description": "Duvet: 30 degrees. Sea: 4. The choice is easy.",
             "critical_success": "The best lie-in of your life. Later, the Bobbles send a photo. They look frozen. You feel wise.",
             "success": "A warm, glorious, entirely sensible morning in bed.",
             "mild_success": "Warm, though you feel slightly guilty every time you see a bobble hat.",

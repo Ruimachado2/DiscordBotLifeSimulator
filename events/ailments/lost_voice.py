@@ -2,8 +2,8 @@
 
 EVENT = {
     "id": "ail_lost_voice",
-    "title": "Not a Squeak",
-    "description": "Your voice has gone. Where it was there is now a small dry rustle, like somebody opening crisps very far away.",
+    "title": "No Voice",
+    "description": "Your voice has gone. All that comes out is a small dry rustle, like somebody opening crisps very far away.",
     "options": [
         {
             "label": "Communicate by notes",
@@ -34,7 +34,7 @@ EVENT = {
             "mild_success": "You get a squeak back.",
             "mild_failure": "You swallow most of it.",
             "failure": "It stings dreadfully and helps nothing.",
-            "critical_failure": "You use the descaler by mistake and are very poorly indeed.",
+            "critical_failure": "You gargle kettle cleaner by mistake and are very ill indeed.",
             "effects": {
                 "health": "+S",
                 "happiness": "+S",
@@ -75,7 +75,7 @@ EVENT = {
             "mild_success": "A quiet day, if a bit dull.",
             "mild_failure": "Someone takes your silence as agreement to help them move.",
             "failure": "Everyone assumes you're sulking.",
-            "critical_failure": "You miss your chance to say 'no' and end up owning a tandem.",
+            "critical_failure": "You can't say 'no' in time and end up owning a bike for two.",
             "effects": {
                 "stress": "-M",
             },

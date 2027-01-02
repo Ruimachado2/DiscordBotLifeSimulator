@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Haggle",
             "description": "Offer foil.",
-            "critical_success": "You drive such a bargain that it throws in a lost banknote to close.",
+            "critical_success": "You drive such a hard bargain that it adds a lost banknote to finish the deal.",
             "success": "It accepts a ball of foil with a nod.",
             "mild_success": "It accepts the foil and keeps staring.",
             "mild_failure": "It rejects the foil.",
@@ -56,13 +56,13 @@ EVENT = {
         {
             "label": "Follow it to the nest",
             "description": "Up the tree.",
-            "critical_success": "The nest holds a hoard, most of it unclaimable and some of it very much yours to keep.",
+            "critical_success": "The nest is full of treasure. Some has no owner to be found, and some is very much yours to keep.",
             "success": "You recover your neighbour's missing key and are thanked warmly.",
             "mild_success": "You get near enough to see a lot of bottle caps.",
             "mild_failure": "The branch creaks and you retreat.",
             "failure": "You slide down the trunk, stomach first.",
             "deadly": "Fell from a magpie's tree into a neighbour's cold frame",
-            "critical_failure": "The branch snaps just as you reach the nest, and you go head first through the neighbour's cold frame. The magpie goes through your pockets before the ambulance arrives, far too late.",
+            "critical_failure": "The branch snaps just as you reach the nest, and you go head first through the neighbour's glass plant box. The magpie goes through your pockets before the ambulance arrives, far too late.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+S",

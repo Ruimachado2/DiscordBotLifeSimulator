@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "cast_boss_favourite",
-    "title": "Teacher's Pet, But at Work",
+    "title": "The Boss's Favourite",
     "conditions": {"flags": ["has_job"], "cast": {"boss": {"min": 2}}},
     "description": "{boss} beckons you over and lowers their voice. 'I've been told I can reward one person,' they say, 'and I didn't have to think about it.'",
     "options": [
@@ -24,7 +24,7 @@ EVENT = {
                     "failure": "You try the line you used on a first day once. It was better then. {boss} goes off the idea.",
                 },
             ],
-            "critical_success": "{boss} fights upstairs for you and wins a proper rise and a great big bonus on top.",
+            "critical_success": "{boss} argues with their own bosses for you and wins a proper rise and a great big bonus on top.",
             "success": "You get a rise, and {boss} looks as pleased as you do.",
             "mild_success": "It's a modest rise. {boss} apologises for the size of it.",
             "mild_failure": "{boss} had a mug in mind. There's an awkward pause.",
@@ -45,7 +45,7 @@ EVENT = {
             "success": "You get a lovely long weekend. {boss} tells you not to think about work, and you don't.",
             "mild_success": "You get an early finish. It's something.",
             "mild_failure": "The time off is granted, then moved, then moved again. {boss} is sick of rearranging it.",
-            "failure": "You're spotted on your day off doing cartwheels. {boss} feels had.",
+            "failure": "You're seen on your day off doing cartwheels. {boss} feels tricked.",
             "critical_failure": "You don't come back on the right day. {boss} has been covering, and isn't smiling.",
             "checks": {"social": 1},
             "effects": {"stress": "-L", "health": "+S"},

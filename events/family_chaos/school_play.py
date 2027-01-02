@@ -45,7 +45,7 @@ EVENT = {
             "label": "Sew through the night",
             "description": "With a lamp on your head.",
             "critical_success": "The lighthouse actually flashes. {child} gets a standing ovation and hugs you in public.",
-            "success": "A very respectable lighthouse. {child} beams.",
+            "success": "A very respectable lighthouse. {child} smiles happily.",
             "mild_success": "It's more of a striped tube, but {child} likes it.",
             "mild_failure": "The lamp falls off in scene one.",
             "failure": "You sew the armholes shut.",
@@ -102,7 +102,7 @@ EVENT = {
         },
         {
             "label": "Buy one",
-            "description": "Money solves fabric.",
+            "description": "Money solves sewing problems.",
             "critical_success": "The shop has a perfect one, reduced.",
             "success": "Sorted.",
             "mild_success": "It's a bit big.",

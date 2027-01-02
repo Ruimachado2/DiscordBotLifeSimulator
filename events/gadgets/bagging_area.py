@@ -17,9 +17,9 @@ EVENT = {
     "options": [
         {
             "label": "Wave for an assistant",
-            "description": "Trust in the person with the lanyard.",
+            "description": "Trust in the person with the staff badge.",
             "critical_success": "The assistant finds a forgotten tenner in the tray and says it's clearly yours.",
-            "success": "One swipe of the lanyard and you're free. You exchange a look of deep understanding.",
+            "success": "One swipe of the staff card and you're free. You exchange a look of deep understanding.",
             "mild_success": "Help arrives eventually, eating a biscuit.",
             "mild_failure": "The assistant goes to get another assistant, who is on break.",
             "failure": "Your light flashes red for so long that people start taking photos.",

@@ -29,7 +29,7 @@ EVENT = {
             "success": "He explains at length and you come away understanding your taxes. He is thrilled with his pupil.",
             "mild_success": "You follow the first hour. He seems pleased that you stayed awake.",
             "mild_failure": "By section forty you are asleep, and he has noticed.",
-            "failure": "You ask if it's all really necessary. Smoke comes out of both nostrils.",
+            "failure": "You ask if it's all really necessary. Smoke comes out of both sides of his nose.",
             "critical_failure": "You call it 'just a bit of paperwork'. He fines you for the remark, on the spot.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},

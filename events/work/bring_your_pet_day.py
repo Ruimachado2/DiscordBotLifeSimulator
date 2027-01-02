@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "conditions": {"flags": ["has_job"]},
     "title": "Bring Your Own Pet to Work",
-    "description": "Bring Your Pet to Work Day has been announced and nobody has read the small print. The small print says 'any pet, any size, any number'.\n\nThe lift is already full of someone's ferret.",
+    "description": "Bring Your Pet to Work Day has been announced and nobody has read the rules in small writing. The small writing says 'any pet, any size, any number'.\n\nThe lift is already full of someone's ferret.",
     "options": [
         {
             "label": "Bring your own pet",
@@ -38,7 +38,7 @@ EVENT = {
                             },
                         },
                     },
-                    "success": "You bring {hamster}. He works the room like a chief executive and somebody gives him a desk.",
+                    "success": "You bring {hamster}. He walks round the room like a big boss and somebody gives him a desk.",
                     "mild_success": "{hamster} attends one meeting, takes notes and leaves early.",
                     "failure": "{hamster} disappears into the server cupboard with his rucksack. The internet is down until five.",
                 },
@@ -61,7 +61,7 @@ EVENT = {
             "label": "Work from the quiet corner",
             "description": "Let the zoo run itself.",
             "critical_success": "Your calm, quiet work is noticed by a director who wants more of it. You get a small thank-you.",
-            "success": "You work in total peace while chaos reigns. Nobody even notices you.",
+            "success": "You work in total peace with chaos all around you. Nobody even notices you.",
             "mild_success": "You get a lot done and wear earplugs.",
             "mild_failure": "The noise is awful and you finish late.",
             "failure": "A dog eats your headphones, then your lunch, then your desk plant. You are in a corner.",

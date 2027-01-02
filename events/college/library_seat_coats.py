@@ -6,8 +6,7 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Library Seat Coats",
     "description": (
-        "It is exam week and the library is full. Every good desk has a coat on the chair and nobody sitting at it. One coat has been there since Tuesday. It has started to look like it lives there.\n\n"
-        "You have an essay due and a flask of tea, and nowhere to put either."
+        "It is exam week and the library is full. Every good desk has a coat on the chair and nobody sitting there. One coat has been there since Tuesday. It has started to look like it lives there.\n\nYou have an essay to finish and a flask of tea, and nowhere to put either."
     ),
     "options": [
         {
@@ -18,7 +17,7 @@ EVENT = {
             "mild_success": "You get the seat, but you write the whole essay feeling watched by a coat.",
             "mild_failure": "The owner returns with a coffee halfway through and gives you a long, sad look. You leave.",
             "failure": "The owner turns out to be on the other side of the shelf, and they have a very loud whisper.",
-            "critical_failure": "The coat belongs to a lecturer. You are marked down in a conversation you did not know you were in.",
+            "critical_failure": "The coat belongs to a lecturer. You lose marks because of it, and you never even knew.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "+XS"},
         },
@@ -43,7 +42,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "No librarian will touch a coat with your name on it, after the moss business. The desk is yours all term.",
+                    "success": "No librarian will touch a coat with your name on it, after the moss book trouble. The desk is yours all term.",
                     "mild_success": "The librarians eye your coat, whisper your name and leave it, for now.",
                     "failure": "The librarians recognise your name in the collar. Your coat goes into lost property, filed under 'Moss'.",
                 },
@@ -63,9 +62,10 @@ EVENT = {
             "critical_failure_effects": {"health": -15},
         },
         {
-            "label": "Start a seat-sharing rota",
-            "description": "A laminated sign-up sheet. You're good at this.",
-            "critical_success": "The rota is such a success that the university copies it. You are thanked in the library newsletter.",
+            "label": "Start a seat-sharing list",
+            "key": "start_a_seat_sharing_rota",
+            "description": "A sign-up sheet covered in plastic. You're good at this.",
+            "critical_success": "The list is such a success that the university copies it. You are thanked in the library news.",
             "success": "Twelve people sign up. For one week, the library is the most polite place in the county.",
             "mild_success": "Four people sign up, and two of them are you.",
             "mild_failure": "The rota is ignored, but someone has drawn a small moustache on it.",

@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Show it off",
-            "description": "It's a feature, not a bug.",
+            "description": "It's not a fault, it's a special extra.",
             "critical_success": "{partner} is fascinated. By lunchtime they've named it, by teatime they're telling their friends, and by bedtime they say it's the most interesting thing about you. You decide to take that as a compliment.",
             "success": "{partner} stares, then laughs, then asks if they can touch it. They can. It's weird, but it's your weird now, together.",
             "mild_success": "{partner} is coming round to it. They still flinch a little when it twitches.",
@@ -54,7 +54,7 @@ EVENT = {
             "critical_success": "The scientist says it's 'the healthiest mutation they've ever seen' and gives you a sticker each. {partner} holds your hand the whole way home.",
             "success": "The tests are boring and the results are fine. Doing it together brings you closer.",
             "mild_success": "The scientist doesn't know what it is either, but {partner} was there, and that helps.",
-            "mild_failure": "The waiting room is full of other mutants. {partner} gets chatted up by a man with gills.",
+            "mild_failure": "The waiting room is full of other mutants. A man with gills flirts with {partner}.",
             "failure": "The scientist mostly wants to know if they can keep a sample. {partner} wants to know why you said yes.",
             "critical_failure": "The scientist takes one look and calls the newspapers. {partner} is in the photo, mid-sneeze.",
             "checks": {"intelligence": 1},

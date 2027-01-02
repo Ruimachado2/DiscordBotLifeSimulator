@@ -23,13 +23,13 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Out-coned",
-    "description": "Putting out your own cone **did not win you the parking space**. Today your neighbour is in the road with a flask and a folding chair, apparently here for the long haul.",
+    "title": "Beaten at Cones",
+    "description": "Putting out your own traffic cone **did not win you the parking space**. Today your neighbour is sitting in the road with a hot drink and a folding chair, and seems ready to stay a very long time.",
     "options": [
         {
             "label": "Take him a slice of cake",
             "description": "Surrender, with icing.",
-            "critical_success": "He melts entirely, folds up the chair and says the space is yours on weekends.",
+            "critical_success": "He completely softens, folds up the chair and says the space is yours at weekends.",
             "success": "You share the cake and the feud ends.",
             "mild_success": "He takes the cake and moves the cone a foot.",
             "mild_failure": "He takes the cake and stays put.",
@@ -55,7 +55,8 @@ EVENT = {
         },
         {
             "label": "Write to the council",
-            "description": "Let the professionals cone it out.",
+            "key": "write_to_the_council",
+            "description": "Let the experts deal with it.",
             "critical_success": "The council removes every cone and paints a tidy bay for visitors. Glorious.",
             "success": "An official letter settles the matter.",
             "mild_success": "They send a leaflet about cones, and he reads it and relents, a bit.",

@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Go through the boxes",
             "description": "Decades of lost property",
-            "critical_success": "You find the founding photos, and the whole town gets misty. A raffle of the oddments makes a surprising amount, and they insist you take a share.",
+            "critical_success": "You find the first ever photos, and the whole town gets tearful. A raffle of the odd bits makes a surprising amount, and they insist you take a share.",
             "success": "Old trophies, happy memories.",
             "mild_success": "Mostly odd socks and one nice badge.",
             "mild_failure": "You find something that was a sandwich.",

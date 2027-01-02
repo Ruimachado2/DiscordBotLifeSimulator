@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Catch the dragonfly",
             "description": "Tongue out. Aim true.",
-            "critical_success": "You catch the dragonfly, then two more on the backswing. The other frogs stare in awe. You burp, and it echoes across the pond.",
+            "critical_success": "You catch the dragonfly, then two more as your tongue swings back. The other frogs stare in amazement. You burp, and it echoes across the pond.",
             "success": "Perfect shot. It's crunchy, and you're horrified by how much you enjoyed it.",
             "mild_success": "You catch half a dragonfly. It's crunchy, but the other half flies off looking extremely annoyed with you.",
             "mild_failure": "You miss and your tongue lands in the pond. You get a mouthful of pondweed and a long look from a nearby newt.",
@@ -42,12 +42,12 @@ EVENT = {
         {
             "label": "Sunbathe all day",
             "description": "Frogs don't have jobs. Enjoy it.",
-            "critical_success": "A perfect day of sun. You turn a lovely shade of emerald, and a dragonfly lands right on your nose so you don't even have to move to eat it.",
+            "critical_success": "A perfect day of sun. You turn a lovely shade of green, and a dragonfly lands right on your nose so you don't even have to move to eat it.",
             "success": "The most relaxing day you've had in years. No emails, no rent, just warm stone.",
-            "mild_success": "A lovely day, but a cloud parks over your stone every few minutes. You spend the afternoon hopping after the warm bits.",
+            "mild_success": "A lovely day, but a cloud keeps stopping over your stone. You spend the afternoon hopping after the warm bits.",
             "mild_failure": "You doze off and wake up a little dry and sticky. You have to sit in a puddle for an hour to feel like yourself again.",
             "failure": "You fall asleep and dry out a bit. You're slightly crispy at the edges.",
-            "critical_failure": "You fall asleep, dry out completely and get blown off the stone like a crisp packet. You land, crackling, in the duck's nest, and the duck has been looking for a snack.",
+            "critical_failure": "You fall asleep, dry out completely and get blown off the stone like an empty crisp packet. You land, crackling, in the duck's nest, and the duck has been looking for a snack.",
             "text_variants": [
                 {
                     "conditions": {
@@ -109,10 +109,10 @@ EVENT = {
             "description": "You're still the Ambassador, whatever your size.",
             "conditions": {"flags": ["member_frogs"]},
             "critical_success": "The duck is so impressed that it stands guard over your lily pad all afternoon.",
-            "success": "The duck recognises the office and moves along.",
+            "success": "The duck knows an ambassador when it sees one, and moves along.",
             "mild_success": "The duck moves along, slowly, to make a point.",
             "mild_failure": "The duck wants an ambassador of its own, and won't go until you've written to somebody.",
-            "failure": "Ducks have no treaty with the Pond. You learn this from underneath.",
+            "failure": "Ducks have no agreement with the Pond. You learn this from underneath.",
             "critical_failure": "The duck eats your credentials and you're left arguing with its tail.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

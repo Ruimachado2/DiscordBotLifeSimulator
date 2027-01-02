@@ -56,7 +56,7 @@ EVENT = {
             "label": "Chat to the pensioner",
             "description": "She seems to know what she's doing.",
             "critical_success": "She shows you the secret routine, gives you a flask of tea and invites you to join her walking club.",
-            "success": "She teaches you three exercises and a gossip about the vicar.",
+            "success": "She teaches you three exercises and some gossip about the vicar.",
             "mild_success": "She chats for an hour and you don't get to use a single machine.",
             "mild_failure": "She talks about her knee for forty minutes. You know it well by the end.",
             "failure": "She challenges you to a race on the Air Walker. You lose horribly.",

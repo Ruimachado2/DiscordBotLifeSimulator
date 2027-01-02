@@ -39,7 +39,7 @@ EVENT = {
             "label": "Run ten laps of the pond",
             "description": "Get it over in one go.",
             "critical_success": "You finish so fast that the ducks can't count you, and everyone calls it twenty.",
-            "success": "Ten honest laps. The record is clean.",
+            "success": "Ten honest laps. Your name is clear.",
             "mild_success": "You manage ten, the last two at a stroll.",
             "mild_failure": "The ducks dispute your count and make it twelve.",
             "failure": "You slip on something a duck left and finish limping.",
@@ -51,7 +51,7 @@ EVENT = {
         {
             "label": "Appeal to a higher bird",
             "description": "Surely somebody outranks a swan.",
-            "critical_success": "A passing heron overturns the whole case with one long stare.",
+            "critical_success": "A passing heron ends the whole case with one long stare.",
             "success": "The appeal is heard and the sentence is halved, then forgotten.",
             "mild_success": "Your appeal is noted. It buys you a week.",
             "mild_failure": "There is a form, and only a duck can stamp it.",

@@ -57,7 +57,7 @@ EVENT = {
             "critical_failure": "Something small and fast takes the torch too.",
             "failure": "You doze off. Two more lids are gone.",
             "mild_failure": "You hear a click. Nothing else.",
-            "mild_success": "You see a lid roll under the fridge. Partial victory.",
+            "mild_success": "You see a lid roll under the fridge. A small win.",
             "success": "You catch a draught with very good aim and seal it off.",
             "critical_success": "At midnight, every missing lid is returned in a neat stack.",
             "effects": {

@@ -16,7 +16,7 @@ EVENT = {
     "options": [
         {
             "key": "make_up_a_long_one",
-            "label": "Make up a whole saga",
+            "label": "Make up a very long one",
             "description": "Thirty words and a turnip.",
             "critical_success": "The website calls it the strongest password it has ever seen and asks to frame it. You remember every word.",
             "success": "Accepted. It's long, it's magnificent and it's all in your head.",
@@ -48,7 +48,7 @@ EVENT = {
             "success": "You get all three right and feel a warm glow about your childhood.",
             "mild_success": "Two out of three. It lets you off.",
             "mild_failure": "Your favourite biscuit has changed since then, and it won't hear of it.",
-            "failure": "It decides you're an impostor, and makes a strong case.",
+            "failure": "It decides you're only pretending to be you, and makes a good case.",
             "critical_failure": "By the end you're no longer sure you're you.",
             "money_gained": {"critical_success": "+S"},
             "checks": {"intelligence": 1, "stress": -1},

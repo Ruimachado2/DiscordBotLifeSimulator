@@ -54,7 +54,7 @@ EVENT = {
             "mild_success": "He replies with fourteen pages of understanding.",
             "mild_failure": "He turns up at your window to ask if you got his reply.",
             "failure": "The note gets lost and he waits all night with his best side showing.",
-            "critical_failure": "He takes it as a quarrel and starts one, in instalments.",
+            "critical_failure": "He thinks you're having an argument and joins in, one long letter at a time.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "difficulty": "easy",

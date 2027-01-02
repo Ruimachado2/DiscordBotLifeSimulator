@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Go and fetch them in",
-            "description": "You know that window.",
+            "description": "You know how that feels.",
             "critical_success": "You say the first meeting is the worst one, and they come in. At the end they say they'll be back, because of you.",
             "success": "They come in and sit beside you. Neither of you says much, and that's fine.",
             "mild_success": "They take a biscuit at the door and leave. It's a start.",
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Bring proper biscuits",
-            "description": "Nothing from the value range.",
+            "description": "Nothing cheap.",
             "critical_success": "Chocolate on both sides. There is actual applause in a room that doesn't often do that.",
             "success": "They go down well, and you stay to help stack the chairs.",
             "mild_success": "A decent packet. Someone says 'ooh, the ones with the jam'.",

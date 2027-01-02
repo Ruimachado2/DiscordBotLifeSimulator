@@ -12,9 +12,7 @@ EVENT = {
     "weight": 2,
     "title": "Can I Have It Back?",
     "description": (
-        "{witch} is on the pavement outside, without her hat, pretending to be "
-        "passing. She has been passing for three hours.\n\n"
-        "'You've got something of mine,' she says, very quietly."
+        "{witch} is on the pavement outside, without her hat, pretending she is just walking past. She has been walking past for three hours.\n\n'You've got something of mine,' she says, very quietly."
     ),
     "options": [
         {
@@ -35,7 +33,7 @@ EVENT = {
         },
         {
             "label": "Keep it",
-            "description": "Finders, keepers.",
+            "description": "You found it, so it's yours.",
             "critical_success": "You raise one eyebrow. She remembers an urgent appointment in another county.",
             "success": "She mutters something about manners and shuffles off.",
             "mild_success": "You keep the magic. She keeps staring.",
@@ -55,7 +53,7 @@ EVENT = {
             "mild_success": "It works, but the neighbours saw.",
             "mild_failure": "She calls your bluff and you accidentally turn a wheelie bin green.",
             "failure": "The neighbours boo you. {witch} takes a bow.",
-            "critical_failure": "The spell slips and hits you instead. The magic strolls back to her.",
+            "critical_failure": "The spell slips and hits you instead. The magic calmly goes back to her.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "-S"},
             "failure_effects": {"social": "-M"},

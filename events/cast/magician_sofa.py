@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Give him the sofa",
             "conduct": "kind",
-            "description": "What's the worst a sofa can do?",
+            "description": "What harm can a sofa do?",
             "critical_success": "He saws the sofa in half by accident and inside is a roll of old banknotes. He insists they're yours.",
             "success": "He's a tidy guest, does the washing up and files all your old bills into a neat folder.",
             "mild_success": "He stays three nights. The doves are up at five, but he does a nice breakfast.",

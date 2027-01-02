@@ -18,7 +18,7 @@ EVENT = {
             "label": "Take your team seriously",
             "description": "Answer everything. Win for them.",
             "critical_success": "You know the capital of a country nobody has heard of and win the entire quiz. The Quizzy Rascals lift you onto a chair and your date looks at you as though you've grown wings.",
-            "success": "You answer six questions in a row and the team treats you like a hero. Your date says you're a keeper, and then goes pink.",
+            "success": "You answer six questions in a row and the team treats you like a hero. Your date says they want to keep you, and then goes pink.",
             "mild_success": "You get a few right and one gloriously wrong. The team forgives you, mostly because it was the music round.",
             "mild_failure": "You confidently answer a question and the team hushes you: the answer was a trick. The clipboard writes your name in red.",
             "failure": "You give the wrong answer on the tiebreaker and cost the team a free bag of crisps. Your date says it's fine, and means it less than they say.",
@@ -30,7 +30,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "alien_pub_quiz_ringer"}]},
                     "success": "Sitting next to that anorak taught you a lot. You get six in a row, including one on moons that isn't in any book.",
-                    "mild_success": "You answer one with something the man in the anorak told you. It is correct, sideways.",
+                    "mild_success": "You answer one with something the man in the anorak told you. It is sort of correct.",
                     "failure": "The tiebreaker is 'name three fruits'. You hear yourself say 'Plenk'.",
                 }
             ],
@@ -50,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Make a better team name",
-            "description": "The Quizzy Rascals need a rebrand.",
+            "description": "The Quizzy Rascals need a new name.",
             "critical_success": "Your name, 'Les Quizerables', is so good the whole pub claps. The team change their name for ever and make you honorary captain, and your date glows.",
             "success": "Your new name gets a groan and a giggle. The team keeps it for the night and your date admits it is better.",
             "mild_success": "The team lets you suggest the name but keeps the old one. You are a little hurt, and a little bit respected.",

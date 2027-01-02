@@ -11,19 +11,16 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "The Leaving Card",
     "description": (
-        "Maureen from accounts is leaving after thirty-one years. There's a leaving do on "
-        "Friday, a cake shaped like a spreadsheet and a card that has been round the office "
-        "for a week. It has reached you. The only space left is a tiny corner by the fold.\n\n"
-        "Everyone is waiting. Maureen is, awkwardly, in the room."
+        "Maureen from accounts is leaving after thirty-one years. There's a leaving party on Friday, a cake shaped like a spreadsheet and a card that has been passed round the office for a week. It has reached you. The only space left is a tiny corner by the fold.\n\nEveryone is waiting. Maureen is, awkwardly, in the room."
     ),
     "options": [
         {
             "label": "Write something heartfelt",
             "description": "Say what she actually meant to you.",
-            "critical_success": "Your message is so touching Maureen reads it aloud and the whole room gets a bit misty. She hugs you and gives you her stapler.",
-            "success": "Maureen reads your note and dabs her eye. A few colleagues ask how you managed to say it so well.",
+            "critical_success": "Your message is so touching Maureen reads it aloud and the whole room gets a bit teary. She hugs you and gives you her stapler.",
+            "success": "Maureen reads your note and wipes away a tear. A few colleagues ask how you managed to say it so well.",
             "mild_success": "It's a fine little note. It says 'good luck' with a lot of feeling and some very small handwriting.",
-            "mild_failure": "You run out of space mid-sentence and the last words go round the side of the card, like a hasty goodbye.",
+            "mild_failure": "You run out of space halfway through a sentence and the last words go round the side of the card, like a rushed goodbye.",
             "failure": "You write 'Thanks for everything, Marion'. Her name is Maureen. The card is already in her hand.",
             "critical_failure": "You write something so warm and personal that she reads it aloud, then realises it was meant for someone else's card. Nobody speaks.",
             "checks": {"social": 1},
@@ -38,7 +35,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You know how long leaving can take. Maureen reads your note, dabs her eye and says you understand.",
+                    "success": "You know how long leaving can take. Maureen reads your note, wipes away a tear and says you understand.",
                     "mild_success": "You write from the heart about notice periods. It's a bit long, but she likes it.",
                     "failure": "You write a whole page about your own three-month notice. It's her card.",
                 },
@@ -61,7 +58,7 @@ EVENT = {
             "label": "Quietly sign your name and pass it on",
             "description": "Short, safe, done.",
             "critical_success": "Your tidy 'Best wishes' makes the whole card look neat and professional. Maureen says yours is her favourite, for reasons she doesn't explain.",
-            "success": "A simple signature, a small smile, and the card moves on. Nobody is offended, and you're in the clear.",
+            "success": "A simple signature, a small smile, and the card moves on. Nobody is offended, and you're safe.",
             "mild_success": "It's perfectly fine. Nobody remembers your message but nobody is cross either.",
             "mild_failure": "Somebody tuts at how short it is, but you can't tell who.",
             "failure": "Your signature smudges the nice message above it. You try to fix it and make it worse.",
@@ -71,11 +68,12 @@ EVENT = {
             "failure_effects": {"happiness": "-S", "social": "-XS"},
         },
         {
-            "label": "Chip in for a better present",
+            "label": "Collect money for a present",
+            "key": "chip_in_for_a_better_present",
             "description": "A card is nice, but a voucher is nicer.",
             "critical_success": "Your idea is a hit. Maureen gets a spa voucher and a lovely plant, and the office declares you the unofficial party planner.",
             "success": "You gather a nice collection and Maureen gets a good gift. She says it's the nicest leaving present she's had.",
-            "mild_success": "You collect enough for a decent voucher. It's a bit of a muddle, but it works.",
+            "mild_success": "You collect enough for a decent voucher. It's a bit messy, but it works.",
             "mild_failure": "The collection comes in short, so you top it up from your own pocket and say nothing.",
             "failure": "The voucher is for a shop that closed last year. Maureen takes it graciously and then frowns at the logo.",
             "critical_failure": "The money goes missing from the collection tin, and everyone gives you a long, searching look.",

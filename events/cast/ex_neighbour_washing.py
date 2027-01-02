@@ -72,7 +72,7 @@ EVENT = {
         {
             "label": "Let them keep it",
             "description": "Rise above it. Far above.",
-            "critical_success": "You wave and say it suits them. {ex} is so thrown by your calm that the jumper is on your doorstep by teatime, with a note asking for peace.",
+            "critical_success": "You wave and say it suits them. {ex} is so surprised that you're so calm that the jumper is on your doorstep by teatime, with a note asking for peace.",
             "success": "You go back indoors feeling very grown up.",
             "mild_success": "You let it go, mostly. You only look out of the window nine times.",
             "mild_failure": "You say you don't care, in a voice that very clearly cares.",

@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "You keep the chair, but share it with a sheep for the last mile.",
             "mild_failure": "The chair has a leg missing, which explains why it was free.",
             "failure": "You slide off the back at a corner and nobody tells Phil.",
-            "critical_failure": "The chair and you part company into a slurry pit. Both sets of clothes are beyond saving.",
+            "critical_failure": "The chair and you fall off into a pit of farm muck. Your clothes are ruined.",
             "checks": {
                 "fitness": 1,
             },
@@ -81,8 +81,7 @@ EVENT = {
         {
             "label": "Be the band",
             "description": "You know how a tuba part goes.",
-            "critical_success": "Your oom is so fine that Phil drives in time to it and drops "
-            "everyone at their own door. A hat is passed round.",
+            "critical_success": "Your tuba noises are so fine that Phil drives in time to them and drops everyone at their own door. A hat is passed round.",
             "success": "Oom, pah, oom. The miles fly by and even the chairs seem happier.",
             "mild_success": "The passengers bear it well.",
             "mild_failure": "Phil joins in half a beat behind.",

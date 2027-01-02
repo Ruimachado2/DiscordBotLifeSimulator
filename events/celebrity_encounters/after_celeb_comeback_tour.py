@@ -25,7 +25,7 @@ EVENT = {
     "options": [
         {
             "label": "Sell it to the museum",
-            "description": "History has a cushion.",
+            "description": "It's a piece of history.",
             "critical_success": "They pay a fortune, count it out in front of you and put up a plaque with your name, spelled correctly.",
             "success": "A handsome fee, and you can visit it on Sundays.",
             "mild_success": "A modest fee, as it's only a chair.",
@@ -40,11 +40,11 @@ EVENT = {
         {
             "label": "Launch your own range",
             "description": "Chairs for rockers of a certain age.",
-            "critical_success": "The Encore Recliner sells out in a week. Your knees and your bank are both delighted.",
+            "critical_success": "The Encore Recliner, your new armchair, sells out in a week. Your knees and your bank are both delighted.",
             "success": "A tidy little line in chairs. You test every one personally.",
             "mild_success": "They sell, slowly, to people who knew you.",
             "mild_failure": "The first batch arrives with three legs.",
-            "failure": "You're left with a shed full of flat-packs.",
+            "failure": "You're left with a shed full of chairs in boxes, still in pieces.",
             "critical_failure": "One folds up with a famous reviewer in it.",
             "effects": {"money": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},

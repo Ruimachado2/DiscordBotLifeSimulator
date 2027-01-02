@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Negotiate a fee",
             "description": "Ten per cent for you.",
-            "critical_success": "You get a splendid fee and a rider including three kinds of jelly. The party is a triumph.",
+            "critical_success": "You get a splendid fee, and three kinds of jelly as you asked. The party is a triumph.",
             "success": "A tidy fee, a happy party and only one collapsed gazebo.",
             "mild_success": "You agree a small fee, and most of it survives the afternoon.",
             "mild_failure": "You agree to be paid in balloons.",
@@ -41,7 +41,7 @@ EVENT = {
             "critical_success": "The children say it's the best day of their lives, and the street talks about you fondly for weeks.",
             "success": "Forty delighted children and a slice of cake for you.",
             "mild_success": "A decent show, though the socks routine runs long.",
-            "mild_failure": "The children heckle.",
+            "mild_failure": "The children shout rude things at you.",
             "failure": "A small guest out-pranks everybody and takes your shoes.",
             "critical_failure": "The party ends in custard, and every parent looks at you.",
             "effects": {"happiness": "+M", "social": "+S"},

@@ -14,8 +14,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Mine Host",
-    "description": "The landlord is going to her sister's wedding and wants someone she can trust with the pumps for a whole weekend. She has looked at the alternatives. It's you.",
+    "title": "In Charge of the Pub",
+    "description": "The landlord is going to her sister's wedding and wants someone she can trust to run the pub for a whole weekend. She has looked at everyone else. It's you.",
     "after": [
         {
             "event": "pub_behind_the_bar",
@@ -89,7 +89,7 @@ EVENT = {
                         ]
                     },
                     "success": "The ferret you manage makes a personal appearance as ship's cat. Everyone drinks up.",
-                    "failure": "The ferret you manage was on the plank. It was a bad idea, and it has a clause about it.",
+                    "failure": "The ferret you manage was made to walk the plank. It was a bad idea, and its contract says it shouldn't have happened.",
                 },
             ],
             "description": "Pirates. Definitely pirates.",

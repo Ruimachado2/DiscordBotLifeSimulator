@@ -23,7 +23,7 @@ EVENT = {
             "mild_failure": "A dog, a sword, another dog.",
             "mild_success": "Somewhere around the giraffe you calm down.",
             "success": "You're holding a balloon swan and feel wonderful.",
-            "critical_success": "A whole balloon menagerie. You've never been so at peace.",
+            "critical_success": "A whole zoo of balloon animals. You've never been so at peace.",
             "difficulty": "easy",
             "checks": {
                 "happiness": 1,
@@ -49,7 +49,7 @@ EVENT = {
             "mild_failure": "Briefly satisfying.",
             "mild_success": "The last bang takes the anger with it.",
             "success": "The clown hands you more, approvingly.",
-            "critical_success": "You both pop balloons until you're helpless with laughter.",
+            "critical_success": "You both pop balloons until you're laughing so much you can't stop.",
             "checks": {
                 "health": 1,
             },

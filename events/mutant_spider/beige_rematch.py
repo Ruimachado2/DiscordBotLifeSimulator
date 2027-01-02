@@ -11,7 +11,7 @@
 EVENT = {
     "id": "spider_beige_rematch",
     "followup_only": True,
-    "title": "The Beige Menace Returns",
+    "title": "The Beige Man Returns",
     "description": (
         "At midnight the town clock strikes thirteen. Up on the clock "
         "face, a figure in a beige cape is painting over the numbers.\n\n"
@@ -34,7 +34,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+L", "health": "-S"},
             "failure_effects": {"health": -30, "happiness": -15},
             "standing": {"critical_success": {"council": "+2"}},
-            "deadly": "Struck by the town clock's minute hand at quarter past heroics",
+            "deadly": "Hit by the big hand of the town clock while being a hero",
             "text_variants": [
                 {
                     "conditions": {
@@ -47,14 +47,14 @@ EVENT = {
                         ]
                     },
                     "success": "You stop the clock just in time. 'But I gave you a dental plan!' the Menace wails, and flees across the rooftops.",
-                    "failure": "The clock strikes and the bell knocks you flat. The Menace leans over you and says this will come up at your appraisal.",
+                    "failure": "The clock strikes and the bell knocks you flat. The Beige Man leans over you and says he will mention this at your yearly work review.",
                 }
             ],
         },
         {
             "label": "Cut the power to the clock",
             "description": "Find the fuse box. Be clever about it.",
-            "critical_success": "You flip the switch and his megaphone dies mid-boast. He climbs down in a sulk and hands himself in.",
+            "critical_success": "You turn off the power and his megaphone stops in the middle of his boasting. He climbs down, sulking, and gives himself up.",
             "success": "The clock stops dead. The Menace stamps his foot and leaves.",
             "mild_success": "The clock stops, and so do all the streetlights. Everyone gets home in the dark, but not beige.",
             "mild_failure": "You flip the wrong switch and turn on the town's Christmas lights. In June.",
@@ -84,9 +84,9 @@ EVENT = {
             "label": "Rally the town to paint it back",
             "description": "If he beiges it, you'll colour it in.",
             "critical_success": "The whole town turns out with brushes. By dawn everything is brighter than it ever was. The Menace retires in shame.",
-            "success": "A night of community painting. The town ends up happier, and quite a lot more purple.",
+            "success": "A night of painting together. The town ends up happier, and much more purple.",
             "mild_success": "People help, but it's a bit patchy. Half the high street is now orange.",
-            "mild_failure": "Only your neighbour turns up, with one tin of magnolia. That's barely better.",
+            "mild_failure": "Only your neighbour turns up, with one tin of cream paint. That is hardly any better.",
             "failure": "Nobody comes. You paint the town hall alone and fall asleep in a paint tray.",
             "critical_failure": "The Menace swaps your paint for beige. You spend all night making the town beiger.",
             "checks": {"social": 1},
@@ -112,7 +112,7 @@ EVENT = {
         {
             "label": "Stay in bed",
             "description": "Someone else can save the town this time.",
-            "critical_success": "The Menace slips on his own paint and sticks to the clock. The council find him in the morning. You slept brilliantly.",
+            "critical_success": "The Beige Man slips on his own paint and sticks to the clock. The council find him in the morning. You slept brilliantly.",
             "success": "The clock strikes fourteen and nothing happens. It was all a bluff. You had a lovely sleep.",
             "mild_success": "You sleep through it. In the morning only the town hall is beige. It suits it.",
             "mild_failure": "You wake up and your house is beige. Only your house. It feels personal.",

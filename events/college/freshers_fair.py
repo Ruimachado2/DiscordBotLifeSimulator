@@ -6,11 +6,7 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Freshers' Fair",
     "description": (
-        "The freshers' fair is a sports hall full of stalls and desperate "
-        "people with clipboards. There's the Cheese Appreciation Society, the "
-        "Competitive Napping Club and, at the very back, the Extreme Ironing "
-        "Society, who iron shirts in dangerous places.\n\n"
-        "Every stall wants your email address. One of them wants your soul."
+        "The freshers' fair (the clubs fair for new students) is a sports hall full of stalls and people with clipboards who really want you to join. There's the Cheese Appreciation Society, the Napping Club and, right at the back, the Extreme Ironing Society, who iron shirts in dangerous places.\n\nEvery stall wants your email address. One of them wants your soul."
     ),
     "options": [
         {
@@ -20,8 +16,8 @@ EVENT = {
             "success": "A crisp shirt and a breathtaking view. You've found your people.",
             "mild_success": "You iron half a sleeve before the wind takes the board. Still counts.",
             "mild_failure": "You burn your hand on the iron and drop it on a passing sheep.",
-            "failure": "The ironing board folds up with you on it and slides down the cliff a fair way.",
-            "critical_failure": "Halfway up the cliff, the iron is fine, the shirt is fine, the rope is not.",
+            "failure": "The ironing board folds up with you on it and slides a long way down the cliff.",
+            "critical_failure": "Halfway up the cliff, the iron is fine, the shirt is fine, but the rope breaks.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "fitness": "+S"},
@@ -34,7 +30,7 @@ EVENT = {
             "description": "Training starts at noon. And ends at noon too.",
             "critical_success": "You nap so beautifully that you win the national championship and feel more rested than ever.",
             "success": "Great naps, lovely people, and you're really very good at it.",
-            "mild_success": "You fall asleep, but only come third. The winner snores in harmony.",
+            "mild_success": "You fall asleep, but only come third. The winner snores like a singer.",
             "mild_failure": "You can't get to sleep under pressure. You're dropped from the first team.",
             "failure": "You oversleep and miss your first three lectures.",
             "critical_failure": "You nap through the whole first term. You wake up in January, in the library, with a beard of dust.",
@@ -53,8 +49,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You drop off at the trial as convincingly as you did to dodge that sleepover dare. The captain signs you on the spot.",
-                    "mild_success": "A decent trial nap. You were better under threat of a dare.",
+                    "success": "You fall asleep at the try-out as well as you pretended to, to escape that sleepover dare. The captain takes you at once.",
+                    "mild_success": "A good try-out nap. You were better when you were hiding from a dare.",
                     "failure": "You wake expecting a cup of water on your head, and can't settle all term. Three lectures slip by.",
                 }
             ],
@@ -66,8 +62,8 @@ EVENT = {
             "success": "A busy, brilliant term. You make loads of friends.",
             "mild_success": "You go to the first meeting of each and stay in about four.",
             "mild_failure": "Your inbox has eleven thousand emails, all with 'IMPORTANT' in the title.",
-            "failure": "The membership fees drain your loan before Halloween.",
-            "critical_failure": "You accidentally join a society that turns out to be a pyramid scheme selling scented candles.",
+            "failure": "The fees to join use up your student loan before October ends.",
+            "critical_failure": "You join a society by mistake that is really a trick to make money, selling scented candles.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "money": "-S", "stress": "+S"},
             "failure_effects": {"happiness": "-S"},

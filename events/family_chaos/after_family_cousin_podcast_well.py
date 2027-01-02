@@ -26,8 +26,8 @@ EVENT = {
     "options": [
         {
             "label": "Read the advert properly",
-            "description": "Deep-pile voice",
-            "critical_success": "Your reading is so sumptuous that rugs sell out. The fee doubles.",
+            "description": "Your best carpet voice",
+            "critical_success": "Your reading is so rich and smooth that rugs sell out. The fee doubles.",
             "success": "A smooth advert and a fair fee.",
             "mild_success": "You get through it, though you say 'underpants' for 'underlay'.",
             "mild_failure": "You can't stop giggling at 'shag pile'.",
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Let your cousin do it",
             "description": "Share the glory",
-            "critical_success": "Your cousin nails it and hugs you in front of everyone. The fee is split.",
+            "critical_success": "Your cousin does it brilliantly and hugs you in front of everyone. The fee is split.",
             "success": "A happy cousin and a decent episode.",
             "mild_success": "It's a long advert, but a sincere one.",
             "mild_failure": "Your cousin reads the terms and conditions aloud.",

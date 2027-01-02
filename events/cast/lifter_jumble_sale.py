@@ -5,7 +5,7 @@ EVENT = {
     "title": "Many Hands, Two Elbows",
     "weight": 2,
     "conditions": {"flags": ["item_gym"], "cast": {"lifter": "met"}},
-    "description": "{lifter} is running a jumble sale to mend the gym roof. She has a piano under one arm and is looking for somewhere to put it.\n\n'Muck in, pet?'",
+    "description": "{lifter} is having a jumble sale to pay to mend the gym roof. She has a piano under one arm and is looking for somewhere to put it.\n\n'Come and help, pet?'",
     "options": [
         {
             "label": "Carry furniture with her",

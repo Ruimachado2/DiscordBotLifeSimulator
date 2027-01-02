@@ -3,7 +3,7 @@
 
 EVENT = {
     "id": "ambush_bailiffs_rent",
-    "title": "Arrears at Dawn",
+    "title": "Unpaid Bills at Dawn",
     "description": (
         "AMBUSH. 6:04 in the morning. Two bailiffs in hi-vis jackets stand on your "
         "doorstep with a clipboard. One of them is holding the pile of letters you "
@@ -24,12 +24,12 @@ EVENT = {
     "options": [
         {
             "label": "Pay what you can",
-            "description": "It's a lot. It has a schedule and a stern little graph.",
+            "description": "It's a lot. It has a payment plan and a serious little graph.",
             "critical_success": "You pay, and they admit they've seen far worse. They tear up the late fee and shake your hand. The case is closed.",
-            "success": "You pay the arrears and sign nine forms. The case is closed.",
+            "success": "You pay what you owe and sign nine forms. The case is closed.",
             "mild_success": "You pay most of it, and they take the telly as a deposit. The case is closed.",
             "mild_failure": "You pay, but there's a 'doorstep visit fee' on top. At least the case is closed.",
-            "failure": "You pay the arrears, the fee and the cost of the clipboard. The case is closed.",
+            "failure": "You pay what you owe, the fee and the price of the clipboard. The case is closed.",
             "critical_failure": "You pay, and they take the sofa 'for the paperwork'. The case is closed. So is your living room.",
             "difficulty": "easy",
             "checks": {"intelligence": 1},
@@ -74,12 +74,12 @@ EVENT = {
         },
         {
             "label": "Hide in the airing cupboard",
-            "description": "They can't repossess what they can't see.",
-            "critical_success": "They search every room except one. They leave, baffled. They'll be back.",
+            "description": "They can't take away what they can't see.",
+            "critical_success": "They search every room except one. They leave, confused. They'll be back.",
             "success": "You hold your breath among the towels for twenty minutes. They go. They'll be back.",
             "mild_success": "One of them sees your sock, but it's nearly lunch. They go. They'll be back.",
             "mild_failure": "They take the telly while you hide. You hear it go.",
-            "failure": "You sneeze. They fine you for the arrears and for 'hiding from officials'.",
+            "failure": "You sneeze. They fine you for the unpaid bills and for 'hiding from officials'.",
             "critical_failure": "The door sticks. The fire brigade is called. The fire brigade also fines you.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S"},
@@ -87,13 +87,13 @@ EVENT = {
         },
         {
             "label": "Let Pib get the door",
-            "description": "He's been longing for visitors.",
+            "description": "He's been really wanting visitors.",
             "critical_failure": "Pib tells the tallest bailiff where you keep everything, then offers to hold the clipboard while they look.",
             "failure": "Pib invites the tallest bailiff in for tea and shows them your bedroom. They'll be back, and they know the way.",
             "mild_failure": "Pib puts the kettle on. The tallest bailiff stays for three hours and leaves a note of what's still owing.",
             "mild_success": "Pib talks so long about his mum that the tallest bailiff gives up, just to get away. You're no longer wanted.",
             "success": "Pib serves tea so dreadful that the tallest bailiff signs anything to be excused from a second cup. You're no longer wanted.",
-            "critical_success": "Pib and the tallest bailiff get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "critical_success": "Pib and the tallest bailiff get on very well and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
             "conditions": {
                 "flags": ["demon_haunting"],
             },
@@ -113,12 +113,12 @@ EVENT = {
         },
         {
             "label": "Make a getaway in the car",
-            "description": "Keys, coat, go. It only buys time.",
+            "description": "Keys, coat, go. It won't stop them for long.",
             "critical_failure": "You reverse into the bailiffs and then into your own gatepost.",
             "failure": "It won't start. The bailiffs helpfully wait, then surround you.",
             "mild_failure": "You get to the end of the road and meet the bailiffs coming the other way.",
             "mild_success": "You get away, the long way round, with the handbrake on.",
-            "success": "You sweep off round the corner while the bailiffs are still finding their glasses.",
+            "success": "You drive off round the corner while the bailiffs are still looking for their glasses.",
             "critical_success": "A getaway so smooth that you stop for chips on the way. You've never felt so alive.",
             "conditions": {
                 "flags": ["item_car"],

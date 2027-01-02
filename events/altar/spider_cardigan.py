@@ -33,7 +33,7 @@ EVENT = {
         },
         {
             "label": "Wear it at home only",
-            "description": "For best. For very private best.",
+            "description": "Only for special times. Very private ones.",
             "critical_success": "It's the warmest thing ever made. You sleep in it, and wake up healthier than you have in weeks.",
             "success": "You spend the evening in it with a cup of tea. An aunt does up the top button.",
             "mild_success": "Cosy, if a bit fidgety.",
@@ -62,7 +62,7 @@ EVENT = {
             "label": "Lay it on Grizelda's altar",
             "description": "She must get cold, being stone.",
             "critical_success": "She puts it on. She actually puts it on. She is so pleased she pretends to be furious for a full hour.",
-            "success": "The cardigan is gone by morning, and the statue looks smug and snug.",
+            "success": "The cardigan is gone by morning, and the statue looks warm and pleased with itself.",
             "mild_success": "She takes it, and complains about the colour.",
             "mild_failure": "It doesn't fit over her folded arms, and she won't unfold them.",
             "failure": "'Secondhand?' says a voice. The cardigan comes back inside out.",

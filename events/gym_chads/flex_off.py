@@ -4,20 +4,18 @@ EVENT = {
     "id": "gym_chads_flex_off",
     "title": "The Annual Friendly Flex-Off",
     "description": (
-        "A clipboard is thrust under your nose by Tiny Desmond, who is wearing a sash. "
-        'It says "GYM FLEX-OFF: ALL WELCOME (ESPECIALLY YOU)".\n\n'
-        "There is a stage, a panel of judges, and a trophy shaped like a very proud biceps."
+        'Tiny Desmond, who is wearing a sash, pushes a clipboard under your nose. It says "GYM FLEX-OFF: ALL WELCOME (ESPECIALLY YOU)".\n\nThere is a stage, a panel of judges, and a trophy shaped like a very proud biceps.'
     ),
     "conditions": {"flags": ["item_gym"], "fitness": {"min": 40}, "rep": {"gym_chads": {"min": 1}}},
     "weight": 1.5,
     "options": [
         {
             "label": "Enter the flex-off",
-            "description": "Strut your stuff.",
-            "critical_success": "You win by a landslide. The trophy is huge, the crowd goes wild, and Bernadette pins a ribbon on you with watery eyes. They put your photo on the wall, next to the saints.",
+            "description": "Show off your muscles.",
+            "critical_success": "You win by a very long way. The trophy is huge, the crowd goes wild, and Bernadette pins a ribbon on you with watery eyes. They put your photo on the wall, next to the saints.",
             "success": "You come second, and the winner hugs you and says it should have been you. The trophy is shared, and so are the tears.",
-            "mild_success": "You come mid-table, to a warm round of applause. A chad gives you a participation sash that says 'GOOD EFFORT'.",
-            "mild_failure": "You pose, but the judges are distracted by Winston, who's having a moment. You come fifth, of five.",
+            "mild_success": "You come in the middle, to a warm round of applause. A chad gives you a sash for taking part that says 'GOOD EFFORT'.",
+            "mild_failure": "You pose, but the judges are busy with Winston, who's started crying. You come fifth, of five.",
             "failure": "You strain something mid-pose and exit the stage walking like a flamingo. They give you a standing ovation anyway.",
             "critical_failure": "You flex so hard that your shirt splits and the crowd gasps. Winston throws his own over you and carries you off like a hero.",
             "checks": {"fitness": 1, "social": 1},
@@ -56,7 +54,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Your time in the dolphin suit taught you to caper. You cheer so warmly that several contestants cry.",
+                    "success": "Your time in the dolphin suit taught you to dance around. You cheer so warmly that several contestants cry.",
                     "failure": "You do your dolphin routine without the dolphin, and your pom-pom hits a judge in the eye.",
                 },
             ],
@@ -64,7 +62,7 @@ EVENT = {
         {
             "label": "Just watch from the back",
             "description": "With a flapjack, naturally.",
-            "critical_success": "You watch quietly and a chad leaves the stage mid-pose to give you a flower. You've never felt so seen.",
+            "critical_success": "You watch quietly and a chad leaves the stage mid-pose to give you a flower. You've never felt so special.",
             "success": "A lovely afternoon. The chads wave at you from the stage between poses.",
             "mild_success": "You watch, and eat three flapjacks. It's a good show, in a damp sort of way.",
             "mild_failure": "You sit in the front row by mistake and get oiled by accident.",

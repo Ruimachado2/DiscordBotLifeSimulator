@@ -11,22 +11,18 @@ EVENT = {
     "weight": 2,
     "title": "The Dog Next Door",
     "description": (
-        "The man next door's knee is playing up, and his dog, a scruffy "
-        "terrier called Biscuit, hasn't had a proper walk in days. He "
-        "asks if you'd mind. Biscuit is already holding "
-        "the lead in his mouth.\n\n"
-        "Biscuit's tail is going like a windscreen wiper."
+        "The man next door's knee is hurting again, and his dog, a scruffy terrier called Biscuit, hasn't had a proper walk in days. He asks if you'd mind. Biscuit is already holding the lead in his mouth.\n\nBiscuit's tail is going like a windscreen wiper."
     ),
     "options": [
         {
             "label": "Take Biscuit to the park",
             "description": "A proper walk. Ball and everything.",
             "critical_success": "Biscuit finds the best stick in the park, makes friends with every dog there, and introduces you to their owners. You come home muddy, smiling, and asked to walk him every Sunday.",
-            "success": "An hour in the fresh air with a dog who thinks you're the best thing ever. It's hard to stay grey around Biscuit.",
+            "success": "An hour in the fresh air with a dog who thinks you're the best thing ever. It's hard to stay sad around Biscuit.",
             "mild_success": "Just round the park and back, but Biscuit is delighted, and the cold air clears your head a bit.",
             "mild_failure": "Biscuit pulls the whole way and you're worn out by the gate. You head back early, tired.",
-            "failure": "It's too much today. You do the walk, but it feels like wading through treacle.",
-            "critical_failure": "Biscuit spots a squirrel and you spot the duck pond, from the inside. You squelch home, and Biscuit has never been happier.",
+            "failure": "It's too much today. You do the walk, but it feels like walking through thick mud.",
+            "critical_failure": "Biscuit spots a squirrel and you spot the duck pond, from the inside. You walk home dripping, and Biscuit has never been happier.",
             "checks": {"health": 1},
             "effects": {"fitness": "+S", "happiness": "+M", "stress": "-S"},
             "sets": {"gloom": "-3"},
@@ -38,9 +34,9 @@ EVENT = {
                             {"event": "rebel_dog_lawyer", "option": "let_biscuit_lead_the_case"}
                         ]
                     },
-                    "success": "He's the spit of the Biscuit who once defended you at the kitchen table. An hour with him, and it's hard to stay grey.",
+                    "success": "He looks just like the Biscuit who once defended you at the kitchen table. An hour with him, and it's hard to stay sad.",
                     "mild_success": "You keep expecting him to produce a tiny tie. It's nearly enough to make you smile.",
-                    "failure": "He has your old lawyer's eyes, and today even that is heavy. It feels like wading through treacle.",
+                    "failure": "He has your old lawyer's eyes, and today even that is heavy. It feels like walking through thick mud.",
                 }
             ],
         },
@@ -60,7 +56,8 @@ EVENT = {
             "failure_effects": {"happiness": "-XS"},
         },
         {
-            "label": "Stay for a cuppa with the neighbour",
+            "label": "Stay for tea with the neighbour",
+            "key": "stay_for_a_cuppa_with_the_neighbour",
             "description": "He looks like he could use the company too.",
             "critical_success": "You drop Biscuit back and stay for tea, then for his old holiday photos, then for a long, honest talk. Turns out he's had a hard year too. You promise to check in on each other.",
             "success": "Tea, ginger biscuits and stories about his time in the merchant navy. You leave feeling a little less alone.",

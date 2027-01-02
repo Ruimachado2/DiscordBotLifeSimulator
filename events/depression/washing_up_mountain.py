@@ -11,21 +11,18 @@ EVENT = {
     "weight": 2,
     "title": "The Washing-Up Mountain",
     "description": (
-        "The sink has been full for a while. Then the worktop. Now "
-        "you're eating cereal out of a measuring jug, with a fork, "
-        "because it's the last clean thing in the house.\n\n"
-        "The mountain looms."
+        "The sink has been full for a while. Then the worktop. Now you're eating cereal out of a measuring jug, with a fork, because it's the last clean thing in the house.\n\nThe pile of washing-up is huge."
     ),
     "options": [
         {
             "label": "Wash just five things",
             "description": "Not all of it. Five. Then stop.",
             "critical_success": "Five turns into ten, ten turns into the lot, and somewhere in there you start singing along to the radio. You eat dinner off a real plate.",
-            "success": "Five things, washed and dried. A bowl, a spoon, two mugs and a plate. Tonight you eat like a person.",
-            "mild_success": "You do three, which is more than none. The measuring jug gets the night off.",
+            "success": "Five things, washed and dried. A bowl, a spoon, two mugs and a plate. Tonight you eat properly.",
+            "mild_success": "You do three, which is more than none. You don't need the measuring jug tonight.",
             "mild_failure": "You run the water, then stand looking at it until it goes cold. Maybe tomorrow.",
-            "failure": "The first pan has a crust you can't shift, and it takes the fight out of you.",
-            "critical_failure": "You reach into the sink and find a mug that has grown a beard. You leave the kitchen and shut the door.",
+            "failure": "The first pan is covered in burnt food you can't scrub off, and you give up.",
+            "critical_failure": "You reach into the sink and find a mug with so much mould that it has a beard. You leave the kitchen and shut the door.",
             "difficulty": "easy",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
@@ -37,9 +34,9 @@ EVENT = {
             "description": "Headphones in, sleeves up, no thinking.",
             "critical_success": "Two hours, one podcast about medieval cheese, and a kitchen that sparkles. You stand in the doorway admiring it like a painting.",
             "success": "It takes all evening, but it's done. The kitchen's yours again, and you learned a lot about shipwrecks.",
-            "mild_success": "You get through most of it before the podcast ends. The pans can soak.",
+            "mild_success": "You get through most of it before the podcast ends. You leave the pans to soak.",
             "mild_failure": "You get halfway, then the podcast gets sad and so do you. The other half can wait.",
-            "failure": "You start strong but run out of steam, and the half-done pile feels worse than the full one.",
+            "failure": "You start well but soon get tired, and the half-done pile feels worse than the full one.",
             "critical_failure": "You do the lot, then knock the drying rack over. Everything you washed is now on the floor, in pieces.",
             "difficulty": "hard",
             "checks": {"health": 1, "stress": -1},
@@ -57,7 +54,7 @@ EVENT = {
             "mild_success": "They can't come round, but they stay on the phone while you wash up. It's easier with a voice in the room.",
             "mild_failure": "You send the message, then delete it before they read it. It felt too silly to ask.",
             "failure": "They're busy tonight. It's not personal, but it feels it.",
-            "critical_failure": "They come round, see the kitchen, and open the back door 'for some air'. You both pretend that's not why.",
+            "critical_failure": "They come round, see the kitchen, and open the back door 'for some air'. You both pretend it's not the smell.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"gloom": "-3"},
@@ -66,14 +63,14 @@ EVENT = {
                 {
                     "conditions": {"partner": ["dating", "married"]},
                     "success": "{partner} dries, you wash, and you talk about nothing much. It's done before you notice.",
-                    "mild_success": "{partner} comes and sits on the side, mostly eating biscuits. It helps anyway.",
+                    "mild_success": "{partner} comes and sits on the worktop, mostly eating biscuits. It helps anyway.",
                     "failure": "{partner} is busy tonight. It's not personal, but it feels it.",
                 }
             ],
         },
         {
             "label": "Paper plates for a week",
-            "description": "A tactical retreat. The mountain can wait.",
+            "description": "Give up for now. The washing-up can wait.",
             "critical_success": "Paper plates, no guilt, and a week off from the sink. By Friday you feel rested enough to tackle it, and you do.",
             "success": "You stop looking at the sink and eat off paper plates. One less thing to worry about.",
             "mild_success": "It's not a fix, but it's a bit less to think about.",

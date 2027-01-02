@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The School Trip to the Cheese Factory",
     "description": (
-        "The Year 11 trip is to a cheese factory in a damp valley. The guide "
-        "is a man called Clive who talks about curds the way other people "
-        "talk about the moon landings.\n\n"
-        "There is a viewing platform over the great vat. There is a sign "
-        "that says 'DO NOT LEAN'. The railing is quite low."
+        "The Year 11 trip is to a cheese factory in a damp valley. The guide is a man called Clive who talks about lumps of cheese the way other people talk about the first man on the moon.\n\nThere is a viewing platform over the great vat, a huge tank of cheese. There is a sign that says 'DO NOT LEAN'. The railing is quite low."
     ),
     "options": [
         {
@@ -20,7 +16,7 @@ EVENT = {
             "mild_success": "You see the vat, and the vat sees you. It's oddly moving.",
             "mild_failure": "Your phone falls in. It's part of a cheddar now. It will be sold in Leeds.",
             "failure": "You slip and end up waist-deep in warm whey. The coach home is very quiet.",
-            "critical_failure": "You lean too far. The vat welcomes you. You become a very small part of a very large cheese.",
+            "critical_failure": "You lean too far and fall into the vat. You become a very small part of a very large cheese.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
@@ -63,7 +59,7 @@ EVENT = {
             "critical_success": "You eat every sample and feel incredible. You've developed a cheese immunity. You fear nothing.",
             "success": "A beautiful hour of free cheese. You sleep the whole way home, smiling.",
             "mild_success": "Lovely cheese, then terrible dreams about cheese.",
-            "mild_failure": "You eat a blue one that Clive warns was 'not for beginners'. The coach stops three times.",
+            "mild_failure": "You eat a blue cheese that Clive warns was 'not for beginners'. The coach stops three times.",
             "failure": "You are banned from the factory, the valley and possibly dairy.",
             "critical_failure": "You eat the display cheese, which was made of wax in 1962. Clive calls an ambulance.",
             "checks": {"health": 1},

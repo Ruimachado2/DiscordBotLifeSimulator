@@ -26,7 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Have the rails fitted",
-            "description": "Sensible, if beige.",
+            "description": "Sensible, but boring.",
             "critical_success": "The rails are superb and the fitter won't take a penny for such a polite customer.",
             "success": "Up they go. You feel much steadier.",
             "mild_success": "They help, although one is at head height.",
@@ -62,9 +62,9 @@ EVENT = {
             "critical_success": "You do a little dance to prove it, and they leave convinced and impressed.",
             "success": "They take your word for it.",
             "mild_success": "They leave, but the catalogue stays.",
-            "mild_failure": "They set up a rota to check on you.",
-            "failure": "Your knee gives you away halfway to the door.",
-            "critical_failure": "You show off and end up studying the ceiling again, with an audience.",
+            "mild_failure": "They make a list to take turns checking on you.",
+            "failure": "Your knee gives way halfway to the door, and they see.",
+            "critical_failure": "You show off and end up flat on your back again, with people watching.",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"health": 1},

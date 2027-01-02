@@ -40,7 +40,7 @@ EVENT = {
         },
         {
             "label": "Teach him to roll over",
-            "description": "Show the neighbour something.",
+            "description": "Show the neighbour a new trick.",
             "critical_success": "He learns six tricks and the neighbour weeps with pride.",
             "success": "He rolls over, with flair.",
             "mild_success": "He lies down, which is nearly it.",
@@ -71,7 +71,7 @@ EVENT = {
         },
         {
             "label": "Nap together on the sofa",
-            "description": "A professional service.",
+            "description": "Looking after a dog is a serious job.",
             "critical_success": "A perfect afternoon, and you find the neighbour has left a thank-you note with cash in it.",
             "success": "Warm, peaceful and snoring.",
             "mild_success": "He takes three quarters of the sofa.",

@@ -37,7 +37,7 @@ EVENT = {
             "description": "Low maintenance.",
             "critical_success": "It is the best-behaved thing in the house and never asks for anything.",
             "success": "It lives in a matchbox and you're both content.",
-            "mild_success": "It's happy, though it moults, which raises questions.",
+            "mild_success": "It's happy, though it drops hairs, which raises questions.",
             "mild_failure": "It gets into the butter.",
             "failure": "It multiplies.",
             "critical_failure": "It turns up on your school photo, on your top lip.",

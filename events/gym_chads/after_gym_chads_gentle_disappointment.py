@@ -24,12 +24,12 @@ EVENT = {
     "options": [
         {
             "label": "Let them do your chores",
-            "description": "Free up that diary",
+            "description": "Make some free time",
             "critical_success": "Your house has never been so clean. They even find loose change down the sofa and hand it over.",
             "success": "They wash, sweep and fold. You put your feet up.",
             "mild_success": "Everything's done, though your socks are now rolled into tiny dumbbells.",
             "mild_failure": "They ask what to do next every four minutes.",
-            "failure": "They vacuum with such feeling that the vacuum gives up.",
+            "failure": "They vacuum so hard that the vacuum cleaner gives up.",
             "critical_failure": "They lift the sofa to sweep under it and put it through the window.",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -38,10 +38,10 @@ EVENT = {
         },
         {
             "label": "Promise to come on Fridays",
-            "description": "One day, carved in stone",
+            "description": "One day, never to be changed",
             "critical_success": "They're overjoyed. Fridays become the best part of your week, and you're never stronger.",
             "success": "A firm promise and a gentle handshake.",
-            "mild_success": "They accept Fridays, and also pencil in Saturdays.",
+            "mild_success": "They accept Fridays, and quietly add Saturdays too.",
             "mild_failure": "They want it in writing, with a witness.",
             "failure": "You say the wrong day and they make the sad faces again.",
             "critical_failure": "You promise, then yawn. Winston takes the yawn very personally.",

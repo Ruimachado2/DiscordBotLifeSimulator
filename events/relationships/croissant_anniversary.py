@@ -50,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Bake one at home",
-            "description": "How hard can lamination be?",
+            "description": "How hard can all those thin layers be?",
             "critical_success": "Eighty layers, golden and perfect. {partner} goes very quiet and then very affectionate.",
             "success": "It's more of a bun, but {partner} eats every crumb.",
             "mild_success": "It's edible, in the middle.",
@@ -63,7 +63,7 @@ EVENT = {
         },
         {
             "label": "Recreate the first meeting",
-            "description": "You remember exactly how it went. So do they. Differently.",
+            "description": "You remember exactly how it went. So do they, but differently.",
             "critical_success": "You act out the whole thing in the shop. The staff join in. Someone films it and cries.",
             "success": "You each get half of it wrong and agree the new version is better.",
             "mild_success": "It's sweet, until you argue about who had the tongs.",
@@ -81,7 +81,7 @@ EVENT = {
             "success": "A lazy, lovely morning.",
             "mild_success": "The toast is cold but the company is warm.",
             "mild_failure": "{partner} says toast is fine in a voice that means croissant.",
-            "failure": "The crumbs are everywhere. {partner} blames the sentiment.",
+            "failure": "The crumbs are everywhere. {partner} says that's what you get for being romantic.",
             "critical_failure": "The delivery brings one croissant, for next door.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},

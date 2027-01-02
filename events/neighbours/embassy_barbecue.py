@@ -24,12 +24,12 @@ EVENT = {
     "options": [
         {
             "label": "Attend in your smartest things",
-            "description": "Diplomacy.",
+            "description": "Best behaviour.",
             "critical_failure": "You eat the centrepiece. It was the Ambassador's aunt's hat, and she was under it.",
             "failure": "You use the wrong tongs, which on Grzlx is a serious matter.",
             "mild_failure": "You spend the evening explaining what coleslaw is for.",
             "mild_success": "Good sausages, polite talk, home by ten.",
-            "success": "You're the hit of the evening and Znarf introduces you to everyone, twice.",
+            "success": "Everyone loves you and Znarf introduces you to everyone, twice.",
             "critical_success": "You're given a medal, a doggy bag and a small, discreet bag of space coins.",
             "checks": {
                 "social": 1,
@@ -46,9 +46,9 @@ EVENT = {
             "label": "Take sausages out to the pavement",
             "description": "They're your neighbours too.",
             "critical_failure": "Mr Pemberton takes it as taunting and hurls a sausage back through the Embassy window.",
-            "failure": "Nobody will take one. You eat eleven and lie down.",
+            "failure": "Nobody will take one. You eat eleven and have to lie down.",
             "mild_failure": "A few hands reach out when they think nobody's looking.",
-            "mild_success": "The street eats, grudgingly, and unfolds one arm each.",
+            "mild_success": "The people in the street eat, not very happily, and each one uncrosses one arm.",
             "success": "By nightfall half of Cherry Close is in the Embassy garden, and they're talking.",
             "critical_success": "Mr Pemberton and the Ambassador swap hats. The street has not been this friendly in years.",
             "checks": {
@@ -66,7 +66,7 @@ EVENT = {
         {
             "label": "Stay in with the curtains shut",
             "description": "Not your sort of thing now.",
-            "critical_failure": "A diplomatic beam fetches you, in your pants, to make a toast.",
+            "critical_failure": "A beam of light from the Embassy pulls you over there, in your pants, to make a speech.",
             "failure": "The smell gets in anyway and you have crackers for tea.",
             "mild_failure": "You peek. Somebody waves. You drop to the floor.",
             "mild_success": "A quiet night. They leave a foil parcel on the step.",

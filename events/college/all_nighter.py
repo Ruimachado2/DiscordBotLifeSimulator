@@ -6,22 +6,19 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The All-Nighter",
     "description": (
-        "Your essay is due at nine in the morning. It is currently eleven at "
-        "night. You have written your name, the title and, for some reason, "
-        "the word 'badger'.\n\n"
-        "On the desk: a lamp, a laptop and a crate of supermarket energy "
-        "drinks called THUNDERSLURP. The can says 'not for humans'."
+        "Your essay is due at nine in the morning. It is now eleven at night. You have written your name, the title and, for some reason, the word 'badger'.\n\nOn the desk: a lamp, a laptop and a box of supermarket energy drinks called THUNDERSLURP. The can says 'not for humans'."
     ),
     "options": [
         {
-            "label": "Drink the whole crate",
+            "label": "Drink the whole box",
+            "key": "drink_the_whole_crate",
             "description": "Become the essay.",
             "critical_success": "You see through time. The essay writes itself in an hour. It's a masterpiece. You can taste colours now, which is a bonus.",
             "success": "Five thousand words by dawn. Some of them are excellent. You don't blink until Thursday.",
             "mild_success": "You finish, but every sentence ends with an exclamation mark!",
             "mild_failure": "You vibrate so fast you can't type. The essay is just 'badger' four hundred times.",
-            "failure": "Your heart does a drum solo. You hand in the essay from a hospital bed.",
-            "critical_failure": "On can eleven, you vibrate gently out of this dimension. Your essay is handed in for you, a week late, by a confused version of you from elsewhere.",
+            "failure": "Your heart beats wildly. You hand in the essay from a hospital bed.",
+            "critical_failure": "On can eleven, you shake so much that you gently leave this world and go to another. A week late, a confused copy of you from somewhere else hands in your essay for you.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "academics": "+M", "happiness": "+M", "stress": "+M"},
@@ -57,7 +54,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "admin_badger_driving_examiner"}]},
-                    "success": "You write from experience: three of them, one mac, your driving test. The lecturer calls it 'harrowing primary research'.",
+                    "success": "You write from your own life: three badgers, one raincoat, your driving test. The lecturer calls it upsetting but very real research.",
                     "failure": "You describe the examiner in detail. The lecturer, who failed their own test that way, fails you out of spite.",
                     "mild_success": "The badger in the passenger seat gets you a bare pass.",
                 },

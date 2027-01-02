@@ -5,21 +5,19 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "max_age": 40,
     "conditions": {"experiences": ["degree"], "flags": ["-graduate_offer_seen"]},
-    "title": "The Graduate Scheme",
+    "title": "The Job for Graduates",
     "description": (
-        "An envelope with a gold crest arrives. Inside is a thick, cream-coloured letter "
-        "from Pemberton, Pemberton & Gently, who 'actively seek people with a degree, "
-        "a pulse and a good firm handshake'.\n\n"
-        "They would like to meet you. They say it twice."
+        "An envelope with a gold badge on it arrives. Inside is a thick, cream-coloured letter from a company called Pemberton, Pemberton & Gently, who are 'looking for people with a degree, a pulse and a good firm handshake'.\n\nThey would like to meet you. They say it twice."
     ),
     "options": [
         {
-            "label": "Take the graduate scheme",
-            "description": "Two years of rotations, a lanyard and a free mug.",
+            "label": "Take the training job",
+            "key": "take_the_graduate_scheme",
+            "description": "Two years trying different teams, a name badge and a free mug.",
             "critical_success": "You start on a good salary, the mug is lovely and your first manager is a person who has read your whole CV.",
-            "success": "You start on a decent salary, two rotations and a lanyard of your own.",
-            "mild_success": "The pay is fine, the rotations are boring and the mug has a chip. It's a start.",
-            "mild_failure": "They say they might offer you a trial one day. They post you a lanyard that says 'PROVISIONAL'.",
+            "success": "You start on a good enough salary, work in two teams and get your own name badge.",
+            "mild_success": "The pay is fine, the work is boring and the mug has a chip. It's a start.",
+            "mild_failure": "They say they might offer you a trial one day. They post you a name badge that says 'NOT SURE YET'.",
             "failure": "They say they'd love to, then they say they'd love to later, then they stop replying.",
             "critical_failure": "You turn up on the wrong day, in the wrong building, with the wrong shoes. They remember.",
             "checks": {"intelligence": 1, "social": 1},
@@ -30,18 +28,19 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "college_reply_all_lecturer"}]},
-                    "success": "Your interviewer is a Pemberton, and has heard about 'the sedative with a lanyard'. He hates his cousin. You're hired.",
+                    "success": "Your interviewer is a Pemberton, and has heard about 'the sedative with a lanyard' (someone so dull they send people to sleep). He hates his cousin. You're hired.",
                     "failure": "Your interviewer is a Pemberton, and the family has all read your email. They stop replying.",
                 },
             ],
         },
         {
-            "label": "Negotiate for more",
+            "label": "Ask for more",
+            "key": "negotiate_for_more",
             "description": "You have a degree. You know your worth.",
             "critical_success": "They agree to everything: more money, a parking space and a title with the word 'Head' in it.",
             "success": "They grumble, but they raise the offer. You have one very good week.",
             "mild_success": "They add a small amount and a second mug.",
-            "mild_failure": "They say they'll think about it, and put you on a very slow list.",
+            "mild_failure": "They say they'll think about it, and make you wait a very long time.",
             "failure": "They withdraw the offer on the grounds that you 'seem expensive'.",
             "critical_failure": "You ask for double. They call security, although you were already leaving.",
             "checks": {"social": 1, "intelligence": 1},

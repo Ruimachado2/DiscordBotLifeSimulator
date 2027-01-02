@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Start something on the quiet",
             "description": "What they don't know...",
-            "critical_success": "Vimsy brings a second casserole, strictly off the books.",
+            "critical_success": "Vimsy brings a second casserole, completely secretly.",
             "success": "You meet behind the bins, among soft green lights.",
             "mild_success": "It's secret, apart from the glow.",
             "mild_failure": "Vimsy wants it in writing.",

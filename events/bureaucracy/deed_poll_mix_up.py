@@ -9,11 +9,7 @@ EVENT = {
     "id": "admin_deed_poll_mix_up",
     "title": "The Deed Poll Mix-Up",
     "description": (
-        "You changed your name by deed poll, just a small tweak. The new "
-        "certificate arrives, and the clerk has typed 'Gerald Pennyfeather "
-        "the Third' on every line.\n\n"
-        "The bank, the doctor and the dentist have already updated their "
-        "records. They are very warm about it. Nobody will say why."
+        "You officially changed your name, just a small tweak. The new certificate arrives, and the clerk has typed 'Gerald Pennyfeather the Third' on every line.\n\nThe bank, the doctor and the dentist have already updated their records. They are very warm about it. Nobody will say why."
     ),
     "options": [
         {
@@ -32,7 +28,7 @@ EVENT = {
         },
         {
             "label": "Embrace being Gerald",
-            "description": "It does have a ring to it.",
+            "description": "It does sound rather nice.",
             "critical_success": "Gerald is a hit. The neighbourhood throws you a welcome party, and the bank sends flowers.",
             "success": "People hold doors open for you. A man at the post office salutes. You start to enjoy it.",
             "mild_success": "You are quite happy as Gerald, though people keep asking about the Second.",
@@ -47,7 +43,7 @@ EVENT = {
         {
             "label": "Ask the doctor to sort it",
             "description": "They have the records.",
-            "critical_success": "The doctor sorts it with a single call, and a check-up where she says you are in rude health.",
+            "critical_success": "The doctor sorts it with a single call, and a check-up where she says you are very healthy.",
             "success": "The surgery fixes your file and offers you a boiled sweet.",
             "mild_success": "The doctor fixes some of it and hands you a leaflet about 'name wellbeing'.",
             "mild_failure": "The doctor is very sympathetic but cannot touch the form.",
@@ -65,7 +61,7 @@ EVENT = {
             "mild_success": "The mix-up lingers and you receive a gift basket meant for a Gerald.",
             "mild_failure": "The dentist keeps calling you Gerald and you get used to it.",
             "failure": "A parcel for Gerald arrives and refuses to leave without signature.",
-            "critical_failure": "You are called up for jury service, as Gerald. The summons is eleven pages long.",
+            "critical_failure": "You are called up for jury service, as Gerald. The letter is eleven pages long.",
             "checks": {"stress": -1},
             "effects": {"stress": "+XS", "happiness": "+XS"},
             "failure_effects": {"stress": "+S"},

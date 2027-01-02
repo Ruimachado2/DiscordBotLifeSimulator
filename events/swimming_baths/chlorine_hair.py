@@ -18,7 +18,8 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Own it",
+            "label": "Be proud of it",
+            "key": "own_it",
             "description": "Green is in.",
             "critical_success": "By the weekend half the town has copied it. You're a style leader.",
             "success": "People love it. You keep catching yourself admiring you.",
@@ -54,7 +55,7 @@ EVENT = {
             "mild_success": "Mostly gone, apart from a mossy tuft.",
             "mild_failure": "Now it's green and sticky.",
             "failure": "It turns a brownish colour with no name.",
-            "critical_failure": "Green, red and permanent: you're a walking festive decoration.",
+            "critical_failure": "Green, red and permanent: you look like a walking Christmas decoration.",
             "checks": {
                 "intelligence": 1,
             },

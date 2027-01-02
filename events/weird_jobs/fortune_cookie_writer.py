@@ -20,18 +20,14 @@ EVENT = {
         {
             "label": "Write genuinely wise fortunes",
             "description": "Pour your soul into tiny paper strips.",
-            "critical_success": "Your fortunes are so wise a monastery orders ten thousand cookies for meditation. 'Your keys are in your other coat' becomes a national motto.",
+            "critical_success": "Your fortunes are so wise that a monastery orders ten thousand cookies to think about quietly. 'Your keys are in your other coat' becomes a national saying.",
             "success": (
-                "Your fortunes are so profound that people start framing "
-                "them. A philosophy professor cites 'You will find what you "
-                "seek, probably under the sofa' in a lecture."
+                "Your fortunes are so deep that people start framing them. A university teacher uses 'You will find what you seek, probably under the sofa' in a lesson."
             ),
-            "mild_success": "Your fortunes are profound, but you only finish 250. Half the country gets cookies that just say 'See other cookie'.",
+            "mild_success": "Your fortunes are very deep, but you only finish 250. Half the country gets cookies that just say 'See other cookie'.",
             "mild_failure": "Your fortunes are wise, but a typo turns 'Fortune favours the bold' into 'Fortune favours the mould'. Sales of blue cheese soar.",
             "failure": (
-                "You overthink it and write 500 fortunes that all say "
-                "'Is anything truly real?' Diners nationwide have an "
-                "existential crisis over their spring rolls."
+                "You think too hard and write 500 fortunes that all say 'Is anything truly real?' People all over the country start worrying about life over their spring rolls."
             ),
             "critical_failure": "You accidentally print the same fortune 500,000 times: 'You will be disappointed by this cookie.' Every diner in the country agrees.",
             "checks": {"intelligence": 1},
@@ -42,16 +38,12 @@ EVENT = {
             "description": "'Avoid the blue van on Tuesday.'",
             "critical_success": "Every single fortune comes true, including 'A goose will apologise to you'. The government asks you for next year's weather.",
             "success": (
-                "Against all odds, your fortunes start coming true. A man "
-                "really does find a sandwich in his left shoe. You are hailed "
-                "as a prophet and get a pay rise."
+                "Nobody expects it, but your fortunes start coming true. A man really does find a sandwich in his left shoe. People say you can see the future, and you get a pay rise."
             ),
             "mild_success": "Some of your fortunes come true. The rest are about geese. People are cautiously impressed and slightly worried about geese.",
             "mild_failure": "Nothing comes true, except that one diner avoided a blue van that turned out to be an ice cream van. They write in to complain about the missed ice cream.",
             "failure": (
-                "People take them seriously. Every blue van in the country "
-                "is avoided on Tuesday. Traffic grinds to a halt. A van "
-                "drivers' association sends you a strongly worded letter."
+                "People take them seriously. Every blue van in the country is avoided on Tuesday. All the traffic stops. A club for van drivers sends you a very angry letter."
             ),
             "critical_failure": "Your fortune 'Someone will ring you at 7:14' causes three million phone calls at 7:14. The network collapses and the outage is named after you.",
             "checks": {"happiness": 1},
@@ -59,7 +51,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"cast": {"rival": "met"}},
-                    "success": "One says '{rival} will sit on a trifle on Friday'. It comes true in front of witnesses, and you are hailed as a prophet.",
+                    "success": "One says '{rival} will sit on a trifle on Friday'. It comes true with people watching, and they say you can see the future.",
                     "mild_success": "One about {rival} half comes true: it was a flan. People are cautiously impressed.",
                     "failure": "{rival} opens one that names them, and brings the whole cookie tin round to discuss it.",
                 }
@@ -68,11 +60,9 @@ EVENT = {
         {
             "label": "Copy-paste 'Help, I'm trapped'",
             "description": "Classic. Gets the job done.",
-            "critical_success": "The cookies go viral worldwide. Lucky Crunch makes you Creative Director, with a beanbag throne and Fridays off forever.",
+            "critical_success": "Everyone online shares the cookies. Lucky Crunch makes you Creative Director, with a beanbag throne and Fridays off forever.",
             "success": (
-                "Customers find it hilarious and Lucky Crunch goes viral. "
-                "Sales triple. Your boss calls you a marketing genius and "
-                "you take the rest of the week off."
+                "Customers find it hilarious and Lucky Crunch becomes famous online. Sales triple. Your boss calls you a selling genius and you take the rest of the week off."
             ),
             "mild_success": "People find it funny, but your boss makes you write 500 replies saying 'I'm fine, thanks for asking'. It takes all weekend.",
             "mild_failure": "A few diners report it, and a very patient police officer pops round to check you're all right. You are. You give them a cookie.",
@@ -81,7 +71,7 @@ EVENT = {
                 "factory to rescue you. You are found eating cookies in a "
                 "beanbag. It's very awkward for everyone."
             ),
-            "critical_failure": "An international rescue team abseils through the factory skylight, live on the news. Your neighbours see it. You have to send the rescuers a fruit basket.",
+            "critical_failure": "An international rescue team climbs down ropes through the factory roof window, live on the news. Your neighbours see it. You have to send the rescuers a fruit basket.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "money": "+XS"},
         },

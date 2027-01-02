@@ -44,12 +44,12 @@ EVENT = {
         {
             "label": "Hand them round the neighbours",
             "description": "There are far too many.",
-            "critical_success": "A street barbecue breaks out and you're the toast of it.",
+            "critical_success": "A street barbecue starts, and everybody raises a glass to you.",
             "success": "Everyone's delighted and nobody asks about the paw print.",
             "mild_success": "Two neighbours take some. One is vegetarian and says so at length.",
             "mild_failure": "Somebody asks about the paw print.",
             "failure": "A neighbour's dog gets the parcel first.",
-            "critical_failure": "The whole street thinks you poach.",
+            "critical_failure": "The whole street thinks you catch animals you shouldn't.",
             "checks": {
                 "social": 1,
             },

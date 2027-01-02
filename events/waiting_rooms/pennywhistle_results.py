@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [5, 12],
     },
     "title": "Results for Pennywhistle",
-    "description": "A letter from the surgery has come to your door, addressed to Pennywhistle. It seems that for one appointment you were very convincing.",
+    "description": "A letter from the surgery has come to your door, addressed to Pennywhistle. It seems that at one appointment people really believed you were Pennywhistle.",
     "options": [
         {
             "label": "Own up at the desk",
@@ -37,8 +37,8 @@ EVENT = {
             "label": "Deliver it to the right person",
             "description": "Detective work.",
             "critical_success": "Pennywhistle is so grateful that there's cake, and an envelope for your trouble.",
-            "success": "You find the address and drop it through. A clean conscience.",
-            "mild_success": "You drop it through a door with a very similar name.",
+            "success": "You find the address and put it through the door. You feel good about it.",
+            "mild_success": "You put it through a door with a very similar name.",
             "mild_failure": "A large dog answers and keeps the letter.",
             "failure": "Pennywhistle wants to know how you got it, in detail.",
             "critical_failure": "Pennywhistle recognises you as the impostor and chases you down the path.",

@@ -31,7 +31,7 @@ EVENT = {
         },
         {
             "label": "Send him a postcard back",
-            "description": "Two can play.",
+            "description": "You can send postcards too.",
             "critical_success": "Your postcard is read out at the village meeting and the whole village votes to send Ron home with presents.",
             "success": "Ron writes back weekly. It becomes the best bit of the family's month.",
             "mild_success": "Your card arrives upside down and Ron takes it as a secret code.",
@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "Mum says you're heartless, then asks about the free summers.",
             "mild_failure": "Mum makes you explain to Gran why her son is in France.",
             "failure": "The family votes you 'person who lost Ron'. It goes on a mug.",
-            "critical_failure": "Ron is impeached and arrives on your doorstep with nowhere to live and many views on cheese.",
+            "critical_failure": "Ron is thrown out of office and arrives on your doorstep with nowhere to live and many views on cheese.",
             "effects": {"stress": "-M"},
         },
     ],

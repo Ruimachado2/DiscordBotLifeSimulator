@@ -19,11 +19,7 @@ EVENT = {
     "place": "toadstool_dream",
     "followup_only": True,
     "description": (
-        "The sky is the colour of blackcurrant jelly and it has opinions. In a rocking chair "
-        "under it sits an enormous mushroom in half-moon glasses, knitting a scarf that goes "
-        "over the horizon.\n\n"
-        "'There you are,' she says. 'It's your Auntie Spore. You've grown. You'll be wanting "
-        "the way home, and only His Dampness, the Grand Cap, knows it.'"
+        "The sky is the colour of purple jam and it has opinions. In a rocking chair under it sits a huge mushroom wearing small reading glasses, knitting a scarf so long that it goes out of sight.\n\n'There you are,' she says. 'It's your Auntie Spore. You've grown. You'll want the way home, and only His Dampness, the Grand Cap, knows it.'"
     ),
     "options": [
         {
@@ -60,7 +56,7 @@ EVENT = {
         {
             "label": "Run for it",
             "description": "Pick a direction. Any of the nine.",
-            "critical_success": "You run so beautifully that the ground applauds, and it carries you to the river like a travelator.",
+            "critical_success": "You run so beautifully that the ground claps, and it carries you to the river like a moving walkway.",
             "success": "You sprint through a field of giant buttons and arrive, puffing, at a river.",
             "mild_success": "You run in a circle, then a slightly better circle, and find the river.",
             "mild_failure": "You run for an hour and end up in an enormous laundry basket. Its owners want a word.",

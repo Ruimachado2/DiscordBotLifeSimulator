@@ -28,7 +28,7 @@ EVENT = {
             "success": "You learn all seventeen hinges and earn a little badge.",
             "mild_success": "You pass, but only the folding half.",
             "mild_failure": "You spend the day trapped in exhibit one.",
-            "failure": "You fail the practical in front of a school trip.",
+            "failure": "You fail the test in front of a school trip.",
             "critical_failure": "The exam chair snaps shut and you are charged for repairing it.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": 20},

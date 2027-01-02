@@ -62,9 +62,9 @@ EVENT = {
         },
         {
             "label": "Send your regrets",
-            "description": "Be unavoidably elsewhere.",
-            "critical_success": "They never show up either. The clock is the only one stood up.",
-            "success": "They give up after an hour and write it off.",
+            "description": "Be very busy somewhere else.",
+            "critical_success": "They never turn up either. The only one left waiting is the clock.",
+            "success": "They give up after an hour and forget about it.",
             "mild_success": "A second letter arrives, politely.",
             "mild_failure": "They wait at your door instead.",
             "failure": "They put up posters with a surprisingly good drawing of you.",

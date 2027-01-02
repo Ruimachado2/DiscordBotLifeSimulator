@@ -9,7 +9,7 @@
 EVENT = {
     "id": "geese_founding_day",
     "title": "It's Founding Day",
-    "description": "Nobody told you it was the geese's Founding Day. The shops are shut, the high street is strewn with reeds and a procession is coming. Everybody else is holding a sprig of watercress.\n\nYou are holding nothing.",
+    "description": "Nobody told you it was the geese's Founding Day. The shops are shut, the high street is covered in reeds and a parade is coming. Everybody else is holding a sprig of watercress.\n\nYou are holding nothing.",
     "options": [
         {
             "label": "Find some watercress, fast",

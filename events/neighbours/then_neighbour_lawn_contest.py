@@ -20,8 +20,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "The Snail Payroll",
-    "description": "The snails accepted your lettuce, and business has been done. They're back this evening with **a proposal for regular work**.",
+    "title": "The Snail Workers",
+    "description": "The snails accepted your lettuce, and now you have a deal. They're back this evening with **an offer to work for you regularly**.",
     "options": [
         {
             "label": "Hire them for the windows",
@@ -54,12 +54,12 @@ EVENT = {
         },
         {
             "label": "Part on good terms",
-            "description": "Thank them and close the books",
-            "critical_success": "They leave a silver farewell message across your path, and it's so touching that you feel marvellous all day.",
-            "success": "A dignified goodbye.",
+            "description": "Thank them and say goodbye",
+            "critical_success": "They leave a silver goodbye message across your path, and it's so touching that you feel marvellous all day.",
+            "success": "A polite goodbye.",
             "mild_success": "Most of them leave.",
             "mild_failure": "They take some persuading.",
-            "failure": "They want severance lettuce.",
+            "failure": "They want a leaving payment in lettuce.",
             "critical_failure": "They go on strike on your front door.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},

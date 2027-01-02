@@ -41,7 +41,7 @@ EVENT = {
                         ]
                     },
                     "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
-                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "mild_success": "'Call that cold?' you say, like a Grey Bobble, and then find that it is.",
                     "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
                 },
                 {
@@ -51,7 +51,7 @@ EVENT = {
                         ]
                     },
                     "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
-                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "mild_success": "'Call that cold?' you say, like a Grey Bobble, and then find that it is.",
                     "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
                 },
                 {
@@ -64,7 +64,7 @@ EVENT = {
                         ]
                     },
                     "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
-                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "mild_success": "'Call that cold?' you say, like a Grey Bobble, and then find that it is.",
                     "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
                 },
             ],
@@ -87,7 +87,7 @@ EVENT = {
             "label": "Organise a team bucket day",
             "description": "Strength in numbers. And wet jumpers.",
             "critical_success": "The whole office joins in, a photo makes the local paper and your boss declares it a 'wellness event' and gives you a budget.",
-            "success": "A noisy, wet and highly happy morning. Everyone remembers the day with fondness.",
+            "success": "A noisy, wet and very happy morning. Everyone remembers the day fondly.",
             "mild_success": "A few join in, a few watch and a few film. It is a pretty good turnout.",
             "mild_failure": "Half the team forgets and the other half brings the wrong buckets. It ends with a lot of mops.",
             "failure": "A rumour starts that it is a mandatory event. HR sends an email that is, frankly, quite long.",

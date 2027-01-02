@@ -67,7 +67,7 @@ EVENT = {
         {
             "label": "Ask a librarian",
             "description": "Whisper your plight.",
-            "critical_success": "The librarian simply takes your page into a back room and returns it laminated, with a wink.",
+            "critical_success": "The librarian simply takes your page into a back room and brings it back covered in shiny plastic, with a wink.",
             "success": "Sorted in a minute, quietly.",
             "mild_success": "Sorted, after a long form.",
             "mild_failure": "You're shushed for explaining.",

@@ -77,7 +77,7 @@ EVENT = {
             "critical_success": "Brenda shouts from the pavement the whole way and you finish ahead of the carrot, the pea and two club runners.",
             "success": "Kicking for your life in a pool has done wonders on land. A strong, cheerful finish.",
             "mild_success": "You miss the water badly, but you wade on to the line.",
-            "mild_failure": "Your knees remember their formal complaint and file it again.",
+            "mild_failure": "Your knees remember how much they hate this and start complaining again.",
             "failure": "You try a high kick at kilometre two and sit down in the road.",
             "critical_failure": "Brenda appears at your side, unsatisfied, and makes you do the whole course again.",
             "conditions": {

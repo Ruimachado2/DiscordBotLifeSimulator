@@ -68,7 +68,7 @@ EVENT = {
             "mild_success": "You plan your life as far as next Thursday. It's a solid Thursday.",
             "mild_failure": "The plan is mostly arrows. They all point at the word SOUP.",
             "failure": "You write the same sentence on every napkin, smaller each time, and are asked to leave.",
-            "critical_failure": "You present your plan to the whole café, standing on a table. The table has other plans.",
+            "critical_failure": "You present your plan to the whole café, standing on a table. The table falls over.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},

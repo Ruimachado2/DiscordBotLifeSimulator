@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Lolly Legend",
-    "description": "Calling for help with your **lolly-stuck tongue** did not go quietly, and the story has grown in the telling. Now the makers of that lolly have written. They want to hear your side.",
+    "description": "Calling for help with your **lolly-stuck tongue** did not go quietly, and the story has got bigger every time it is told. Now the company that makes that lolly has written. They want to hear your side.",
     "options": [
         {
             "label": "Demand compensation",
@@ -54,7 +54,7 @@ EVENT = {
             "critical_success": "Within a week the whole thing is forgotten, and you feel marvellous.",
             "success": "The story fizzles out.",
             "mild_success": "Only one person still brings it up.",
-            "mild_failure": "Silence only makes it juicier.",
+            "mild_failure": "Saying nothing only makes people talk more.",
             "failure": "Somebody gets you a lolly-shaped cake.",
             "critical_failure": "The local paper prints 'Mystery Tongue Refuses to Comment' with your photo.",
             "effects": {"stress": "-S"},

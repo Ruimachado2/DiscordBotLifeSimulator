@@ -26,8 +26,9 @@ EVENT = {
     "description": "**The new tail you made for the haddock kite** has been admired all over the top field. A woman with a very plain pike under her arm has been waiting by the gate to ask if you do tails.",
     "options": [
         {
-            "label": "Make her a whopper",
-            "description": "Ribbons by the yard",
+            "label": "Make her a huge one",
+            "key": "make_her_a_whopper",
+            "description": "Lots and lots of ribbon",
             "critical_success": "The pike soars like nothing on earth and she presses a generous fee into your hand.",
             "success": "A handsome tail. She's thrilled.",
             "mild_success": "It flies, slightly to the left.",

@@ -10,18 +10,13 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Shed Nightclub",
     "description": (
-        "Your neighbour, a quiet retired dentist called Mr Huxley, has "
-        "turned his garden shed into a nightclub. It's called "
-        "'MOLAR'. There's a velvet rope, a bouncer (his wife) and a strobe "
-        "light made from a bike lamp.\n\n"
-        "The queue goes round the block. Mr Huxley spots you over the "
-        "fence and gives you a thumbs up."
+        "Your neighbour, a quiet retired dentist called Mr Huxley, has turned his garden shed into a nightclub. It's called 'MOLAR'. There's a red rope at the entrance, a doorman (his wife) and a flashing light made from a bike lamp.\n\nThe queue goes round the block. Mr Huxley spots you over the fence and gives you a thumbs up."
     ),
     "options": [
         {
             "label": "Join the queue",
-            "description": "Get in. Get down.",
-            "critical_success": "You're waved in as a VIP. You dance until dawn and Mr Huxley names a cocktail after you. It tastes of mouthwash.",
+            "description": "Get in and dance.",
+            "critical_success": "You're let in like a star. You dance until dawn and Mr Huxley names a drink after you. It tastes of mouthwash.",
             "success": "Best night out of your life, eight metres from home. You crawl home over the fence at 4am.",
             "mild_success": "You get in and dance a bit. It's very crowded, and smells of compost, but it's fun.",
             "mild_failure": "You're turned away for wearing trainers. They're the only shoes you own.",
@@ -33,10 +28,11 @@ EVENT = {
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
-            "label": "Stage-dive off the shed roof",
+            "label": "Jump off the shed roof into the crowd",
+            "key": "stage_dive_off_the_shed_roof",
             "description": "The crowd will catch you. Probably.",
             "critical_success": "The crowd catches you, passes you around the garden and drops you gently into a deckchair. You're a legend.",
-            "success": "You surf the crowd all the way to the bird table. Everyone cheers.",
+            "success": "The crowd carries you over their heads all the way to the bird table. Everyone cheers.",
             "mild_success": "The crowd catches most of you. Your legs land in the pond, but the rest is fine.",
             "mild_failure": "The crowd parts like the sea. You land in the strawberries.",
             "failure": "The crowd isn't looking. You land on the patio.",
@@ -45,16 +41,17 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L"},
             "failure_effects": {"health": -30},
-            "deadly": "Stage-dived off a shed into a bottomless compost heap",
+            "deadly": "Jumped off a shed stage into a compost heap with no bottom",
         },
         {
-            "label": "Become the DJ",
-            "description": "You have a playlist. It's ready.",
-            "critical_success": "Your set brings the shed to its knees. A real club offers you a weekly slot.",
+            "label": "Be the one playing music",
+            "key": "become_the_dj",
+            "description": "You have a list of songs. It's ready.",
+            "critical_success": "Your music goes down so well that a real club offers you a night every week.",
             "success": "The dance floor goes wild. Mr Huxley pays you in cash and a free check-up.",
             "mild_success": "Your set is fine. People dance, politely. Someone asks for a song you've never heard of.",
-            "mild_failure": "You play a slow song by mistake. Everyone pairs off, and you're left alone in the DJ booth.",
-            "failure": "Your playlist is mostly sea shanties. The crowd boos you off the shed.",
+            "mild_failure": "You play a slow song by mistake. Everyone finds a partner, and you're left alone with your music.",
+            "failure": "Your list is mostly sailors' songs. The crowd boos you off the shed.",
             "critical_failure": "You knock the extension lead into the pond. The shed goes dark. The pond lights up.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "social": "+M"},
@@ -67,7 +64,7 @@ EVENT = {
             "success": "A good night's sleep despite the bass. Mr Huxley leaves you a thank-you toothbrush.",
             "mild_success": "You get some sleep. You dream about molars.",
             "mild_failure": "The bass rattles your bed across the room. You wake up in the wardrobe.",
-            "failure": "You lie awake all night counting every beat. There are a lot of them.",
+            "failure": "You lie awake all night counting every thump of the music. There are a lot of them.",
             "critical_failure": "The party moves into your garden while you sleep. You wake up to a conga line in your kitchen.",
             "checks": {"stress": -1},
             "difficulty": "easy",

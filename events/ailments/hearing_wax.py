@@ -2,13 +2,14 @@
 
 EVENT = {
     "id": "ail_blocked_ear",
-    "title": "Underwater",
+    "title": "Blocked Ear",
     "description": "One ear has shut. You can hear your own chewing in tremendous detail and nothing whatsoever from the left.",
     "options": [
         {
-            "label": "Have it syringed",
-            "description": "At the surgery.",
-            "critical_success": "Out comes a plug the size of a broad bean, and you can suddenly hear money drop. You pick some up.",
+            "label": "Have it washed out",
+            "key": "have_it_syringed",
+            "description": "At the doctor's.",
+            "critical_success": "Out comes a plug of wax the size of a big bean, and you can suddenly hear money drop. You pick some up.",
             "success": "Pop. The world comes back in full colour.",
             "mild_success": "It's better, though a bit whistly.",
             "mild_failure": "They say to use drops and come back in a fortnight.",
@@ -28,7 +29,7 @@ EVENT = {
         },
         {
             "label": "Hop on one leg with your head on one side",
-            "description": "Gravity.",
+            "description": "Gravity should do it.",
             "critical_success": "Something shifts, and you discover you're remarkably good at hopping.",
             "success": "A warm trickle, then sound.",
             "mild_success": "A faint crackle of hope.",
@@ -66,11 +67,12 @@ EVENT = {
             "difficulty": "easy",
         },
         {
-            "label": "Dig about with a hairgrip",
+            "label": "Dig about with a hair clip",
+            "key": "dig_about_with_a_hairgrip",
             "description": "Against all advice.",
-            "critical_success": "By an outrageous fluke it works perfectly, and you find the hairgrip is a lucky one.",
+            "critical_success": "By very good luck it works perfectly, and you decide the hair clip is a lucky one.",
             "success": "You get away with it.",
-            "mild_success": "You scrape out a little and stop while you can.",
+            "mild_success": "You get out a little and stop while you can.",
             "mild_failure": "Ouch. No change.",
             "failure": "You push it further in.",
             "critical_failure_effects": {"health": -30},

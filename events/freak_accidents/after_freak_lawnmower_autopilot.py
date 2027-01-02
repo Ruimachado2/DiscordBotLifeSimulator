@@ -23,7 +23,7 @@ EVENT = {
     "options": [
         {
             "label": "Fight it with wellingtons",
-            "description": "Armour up.",
+            "description": "Wear something to protect your feet.",
             "critical_success": "You stride past in mighty boots and it bows its little light in defeat.",
             "success": "It bumps your boots, gives up and trundles home.",
             "mild_success": "You escape with one boot slightly shorter.",

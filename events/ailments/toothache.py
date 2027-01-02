@@ -10,7 +10,7 @@ EVENT = {
     "id": "ail_toothache",
     "title": "The Tooth",
     "weight": 3,
-    "description": "A back tooth has started to throb in time with your heartbeat. The dentist's waiting list is described as 'generous'.",
+    "description": "A back tooth has started to throb in time with your heartbeat. The waiting list for the dentist is very long.",
     "options": [
         {
             "label": "Ignore it bravely",
@@ -19,7 +19,7 @@ EVENT = {
             "success": "After a grumpy afternoon it settles down.",
             "mild_success": "It dulls to a mutter you can live with.",
             "mild_failure": "You can't sleep and you snap at a lamp post.",
-            "failure": "Your face swells like a proving loaf and you can't eat for days.",
+            "failure": "Your face swells like rising bread dough and you can't eat for days.",
             "critical_failure_effects": {"health": -35, "stress": 25},
             "critical_failure": "It turns into a raging infection. You're very ill indeed before anyone sorts it.",
             "checks": {"health": 1},
@@ -50,16 +50,16 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You queue like a veteran, flask and all. Five hours later it's fixed.",
+                    "success": "You wait like an expert, hot drink and all. Five hours later it's fixed.",
                 },
             ],
         },
         {
             "label": "Tie it to a door",
             "description": "A traditional method.",
-            "critical_success": "Out it comes, clean as a whistle. You keep it in a jar with pride.",
+            "critical_success": "Out it comes, nice and clean. You keep it in a jar with pride.",
             "success": "One slam and it's gone.",
-            "mild_success": "Third slam lucky.",
+            "mild_success": "It comes out on the third slam.",
             "mild_failure": "The door handle comes off instead.",
             "failure": "Half the tooth comes out. The other half is furious.",
             "critical_failure": "The door opens towards you at full speed.",
@@ -68,8 +68,9 @@ EVENT = {
             "failure_effects": {"health": -25, "happiness": "-S"},
         },
         {
-            "label": "Ask the tank fish to put in a word",
-            "description": "You're on good terms.",
+            "label": "Ask the fish in the tank to help",
+            "key": "ask_the_tank_fish_to_put_in_a_word",
+            "description": "The fish are your friends.",
             "critical_success": "The fish splashes the appointment book open at today. You're seen at once, painlessly.",
             "success": "The fish makes a fuss, the dentist looks up and you're squeezed in.",
             "mild_success": "The fish gets you an appointment, though it's at an odd hour.",

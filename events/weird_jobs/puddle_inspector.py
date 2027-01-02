@@ -10,16 +10,12 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "Puddle Inspector",
     "description": (
-        "A man in a hi-vis tabard has hired you as a puddle inspector for the day. You have "
-        "a clipboard, a ruler and a small flag. Your task is to rate every puddle in the "
-        "town centre from one to five splashes.\n\n"
-        "The big one outside the chemist has been rated 'unsafe' for three years. "
-        "He wants a second opinion."
+        "A man in a bright safety vest has hired you as a puddle inspector for the day. You have a clipboard, a ruler and a small flag. Your task is to rate every puddle in the town centre from one to five splashes.\n\nThe big one outside the chemist has been rated 'unsafe' for three years. He wants a second opinion."
     ),
     "options": [
         {
             "label": "Measure it properly",
-            "description": "Ruler, notebook, rigour.",
+            "description": "Ruler, notebook, careful work.",
             "critical_success": "Your report is so detailed that the council names the puddle after you. There is a plaque, and the plaque is also wet.",
             "success": "The puddle is rated four splashes. The man is delighted and pays you promptly.",
             "mild_success": "You measure it at eleven centimetres deep, which seems about right.",
@@ -37,8 +33,8 @@ EVENT = {
             "critical_success": "Your jump produces a magnificent fan of water and a rainbow. A small crowd applauds, and a toddler declares you the winner.",
             "success": "Splash. A perfect five. You are soaked and delighted.",
             "mild_success": "A decent splash. You are wet to the knee and quite happy.",
-            "mild_failure": "The puddle is shallower than it looked and you jar your ankle. It still counts as a jump.",
-            "failure": "You jump, slip and land on your back. A pigeon watches, unmoved.",
+            "mild_failure": "The puddle is shallower than it looked and you hurt your ankle. It still counts as a jump.",
+            "failure": "You jump, slip and land on your back. A pigeon watches and does not care.",
             "critical_failure": "A bus drives through the puddle at the exact moment you leap. You are soaked to the neck and the bus driver waves.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "health": "-XS"},
@@ -47,7 +43,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["mood_soggy"]},
                     "success": "You were soaked already, so there is nothing to lose. A perfect five, delivered like a professional.",
-                    "failure": "You are too waterlogged to jump properly. You flop. A pigeon watches, unmoved.",
+                    "failure": "You are too soaked to jump properly. You flop. A pigeon watches and does not care.",
                 },
                 {
                     "conditions": {
@@ -59,7 +55,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "A rain dancer of your experience knows a good puddle. It's a magnificent splash.",
+                    "success": "You've done enough rain dancing to know a good puddle. It's a magnificent splash.",
                 },
             ],
         },

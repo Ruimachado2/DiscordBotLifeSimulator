@@ -56,7 +56,7 @@ EVENT = {
             "critical_success": "The emoji spreads, the office loves it, and by the end of the week every email in the building ends with a pie. HR holds a pie day.",
             "success": "People laugh, you laugh, and the story goes round as a happy one. {partner} is thrilled at the fame.",
             "mild_success": "Half the room laughs and half is very confused. Neither half is angry, which is a win.",
-            "mild_failure": "The emoji is misread as a threat to somebody's lunch. You have to explain it to Facilities.",
+            "mild_failure": "The emoji is taken as a threat to somebody's lunch. You have to explain it to the people who run the building.",
             "failure": "You hit 'Reply All' with an entire paragraph about Snugglebum Pie by mistake. You can't recall it.",
             "critical_failure": "You are called to HR for 'unprofessional pastry communication'. The form has a tick box for pies.",
             "performance_lost": {"critical_failure": "-M", "failure": "-S"},

@@ -24,7 +24,7 @@ EVENT = {
         "adult",
     ],
     "title": "The Sofa Stares Back",
-    "description": "You reached into the sofa for a handful of coins and **came off distinctly worse**. Since then it has jingled whenever you walk past.",
+    "description": "You reached into the sofa for a handful of coins and **it went very badly for you**. Since then the sofa has jingled whenever you walk past.",
     "options": [
         {
             "label": "Leave it a peace offering",
@@ -42,13 +42,13 @@ EVENT = {
         },
         {
             "label": "Go back in with a torch",
-            "description": "And oven gloves. You have learned.",
+            "description": "And oven gloves. You have learned your lesson.",
             "critical_success": "You find a cavern of coppers, fill both pockets and escape unscathed.",
             "success": "You bring up a good scoop of change.",
             "mild_success": "You bring up a few coins and a very old biscuit.",
             "mild_failure": "The torch is taken off you.",
-            "failure": "You go in to the shoulder and stay there till teatime.",
-            "critical_failure": "You lose the torch, a shoe and your nerve.",
+            "failure": "Your arm goes in up to the shoulder and stays stuck till teatime.",
+            "critical_failure": "You lose the torch, a shoe and your courage.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S"},
             "checks": {"fitness": 1},

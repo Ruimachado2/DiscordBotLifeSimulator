@@ -14,12 +14,12 @@ EVENT = {
         "senior",
     ],
     "title": "The Door Behind the Dresser",
-    "description": "While moving a Welsh dresser for the spring clean, you find a small door. The museum plans show nothing there. The door has a very polished handle.",
+    "description": "While moving a big old kitchen cupboard for the spring clean, you find a small door behind it. The museum plans show nothing there. The door has a very shiny handle.",
     "options": [
         {
             "label": "Open it",
             "description": "Just a peek.",
-            "critical_success": "A whole room of perfectly preserved 1950s sweets and a ledger in your favour. You're given the finder's honour.",
+            "critical_success": "A whole room of old sweets from the 1950s in perfect condition, and an old record book with good news for you. You are praised as the finder.",
             "success": "A forgotten store of lovely old toys. The curator dances.",
             "mild_success": "A cupboard of mops, but very old mops.",
             "mild_failure": "Behind it is another door, smaller and locked.",
@@ -96,14 +96,15 @@ EVENT = {
             },
         },
         {
-            "label": "Push the dresser back",
+            "label": "Push the cupboard back",
+            "key": "push_the_dresser_back",
             "description": "Never saw it.",
             "critical_success": "The curator is grateful beyond words. 'You're one of us now,' she says, and gives you cake.",
-            "success": "The dresser goes back and so does your peace of mind.",
+            "success": "The cupboard goes back and so does your peace of mind.",
             "mild_success": "It goes back, slightly crooked.",
-            "mild_failure": "A plate slides off the dresser.",
-            "failure": "The whole top shelf of willow pattern goes. That's yours to replace.",
-            "critical_failure": "The dresser traps your foot, and the little door opens by itself to watch.",
+            "mild_failure": "A plate slides off the cupboard.",
+            "failure": "The whole top shelf of blue and white plates falls. You have to pay for new ones.",
+            "critical_failure": "The cupboard traps your foot, and the little door opens by itself to watch.",
             "checks": {
                 "fitness": 1,
             },
@@ -120,7 +121,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "mus_note_under_door"}]},
-                    "success": "The dresser goes back. Somebody behind it knocks goodnight.",
+                    "success": "The cupboard goes back. Somebody behind it knocks goodnight.",
                     "mild_success": "It goes back, slightly crooked, so notes can still get out.",
                 }
             ],

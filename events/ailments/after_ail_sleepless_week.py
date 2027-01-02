@@ -24,7 +24,7 @@ EVENT = {
         {
             "label": "Learn its tune",
             "description": "If you can't beat it, sing it",
-            "critical_success": "You harmonise so beautifully that the alarm stops, apparently embarrassed. You sleep for a whole day.",
+            "critical_success": "You sing along so beautifully that the alarm stops, seeming embarrassed. You sleep for a whole day.",
             "success": "By bedtime it's a lullaby, and off you drift.",
             "mild_success": "You doze on the slow bits.",
             "mild_failure": "You can't stop humming it, even at the shops.",

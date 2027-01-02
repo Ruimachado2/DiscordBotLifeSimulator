@@ -28,7 +28,7 @@ EVENT = {
             "mild_success": "You get one member, who came for the biscuits.",
             "mild_failure": "Your only member is a wasp.",
             "failure": "Nobody comes, and you eat the biscuits alone.",
-            "critical_failure": "Your club's first meeting sets the tea towel alight.",
+            "critical_failure": "At your club's first meeting, a tea towel catches fire.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "happiness": "+S", "money": "-XS"},
             "failure_effects": {"happiness": "-S"},

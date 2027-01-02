@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Wall Walk",
     "description": (
-        "Someone has noticed that every garden wall on your street is almost the same height. "
-        "A challenge has been issued: walk the whole row without touching the ground. There are "
-        "eleven walls, two gates, one very small gap and a hedge that has views.\n\n"
-        "A woman at number nine is already filming from her window."
+        "Someone has noticed that every garden wall on your street is almost the same height. A challenge has been issued: walk the whole row without touching the ground. There are eleven walls, two gates, one very small gap and a hedge that doesn't like people.\n\nA woman at number nine is already filming from her window."
     ),
     "options": [
         {
@@ -21,10 +18,10 @@ EVENT = {
             "description": "Confidence is half of balance.",
             "critical_success": "You glide along like a gymnast, hop the gap and bow at the end. The woman at number nine posts it online and it does very well.",
             "success": "A steady walk, a clean jump at the gap and a round of applause from the pavement.",
-            "mild_success": "You wobble twice and swear once but you reach the end. The hedge got a few leaves of you.",
+            "mild_success": "You wobble twice and swear once but you reach the end. The hedge scratched you a bit.",
             "mild_failure": "You step into the hedge at wall seven and are there for a while.",
-            "failure": "You slip at the gate and land in a rose bush, which has opinions.",
-            "critical_failure": "You fall off the wall into a pond. The pond was not on the map and now it has a fish in your shoe.",
+            "failure": "You slip at the gate and land in a very prickly rose bush.",
+            "critical_failure": "You fall off the wall into a pond. The pond was not on the map and now there's a fish in your shoe.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
@@ -34,7 +31,7 @@ EVENT = {
                     "conditions": {"flags": ["spider_powers"]},
                     "success": "Your feet stick to the brickwork. You stroll all eleven walls, step round the gap sideways and pretend it was balance.",
                     "mild_success": "You only stick twice. The second time you have to leave a sock behind.",
-                    "failure": "Halfway across the gap your stickiness picks its moment to stop. You land in a rose bush, which has opinions.",
+                    "failure": "Halfway across the gap your stickiness stops at the worst moment. You land in a very prickly rose bush.",
                 },
             ],
             "critical_failure_effects": {"health": -25},
@@ -54,7 +51,7 @@ EVENT = {
         },
         {
             "label": "Run it",
-            "description": "Momentum is a friend.",
+            "description": "Speed will help you.",
             "critical_success": "You fly the whole row in under a minute, and a man with a stopwatch asks if you'd like to enter something.",
             "success": "You sprint it, barely touching anything. The pavement cheers and a gate swings shut behind you.",
             "mild_success": "You make nine walls before you jump down, panting and pleased.",

@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Go and find Grizelda's altar",
             "description": "Follow the flowers. Tomorrow you'll be standing in front of her.",
-            "critical_success": "The path practically leads you there by the hand, past a deer that bows. Tomorrow, the altar.",
+            "critical_success": "The path almost leads you there by the hand, past a deer that bows. Tomorrow, the altar.",
             "success": "A lovely walk, and at the end of it, a clearing you'll come back to tomorrow.",
             "mild_success": "You get a bit lost, but you find the way. You'll be back tomorrow.",
             "mild_failure": "You walk in circles for an hour, then spot the clearing just as it gets dark. Tomorrow, then.",
@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "You leave the flowers. A squirrel eats one. The rest, she takes.",
             "mild_failure": "You leave the flowers. You think a goat ate them.",
             "failure": "You trip and squash the flowers on the way. She doesn't want squashed flowers.",
-            "critical_failure": "You leave the flowers on the wrong path, at the wrong altar, for the wrong god. Awkward.",
+            "critical_failure": "You leave the flowers on the wrong path, at the wrong altar, for the wrong god. How embarrassing.",
             "checks": {"happiness": 1},
             "effects": {"money": "-XS", "happiness": "+S"},
             "failure_effects": {"stress": "+XS"},

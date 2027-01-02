@@ -12,12 +12,7 @@ EVENT = {
     "id": "war_arms_race",
     "title": "The Arms Race",
     "description": (
-        "Overnight the street has gone from 'passive-aggressive' to 'aggressive'. The "
-        "residents' association has put a decommissioned fête gnome cannon on top of the "
-        "bus shelter. Somebody has named it 'Doreen'. It's not the same Doreen.\n\n"
-        "In the saucer, the engineers have unveiled the Mild Inconvenience Ray. It "
-        "doesn't hurt. It makes everything take slightly longer. Queues, kettles, the "
-        "last bit of a sandwich. Everyone is terrified."
+        "Overnight the street has gone from 'quietly rude' to 'openly angry'. The residents' association has put an old fête gnome cannon on top of the bus shelter. Somebody has named it 'Doreen'. It's not the same Doreen.\n\nIn the saucer, the engineers have shown off the Mild Inconvenience Ray. It doesn't hurt. It makes everything take slightly longer. Queues, kettles, the last bit of a sandwich. Everyone is terrified."
     ),
     "followup_only": True,
     "options": [
@@ -34,7 +29,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "One of the washers from aisle nine does the trick. The cannon is aimed at the saucer's third window.",
+                    "success": "One of the washers from aisle nine works perfectly. The cannon is aimed at the saucer's third window.",
                 },
             ],
             "description": "It's a bit rusty. It needs oil and a firm hand.",
@@ -71,7 +66,8 @@ EVENT = {
             "failure_followup": {"event": "war_hostage", "in_days": 1},
         },
         {
-            "label": "Sell tickets to the escalation",
+            "label": "Sell tickets to watch the fight",
+            "key": "sell_tickets_to_the_escalation",
             "text_variants": [
                 {
                     "conditions": {
@@ -81,11 +77,11 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You've pitched to five stern investors, so a queue of neighbours is easy. The snack van does very nicely.",
+                    "success": "You've sold ideas to five stern investors, so a queue of neighbours is easy. The snack van does very nicely.",
                 },
             ],
             "description": "Folding chairs, a snack van, and a good view of the bus shelter.",
-            "critical_success": "You sell out of tickets, snacks and a surprising amount of sunscreen. Both sides tip. It's a festival of war, and you're the promoter.",
+            "critical_success": "You sell out of tickets, snacks and a surprising amount of sunscreen. Both sides give you extra money. It's a festival of war, and you're the organiser.",
             "success": "You sell tickets at a fiver a head. The snack van does very nicely. You make a good profit, and a lot of enemies.",
             "mild_success": "Tickets go slowly. The snack van does better. It's a small profit.",
             "mild_failure": "You sell tickets, but the front row is full of gnomes, who don't pay.",
@@ -114,11 +110,11 @@ EVENT = {
         },
         {
             "label": "Let Pib supply both sides",
-            "description": "He knows a man for gnome ammunition.",
+            "description": "He knows somebody who sells gnome ammunition.",
             "critical_failure": "Pib sells both sides your furniture.",
             "failure": "Both sides find out and agree on one thing: you.",
             "mild_failure": "Pib delivers two crates of rubber ducks and sends you the bill.",
-            "mild_success": "Pib sells each side half a weapon. Nothing works, and you take a cut.",
+            "mild_success": "Pib sells each side half a weapon. Nothing works, and you keep some of the money.",
             "success": "Both sides are armed with identical useless things, and very pleased. So is your wallet.",
             "critical_success": "Pib's goods are so dreadful that both sides spend the week returning them. Peaceful, and profitable.",
             "conditions": {

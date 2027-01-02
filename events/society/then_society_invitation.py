@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Polish the lot",
-            "description": "Elbows at the ready",
+            "description": "Get ready to rub hard.",
             "critical_success": "They shine like little moons. A hamper appears on the step with an envelope of crisp notes tucked inside.",
             "success": "Collected by noon, with a card saying 'Adequate', which you gather is high praise.",
             "mild_success": "Twenty-nine pass. One comes back for another go.",
@@ -34,9 +34,9 @@ EVENT = {
         },
         {
             "label": "Ask what it's for",
-            "description": "A note under the knot",
+            "description": "Leave a note tied to the roll.",
             "critical_success": "The reply is a single word nobody has seen written down before. You feel cleverer for having read it.",
-            "success": "The reply says 'Spoons'. Fair enough.",
+            "success": "The reply says 'Spoons'. Well, that makes sense.",
             "mild_success": "The reply says 'You'll see', and you don't, but it's polite.",
             "mild_failure": "The reply is a tut, neatly typed.",
             "failure": "Your note comes back with the spelling corrected.",
@@ -46,11 +46,11 @@ EVENT = {
         },
         {
             "label": "Leave them as they are",
-            "description": "You're not staff",
+            "description": "You don't work for them.",
             "critical_success": "A card arrives: 'Quite right.' Apparently it was a test, and you get a fine silver teaspoon to keep.",
             "success": "They're gone by evening. No tut.",
             "mild_success": "They're gone by evening, with one faint sigh.",
-            "mild_failure": "They sit there for three days being dull at you.",
+            "mild_failure": "They sit there for three days, looking dull and unhappy with you.",
             "failure": "It rains, and they're duller, and it's noticed.",
             "critical_failure": "You're tutted at by a stranger, a postbox and, you're fairly sure, a gate.",
             "effects": {"stress": "-S"},

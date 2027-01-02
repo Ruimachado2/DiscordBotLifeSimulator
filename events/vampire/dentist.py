@@ -6,11 +6,7 @@ EVENT = {
     "forms": ["vampire"],
     "title": "The Dentist",
     "description": (
-        "One of your fangs has gone wobbly. You can't bite anything "
-        "without it clicking, which really spoils the drama.\n\n"
-        "The only dentist open after dark is Mr Pellow, who works from a "
-        "converted ice-cream van and has a sign saying 'NO QUESTIONS "
-        "ASKED (SOME QUESTIONS ASKED)'."
+        "One of your fangs has gone wobbly. You can't bite anything without it clicking, which really ruins the drama.\n\nThe only dentist open after dark is Mr Pellow, who works from an old ice-cream van and has a sign saying 'NO QUESTIONS ASKED (SOME QUESTIONS ASKED)'."
     ),
     "options": [
         {
@@ -18,7 +14,7 @@ EVENT = {
             "description": "Open wide. Try not to bite.",
             "critical_success": "Mr Pellow fixes the fang, polishes the other one and fits a tiny gold star. You've never looked more fabulous.",
             "success": "The fang is fixed. Mr Pellow says your teeth are 'very pointy but very clean'.",
-            "mild_success": "The fang is fixed, but your gums are numb and you dribble in a very undignified way all evening.",
+            "mild_success": "The fang is fixed, but your gums are numb and you dribble in a very silly way all evening.",
             "mild_failure": "Mr Pellow faints at the sight of your fangs. You have to finish the job yourself with his mirror. You don't have a reflection.",
             "failure": "He pulls the wrong fang. Now you have one. You look like a very sad walrus.",
             "critical_failure": "He fills the fang with garlic paste 'for strength'. You run out of the ice-cream van screaming into the night.",
@@ -64,7 +60,7 @@ EVENT = {
         {
             "label": "Learn to live with the click",
             "description": "It's quite a nice click, really.",
-            "critical_success": "You turn the click into a rhythm and start a one-vampire percussion act. It's a hit at goth nights.",
+            "critical_success": "You turn the click into a rhythm and start a one-vampire drum show. It's a hit at goth nights.",
             "success": "You get used to it. You even start to like it.",
             "mild_success": "It's fine, mostly. You just avoid toffee.",
             "mild_failure": "The man at the bus stop asks why your mouth is ticking. You have no good answer.",

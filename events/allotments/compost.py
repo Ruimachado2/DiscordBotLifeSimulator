@@ -16,13 +16,14 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Turn it with gusto",
+            "label": "Turn it with great energy",
+            "key": "turn_it_with_gusto",
             "description": "Fork in, breathe through your mouth.",
             "critical_success": "You uncover soil so rich that growers come from three towns to look, and buy a bag.",
             "success": "The heap settles with a grateful burp. You have earned your tea.",
             "mild_success": "Half turned. It seems content with that for now.",
             "mild_failure": "You go in up to the knee and the knee stays fragrant all day.",
-            "failure": "The heap belches on you. The bus driver will not let you aboard.",
+            "failure": "The heap burps on you. The bus driver will not let you on.",
             "critical_failure": "You fall in whole. The heap hiccups once, closes over your head and settles down to do what heaps do. Next year's rhubarb is magnificent.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
@@ -44,13 +45,13 @@ EVENT = {
                     "mild_success": "Half turned. Something courgette-shaped looks up at you, and you stop there.",
                 }
             ],
-            "deadly": "Swallowed whole by a warm compost heap",
+            "deadly": "Swallowed whole by a warm pile of rotting garden waste",
         },
         {
             "label": "Cook a potato in it",
             "description": "It's free heat.",
             "critical_success": "The most perfect jacket potato of your life. You tell no one and think of it for ever.",
-            "success": "Fluffy inside, only faintly of grass cuttings.",
+            "success": "Soft and fluffy inside, tasting only a little of cut grass.",
             "mild_success": "Cooked on one side. You eat that side.",
             "mild_failure": "You cannot find the potato. It is part of the heap now.",
             "failure": "You find the potato. You should not have eaten it.",
@@ -74,7 +75,7 @@ EVENT = {
         },
         {
             "label": "Ask the slugs to turn it",
-            "description": "Old comrades from the snail war.",
+            "description": "Old friends from the snail war.",
             "critical_success": "Ten thousand slugs turn it overnight into soil so fine that growers queue to buy it.",
             "success": "By morning it's turned, settled and faintly silver.",
             "mild_success": "They turn the near side and have a rest.",

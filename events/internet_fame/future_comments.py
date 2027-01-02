@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Block them",
-            "description": "Nobody needs spoilers for their own life.",
+            "description": "Nobody needs to know their own future.",
             "critical_success": "You block them and live a week of beautiful surprises. Including a lovely one on Thursday.",
             "success": "Blocked. The week is a mystery again, as it should be.",
             "mild_success": "Blocked, though they comment once more: 'Fair. I'd have done the same.'",

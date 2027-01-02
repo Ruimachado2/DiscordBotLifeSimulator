@@ -9,31 +9,29 @@
 EVENT = {
     "id": "zombie_horde_ramble",
     "forms": ["zombie"],
-    "title": "The Horde Ramble",
+    "title": "The Zombie Walk",
     "description": (
-        "A crowd of zombies is shuffling past your window. One of them "
-        "has a clipboard and a whistle. Another holds a sign saying "
-        "'SUNDAY RAMBLE: ALL BODIES WELCOME (ANY CONDITION)'.\n\n"
-        "The leader groans at you in a friendly way. You think it means "
-        "'join us'. It might mean 'brains'. With zombies, it's often both."
+        "A crowd of zombies is shuffling past your window. One of them has a clipboard and a whistle. Another holds a sign saying 'SUNDAY WALK: ALL BODIES WELCOME (ANY CONDITION)'.\n\nThe leader groans at you in a friendly way. You think it means 'join us'. It might mean 'brains'. With zombies, it's often both."
     ),
     "options": [
         {
-            "label": "Join the ramble",
+            "label": "Join the walk",
+            "key": "join_the_ramble",
             "description": "Fresh air, good company, slow pace.",
-            "critical_success": "A wonderful day's shamble through the countryside. You make loads of friends and get a badge.",
+            "critical_success": "A wonderful day's slow walk through the countryside. You make loads of friends and get a badge.",
             "success": "A lovely walk. The horde is very welcoming. Someone lends you a spare arm.",
             "mild_success": "Nice day, but the horde walks very slowly. It takes six hours to cross one field.",
-            "mild_failure": "You fall behind and spend the afternoon shambling round a car park on your own.",
+            "mild_failure": "You fall behind and spend the afternoon wandering round a car park on your own.",
             "failure": "The horde walks off a riverbank. You follow. Everyone floats downstream, groaning.",
-            "critical_failure": "The horde shambles straight across a field being harvested. You come home considerably shorter.",
+            "critical_failure": "The horde staggers straight across a field where farm machines are cutting the crops. You come home a lot shorter.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": -25},
             "deadly": "Went on a Sunday ramble with the horde. Shambled into a combine harvester",
         },
         {
-            "label": "Lead the ramble yourself",
+            "label": "Lead the walk yourself",
+            "key": "lead_the_ramble_yourself",
             "description": "These people need a proper leader with a map.",
             "critical_success": "You lead the horde to the most beautiful view in the county. They carry you home on their shoulders. Most of their shoulders.",
             "success": "You take them on a lovely route. They groan their thanks.",
@@ -70,7 +68,7 @@ EVENT = {
             "mild_success": "They shuffle on, but one stays and stares at you through the window for an hour.",
             "mild_failure": "You do it so well that a neighbour calls an undertaker. You have to explain.",
             "failure": "The undertaker turns up and gets halfway through measuring you before you sit up.",
-            "critical_failure": "You're carted off to a funeral home and nearly buried. You climb out of the coffin during the hymn.",
+            "critical_failure": "You're taken off to a funeral home and nearly buried. You climb out of the coffin during the hymn.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M"},

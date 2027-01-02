@@ -50,7 +50,8 @@ EVENT = {
             },
         },
         {
-            "label": "Say it was a fluke",
+            "label": "Say it was just luck",
+            "key": "say_it_was_a_fluke",
             "conduct": "honest",
             "description": "Honesty.",
             "critical_success": "She adores modesty and gives you a lifetime pass just for popping in.",
@@ -70,7 +71,7 @@ EVENT = {
             "label": "Offer to be the mascot",
             "description": "Someone has to.",
             "critical_success": "Your dolphin costume becomes a local legend and the team gets fifty new members.",
-            "success": "You caper beautifully. Morale is at an all-time high.",
+            "success": "You jump about beautifully. Everyone is happier than ever.",
             "mild_success": "You're a decent mascot, although the head smells.",
             "mild_failure": "You can't see out and walk into the pool.",
             "failure": "The costume absorbs water and you're hauled out by three people.",
@@ -87,7 +88,7 @@ EVENT = {
         },
         {
             "label": "Show her your flume landing",
-            "description": "She should see the whole range.",
+            "description": "She should see everything you can do.",
             "critical_success": "You act out the whole Kraken landing on dry tiles. She signs you up as captain and writes 'fearless' twice.",
             "success": "She has heard about you and the flume. She offers you the good board before you've even asked.",
             "mild_success": "She admires it, but says the team dives into water, mostly on purpose.",

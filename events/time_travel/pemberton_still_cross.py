@@ -37,7 +37,7 @@ EVENT = {
             "description": "It was last week. It was decades ago.",
             "critical_success": "He's quiet for a long time. Then he takes out a pencil and, very neatly, crosses you out. You both feel lighter.",
             "success": "He accepts it, and says he'd rather got used to being cross, and wonders what he'll do now.",
-            "mild_success": "He accepts it 'provisionally'.",
+            "mild_success": "He accepts it 'for now'.",
             "mild_failure": "You laugh in the middle of it. It's nerves, but still.",
             "failure": "You apologise for the wrong thing, and now he has two.",
             "critical_failure": "You say 'it was only a clipboard'. The whole street hears what he says to that.",

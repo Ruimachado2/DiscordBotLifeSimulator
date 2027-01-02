@@ -43,7 +43,7 @@ EVENT = {
         },
         {
             "label": "Bake an apology",
-            "description": "Crumble says what words can't.",
+            "description": "A crumble says what words can't.",
             "critical_success": "The crumble is magnificent. You are forgiven before the second spoonful.",
             "success": "They accept it and things are warm again.",
             "mild_success": "They accept the crumble and are still thinking about the rest.",
@@ -59,7 +59,7 @@ EVENT = {
             "description": "Say you meant every word.",
             "critical_success": "They have always wanted honesty, and you part as better friends than before.",
             "success": "They respect your nerve and you both feel clearer.",
-            "mild_success": "A stiff but fair conversation.",
+            "mild_success": "An awkward but fair conversation.",
             "mild_failure": "They have a few honest things to say back, and have brought notes.",
             "failure": "You lose your nerve halfway and agree to help them move house one day.",
             "critical_failure": "They say 'please go', without any help from a phone.",

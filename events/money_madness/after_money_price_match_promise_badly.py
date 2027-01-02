@@ -26,7 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise to the toaster",
-            "description": "It's not about the money",
+            "description": "It is not about the money",
             "critical_success": "It's so touched that it pops up the best toast of your life, golden and warm, every morning.",
             "success": "A sincere sorry, a gentle pop and breakfast resumes.",
             "mild_success": "It pops, but pale.",
@@ -43,14 +43,15 @@ EVENT = {
             },
         },
         {
-            "label": "Stand firm",
-            "description": "It's a toaster",
-            "critical_success": "It gives in first, and a new respect is born over a perfect slice.",
+            "label": "Do not apologise",
+            "key": "stand_firm",
+            "description": "It is only a toaster",
+            "critical_success": "It gives in first. You both respect each other now, and the toast is perfect.",
             "success": "By lunch it's working again. Nobody mentions it.",
-            "mild_success": "It toasts one side only, as a point.",
+            "mild_success": "It toasts only one side, to show you it is still annoyed.",
             "mild_failure": "You have bread for breakfast. Just bread.",
             "failure": "The fridge takes its side and goes warm.",
-            "critical_failure": "The whole kitchen downs tools and you eat out.",
+            "critical_failure": "Everything in the kitchen stops working and you have to eat out.",
             "effects": {"intelligence": "+XS", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
@@ -64,7 +65,7 @@ EVENT = {
             "mild_success": "She says it's only sulking and charges for saying so.",
             "mild_failure": "She finds nothing wrong, and it pops to prove it.",
             "failure": "The repairer mentions they could have sold you one cheaper.",
-            "critical_failure": "It refuses to leave the shop with you, and you pay for its board.",
+            "critical_failure": "It refuses to leave the shop with you, and you pay for it to stay there.",
             "effects": {"happiness": "+S", "social": "+XS"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "money_lost": {

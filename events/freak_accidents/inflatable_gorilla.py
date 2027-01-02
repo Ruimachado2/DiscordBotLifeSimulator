@@ -10,17 +10,14 @@ EVENT = {
     "id": "freak_inflatable_gorilla",
     "title": "The Gorilla Is Loose",
     "description": (
-        "The car showroom's giant inflatable gorilla has snapped its ropes. It's six storeys "
-        "tall, bright purple and drifting down the dual carriageway, bouncing off lorries. "
-        "Its trailing rope has just wrapped itself round {name}'s ankle.\n\n"
-        "The gorilla starts to rise."
+        "The car showroom's giant inflatable gorilla has snapped its ropes. It's six storeys tall, bright purple and floating down the main road, bouncing off lorries. Its hanging rope has just wrapped itself round {name}'s ankle.\n\nThe gorilla starts to rise."
     ),
     "options": [
         {
             "label": "Climb up the rope and ride it",
             "description": "If you're going up, you might as well enjoy the view.",
             "critical_success": "You ride the gorilla across the county waving at everyone. You land in a field and become a local legend.",
-            "success": "You climb on top and steer it down into the showroom car park. The manager gives you a free valet.",
+            "success": "You climb on top and steer it down into the showroom car park. The manager gives you a free car wash.",
             "mild_success": "You hang on until it snags on a church spire and the fire brigade gets you down.",
             "mild_failure": "You slip down the rope and land in a hedge, with burns on both hands.",
             "failure": "You slip off the gorilla's head and fall into the car park.",
@@ -49,7 +46,7 @@ EVENT = {
             "label": "Pop it with your keys",
             "description": "It's a balloon. Balloons have a weakness.",
             "critical_success": "You stab it and it deflates with a long, rude noise, lowering you gently onto a car bonnet. Applause.",
-            "success": "You pop it. It sinks slowly and drapes over the roundabout. You walk away from underneath.",
+            "success": "You pop it. It sinks slowly and lands on the roundabout like a big blanket. You walk away from underneath.",
             "mild_success": "It deflates slowly, and you're stuck under a purple tarpaulin for a while.",
             "mild_failure": "It deflates on top of you. It's very heavy for a balloon.",
             "failure": "It shoots off like a deflating balloon with you attached, then drops you.",
@@ -75,7 +72,7 @@ EVENT = {
             "label": "Fly it like a saucer",
             "description": "Lean, tilt, think calm thoughts.",
             "conditions": {"experiences": ["saucer_pilot"]},
-            "critical_success": "You loop the showroom, set the gorilla down on its own pegs and are offered a job. Somewhere round the back of the Moon, your old instructor is proud.",
+            "critical_success": "You fly a loop round the showroom, put the gorilla down exactly where it was tied and are offered a job. Somewhere round the back of the Moon, your old instructor is proud.",
             "success": "It handles like a slow, purple saucer. You park it neatly in the showroom car park.",
             "mild_success": "You land it across three parking spaces. The examiner would have failed you, but you're down.",
             "mild_failure": "There are no controls. You keep reaching for them.",

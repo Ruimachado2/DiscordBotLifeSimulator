@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Leave a thank-you note",
             "description": "Manners cost nothing.",
-            "critical_success": "The next morning your sock drawer is full of matched pairs, with a sweet in each. The collector has an excellent sense of tone.",
+            "critical_success": "The next morning your sock drawer is full of matched pairs, with a sweet in each. The collector really knows how to be nice.",
             "success": "A reply appears: 'No bother'. Your socks stay put for months and you feel oddly looked after.",
             "mild_success": "The note vanishes and a single sock appears on your pillow. It might be a thank-you.",
             "mild_failure": "The note is returned with a few grammar corrections. You feel judged by an unseen thing.",
@@ -59,7 +59,7 @@ EVENT = {
             "description": "Somebody out there is missing one.",
             "critical_success": "The shop assistant sorts them in a flash, a local person finds both halves of a pair they lost twenty years ago and tells the paper. You get a lovely round of applause.",
             "success": "The shop takes the bag with a smile and says it's the best donation this month. You walk home a little lighter.",
-            "mild_success": "The shop takes the socks, though they put them in the 'miscellaneous' bin. It's the thought that counts.",
+            "mild_success": "The shop takes the socks, though they put them in the 'miscellaneous' bin. At least you meant well.",
             "mild_failure": "The shop politely asks if you'd stop leaving bags of strange socks at the door. You hadn't, until today.",
             "failure": "The bag comes back that night, tidier, and it has a small 'no thank you' note on top.",
             "critical_failure": "The charity shop's whole stock turns out to be odd socks the next day, and you are blamed. You pay a small fine for the confusion.",
@@ -76,8 +76,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Since your craze for socks over shoes, odd ones are in demand. The shop says it's the best donation this month.",
-                    "mild_success": "The shop takes them for the next icy morning.",
+                    "success": "Since you started wearing socks over your shoes, odd ones are popular. The shop says it's the best donation this month.",
+                    "mild_success": "The shop keeps them for the next icy morning.",
                 },
             ],
         },

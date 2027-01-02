@@ -27,7 +27,7 @@ EVENT = {
             "description": "It's a brown horse. Or a sofa",
             "critical_success": "You say the sky is lovely and the horse is a sofa. She agrees, fixes it and glows for a week.",
             "success": "She thanks you. Nobody has been straight with her in years.",
-            "mild_success": "She takes it on the chin, though the chin wobbles.",
+            "mild_success": "She tries to be brave, but her chin wobbles.",
             "mild_failure": "She explains for twenty minutes why it has to be brown.",
             "failure": "She puts the cloth back on very slowly.",
             "critical_failure": "It's not a horse or a sofa. It's her mother.",

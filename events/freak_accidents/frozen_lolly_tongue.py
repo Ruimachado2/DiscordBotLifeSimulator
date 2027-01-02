@@ -9,10 +9,7 @@ EVENT = {
     "id": "freak_frozen_lolly_tongue",
     "title": "The Lolly That Wouldn't Let Go",
     "description": (
-        "It's the hottest day of the year and {name} has grabbed an ice lolly straight from the "
-        "back of the freezer, the one that has been there since the last government. It is blue. "
-        "It has frost on it. You lick it, and it licks you right back.\n\n"
-        "Your tongue is now attached to a lolly, and the lolly is attached to nothing at all."
+        "It's the hottest day of the year and {name} has grabbed an ice lolly straight from the back of the freezer, the one that has been there for years and years. It is blue. It has frost on it. You lick it, and it licks you right back.\n\nYour tongue is now attached to a lolly, and the lolly is attached to nothing at all."
     ),
     "options": [
         {

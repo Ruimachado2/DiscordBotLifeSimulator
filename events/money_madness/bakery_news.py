@@ -18,7 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Vote for the new loaf",
-            "description": "Be bold.",
+            "description": "Be brave.",
             "critical_success": "Coaches arrive for it. The dividend is enormous.",
             "success": "A hit. There's a special dividend.",
             "mild_success": "It does modestly well, and you're given a discount.",
@@ -41,7 +41,7 @@ EVENT = {
             "description": "Protect the sausage roll.",
             "critical_success": "You're made chair, which comes with unlimited rolls.",
             "success": "The meeting applauds your leadership.",
-            "mild_success": "Sense prevails. Biscuits are served.",
+            "mild_success": "The sensible choice wins. Biscuits are served.",
             "mild_failure": "It's voted down, narrowly and bitterly.",
             "failure": "The baker doesn't speak to you for weeks.",
             "critical_failure": "The baker weeps into the dough and you're sent to comfort him.",

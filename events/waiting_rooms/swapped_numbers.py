@@ -3,7 +3,7 @@
 EVENT = {
     "id": "wait_two_nineteens",
     "title": "Two Number Nineteens",
-    "description": "The board says nineteen. You hold nineteen. So does a determined woman with a shopping trolley, and she is already rising.",
+    "description": "The board says nineteen. You hold nineteen. So does a determined woman with a shopping trolley, and she is already standing up.",
     "options": [
         {
             "label": "Stand your ground",
@@ -11,9 +11,9 @@ EVENT = {
             "critical_success": "Yours is proved genuine, the room cheers and you're seen at once with an apology and your bus fare back.",
             "success": "You get there first and keep your place.",
             "mild_success": "You compromise and go in together.",
-            "mild_failure": "She simply walks through you.",
+            "mild_failure": "She simply pushes straight past you.",
             "failure": "You're run over by the trolley.",
-            "critical_failure": "Your ticket is from last Tuesday, and you say so at full volume before noticing.",
+            "critical_failure": "Your ticket is from last Tuesday, and you shout about it before you notice.",
             "effects": {
                 "happiness": "+M",
             },
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Let her go first",
             "description": "Manners.",
-            "critical_success": "She comes out beaming, says she'll never forget it and presses a box of chocolates and a banknote on you.",
+            "critical_success": "She comes out beaming, says she'll never forget it and makes you take a box of chocolates and a banknote.",
             "success": "She thanks you warmly and you're next.",
             "mild_success": "You're next, after a tea break.",
             "mild_failure": "The board jumps to twenty-six.",
@@ -75,12 +75,12 @@ EVENT = {
         },
         {
             "label": "Take a new ticket",
-            "description": "Rise above it.",
+            "description": "Don't argue.",
             "critical_success": "The new ticket says one. Nobody can explain it and nobody tries.",
             "success": "A short, calm wait.",
             "mild_success": "It's a longish wait with a good chair.",
             "mild_failure": "It's number eighty.",
-            "failure": "The roll has run out.",
+            "failure": "There are no tickets left.",
             "critical_failure": "The machine gives you nineteen again.",
             "effects": {
                 "stress": "-S",

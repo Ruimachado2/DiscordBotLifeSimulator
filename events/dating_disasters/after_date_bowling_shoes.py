@@ -47,7 +47,7 @@ EVENT = {
             "critical_success": "They offer cash, chips and your name on the board. You accept all three.",
             "success": "Free games for a month. A fair trade.",
             "mild_success": "A voucher for one small drink.",
-            "mild_failure": "They call your bluff and use a slipper.",
+            "mild_failure": "They don't care and use a slipper instead.",
             "failure": "The whole league turns up at your door.",
             "critical_failure": "You're fined for shoe kidnapping.",
             "effects": {"money": "+M"},
@@ -59,7 +59,7 @@ EVENT = {
         {
             "label": "Join the final",
             "description": "Turn up wearing it.",
-            "critical_success": "Wearing one bowling shoe and one slipper, you roll a perfect frame and win the thing.",
+            "critical_success": "Wearing one bowling shoe and one slipper, you knock down every pin and win.",
             "success": "They're a player short. You do rather well.",
             "mild_success": "You score twelve and have a lovely time.",
             "mild_failure": "Every ball goes in the gutter.",

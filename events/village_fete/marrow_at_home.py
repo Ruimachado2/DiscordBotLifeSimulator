@@ -31,13 +31,13 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Derek brings a banana loaf for afters, the good recipe. People go home full and say kind things about you both.",
-                    "failure": "Derek has come to help, with sultanas. The oven door won't shut on it, and neither will the kitchen door.",
+                    "success": "Derek brings a banana loaf for dessert, made with the good recipe. People go home full and say kind things about you both.",
+                    "failure": "Derek has come to help, with dried fruit. The oven door won't shut on it, and neither will the kitchen door.",
                 },
             ],
             "description": "It'll take every dish in the house.",
             "critical_success": "The whole street comes with forks. There are speeches, seconds and a marrow toast.",
-            "success": "A hearty supper. People go home full and say kind things about you.",
+            "success": "A big, filling dinner. People go home full and say kind things about you.",
             "mild_success": "It feeds a few brave souls. The rest of the marrow goes back in the hallway.",
             "mild_failure": "It's still raw in the middle. Everyone is very polite and very hungry.",
             "failure": "The oven door won't shut on it, and neither will the kitchen door.",
@@ -59,8 +59,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "A former Marrow Monarch knows a marrow. You make a splendid lantern that stops people in the street.",
-                    "failure": "Your subjects must never hear of this. You scoop too far and it folds up like a wet sock.",
+                    "success": "You used to be the Marrow Monarch, so you know marrows. You make a lovely lantern that stops people in the street.",
+                    "failure": "The people you ruled must never hear of this. You scoop too far and it collapses like a wet sock.",
                 },
             ],
             "description": "A hat, a boat, a very small shed.",
@@ -68,7 +68,7 @@ EVENT = {
             "success": "You make a splendid marrow lantern that stops people in the street.",
             "mild_success": "It makes a passable hat for about an hour.",
             "mild_failure": "It makes a boat for about a minute.",
-            "failure": "You scoop too far and it folds up like a wet sock.",
+            "failure": "You scoop too far and it collapses like a wet sock.",
             "critical_failure": "You get your head stuck in it and have to walk to a neighbour's for help.",
             "effects": {"happiness": "+M"},
             "checks": {"intelligence": 1},
@@ -89,12 +89,13 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
         },
         {
-            "label": "Post it to your subjects",
+            "label": "Post it to the people you ruled",
+            "key": "post_it_to_your_subjects",
             "description": "They'd know what to do with it.",
-            "critical_success": "The city of the Marrow Monarch holds a feast day and sends tribute in a fat envelope.",
+            "critical_success": "The city of the Marrow Monarch holds a feast day and sends you a gift of money in a thick envelope.",
             "success": "It's received with a brass band, they write. Your hallway is yours.",
             "mild_success": "They say it's nice, and they've seen bigger.",
-            "mild_failure": "The postage is shocking.",
+            "mild_failure": "The postage is very expensive.",
             "failure": "It comes back marked 'not at this address'.",
             "critical_failure": "It bursts in the sorting office and the bill follows you home.",
             "conditions": {

@@ -26,7 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Watch it through your fingers",
-            "description": "Know your enemy.",
+            "description": "Find out how bad it is.",
             "critical_success": "It is far funnier than it felt. You laugh until you cry, and so does everyone you show.",
             "success": "It's not as bad as you remember. Nobody's perfect.",
             "mild_success": "It's about as bad as you remember, but shorter.",
@@ -65,9 +65,9 @@ EVENT = {
             "label": "Say it was your cousin",
             "description": "It was dark in there.",
             "critical_success": "Everyone believes it. Your cousin takes the bows and owes you one.",
-            "success": "The story sticks. You walk a little taller.",
-            "mild_success": "Some believe it. Some have eyes.",
-            "mild_failure": "Your name is on the order of service.",
+            "success": "The story works. You feel very proud.",
+            "mild_success": "Some believe it. Some saw you clearly.",
+            "mild_failure": "Your name is in the printed wedding programme.",
             "failure": "Your cousin has an alibi, and a grudge.",
             "critical_failure": "You say it on camera. That video is now longer.",
             "effects": {

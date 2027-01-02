@@ -22,12 +22,12 @@ EVENT = {
     ],
     "conditions": {"flags": ["-has_job"]},
     "title": "The Summer Reunion",
-    "description": "That **summer you spent simply enjoying yourself** has a sequel. Someone you met back then has posted you half a friendship bracelet and a note: 'Same place, same daft hats, Saturday?'",
+    "description": "That **summer you spent simply enjoying yourself** is back. Someone you met back then has posted you half a friendship bracelet and a note: 'Same place, same silly hats, Saturday?'",
     "options": [
         {
             "label": "Go along",
             "description": "Find the hat.",
-            "critical_success": "It's just as good the second time, and you come home with a tin of forgotten kitty money.",
+            "critical_success": "It's just as good the second time, and you come home with money the group saved and forgot about.",
             "success": "You laugh until your face hurts.",
             "mild_success": "It's smaller and colder than you remember, but nice.",
             "mild_failure": "Everybody has jobs now and talks about them.",
@@ -45,7 +45,7 @@ EVENT = {
             "mild_success": "Half of them turn up, which is enough.",
             "mild_failure": "They eat everything by seven.",
             "failure": "A tent pole goes through a window.",
-            "critical_failure": "It becomes a week-long festival in your front garden, and the neighbours want words.",
+            "critical_failure": "It becomes a week-long festival in your front garden, and the neighbours come to complain.",
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},

@@ -22,7 +22,7 @@ EVENT = {
             "success": "The geese accept. The space is now 'shared', on their terms.",
             "mild_success": "A truce: you park two inches to the left for ever.",
             "mild_failure": "They accept the apology but not the handwriting.",
-            "failure": "The bread is taken and a second dent is left as a receipt.",
+            "failure": "The bread is taken, and a second dent is left as proof they got it.",
             "critical_failure": "Your reply is judged sarcastic. By morning there are dents on all four doors.",
             "effects": {
                 "money": "-XS",
@@ -84,7 +84,7 @@ EVENT = {
             "description": "With a plunger.",
             "critical_success": "Pop! And the plunger takes an old scratch with it.",
             "success": "Pop! As good as new.",
-            "mild_success": "It comes out with a noise like a kettle drum, nearly smooth.",
+            "mild_success": "It comes out with a loud bong, and it's nearly smooth.",
             "mild_failure": "You get half of it out. It now looks like a different dent.",
             "failure": "The dent stays and the paint leaves.",
             "critical_failure": "The plunger sticks. You drive round with it for a month.",

@@ -15,7 +15,7 @@ EVENT = {
             "critical_success": "Coins are rare treasures here. You get a sack of buttons for a few pennies and buy a lovely woolly cloak with change to spare.",
             "success": "You trade a handful of coins for buttons and buy a hot lint pie. It tastes better than it sounds.",
             "mild_success": "The rate is poor, but you get a few buttons and a warm drink.",
-            "mild_failure": "You're swindled by a stallholder who gives you buttons that turn out to be sweets. You eat them.",
+            "mild_failure": "A stallholder tricks you and gives you buttons that turn out to be sweets. You eat them.",
             "failure": "A pickpocket moth takes your coins while you're counting the buttons. You end up with neither.",
             "critical_failure": "You hand your coins to what you think is a money-changer. It's a slot machine. Nothing comes out.",
             "checks": {"intelligence": 1},

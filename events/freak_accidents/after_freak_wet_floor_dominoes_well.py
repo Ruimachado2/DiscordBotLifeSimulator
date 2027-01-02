@@ -40,7 +40,7 @@ EVENT = {
             "critical_success": "The last tile flicks a catapult, the cake lands on a plate and the whole town cheers you both.",
             "success": "It ends in a flag and a party popper. Perfect.",
             "mild_success": "The cake lands a bit sideways.",
-            "mild_failure": "He sulks about his artistic vision.",
+            "mild_failure": "He is upset that you don't like his art plans.",
             "failure": "The finale fails to go off and you all just stand there.",
             "critical_failure": "The cake lands in his face and you pay for the cake and the glasses.",
             "effects": {"social": "+M", "intelligence": "+S"},

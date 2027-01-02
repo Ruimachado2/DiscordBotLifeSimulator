@@ -11,9 +11,7 @@ EVENT = {
     "title": "Adrift in the Purple",
     "place": "toadstool_dream",
     "description": (
-        "You've lost the thread. You're sitting on a floating armchair in a lilac fog, and "
-        "you can't remember who you were meant to see.\n\n"
-        "Very far off, somebody is making toast. It smells exactly like home."
+        "You have forgotten what you were doing. You are sitting on a floating armchair in a pale purple fog, and you cannot remember who you were meant to see.\n\nVery far off, somebody is making toast. It smells exactly like home."
     ),
     "options": [
         {

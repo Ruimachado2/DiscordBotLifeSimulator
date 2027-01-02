@@ -22,8 +22,8 @@ EVENT = {
     "options": [
         {
             "label": "Pose for the tea towel",
-            "description": "The trousers may need letting out.",
-            "critical_success": "The tea towels sell out in an hour and your cut is surprisingly large.",
+            "description": "The trousers may need to be made bigger.",
+            "critical_success": "The tea towels sell out in an hour and your share is surprisingly large.",
             "success": "A good picture, a good sale and only a little shame.",
             "mild_success": "The print is blurry, which helps everyone.",
             "mild_failure": "The photographer asks you to 'do it younger'.",
@@ -41,7 +41,7 @@ EVENT = {
             "success": "They agree, with a few sensible rules.",
             "mild_success": "They agree if their name is nowhere near it.",
             "mild_failure": "They say no and mean it.",
-            "failure": "The talk turns into a review of your haircut choices.",
+            "failure": "Everyone ends up talking about your old haircuts.",
             "critical_failure": "They've already made their own version, and it's deeply unkind.",
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},

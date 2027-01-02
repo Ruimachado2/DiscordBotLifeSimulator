@@ -34,7 +34,7 @@ EVENT = {
             "critical_success": "You ask for a second biscuit. There's a pause, and a small panel opens. 'We were only issued one,' says the volunteer, and hands back the apron, folded.",
             "success": "'I practised that tea for weeks,' says the volunteer, and takes off the hairnet. There's an aerial under it.",
             "mild_success": "You say it with your mouth full. The volunteer is trained to follow that, and puts down the teapot.",
-            "mild_failure": "It's really her. She gives you a look that takes the shine off the teapot.",
+            "mild_failure": "It's really her. She gives you a look so cross that even the teapot seems less shiny.",
             "failure": "It's really her. She pulls your nose to check it's not you, and it isn't gentle.",
             "critical_failure": "It's really her. You've had your last sausage roll from number 14, and she tells you so through the letterbox.",
             "answer": "baker",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Say it's Mrs Dallow",
-            "description": "The post has come. But has it come the way it does?",
+            "description": "The post has come. But has it come in the usual way?",
             "critical_success": "You hand the volunteer a letter addressed to where it's from. It reads it, salutes and takes off the bag. 'Best job on any planet,' it says.",
             "success": "The volunteer holds out both hands to be stamped. 'Return to sender,' it says, quite cheerfully.",
             "mild_success": "You get tangled up in the point, but the volunteer helps you find it.",
@@ -88,7 +88,7 @@ EVENT = {
         {
             "label": "Say it's Big Sue",
             "description": "Does everything still work differently afterwards?",
-            "critical_success": "You hand over a screw that's gone the wrong way. The volunteer looks at it and quietly undoes itself. 'Fair play,' it says, in several parts.",
+            "critical_success": "You hand over a screw that's gone the wrong way. The volunteer looks at it and quietly undoes itself. 'Well done,' it says, in several parts.",
             "success": "The volunteer puts down the spanner with a sigh. 'It all just WORKED when I did it,' it says. 'I knew that'd be it.'",
             "mild_success": "You accuse the van first. The volunteer climbs out from behind it with its hands up.",
             "mild_failure": "It's really her. She tightens something on you. You don't know what it was, but you're taller.",

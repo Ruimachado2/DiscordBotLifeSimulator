@@ -9,7 +9,7 @@
 EVENT = {
     "id": "rebel_dog_lawyer_thirty",
     "stages": ["adult"],
-    "title": "The Grounding Ends",
+    "title": "Allowed Out at Last",
     "description": (
         "The bedroom door opens. Light floods in. You haven't seen light in a very "
         "long time.\n\n"
@@ -41,8 +41,8 @@ EVENT = {
             "label": "Demand an apology",
             "description": "Thirty years is a long time to be wrong about a slideshow.",
             "critical_success": "Your parents apologise, properly, with tears and a second cake.",
-            "success": "Your dad mumbles that the browser history was 'a lot'. It's the nearest thing to sorry you'll get.",
-            "mild_success": "They apologise for the length. Not for the grounding.",
+            "success": "Your dad mumbles that the list of websites was 'a lot'. It's the nearest thing to sorry you'll get.",
+            "mild_success": "They say sorry that it was so long. Not that they did it.",
             "mild_failure": "They say the rules were clear. You are given a slice of cake to stop talking.",
             "failure": "Your mum points out that you did present it to the whole family. You can't argue.",
             "critical_failure": "Your dad produces the full browser history, printed and bound. The argument is over.",

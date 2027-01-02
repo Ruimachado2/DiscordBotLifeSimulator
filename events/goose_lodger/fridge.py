@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Have it out with the goose",
             "description": "There was a label.",
-            "critical_success": "The goose is mortified and cooks you a three-course dinner. It's superb.",
+            "critical_success": "The goose is very ashamed and cooks you a three-course dinner. It's superb.",
             "success": "It hangs its head and replaces the leftovers with a fresh loaf.",
             "mild_success": "It gives a small honk that might be sorry.",
             "mild_failure": "It points at the label, then at itself. It thinks it's called that now.",
@@ -36,7 +36,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "failure": "You've form with keys. The fridge key is inside the fridge, and you pay someone to open it.",
+                    "failure": "You've had trouble with keys before. The fridge key is inside the fridge, and you pay someone to open it.",
                 },
                 {
                     "conditions": {
@@ -61,7 +61,7 @@ EVENT = {
         {
             "label": "Go hungry and say nothing",
             "description": "Keep the peace.",
-            "critical_success": "A neighbour drops round a hot pie, as if they knew. You eat it in the shed.",
+            "critical_success": "A neighbour brings you a hot pie, as if they knew. You eat it in the shed.",
             "success": "You make toast. It's good toast.",
             "mild_success": "You have crackers. The goose has one too.",
             "mild_failure": "You go to bed hungry and dream of leftovers.",

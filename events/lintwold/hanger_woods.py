@@ -48,8 +48,8 @@ EVENT = {
                 }
             ],
             "label": "Climb the tallest hanger",
-            "description": "See the lie of the land.",
-            "critical_success": "From the top you can see all of Lintwold, and far off, a tiny glint, like a wardrobe door ajar. You'll know where to look.",
+            "description": "Have a look around from up high.",
+            "critical_success": "From the top you can see all of Lintwold, and far off, a tiny light, like a wardrobe door left a little open. You'll know where to look.",
             "success": "From the top, the grey hills roll on for ever under a violet sky. It's breathtaking. You feel strangely calm.",
             "mild_success": "You get halfway up before it gets too wobbly. Still a decent view of the lint.",
             "mild_failure": "The hanger bends under your weight and slowly lowers you to the ground. Embarrassing, but safe.",

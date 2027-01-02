@@ -28,7 +28,7 @@ EVENT = {
             "description": "You know every winner and all the prices.",
             "critical_success": "You get every single answer right, take the prize, and a man in a bad suit offers you a job. You say no. He looks at you for a long time.",
             "success": "You win the round easily and your team treats you like a genius. You keep quiet about how.",
-            "mild_success": "You get most of them. The rest were things that hadn't happened yet, so you fudge it.",
+            "mild_success": "You get most of them. The rest were things that hadn't happened yet, so you make something up.",
             "mild_failure": "You blurt out a future result and everyone laughs, thinking it's a very good joke.",
             "failure": "You say the wrong decade for the capital of a country that has since changed its name. They look at you as if you've been licking the wallpaper.",
             "critical_failure": "You tell a man what his own team will do in the cup final. He's not grateful, and he's very large.",
@@ -39,14 +39,14 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "time_teenage_grandad"}]},
-                    "success": "The man at the next stool has your grandad's nose, sixteen years older than when he sat in your form. He stands you a pint and says you remind him of someone.",
+                    "success": "The man at the next stool has your grandad's nose, sixteen years older than when he sat in your form. He buys you a pint and says you remind him of someone.",
                     "failure": "You pay with a card. The man with your grandad's nose squints and says, 'I went to school with someone who carried one of those.'",
                 }
             ],
             "label": "Order a pint and blend in",
             "description": "Just have the drink. See what happens.",
             "critical_success": "The pint costs about eighty pence. You get change from a pound and a free bag of pork scratchings, and you drink it with a sense of enormous calm.",
-            "success": "The beer's good and the prices are daft. You fit right in until your phone chimes. Nobody even looks.",
+            "success": "The beer's good and the prices are silly and cheap. You fit right in until your phone chimes. Nobody even looks.",
             "mild_success": "The pint's fine, if flat. You chat to a man about moustaches for an hour. He was very helpful.",
             "mild_failure": "You pay with a modern coin. The barman holds it up to the light and calls over three friends.",
             "failure": "You pay with a card, which the barman has never seen. Another man says it's the sort of thing a spy would have.",

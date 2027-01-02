@@ -16,8 +16,8 @@ EVENT = {
         "outcome": "loss",
         "in_days": [2, 8],
     },
-    "title": "The Tortoise's Terms",
-    "description": "You **joined the tortoise's party** and did not come out of it well with the guest of honour. An envelope has arrived: the tortoise, through its family, would like amends made.",
+    "title": "What the Tortoise Wants",
+    "description": "You **went to the tortoise's party** and the tortoise, the guest of honour, was not pleased with you. A letter has arrived: its family says the tortoise wants you to make it up to him.",
     "options": [
         {
             "label": "Bring a lettuce",
@@ -43,7 +43,7 @@ EVENT = {
         },
         {
             "label": "Offer to tortoise-sit",
-            "description": "A free afternoon of service",
+            "description": "Spend an afternoon looking after him",
             "critical_success": "The two of you doze in the sun and become firm friends. The family presses payment on you.",
             "success": "A peaceful afternoon. Your reputation recovers nicely.",
             "mild_success": "It goes well apart from one brief escape to the path.",

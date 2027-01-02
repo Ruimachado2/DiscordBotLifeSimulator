@@ -21,7 +21,7 @@ EVENT = {
         "adult",
     ],
     "title": "The Saw Comes Out",
-    "description": "Your **careful measurements did not get the armchair up the stairs**. Your mate has had a new idea, and has rung to say they have borrowed a saw, a rope and a very long afternoon.",
+    "description": "Your **careful measurements did not get the armchair up the stairs**. Your friend has had a new idea, and has rung to say they have borrowed a saw, a rope and a very long afternoon.",
     "options": [
         {
             "label": "Try the rope and the window",
@@ -29,7 +29,7 @@ EVENT = {
             "critical_success": "It sails up like a swan. Passers-by applaud and your mate orders two pizzas each.",
             "success": "Up and in, with only one heart-stopping swing.",
             "mild_success": "It gets in, minus one leg.",
-            "mild_failure": "It dangles at the second floor while you discuss things.",
+            "mild_failure": "It hangs at the second floor while you argue about what to do.",
             "failure": "The rope slips and you get the burns to prove it.",
             "critical_failure": "The chair goes through a downstairs window and you split the bill.",
             "effects": {"social": "+M", "fitness": "+S", "happiness": "+S"},
@@ -39,7 +39,7 @@ EVENT = {
         },
         {
             "label": "Take the legs off",
-            "description": "Surgery, not force.",
+            "description": "Take it apart. Don't force it.",
             "critical_success": "The legs unscrew by hand. It glides up and you are hailed as a genius.",
             "success": "Legs off, chair up, legs back on. Lovely.",
             "mild_success": "One screw goes missing. It wobbles for ever now.",

@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Do your own stunts",
             "description": "Commit to the clumsiness.",
-            "critical_success": "Your pratfalls are so graceful that a comedy troupe begs you to join.",
+            "critical_success": "You fall over so gracefully that a comedy group begs you to join.",
             "success": "Big laughs, on purpose this time. Much better.",
             "mild_success": "It works, with one bruise.",
             "mild_failure": "Your deliberate trips look deliberate.",
@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Ask for a heroic ending",
             "description": "You've earned one.",
-            "critical_success": "The finale has you walking into the sunset to full brass, and you cry a bit.",
+            "critical_success": "At the end you walk into the sunset with loud trumpets playing, and you cry a bit.",
             "success": "A dignified last scene. The comments are kind.",
             "mild_success": "You get a heroic ending with one small wobble.",
             "mild_failure": "The heroic music stops for a squelch.",
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Retire from the screen",
             "description": "No more episodes.",
-            "critical_success": "You bow out so charmingly that the maker films pigeons instead and thanks you.",
+            "critical_success": "You leave the show so charmingly that the maker films pigeons instead and thanks you.",
             "success": "A quiet exit. The bus stop is just a bus stop again.",
             "mild_success": "You retire, with one last reluctant wave.",
             "mild_failure": "The wave is filmed, naturally.",

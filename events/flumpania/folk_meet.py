@@ -29,8 +29,9 @@ EVENT = {
             },
         },
         {
-            "label": "Start something on the quiet",
-            "description": "What they don't know...",
+            "label": "Start a secret romance",
+            "key": "start_something_on_the_quiet",
+            "description": "Nobody needs to know...",
             "critical_success": "Late soups behind the palace and not a word to anyone.",
             "success": "A quiet bowl for two.",
             "mild_success": "Discreet slurping.",

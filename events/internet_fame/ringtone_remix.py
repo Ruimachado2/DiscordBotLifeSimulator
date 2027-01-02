@@ -33,7 +33,7 @@ EVENT = {
         },
         {
             "label": "Change your ringtone",
-            "description": "Silence is golden.",
+            "description": "Quiet is best.",
             "critical_success": "You pick a gentle chime and your phone becomes the least interesting thing on the bus. You glow with serenity.",
             "success": "You choose a new tone and the fuss quietly dies away. Your peace of mind is restored.",
             "mild_success": "The new ringtone is nicer, although it sounds a bit like the old one in the wrong key.",
@@ -54,8 +54,8 @@ EVENT = {
         {
             "label": "Make your own remix",
             "description": "Beat DJ Brian at his own game.",
-            "critical_success": "Your remix is the better one and starts a rivalry. The town takes sides and both of you sell out a pub.",
-            "success": "You add a kazoo and it catches on. A local bar plays it as the last-orders bell.",
+            "critical_success": "Your remix is the better one and you become rivals. The town takes sides and each of you fills a pub.",
+            "success": "You add a kazoo and people love it. A local bar plays it to say it's time for the last drinks.",
             "mild_success": "Fifty people listen to it, mostly your family. It is warmly received.",
             "mild_failure": "The kazoo is out of tune. A few people say it is 'interesting'.",
             "failure": "Your remix gets two plays, both by you. The comments are about your kazoo technique.",
@@ -66,7 +66,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "fame_bus_stop_poet"}]},
-                    "success": "You lay your bus stop poem over the ringtone. The voice of public transport has a single, and a local bar plays it at last orders.",
+                    "success": "You read your bus stop poem over the ringtone. The voice of public transport now has a song out, and a local bar plays it at closing time.",
                     "failure": "You add the bus stop rhyme. It gets two plays, both by you, and the number 14 is still late.",
                     "critical_success": "Ringtone plus bus stop poem: the bus company buys it as their official hold music, and pays handsomely.",
                 },
@@ -78,7 +78,7 @@ EVENT = {
             "critical_success": "It blows over by teatime and nobody mentions it again. You feel quietly smug for days.",
             "success": "The ringtone fades from view and you go back to being anonymous. A rare treat.",
             "mild_success": "It lingers for a week and then something about a goat takes its place.",
-            "mild_failure": "Strangers whistle it at you in the street for a while. You grin and bear it.",
+            "mild_failure": "Strangers whistle it at you in the street for a while. You smile and put up with it.",
             "failure": "People keep ringing your number just to hear it. You start getting nervous when the phone rings.",
             "critical_failure": "A shop plays the remix every time you walk in. You eventually stop shopping there.",
             "checks": {"stress": -1},

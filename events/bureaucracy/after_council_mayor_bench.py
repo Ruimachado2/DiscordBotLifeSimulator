@@ -25,7 +25,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Drains Delegate",
-    "description": "Ever since you **raised the drains with Mayor {mayor}** and got a proper hearing, you've been the street's drain person. A deputation of neighbours is here about the next thing: the lights in the alley.",
+    "description": "Ever since you **raised the drains with Mayor {mayor}** and got a proper hearing, you've been the street's drain person. A group of neighbours is here about the next thing: the lights in the alley.",
     "options": [
         {
             "label": "Take it to the mayor",
@@ -34,7 +34,7 @@ EVENT = {
             "success": "The mayor listens and the lights are ordered.",
             "mild_success": "One light is ordered. It's a good one.",
             "mild_failure": "The mayor thinks you still mean drains.",
-            "failure": "You wait all day and see only the back of the chain of office.",
+            "failure": "You wait all day and only see the back of the mayor as he leaves.",
             "critical_failure": "You barge into a private lunch and set the whole alley back a year.",
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},

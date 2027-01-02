@@ -44,10 +44,10 @@ EVENT = {
                 },
             ],
             "description": "Whatever it is, it might be uncomfortable.",
-            "critical_success": "The cold spot warms up to a pleasant temperature and a faint 'ta' drifts across the room. The sofa is now the cosiest seat in the house.",
+            "critical_success": "The cold spot warms up to a pleasant temperature and a faint 'thank you' drifts across the room. The sofa is now the cosiest seat in the house.",
             "success": "The patch warms a little and the cushion stays put all evening. Whatever sat there seems grateful.",
             "mild_success": "The cushion ends up on the floor, but it's moved neatly, as if folded. You decide to take that as a thank-you.",
-            "mild_failure": "The cushion is back on the other side of the room, rather firmly. The cold spot has opinions about cushions.",
+            "mild_failure": "The cushion is back on the other side of the room, rather firmly. The cold spot does not like cushions.",
             "failure": "The cushion freezes solid and you have to put it in the airing cupboard for a day.",
             "critical_failure": "The cushion comes back with a small rude word stitched into it. You never find out how.",
             "checks": {"social": 1},
@@ -84,7 +84,7 @@ EVENT = {
             "success": "Spindle has a quiet word. The cold patch gets up, apologises and leaves.",
             "mild_success": "Spindle says it's only a lesser ghost. It moves to one end.",
             "mild_failure": "Spindle won't come until you've dusted.",
-            "failure": "Spindle and the cold spot fall out over precedence. Now there are two.",
+            "failure": "Spindle and the cold spot argue about who is more important. Now there are two.",
             "critical_failure": "Spindle stays to supervise. The whole house is chilly and your forks are wrong.",
             "conditions": {
                 "happened": [

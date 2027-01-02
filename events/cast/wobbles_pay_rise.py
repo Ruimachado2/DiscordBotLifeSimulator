@@ -21,8 +21,8 @@ EVENT = {
     "options": [
         {
             "label": "Negotiate",
-            "description": "Start low. He's imaginary, not daft.",
-            "critical_success": "He's such a tough bargainer that you pick it up, use it upstairs and get a rise of your own.",
+            "description": "Start low. He's imaginary, not silly.",
+            "critical_success": "He argues so well that you copy him at work and get a pay rise of your own.",
             "success": "You settle on one paperclip a week.",
             "mild_success": "Two paperclips and a biscuit.",
             "mild_failure": "He brings charts.",

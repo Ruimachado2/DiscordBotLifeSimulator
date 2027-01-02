@@ -6,12 +6,7 @@ EVENT = {
     "forms": ["vampire"],
     "title": "The Flatpack Coffin",
     "description": (
-        "Your second-hand coffin (three hundred years old, two careful "
-        "owners) has a hole in the bottom. You "
-        "order a new one from a catalogue. It arrives in a box marked "
-        "'EASY ASSEMBLY: 15 MINUTES'.\n\n"
-        "There are 412 pieces, a tiny hex key and instructions with no "
-        "words, only drawings of a smiling cartoon man. Dawn is in two hours."
+        "Your second-hand coffin (three hundred years old, two careful owners) has a hole in the bottom. You order a new one from a catalogue. It arrives in a box marked 'EASY ASSEMBLY: 15 MINUTES'.\n\nThere are 412 pieces, one tiny metal tool and instructions with no words, only drawings of a smiling cartoon man. Dawn is in two hours."
     ),
     "options": [
         {

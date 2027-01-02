@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Take the selfie from the bell room window",
             "description": "Still high. Much less dangling.",
-            "critical_success": "A pigeon photobombs perfectly at the exact moment of the bell. It's a work of art. A gallery prints it.",
+            "critical_success": "A pigeon jumps into the photo at the exact moment of the bell. It's a work of art. A gallery prints it.",
             "success": "Great shot, all safety rails attached. Lots of likes.",
             "mild_success": "Decent shot, though a bell rope is up your nose in it.",
             "mild_failure": "The bells go while you're in the bell room. Your ears ring for a whole day.",

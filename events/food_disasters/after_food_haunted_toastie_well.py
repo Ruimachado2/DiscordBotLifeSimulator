@@ -21,7 +21,7 @@ EVENT = {
         "young_adult",
     ],
     "title": "A New Sandwich Stall",
-    "description": "You packed the haunted toastie maker off at the car boot sale, and life has been peaceful. Then a new stall appears in town, open only at 3am, with a queue round the block and a sign that says **HUNGRY?**",
+    "description": "You got rid of the haunted toastie maker at the car boot sale, and life has been peaceful. Then a new stall appears in town, open only at 3am, with a very long queue and a sign that says **HUNGRY?**",
     "options": [
         {
             "label": "Join the queue",
@@ -30,7 +30,7 @@ EVENT = {
             "success": "A superb cheese and pickle. No questions asked, none answered.",
             "mild_success": "Good toastie, long wait.",
             "mild_failure": "You queue for an hour and they sell out in front of you.",
-            "failure": "The toastie is volcanic and so is your tongue.",
+            "failure": "The toastie is extremely hot and burns your tongue.",
             "critical_failure": "Your toastie has your name burnt into it, and they charge extra for personalising.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S", "health": "-XS"},

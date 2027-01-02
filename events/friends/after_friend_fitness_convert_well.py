@@ -40,7 +40,7 @@ EVENT = {
         },
         {
             "label": "Hand out bananas",
-            "description": "One fruit per runner, job done.",
+            "description": "One fruit for each runner, job done.",
             "critical_success": "A runner calls your banana 'life-changing' and you're given a medal for simplicity.",
             "success": "Quick, cheap and much appreciated.",
             "mild_success": "Fine. They're bananas.",
@@ -52,8 +52,8 @@ EVENT = {
         },
         {
             "label": "Run it instead",
-            "description": "Resign by joining the race.",
-            "critical_success": "You jog the whole thing and finish with a snack in your pocket to spare. Your friend is beside themselves.",
+            "description": "Quit the snack job by joining the race.",
+            "critical_success": "You jog the whole thing and finish with a snack still in your pocket. Your friend is overjoyed.",
             "success": "You make it round and feel wonderful.",
             "mild_success": "You walk the last three miles.",
             "mild_failure": "You're overtaken by a man in a teapot costume.",

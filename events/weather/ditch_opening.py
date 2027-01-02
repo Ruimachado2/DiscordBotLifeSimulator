@@ -15,12 +15,11 @@ EVENT = {
     },
     "once": True,
     "title": "The Grand Opening of the Ditch",
-    "description": "The ditch and a half you won for the frogs is finished. There is a ribbon, a damp "
-    "crowd and a very small pair of scissors, and they are waiting for you.",
+    "description": "The ditch and a half you got for the frogs is finished. There is a ribbon, a damp crowd and a very small pair of scissors, and they are waiting for you.",
     "options": [
         {
             "label": "Make a speech",
-            "description": "Short, and moist.",
+            "description": "Short, and wet.",
             "critical_success": "The frogs rise as one. You are named Patron of the Half, which "
             "is the best bit of the ditch.",
             "success": "A fine speech. Even the man from the council claps.",
@@ -38,11 +37,10 @@ EVENT = {
         {
             "label": "Be first to paddle",
             "description": "Somebody has to test it.",
-            "critical_success": "The water is perfect. You float there all afternoon feeling "
-            "about nineteen.",
+            "critical_success": "The water is perfect. You float there all afternoon feeling young again.",
             "success": "Cool, clear and only slightly frogged.",
             "mild_success": "Pleasant, up to the ankle.",
-            "mild_failure": "Something in there has opinions about your toes.",
+            "mild_failure": "Something in there is very interested in your toes.",
             "failure": "You come out green to the knee.",
             "critical_failure": "You pull out the plug. Nobody knew there was a plug.",
             "checks": {"health": 1},
@@ -52,8 +50,7 @@ EVENT = {
         {
             "label": "Cut the ribbon and slip away",
             "description": "Snip, wave, gone.",
-            "critical_success": "One perfect snip. The frogs are so impressed by your brevity "
-            "that they send a lily.",
+            "critical_success": "One perfect snip. The frogs are so pleased that you were quick that they send a lily.",
             "success": "Snip. Done. Home for tea.",
             "mild_success": "It takes three goes with the little scissors.",
             "mild_failure": "You're caught at the gate and made to admire the drain.",

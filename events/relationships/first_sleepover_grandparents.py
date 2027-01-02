@@ -67,7 +67,7 @@ EVENT = {
             "success": "Glorious sleep.",
             "mild_success": "A decent sleep.",
             "mild_failure": "You lie awake listening for nobody.",
-            "failure": "The smoke alarm chirps till dawn.",
+            "failure": "The smoke alarm beeps till morning.",
             "critical_failure": "You wake at five out of habit and cannot stop.",
             "effects": {
                 "health": "+M",

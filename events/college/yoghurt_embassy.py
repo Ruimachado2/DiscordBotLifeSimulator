@@ -7,8 +7,8 @@
 
 EVENT = {
     "id": "college_yoghurt_embassy",
-    "title": "A Delegation from the Fridge",
-    "description": "The yoghurts have sent a delegation. Since you became their god, there has been a schism: half of them say you prefer strawberry, half say you are lactose intolerant.\n\nThey want a ruling before breakfast.",
+    "title": "Visitors from the Fridge",
+    "description": "The yoghurts have sent a group to see you. Since you became their god, they have split in two: half of them say you prefer strawberry, half say milk makes you ill.\n\nThey want you to decide before breakfast.",
     "stages": [
         "young_adult",
     ],
@@ -24,13 +24,14 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Give a wise ruling",
+            "label": "Give a wise decision",
+            "key": "give_a_wise_ruling",
             "description": "Be the god they deserve.",
-            "critical_success": "Your ruling is so wise that the cheese parliament stands to applaud. They leave you a tribute of perfectly ripe brie.",
+            "critical_success": "Your decision is so wise that the cheese parliament stands to clap. They leave you a gift of perfectly ripe cheese.",
             "success": "Peace in the dairy drawer. They bow when the light comes on.",
             "mild_success": "They accept it, muttering. A small shrine to strawberry appears anyway.",
             "mild_failure": "Both sides claim you agreed with them.",
-            "failure": "The ruling starts a second schism over the wording.",
+            "failure": "Your decision starts a new fight about what the words mean.",
             "critical_failure": "You say 'I'm not really a god' and the lasagne takes the throne back.",
             "checks": {
                 "intelligence": 1,
@@ -45,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Eat one of each, to be fair",
-            "description": "Divine impartiality.",
+            "description": "A god should be fair.",
             "critical_success": "Both sides declare it the holiest thing they've ever seen. Also, they were delicious.",
             "success": "Balance is restored. You feel full and important.",
             "mild_success": "Fair, if a bit much for their liking.",
@@ -69,7 +70,7 @@ EVENT = {
             "critical_success": "They hold a lovely retirement service and give you a tiny carved spoon. You feel oddly moved.",
             "success": "They let you go with dignity. No more midnight prayers from the salad drawer.",
             "mild_success": "They accept, but still go quiet when you walk past.",
-            "mild_failure": "They refuse your resignation in a note made of peas.",
+            "mild_failure": "They won't let you leave, and say so in a note made of peas.",
             "failure": "A rival god is found. It's your flatmate, who is unbearable about it.",
             "critical_failure": "They declare you a demon and hide the milk from you for good.",
             "checks": {

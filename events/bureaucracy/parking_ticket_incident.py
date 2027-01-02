@@ -19,7 +19,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "money_parking_fine_appeal"}]},
-                    "success": "You've had a parking fine before and you know when to fold. You pay, the Duchy accepts your apology and you receive a medal for 'services to not arguing'.",
+                    "success": "You've had a parking fine before and you know when to give up. You pay, the Duchy accepts your apology and you receive a medal for 'services to not arguing'.",
                     "failure": "Your payment gets mixed up with your last parking fine and accidentally collapses the Velmoravian currency. There are calls.",
                 }
             ],
@@ -58,7 +58,7 @@ EVENT = {
         },
         {
             "label": "Take it to the United Councils",
-            "description": "This is about principle now.",
+            "description": "This is about what's right now.",
             "critical_success": (
                 "Your speech abolishes parking fines worldwide. A statue of "
                 "your hatchback is unveiled and every bakery on Earth owes "
@@ -74,14 +74,10 @@ EVENT = {
                 "applies to bicycles, on Tuesdays."
             ),
             "mild_failure": (
-                "You lose your notes and spend 40 minutes describing your "
-                "hatchback's upholstery. Polite applause. The motion is "
-                "postponed."
+                "You lose your notes and spend 40 minutes describing the seats in your hatchback. Polite applause. The decision is put off."
             ),
             "failure": (
-                "You trip on the way to the podium and spill coffee on the "
-                "Velmoravian ambassador. Three countries recall their "
-                "diplomats. Your car is now officially a 'disputed territory'."
+                "You trip on the way to the stage and spill coffee on the Velmoravian ambassador. Three countries call their officials home. Your car is now officially 'disputed land'."
             ),
             "critical_failure": (
                 "You read out your shopping list instead of your speech. "
@@ -96,13 +92,10 @@ EVENT = {
             "label": "Declare your car independent",
             "description": "New nation. Population: you. Two seats.",
             "critical_success": (
-                "Hatchbackia joins the United Councils, prints its own stamps "
-                "and becomes a famous tax haven with excellent cupholders."
+                "Hatchbackia joins the United Councils, prints its own stamps and becomes a famous place for rich people to hide money, with excellent cup holders."
             ),
             "success": (
-                "The Free Republic of Hatchbackia is recognised by two "
-                "countries and a very enthusiastic seagull. As a sovereign "
-                "nation, you are immune to parking fines forever."
+                "The Free Republic of Hatchbackia is recognised by two countries and a very keen seagull. As a real country, you never have to pay a parking fine again."
             ),
             "mild_success": (
                 "Hatchbackia is recognised by one country and the seagull, "
@@ -119,7 +112,7 @@ EVENT = {
                 "and your national anthem (a car horn)."
             ),
             "critical_failure": (
-                "Hatchbackia is invaded, annexed and towed. Your car is now a province of Velmoravia, you need a visa to sit in it and the release fee is enormous."
+                "Hatchbackia is invaded, taken over and towed. Your car is now part of Velmoravia, you need a visa to sit in it and the fee to get it back is enormous."
             ),
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
@@ -150,9 +143,7 @@ EVENT = {
                 "leaving."
             ),
             "failure": (
-                "The bakery is declared neutral ground for peace talks. You "
-                "spend nine hours wedged behind a croissant cabinet while "
-                "world leaders argue about your hatchback."
+                "The bakery is chosen for peace talks. You spend nine hours squashed behind a croissant cabinet while world leaders argue about your hatchback."
             ),
             "critical_failure": (
                 "You fall into the dough mixer and are kneaded for a full "

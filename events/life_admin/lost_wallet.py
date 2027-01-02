@@ -14,7 +14,7 @@ EVENT = {
         "senior",
     ],
     "title": "Pocket, Other Pocket",
-    "description": "Your wallet has gone. You've patted yourself down eleven times. It isn't in the fridge, and you checked the fridge twice.",
+    "description": "Your wallet has gone. You've checked your pockets eleven times. It isn't in the fridge, and you checked the fridge twice.",
     "options": [
         {
             "label": "Retrace your whole day",

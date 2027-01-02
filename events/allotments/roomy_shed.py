@@ -7,7 +7,7 @@
 
 EVENT = {
     "id": "allot_roomy_shed",
-    "title": "Roomier Than It Looks",
+    "title": "Bigger Than It Looks",
     "description": (
         "A plot holder asks you to fetch a trowel from their shed. The shed is six feet wide on the outside. "
         "Inside, you can see a corridor, a hat stand and what may be a distant conservatory."
@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "You find a trowel. It is an extremely old one and nobody minds.",
             "mild_failure": "Every door leads to the same hat stand.",
             "failure": "You come out three hours later with no trowel and a strong need to sit down.",
-            "critical_failure": "You come out wearing a hat you did not go in with, and it feels watched.",
+            "critical_failure": "You come out wearing a hat you did not go in with, and something seems to be watching it.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
@@ -47,9 +47,9 @@ EVENT = {
             "label": "Reach in with a rake",
             "description": "Feet firmly on the path.",
             "critical_success": "You hook the trowel and a tin of toffees. Both are appreciated.",
-            "success": "You drag out the trowel without stepping over the threshold. Wise.",
+            "success": "You drag out the trowel without stepping through the door. Wise.",
             "mild_success": "You drag out a trowel and a single slipper.",
-            "mild_failure": "The rake is taken gently from your hands. You get it back next to never.",
+            "mild_failure": "The rake is taken gently from your hands. You do not get it back for a very long time.",
             "failure": "Something tugs the other end and you sit down hard on the path.",
             "critical_failure": "The door shuts on the rake, then the whole shed looks offended.",
             "difficulty": "easy",
@@ -57,13 +57,13 @@ EVENT = {
         },
         {
             "label": "Say there was no trowel",
-            "description": "Some doors are not your business.",
+            "description": "Some doors are best left alone.",
             "critical_success": "They nod slowly, respect you enormously and give you their spare strawberries.",
             "success": "They say 'very sensible' and put the kettle on.",
             "mild_success": "They believe you, more or less.",
             "mild_failure": "They go in to check and you wait an awkward age.",
             "failure": "The trowel is plainly visible from where you stand.",
-            "critical_failure": "The shed coughs up the trowel at your feet, pointedly.",
+            "critical_failure": "The shed spits the trowel out at your feet, to make a point.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
         },

@@ -42,7 +42,7 @@ EVENT = {
             "label": "Just be friends",
             "description": "Good company.",
             "critical_success": "You talk frog politics all night and are made an honorary delegate.",
-            "success": "A lovely splash about.",
+            "success": "A lovely time splashing in the water.",
             "mild_success": "A short chat.",
             "mild_failure": "You misjudge a puddle.",
             "failure": "You're recruited to a committee.",

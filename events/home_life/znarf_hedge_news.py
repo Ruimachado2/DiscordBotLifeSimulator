@@ -16,7 +16,7 @@ EVENT = {
     },
     "once": True,
     "title": "News of the Hedge",
-    "description": "Another card with a moving stamp. The hedge cutting you sent Znarf is doing well. Too well. There's a photo of it, and only one corner of his dome.",
+    "description": "Another card with a moving stamp. The hedge cutting you sent Znarf is doing well. Too well. There's a photo of it, and you can only see one corner of his dome.",
     "options": [
         {
             "label": "Post him your shears",
@@ -36,7 +36,7 @@ EVENT = {
             "label": "Write out pruning advice",
             "description": "With diagrams.",
             "critical_success": "Your leaflet is now taught in their schools.",
-            "success": "He follows it to the letter and the dome is saved.",
+            "success": "He follows every word and the dome is saved.",
             "mild_success": "He follows about half.",
             "mild_failure": "Your diagram is read upside down.",
             "failure": "He thinks step three is an insult.",
@@ -49,7 +49,7 @@ EVENT = {
             "label": "Tell him that's just hedges",
             "description": "Let nature be.",
             "critical_success": "He takes great comfort in this and names a second dome after you.",
-            "success": "He makes his peace with it.",
+            "success": "He learns to accept it.",
             "mild_success": "He writes back one line: 'ALL OF THEM?'",
             "mild_failure": "He is not comforted.",
             "failure": "He asks you to come and tell it that yourself.",

@@ -10,17 +10,14 @@ EVENT = {
     "id": "dare_washing_line_bungee",
     "title": "The Washing Line Bungee",
     "description": (
-        "Someone has knotted together every washing line on the estate and tied one end to "
-        "the old railway bridge. They've measured it, roughly, with their arms. It's 'probably "
-        "about right'. Some of it is still pegged with socks.\n\n"
-        "The other end is being tied round {name}'s ankles. Nobody asked."
+        "Someone has knotted together every washing line on the estate and tied one end to the old railway bridge. They've measured it, roughly, with their arms. It's 'probably about right'. Some of it is still pegged with socks.\n\nThe other end is being tied round your ankles, {name}. Nobody asked you."
     ),
     "stages": ["teen", "young_adult"],
     "options": [
         {
             "label": "Jump",
             "description": "Trust the knots. Trust the socks.",
-            "critical_success": "You bounce to within a whisker of the river and back up again. The estate erupts. You're the bravest person alive.",
+            "critical_success": "You bounce almost all the way to the river and back up again. Everyone on the estate cheers. You're the bravest person alive.",
             "success": "You drop, you bounce, you dangle. Perfect. They winch you up to roaring applause.",
             "mild_success": "You dip your head in the river and bounce back up, soaked but triumphant.",
             "mild_failure": "The line stretches more than anyone expected. You hit the water hard.",
@@ -37,7 +34,7 @@ EVENT = {
             "label": "Check the knots first",
             "description": "Re-tie them properly, then maybe jump.",
             "critical_success": "You re-tie everything with proper sailor's knots and do a flawless jump. Someone asks you to teach a class.",
-            "success": "You fix three dodgy knots and make a safe little jump. Respect.",
+            "success": "You fix three bad knots and make a safe little jump. Respect.",
             "mild_success": "You fix most of it and do a careful jump. A bit jerky, but fine.",
             "mild_failure": "You miss one knot. The jump is shorter than planned and much more sudden.",
             "failure": "You fix every knot except the important one.",
@@ -64,7 +61,7 @@ EVENT = {
             "critical_success": "You walk away and the bridge's owner turns up with the police. Everybody else gets a fine. Not you.",
             "success": "You untie yourself and go home. Nobody dies today, which is nice.",
             "mild_success": "You go home. You hear the cheers from your bedroom and wonder.",
-            "mild_failure": "Everyone calls you a wimp. The socks too, somehow.",
+            "mild_failure": "Everyone calls you a coward. The socks too, somehow.",
             "failure": "You trip over the washing line on the way and fall down the embankment.",
             "critical_failure": "Your mum finds out you were there at all.",
             "checks": {"stress": -1},
@@ -74,7 +71,7 @@ EVENT = {
         {
             "label": "Take the socks back to their owners",
             "description": "Someone's going to want those.",
-            "critical_success": "Every neighbour is so grateful they club together and buy you a proper bungee jump voucher.",
+            "critical_success": "Every neighbour is so grateful that they all put money in and buy you a proper bungee jump voucher.",
             "success": "You return a bag of socks and get a lot of biscuits. A good deed.",
             "mild_success": "You return most of the socks. One neighbour's still missing a pair.",
             "mild_failure": "Nobody believes the socks were for a bungee jump.",

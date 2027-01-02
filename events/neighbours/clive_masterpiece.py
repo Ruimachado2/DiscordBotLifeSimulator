@@ -22,15 +22,16 @@ EVENT = {
             15,
         ],
     },
-    "description": "Clive, your new hedge friend, is at the door with two pairs of shears and damp eyes. He's been invited to the County Topiary Show. 'I want to do the two of us,' he says. 'Having tea. Life size. I can't do my own side.'",
+    "description": "Clive, your new hedge friend, is at the door with two pairs of garden shears and tears in his eyes. He's been invited to the County Topiary Show, where people cut hedges into shapes. 'I want to do the two of us,' he says. 'Having tea. Life size. I can't do my own side.'",
     "options": [
         {
-            "label": "Clip alongside him",
-            "description": "Friends trim together.",
-            "critical_failure": "You behead hedge-Clive in full view of the judge. Real Clive goes very quiet and very pale.",
+            "label": "Cut the hedge with him",
+            "key": "clip_alongside_him",
+            "description": "Friends cut hedges together.",
+            "critical_failure": "You cut the head off hedge-Clive in front of the judge. Real Clive goes very quiet and very pale.",
             "failure": "Your teapot looks like a cabbage with a handle. Clive is brave about it.",
             "mild_failure": "It's recognisably two people, or one large dog.",
-            "mild_success": "A creditable effort. You're awarded 'Highly Commended' and a biscuit.",
+            "mild_success": "A good effort. You win a small prize and a biscuit.",
             "success": "Second place. Clive cries into a cup of tea, in both the hedge and real life.",
             "critical_success": "First place. The prize is money, a rosette and a man from a magazine who calls you 'a duo'.",
             "checks": {
@@ -48,8 +49,8 @@ EVENT = {
         {
             "label": "Just sit and be the model",
             "description": "Hold very still with a cup.",
-            "critical_failure": "You doze off mouth open. He's extremely faithful to it.",
-            "failure": "You get cramp and the hedge-you has a face like a stubbed toe.",
+            "critical_failure": "You fall asleep with your mouth open. He copies it exactly.",
+            "failure": "You get cramp and the hedge-you pulls a very painful face.",
             "mild_failure": "Six hours holding a cup. The likeness is fair.",
             "mild_success": "A pleasant afternoon of sitting and gossip.",
             "success": "The likeness is lovely. You've never looked so calm, or so leafy.",

@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Eat the lasagne and change the subject",
             "description": "Ask about the neighbours. Ask about the weather.",
-            "critical_success": "You get your mum onto the neighbours' extension. Two hours and three helpings later, nobody remembers the job.",
+            "critical_success": "You get your mum talking about the neighbours' new extension. Two hours and three helpings later, nobody remembers the job.",
             "success": "The lasagne is good and the subject changes. You'll have to talk about it another day.",
             "mild_success": "You change the subject. Your dad changes it back, but more gently.",
             "mild_failure": "Every subject leads back to the job somehow. Even the weather.",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Announce your plan to start a business",
             "description": "You don't have one yet. You will by the end of this sentence.",
-            "critical_success": "Your idea (artisanal toast?) is so mad it might work. Your parents lend you money to try it.",
+            "critical_success": "Your idea (luxury hand-made toast?) is so mad it might work. Your parents lend you money to try it.",
             "success": "Your parents are impressed you've thought about it. They agree to help a bit.",
             "mild_success": "They don't laugh, which is something.",
             "mild_failure": "They do laugh. Then they see your face and stop.",

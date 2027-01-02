@@ -22,8 +22,8 @@ EVENT = {
         {
             "label": "Suggest home time at three",
             "description": "Aim high.",
-            "critical_success": "The box writes back AGREED, FRIDAYS ONLY, and somehow it sticks. Nobody dares ask who signed it off.",
-            "success": "You are allowed to slip off early this once, on the box's authority.",
+            "critical_success": "The box writes back AGREED, FRIDAYS ONLY, and somehow the rule stays. Nobody dares ask who agreed it.",
+            "success": "You are allowed to leave early this once, because the box said so.",
             "mild_success": "The box offers you five past four.",
             "mild_failure": "The reply is a single drawing of a clock, pointing at nine.",
             "failure": "Your manager reads it over your shoulder and asks if you're unhappy here.",
@@ -36,7 +36,7 @@ EVENT = {
             "label": "Peer through the slot",
             "description": "Who is in there?",
             "critical_success": "You see a tiny lit desk and a tiny stapler. Something inside thanks you for taking an interest, and you feel oddly important.",
-            "success": "You catch the glint of a pencil and work out it's Colin from the post room with a long arm.",
+            "success": "You catch sight of a pencil and work out it's Colin from the post room with a long arm.",
             "mild_success": "You see paper and darkness, and rule out most theories.",
             "mild_failure": "You get your eyelashes stuck.",
             "failure": "The box tips off the wall and spills fifteen years of somebody's crisp packets.",
@@ -47,7 +47,7 @@ EVENT = {
         },
         {
             "label": "Ignore it",
-            "description": "You are not being drawn into this.",
+            "description": "You are not getting involved.",
             "critical_success": "You calmly get on with your work and the box sends a second slip saying FAIR ENOUGH, with a voucher for a free coffee.",
             "success": "You walk past without looking and have a normal, pleasant day.",
             "mild_success": "You mostly forget about it.",

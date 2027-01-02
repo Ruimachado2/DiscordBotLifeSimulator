@@ -9,10 +9,7 @@ EVENT = {
     "id": "alien_glorp_returns",
     "title": "Glorp Presses the Button",
     "description": (
-        "The little device Glorp left you has been under your bed ever since the exchange. "
-        "Tonight it starts to hum. By the time you've found your slippers, it has "
-        "projected a polite, shimmering message onto the ceiling:\n\n"
-        "'Hello old friend. Visiting Earth. Please have tea ready. Bring a hat.'"
+        "The little device Glorp left you has been under your bed ever since the school exchange. Tonight it starts to hum. By the time you've found your slippers, it has shone a polite, glowing message onto the ceiling:\n\n'Hello old friend. Visiting Earth. Please have tea ready. Bring a hat.'"
     ),
     "followup_only": True,
     "options": [
@@ -46,8 +43,8 @@ EVENT = {
         {
             "label": "Ask Glorp for a favour",
             "description": "You did show them round the whole school. Glorp might know somebody.",
-            "critical_success": "Glorp knows a ship-fixer, a tax-forgiver and someone who sells shoes in four dimensions. By the morning you've got a gift from each.",
-            "success": "Glorp pulls some strings and a mysterious cheque appears the next day, signed with a little drawing of a squid.",
+            "critical_success": "Glorp knows someone who fixes ships, someone who cancels taxes and someone who sells shoes for very strange feet. By the morning you've got a gift from each.",
+            "success": "Glorp asks the right people for you and a mysterious cheque appears the next day, signed with a little drawing of a squid.",
             "mild_success": "Glorp's idea of a favour is a promise of a favour. You get the second part later.",
             "mild_failure": "The favour needs six forms signed in blood. It's blood from a species you've never met.",
             "failure": "Glorp misunderstands and donates a month's worth of your savings to a charity on Mars.",
@@ -63,7 +60,7 @@ EVENT = {
             "success": "A glorious lap of the Moon, a very short chat with a space whale and home before the kettle clicks.",
             "mild_success": "You have a nice time, though the Moon is smaller and colder than you remembered from school.",
             "mild_failure": "The lap takes three days. Anyone who was expecting you at work is not amused.",
-            "failure": "You get space-sick into Glorp's lap. It's the most Earth-ish thing that's happened there in years.",
+            "failure": "You're sick into Glorp's lap from the spinning. It's the most Earth thing that's happened there in years.",
             "critical_failure": "Glorp's ship hits the Moon roundabout going the wrong way. You get a ticket and a dent.",
             "text_variants": [
                 {

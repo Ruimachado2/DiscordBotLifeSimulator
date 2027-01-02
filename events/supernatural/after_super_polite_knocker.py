@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "They're lovely guests, but one of them takes the good chair.",
             "mild_failure": "The friend is chatty, in a way you can only feel in your ears.",
             "failure": "They apologise to each other until well past midnight.",
-            "critical_failure": "Word gets round, and your hall fills with sorry nothings queuing for the sofa.",
+            "critical_failure": "Word gets round, and your hall fills with polite invisible visitors queuing for the sofa.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },

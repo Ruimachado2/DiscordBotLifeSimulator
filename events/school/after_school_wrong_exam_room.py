@@ -21,7 +21,7 @@ EVENT = {
     "stages": [
         "teen",
     ],
-    "title": "El Catch-up",
+    "title": "Spanish Catch-up",
     "description": "Sitting the Spanish paper by mistake went **about as well as you'd think**. The languages department has seen it, and you are booked in for lunchtime help.",
     "options": [
         {

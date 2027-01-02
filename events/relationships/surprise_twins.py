@@ -43,10 +43,10 @@ EVENT = {
         },
         {
             "label": "Call in the grandparents",
-            "description": "Many hands make light work.",
+            "description": "Lots of helpers make the job easier.",
             "critical_success": "The grandparents cook, clean and do the night feeds. When they leave, the twins cry for them. So do you.",
             "success": "The grandparents move in for a month and it's wonderful. You sleep. You even shower.",
-            "mild_success": "The grandparents help with everything, but turn the heating up to sauna levels. The twins love it. You sweat through a month.",
+            "mild_success": "The grandparents help with everything, but turn the heating up until the house feels like a sauna. The twins love it. You sweat through a month.",
             "mild_failure": "The grandparents argue for three weeks about how to fold a nappy. You spend more time refereeing than sleeping.",
             "failure": "The grandparents move in for a month and reorganise everything. You can't find a single spoon.",
             "critical_failure": "The grandparents bring in a strict 1950s routine. The twins thrive. You are sent to bed at 7pm and lose the remote.",

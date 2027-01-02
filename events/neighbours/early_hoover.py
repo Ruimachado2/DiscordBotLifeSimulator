@@ -11,16 +11,13 @@ EVENT = {
     "conditions": {"living": ["shared", "own_place"]},
     "title": "The Early Hoover",
     "description": (
-        "At 6.45 on a Sunday, the neighbour upstairs begins to hoover. "
-        "It is not a casual hoover. It is thorough, moving furniture "
-        "and covering the whole ceiling above your bed twice.\n\n"
-        "You lie there, wide awake, listening to your own light fitting swing."
+        "At 6.45 on a Sunday, the neighbour upstairs begins to hoover. And not just a little. They move the furniture and do the whole floor above your bed twice.\n\nYou lie there, wide awake, listening to your own ceiling light swing."
     ),
     "options": [
         {
             "label": "Knock on their door politely",
             "description": "Gently. With a smile.",
-            "critical_success": "They are mortified, apologise, and give you a plant. The hoover is never heard before nine again.",
+            "critical_success": "They are very embarrassed, apologise, and give you a plant. The hoover is never heard before nine again.",
             "success": "They apologise and promise to hoover later. You get your Sunday back.",
             "mild_success": "They agree to start at eight. It is the best you will get.",
             "mild_failure": "They say they have 'always done it at this time' and close the door gently.",
@@ -32,13 +29,13 @@ EVENT = {
         },
         {
             "label": "Bang the ceiling with a broom",
-            "description": "A universal language.",
-            "critical_success": "The hoover stops dead. After a long silence you hear footsteps going to bed. You win.",
+            "description": "Everyone understands this.",
+            "critical_success": "The hoover stops at once. After a long silence you hear footsteps going to bed. You win.",
             "success": "The hoover pauses, and then moves to another room. Victory, of a kind.",
-            "mild_success": "They turn it down a notch. You can still hear it, with a feeling of satisfaction.",
+            "mild_success": "They turn it down a little. You can still hear it, but you feel pleased.",
             "mild_failure": "They hoover louder in reply. The war has begun.",
             "failure": "The broom snaps through the plaster and a small shower of ceiling falls on the bed.",
-            "critical_failure": "They bang back and then, ominously, begin to move the piano.",
+            "critical_failure": "They bang back and then, worryingly, begin to move the piano.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
@@ -51,7 +48,7 @@ EVENT = {
             "mild_success": "You get up and do a bit of this and that, and feel pleasantly tired.",
             "mild_failure": "You stand in the kitchen not knowing what to do and eat cereal at 7am.",
             "failure": "You start four jobs and finish none. By noon you are in a bad mood and no cleaner.",
-            "critical_failure": "You stub your toe, drop the kettle and have a bad temper before breakfast.",
+            "critical_failure": "You stub your toe, drop the kettle and are in a terrible mood before breakfast.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+XS"},
             "failure_effects": {"happiness": "-S"},
@@ -65,7 +62,7 @@ EVENT = {
                             "goose_lodger",
                         ],
                     },
-                    "mild_success": "The hoover you can bear. The goose honking back at it, less so.",
+                    "mild_success": "The hoover you can cope with. The goose honking back at it, less so.",
                     "failure": "Your lodger takes the hoover as a challenge and honks back through the ceiling until lunch.",
                 },
                 {
@@ -76,11 +73,11 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "After the night of the chirp, a hoover is nothing. You sleep like a veteran.",
+                    "success": "After that night with the chirping noise, a hoover is nothing. You sleep easily.",
                 },
             ],
-            "description": "You will not be moved.",
-            "critical_success": "The earplugs are magic. You sleep until eleven and wake up feeling reborn.",
+            "description": "You will not get out of bed.",
+            "critical_success": "The earplugs are magic. You sleep until eleven and wake up feeling brand new.",
             "success": "You drift off, and the hoover becomes distant waves. Lovely.",
             "mild_success": "You sleep in short bursts. It is not Sunday as you planned, but it is rest.",
             "mild_failure": "One earplug falls out in the night, leaving you half deaf and half furious.",

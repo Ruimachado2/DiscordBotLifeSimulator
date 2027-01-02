@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Sofa Holds a Grudge",
-    "description": "Ever since **you tried to just sit down and forget** what was in it, the sofa has not been itself. Today it has swallowed the remote, a slipper and your dignity, and it's creaking in a meaningful way.",
+    "description": "Ever since **you tried to just sit down and forget** what was in it, the sofa has not been itself. Today it has swallowed the remote, a slipper and your dignity, and it's creaking as if it's trying to tell you something.",
     "options": [
         {
             "label": "Go in after your things",
@@ -36,13 +36,13 @@ EVENT = {
         },
         {
             "label": "Apologise to the furniture",
-            "description": "With a plump of the cushions.",
+            "description": "And fluff up the cushions.",
             "critical_success": "It sighs, softens and gives back everything you've lost since spring.",
             "success": "It settles. So do you, very comfortably.",
             "mild_success": "It accepts, but keeps the slipper as a deposit.",
             "mild_failure": "It isn't ready to talk about it.",
             "failure": "It blows dust at you.",
-            "critical_failure": "It eats the cushion you were plumping, in front of you.",
+            "critical_failure": "It eats the cushion you were fluffing up, in front of you.",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "kind",

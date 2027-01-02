@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen"],
     "weight": 0.6,
     "title": "Your Grandad Is in Your Class",
-    "description": "There's a new boy in your form. He's wearing flares, calls everyone \"daddy-o\" and has your grandad's exact nose. He IS your grandad, aged sixteen, from 1971.\n\nHe hasn't met your gran yet. She's in his history class. In 1971. This is all very complicated.",
+    "description": "There's a new boy in your form. He's wearing flared trousers, calls everyone \"daddy-o\" like people did long ago and has your grandad's exact nose. He IS your grandad, aged sixteen, from 1971.\n\nHe hasn't met your gran yet. She's in his history class. In 1971. This is all very complicated.",
     "options": [
         {
             "label": "Help him fit in",
@@ -18,7 +18,7 @@ EVENT = {
             "description": "Teach him modern slang.",
             "critical_success": "Your grandad becomes the coolest kid in school. He goes back to 1971 and invents three dances. You remember him teaching you them.",
             "success": "He fits in well and has a great time. You have a new friend who happens to be your grandad.",
-            "mild_success": 'He fits in mostly, but keeps saying "far out" at the wrong moments.',
+            "mild_success": 'He fits in mostly, but keeps using old words like "far out" at the wrong moments.',
             "mild_failure": "He tries modern slang on the headteacher. It doesn't go well.",
             "failure": "He starts a band. It's terrible. Everyone knows you're related.",
             "critical_failure": "He becomes more popular than you. In your own school. Then he steals your crush.",

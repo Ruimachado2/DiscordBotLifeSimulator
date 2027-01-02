@@ -8,7 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Follow it to the tap",
-            "description": "Get to the bottom of it.",
+            "description": "Solve the mystery.",
             "critical_success": "The tap's in a disused shed, along with a paddling pool of goldfish who are very glad of you.",
             "success": "You find the tap and turn it off.",
             "mild_success": "You find a tap. It's the wrong one.",
@@ -22,7 +22,7 @@ EVENT = {
         },
         {
             "label": "Water your own patch",
-            "description": "While it's here.",
+            "description": "While the water is there.",
             "critical_success": "Your garden blooms overnight and people stop to stare.",
             "success": "The plants are delighted.",
             "mild_success": "Some of the plants are delighted.",
@@ -34,12 +34,13 @@ EVENT = {
             "conduct": "selfish",
         },
         {
-            "label": "Put a kink in it",
-            "description": "Simple physics.",
+            "label": "Bend it to stop the water",
+            "key": "put_a_kink_in_it",
+            "description": "Simple science.",
             "critical_success": "The water stops, and the far end of the street cheers.",
             "success": "It stops.",
             "mild_success": "It dribbles.",
-            "mild_failure": "The kink pops out and hits your shin.",
+            "mild_failure": "The bend comes undone and the hose hits your shin.",
             "failure": "The hose bursts.",
             "critical_failure": "The pressure builds and launches a garden gnome through a window, which you pay for.",
             "checks": {"intelligence": 1},

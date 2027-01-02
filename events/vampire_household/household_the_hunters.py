@@ -11,7 +11,7 @@
 EVENT = {
     "id": "household_the_hunters",
     "title": "Noon on the Doorstep",
-    "description": "The household is asleep, and there's a knock. It's the Vampire Hunters' Guild: long leather coats, a bag of garlic and a man with a clipboard, all squinting in the sunshine.\n\nThe Guild and Sallow House have been at it since 1809, over a hat. 'You're the new human,' says the clipboard. 'Going to let us in, are you?'",
+    "description": "The household is asleep, and there's a knock. It's the Vampire Hunters' Guild: long leather coats, a bag of garlic and a man with a clipboard, all squinting in the sunshine.\n\nThe Guild and Sallow House have been fighting since 1809, over a hat. 'You're the new human,' says the clipboard. 'Going to let us in, are you?'",
     "once": True,
     "faction": "vampires",
     "stages": ["young_adult", "adult", "senior"],
@@ -19,11 +19,11 @@ EVENT = {
     "after": {"event": "household_etiquette", "in_days": [1, 2]},
     "options": [
         {
-            "label": "Say the house is not receiving",
+            "label": "Say there are no visitors",
             "key": "not_receiving",
             "description": "Firmly, with your foot behind the door.",
             "critical_success": "You say it with such grandeur that they take their hats off and apologise for calling.",
-            "success": "'Not receiving,' you say, and shut the door with a lovely clunk. They go to lunch.",
+            "success": "'No visitors,' you say, and shut the door with a lovely clunk. They go to lunch.",
             "mild_success": "They leave, but only after you've lent them a tin opener.",
             "mild_failure": "They say they'll wait, and they do, on your deckchair, until it gets chilly.",
             "failure": "The clipboard gets a foot in the door and takes notes on the hall before you can shift him.",
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Read them the errand receipts",
             "key": "read_the_receipts",
-            "description": "Proof that this house is nothing but a quiet customer.",
+            "description": "Proof that this house is quiet and does no harm.",
             "conditions": {"flags": ["household_reliable"]},
             "critical_success": "Capes cleaned, book returned, soil paid for. The clipboard is so moved by the filing that he asks to see your system.",
             "success": "A house with receipts like these can't be a menace. They cross it off for the season.",
@@ -74,7 +74,7 @@ EVENT = {
             "description": "You're on the side of daylight. This ends your time with the household.",
             "critical_success": "The Guild only wanted the hat back. You find it in the umbrella stand, the feud ends over sandwiches and you go home a free human.",
             "success": "You let them in, hand over the keys and walk home in the sunshine. Sallow House will not be writing again.",
-            "mild_success": "You hand over the keys. The Guild finds nobody, eats the seed cake and you go home feeling a bit of a heel.",
+            "mild_success": "You hand over the keys. The Guild finds nobody, eats the seed cake and you go home feeling a bit bad about it.",
             "mild_failure": "The Guild gets lost in the cellars and blames you. So does everyone else. You go home.",
             "failure": "Her ladyship wakes, looks at you and says nothing. You'll remember that look. You go home.",
             "critical_failure": "The floorboards give way and take the whole Guild with them. The Guild land on the sofa. You miss it, and find out how many cellars the house has.",

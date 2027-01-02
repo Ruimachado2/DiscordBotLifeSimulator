@@ -65,7 +65,7 @@ EVENT = {
             "success": "You take the den and everyone ends up in a giggling heap.",
             "mild_success": "A draw, with casualties among the cushions.",
             "mild_failure": "You're repelled by a slipper.",
-            "failure": "You put your back out on the pouffe.",
+            "failure": "You put your back out on the footstool.",
             "critical_failure": "You charge the den. The lamp goes over, then the shelf, then the whole bookcase, on to you. The den is unharmed and remains undefeated.",
             "deadly": "Flattened by a bookcase while storming a den",
             "effects": {
@@ -106,7 +106,7 @@ EVENT = {
             "success": "A quiet cup of tea.",
             "mild_success": "The floor isn't comfy.",
             "mild_failure": "You're called every two minutes.",
-            "failure": "You're conscripted as a sentry.",
+            "failure": "You're made to stand guard.",
             "critical_failure": "The den expands to include you, asleep, with a face drawn on.",
             "effects": {
                 "stress": "-M",

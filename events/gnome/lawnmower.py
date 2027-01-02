@@ -39,7 +39,7 @@ EVENT = {
             "critical_success": "It rains for nine days. Nobody mows anything. You grow a little moss, and it suits you.",
             "success": "Down it comes. The mower goes back in the shed, and you've never enjoyed getting wet so much.",
             "mild_success": "It drizzles, and they go in for tea.",
-            "mild_failure": "One drop. They look up, shrug and give you a glancing blow.",
+            "mild_failure": "One drop. They look up, shrug and just clip you with the mower.",
             "failure": "It rains next door.",
             "critical_failure": "It hails. You get chipped, and they mow it anyway.",
             "checks": {"stress": -1},

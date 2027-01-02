@@ -21,7 +21,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_uncle_rons_caravan"]},
-                    "success": "It's your caravan now, and you know how she corners. You catch it and steer it gently into a hedge. Everyone's safe.",
+                    "success": "It's your caravan now, and you know how it goes round corners. You catch it and steer it gently into a hedge. Everyone's safe.",
                     "failure": "That's your own caravan leaving without you. You trip on the hill and roll down it faster than the caravan.",
                 }
             ],

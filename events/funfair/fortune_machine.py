@@ -10,8 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Wax Lady Taps Her Fingers",
     "description": (
-        "At the back of the penny arcade stands a fortune machine: a wax lady in a shawl "
-        "behind smeared glass. She is not plugged in. She is tapping her fingers."
+        "At the back of the arcade of old coin machines stands a fortune-telling machine: a wax lady in a shawl behind dirty glass. She is not plugged in. She is tapping her fingers."
     ),
     "options": [
         {
@@ -37,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Tell her fortune",
-            "description": "Turn the tables.",
+            "description": "Give her a turn.",
             "critical_success": "You predict she'll get a new shawl. A man arrives with one. She has not stopped looking at you with awe.",
             "success": "She listens carefully and prints a ticket that says THANK YOU.",
             "mild_success": "She hears you out, but seems to have heard better.",
@@ -51,7 +50,7 @@ EVENT = {
             "label": "Unplug her to be safe",
             "description": "Find the plug.",
             "conditions": {"personality": {"curious": {"min": 1}}},
-            "critical_success": "There is no plug, only a neat drawer of old coins that she nudges towards you. You feel you have passed a test.",
+            "critical_success": "There is no plug, only a neat drawer of old coins that she pushes towards you. You feel you have passed a test.",
             "success": "There's no plug. There is, however, a very good view of how her fingers don't work.",
             "mild_success": "You find a bit of string and learn nothing, contentedly.",
             "mild_failure": "The attendant catches you behind the cabinet and you have to pretend you're looking for your glove.",
@@ -63,10 +62,11 @@ EVENT = {
             "effects": {"intelligence": "+S"},
         },
         {
-            "label": "Play the penny pushers",
+            "label": "Play the coin pushers",
+            "key": "play_the_penny_pushers",
             "description": "Leave the lady be.",
-            "critical_success": "The whole shelf goes. It sounds like a dustbin of treasure and you need both pockets.",
-            "success": "A satisfying little avalanche of coppers, and a plastic keyring.",
+            "critical_success": "The whole shelf of coins falls. It sounds like a bin full of treasure and you need both pockets.",
+            "success": "A nice little waterfall of small coins, and a plastic keyring.",
             "mild_success": "You break even, more or less, and have a nice time.",
             "mild_failure": "One coin hangs over the edge for ever.",
             "failure": "You feed it everything in your pockets. The shelf does not move.",

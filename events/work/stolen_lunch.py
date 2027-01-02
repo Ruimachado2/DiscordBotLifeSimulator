@@ -37,14 +37,15 @@ EVENT = {
                             {"event": "work_goose_intern_reference"},
                         ],
                     },
-                    "success": "The trap catches three small feathers and a full confession from Accounts, who were framing the goose.",
-                    "mild_success": "You catch the intern. He is unrepentant, but he does leave the crusts.",
+                    "success": "The trap catches three small feathers and a full confession from Accounts, who were trying to blame the goose.",
+                    "mild_success": "You catch the intern. He is not sorry, but he does leave the crusts.",
                     "failure": "You catch the goose, who has a lanyard and rights. HR sides with the lanyard.",
                 }
             ],
         },
         {
-            "label": "Write a passive-aggressive note",
+            "label": "Write a cross but polite note",
+            "key": "write_a_passive_aggressive_note",
             "description": "'To whoever thinks this is funny.'",
             "critical_success": "The note goes round the office and becomes the best thing anyone has read all year. Cake is bought in your honour.",
             "success": "The note is so polite and so frightening that the theft stops at once.",
@@ -61,7 +62,7 @@ EVENT = {
             "description": "Security has a price.",
             "critical_success": "The padlock is such a hit that the company orders tiny padlocks for everyone, and you get an Employee of the Month sticker.",
             "success": "Your lunch is safe and the padlock sets a trend. Half the fridge is locked up by Friday.",
-            "mild_success": "Your lunch is safe. People call you 'Fort Knox' for a week.",
+            "mild_success": "Your lunch is safe. People call you 'the bank vault' for a week.",
             "mild_failure": "The padlock works but nobody will lend you a stapler now.",
             "failure": "You lose the key down the back of the radiator and have to saw the tub open at your desk.",
             "critical_failure": "The padlock is stuck on for good. You now have a lunch that can never be opened, and a tub that can never be washed.",
@@ -73,7 +74,7 @@ EVENT = {
             "description": "Feed the thief and feed yourself.",
             "critical_success": "The thief turns out to be Brenda from the fifth floor, who starts a lunch club. Everyone brings something and it is lovely.",
             "success": "The thief takes a little and leaves a thank-you note with a fiver in it. Fair enough.",
-            "mild_success": "You bring too much, share it out and make a couple of friends. The thief is still at large.",
+            "mild_success": "You bring too much, share it out and make a couple of friends. The thief is still free.",
             "mild_failure": "You bring double and still go hungry. The thief is clearly bigger than you thought.",
             "failure": "You bring a feast and the thief takes your tub as well. You eat out of a mug for a week.",
             "critical_failure": "You bring a huge casserole. It is gone in ten minutes and the thief leaves a note saying 'bit salty'.",
@@ -88,8 +89,8 @@ EVENT = {
             "success": "The yucca leans, ever so slightly, towards the thief. That's enough.",
             "mild_success": "No answer, but people saw you in a meeting with it, and the thefts pause.",
             "mild_failure": "The yucca says nothing, as is its management style.",
-            "failure": "The leaf falls on you. It was your own lunch, eaten absent-mindedly. Allegedly.",
-            "critical_failure": "The yucca puts you on a performance plan for wasting its time.",
+            "failure": "The leaf falls on you. It was your own lunch, eaten without thinking. Or so people say.",
+            "critical_failure": "The yucca puts you on a plan to improve your work, for wasting its time.",
             "conditions": {
                 "happened": [
                     {"event": "work_plant_promoted", "option": "congratulate_your_new_boss"}

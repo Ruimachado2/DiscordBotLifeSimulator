@@ -3,7 +3,7 @@
 EVENT = {
     "id": "altar_artefact_wanted",
     "title": "She's Seen It",
-    "description": "There's a small stone statue on your doorstep that wasn't there before. Its arms are folded and it's looking past you, at the thing you made in that mood.",
+    "description": "There's a small stone statue on your doorstep that wasn't there before. Its arms are folded and it's looking past you, at the thing you made when you were in that strange mood.",
     "faction": None,
     "weight": 3,
     "conditions": {
@@ -18,9 +18,9 @@ EVENT = {
             "critical_failure": "You drop it on her foot. She takes it anyway.",
             "failure": "She takes it and complains about the wrapping.",
             "mild_failure": "She takes it without a word.",
-            "mild_success": "A short nod. From her, that's a parade.",
+            "mild_success": "A short nod. From her, that's a huge thank you.",
             "success": "She's so pleased that your luck turns at once.",
-            "critical_success": "She cries one stone tear and blames the damp. She won't forget this, in the good way, for once.",
+            "critical_success": "She cries one stone tear and says it's just the damp. For once, she will remember you for something good.",
             "checks": {
                 "social": 1,
             },
@@ -51,7 +51,7 @@ EVENT = {
             "failure": "Your toast lands butter side down for a week.",
             "mild_failure": "She waits on the step all night.",
             "mild_success": "She leaves, sniffing.",
-            "success": "She respects the cheek of it.",
+            "success": "She likes how bold you are.",
             "critical_success": "She's never been refused so charmingly and lets it go.",
             "checks": {
                 "intelligence": 1,

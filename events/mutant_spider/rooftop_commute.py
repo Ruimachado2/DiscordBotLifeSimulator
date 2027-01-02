@@ -45,7 +45,7 @@ EVENT = {
                         ]
                     },
                     "success": "You already know these roofs, now with silk. You arrive early and very pleased with yourself.",
-                    "failure": "You know the way, over the chippy bins. Your web lets go in much the same place.",
+                    "failure": "You know the way, over the chip shop bins. Your web lets go in much the same place.",
                 },
             ],
         },
@@ -81,7 +81,7 @@ EVENT = {
         },
         {
             "label": "Hitch a ride on a lorry roof",
-            "description": "Stick on. Hold on. Hope it's going your way.",
+            "description": "Stick on. Hold on. Hope it is going your way.",
             "critical_success": "The lorry drops you outside your office. The driver hoots, waves and gives you a sandwich out of the window.",
             "success": "A breezy ride into town on top of a delivery lorry. You hop off at the lights. Brilliant.",
             "mild_success": "The lorry gets you to town, but it's full of onions. You smell like soup all day.",

@@ -23,7 +23,7 @@ EVENT = {
             "label": "Hear them all out",
             "description": "One at a time, with tea.",
             "critical_success": "Your ruling on the parcel is so wise that somebody writes it on the postbox.",
-            "success": "You settle the lot by teatime. They're saying you're a natural.",
+            "success": "You settle the lot by teatime. They're saying you were made for this.",
             "mild_success": "Everyone leaves fairly satisfied, apart from the queue enthusiast, who rejoins.",
             "mild_failure": "You solve one and start another.",
             "failure": "You nod off during the wind chime.",

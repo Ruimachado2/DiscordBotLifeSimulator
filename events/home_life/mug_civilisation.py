@@ -71,10 +71,10 @@ EVENT = {
             "label": "Give them independence and a windowsill",
             "conduct": "kind",
             "description": "The grown-up answer.",
-            "critical_failure": "They annex the whole windowsill, then the curtain, then your best jumper.",
+            "critical_failure": "They take over the whole windowsill, then the curtain, then your best jumper.",
             "failure": "They reject the windowsill as too draughty and stay where they are.",
             "mild_failure": "They move, slowly, over several days. You can't open the window now.",
-            "mild_success": "They take the windowsill. Relations are cool but correct.",
+            "mild_success": "They take the windowsill. You are polite to each other, but not friendly.",
             "success": "A peaceful handover. They send you a thank-you note you need a lens to read.",
             "critical_success": "The new nation thrives and names a street, a bank holiday and a small cheese after you.",
             "checks": {

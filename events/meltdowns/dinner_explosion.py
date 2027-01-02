@@ -4,10 +4,7 @@ EVENT = {
     "id": "meltdown_dinner_explosion",
     "title": "The Gravy Incident",
     "description": (
-        "MELTDOWN. It's a big family dinner. Somebody has asked, for the third time, "
-        "when you're going to 'sort your life out'. Somebody else has taken the last "
-        "roast potato, which you were clearly about to take.\n\n"
-        "You are holding the gravy boat. Your knuckles are white."
+        "MELTDOWN. It's a big family dinner. Somebody has asked, for the third time, when you're going to 'sort your life out'. Somebody else has taken the last roast potato, which you were clearly about to take.\n\nYou are holding the gravy boat. You are gripping it very hard."
     ),
     "meltdown": True,
     "no_tokens": True,
@@ -16,9 +13,9 @@ EVENT = {
             "label": "Say everything you've been holding in",
             "description": "Years of it. All of it.",
             "critical_success": "You say it all, calmly and kindly, and to everyone's surprise they listen. There are tears, hugs and a second pudding. Things are better.",
-            "success": "You say your piece. There's a long silence, then your aunt says 'well, fair enough'. You feel ten years younger.",
+            "success": "You say what you think. There's a long silence, then your aunt says 'well, fair enough'. You feel ten years younger.",
             "mild_success": "You get most of it out before your uncle starts talking about cars again. It still helps.",
-            "mild_failure": "You start strong, then lose your thread and end up shouting about potatoes specifically.",
+            "mild_failure": "You start strong, then forget what you were saying and end up shouting about potatoes.",
             "failure": "Everyone shouts at once. Three people leave the table. The dog eats the beef.",
             "critical_failure": "The family splits into two sides. They are still not speaking. The gravy is on the ceiling.",
             "checks": {"social": 1, "stress": -1},
@@ -44,7 +41,7 @@ EVENT = {
             "description": "Your coat. Your chips. Your peace.",
             "critical_success": "You march to the best chip shop in the county and eat on a wall, watching the sunset. The family texts later to say sorry.",
             "success": "A quiet bag of chips on a bench does wonders. You go back for pudding much calmer.",
-            "mild_success": "The chips are great, though the seagulls are watching you like a hawk. Several hawks.",
+            "mild_success": "The chips are great, though the seagulls are watching you like hungry hawks.",
             "mild_failure": "The chip shop is shut. You sit on the kerb eating a pack of mints. It's not the same.",
             "failure": "A seagull swoops down and takes your chips. You sit there with nothing, crying a bit.",
             "critical_failure": "You drop your chips in a puddle and then it starts to pour. The family watches from the window.",
@@ -68,8 +65,8 @@ EVENT = {
         {
             "label": "Ring {friend} from the loo",
             "description": "Whisper. They'll understand.",
-            "critical_success": "{friend} turns up with pudding, pretends it's your birthday and the whole row is forgotten.",
-            "success": "{friend} talks you down and you go back out calm enough to pass the gravy.",
+            "critical_success": "{friend} turns up with pudding, pretends it's your birthday and the whole argument is forgotten.",
+            "success": "{friend} helps you calm down and you go back out calm enough to pass the gravy.",
             "mild_success": "{friend} says 'breathe' a lot. It helps, a bit.",
             "mild_failure": "{friend} is at work and whispers back that they can't talk.",
             "failure": "The whole table can hear you through the door.",

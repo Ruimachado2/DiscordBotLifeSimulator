@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Test it on yourself",
             "description": "Science demands sacrifice.",
-            "critical_success": "You shrink, explore the garden from an ant's eye view, befriend a beetle and grow back perfectly. Best day of your life.",
+            "critical_success": "You shrink, explore the garden as an ant sees it, make friends with a beetle and grow back perfectly. Best day of your life.",
             "success": "You shrink to the size of a mouse, have a lovely ride on a bumblebee and grow back in time for tea.",
             "mild_success": "You shrink for an hour and get stuck in a teacup. Mostly fun.",
             "mild_failure": "You only shrink your left hand. It takes a week to wear off.",
@@ -45,7 +45,7 @@ EVENT = {
             "label": "Sell it to the army",
             "conduct": "selfish",
             "description": "They'd pay a fortune.",
-            "critical_success": "The army buys it for an eye-watering sum, then uses it only to make their tanks easier to park.",
+            "critical_success": "The army buys it for a huge amount of money, then uses it only to make their tanks easier to park.",
             "success": "A general gives you a big cheque and a medal for services to whisks.",
             "mild_success": "They buy it but pay you in tins of army stew.",
             "mild_failure": "They test it, and it shrinks their general. They want a refund and a bigger general.",

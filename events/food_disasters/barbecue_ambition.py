@@ -70,7 +70,7 @@ EVENT = {
         },
         {
             "label": "Enrol it in astronaut school",
-            "description": "Support its dream. Properly.",
+            "description": "Help its dream come true. Properly.",
             "critical_success": "The barbecue graduates top of its class and becomes the first cooker in space. You get a postcard from the moon, slightly singed.",
             "success": "The space agency is surprisingly keen. Your barbecue leaves for training with a tear in its grill.",
             "mild_success": "It's accepted on a part-time course. It comes home at weekends and talks about rockets.",

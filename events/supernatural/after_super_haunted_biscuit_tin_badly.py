@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Tin Makes Amends",
-    "description": "Since its last tip led you nowhere much, the old biscuit tin has been **desperate to make it up to you**. It hasn't stopped offering advice since breakfast.\n\n'Socks,' it whispers. 'Under the stairs. Tuesday. No, wait.'",
+    "description": "Since its last tip led you nowhere much, the old biscuit tin has been **desperate to do better for you**. It hasn't stopped offering advice since breakfast.\n\n'Socks,' it whispers. 'Under the stairs. Tuesday. No, wait.'",
     "options": [
         {
             "label": "Give it another go",
@@ -54,7 +54,7 @@ EVENT = {
         },
         {
             "label": "Put biscuits in it",
-            "description": "Let it be what it says on the lid.",
+            "description": "Let it be a biscuit tin again.",
             "critical_success": "The tin is so fulfilled that the biscuits are still there, fresh and plentiful, however many you eat.",
             "success": "A full tin, a contented whisper and a nice sit down.",
             "mild_success": "It accepts custard creams only.",

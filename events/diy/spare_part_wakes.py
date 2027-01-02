@@ -8,10 +8,10 @@
 EVENT = {
     "id": "diy_spare_part_wakes",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "It Was Load-Bearing",
+    "title": "It Was an Important Part",
     "after": {"event": "diy_flatpack_bookcase", "option": "load", "outcome": "win", "in_days": 2},
     "conditions": {"flags": ["diy_spare_part"]},
-    "description": "At three in the morning, the bookcase with the missing part creaks. Then it creaks again, in what is unmistakably a sentence.",
+    "description": "At three in the morning, the bookcase with the missing part creaks. Then it creaks again, and it's clearly saying something.",
     "options": [
         {
             "label": "Fit the part now",
@@ -20,9 +20,9 @@ EVENT = {
             "success": "The part goes in and the muttering stops.",
             "mild_success": "It goes in sideways. The bookcase grumbles but sleeps.",
             "mild_failure": "You drop the part behind it and can't reach.",
-            "failure": "The bookcase sheds a shelf onto your foot.",
+            "failure": "The bookcase drops a shelf onto your foot.",
             "deadly": "Lain on by a bookcase that had had enough",
-            "critical_failure": "The bookcase lies down on top of you, shelf by shelf, and will not discuss it. It will not get up either, and that is that.",
+            "critical_failure": "The bookcase lies down on top of you, shelf by shelf, and will not talk about it. It will not get up either, and that's the end.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "money_gained": {"critical_success": "+S"},
@@ -30,7 +30,8 @@ EVENT = {
             "sets": {"flags": ["-diy_spare_part"]},
         },
         {
-            "label": "Talk it round",
+            "label": "Talk to it nicely",
+            "key": "talk_it_round",
             "description": "Everyone just wants to be heard.",
             "critical_success": "You talk till dawn about pine forests. It now recommends excellent books.",
             "success": "It settles down once you promise not to overload it.",
@@ -49,7 +50,7 @@ EVENT = {
             "critical_success": "You sleep like a stone. By morning the bookcase has fixed itself and seems embarrassed.",
             "success": "You drift off. It gives up.",
             "mild_success": "You doze between creaks.",
-            "mild_failure": "You lie awake composing replies.",
+            "mild_failure": "You lie awake thinking of what to say back.",
             "failure": "It gets louder until you give in at five.",
             "critical_failure": "You wake to find it standing over the bed.",
             "difficulty": "easy",

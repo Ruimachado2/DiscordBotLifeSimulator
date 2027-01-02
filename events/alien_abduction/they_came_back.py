@@ -19,7 +19,7 @@ EVENT = {
             "description": "When will you get another chance like this?",
             "critical_success": "You see the rings of Saturn up close and come home with a souvenir mug that no lab on Earth can identify.",
             "success": "You see the Earth from orbit and come home a week later, changed forever.",
-            "mild_success": "The trip is amazing, but they bring you back a month late and the fridge has become its own ecosystem.",
+            "mild_success": "The trip is amazing, but they bring you back a month late and there are things growing in your fridge.",
             "mild_failure": "They show you the Moon, then drop you off at the wrong end of the motorway in your pyjamas.",
             "failure": "They drop you off in the wrong country. With no passport.",
             "critical_failure": "They drop you off in the middle of the ocean, on a very confused fishing boat. It takes six weeks and every penny of your emergency money to get home.",

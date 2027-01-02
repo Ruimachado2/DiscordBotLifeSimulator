@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Drum up a crowd",
-            "description": "Roll up, roll up.",
+            "description": "Call people over to watch.",
             "critical_success": "You're so persuasive that the queue blocks the street and the money pours in.",
             "success": "A fair little crowd.",
             "mild_success": "A crowd of three.",

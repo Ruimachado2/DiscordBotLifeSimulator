@@ -4,7 +4,7 @@ EVENT = {
     "id": "shop_clubs",
     "shop": True,
     "title": "Join Something",
-    "description": "The noticeboard by the post office is thick with sign-up sheets.",
+    "description": "The noticeboard by the post office is covered in sign-up sheets.",
     "options": [
         {
             "label": "Rent an allotment plot",
@@ -24,7 +24,7 @@ EVENT = {
         },
         {
             "label": "Buy a swimming pass",
-            "description": "Lengths await.",
+            "description": "Time to swim.",
             "critical_success": "The pass comes with a free locker for life and a warm towel.",
             "success": "You swim two lengths and feel like a seal.",
             "mild_success": "You have a pass and mostly float.",
@@ -44,9 +44,9 @@ EVENT = {
             "critical_success": "They hand you the lead before you have taken your coat off.",
             "success": "A warm welcome, a script and a biscuit.",
             "mild_success": "You are in. You are playing a bush.",
-            "mild_failure": "You are in, on props, for ever.",
+            "mild_failure": "You are in, but you will look after the props for ever.",
             "failure": "You trip over the set at the audition. They take you anyway.",
-            "critical_failure": "You insult the director by accident. You are a member, frostily.",
+            "critical_failure": "You insult the director by accident. You are a member, but nobody is very friendly.",
             "conditions": {"flags": ["-club_drama"]},
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+S"},
@@ -76,7 +76,7 @@ EVENT = {
             "critical_success": "Your first note makes the choirmaster weep with joy.",
             "success": "You blend in nicely and learn a harmony.",
             "mild_success": "You mouth the hard bits and nobody minds.",
-            "mild_failure": "You come in a bar early, every time.",
+            "mild_failure": "You start singing too early, every time.",
             "failure": "You sing the wrong song with great feeling. You are still in.",
             "critical_failure": "Your high note cracks a biscuit. You are in, at the back.",
             "conditions": {"flags": ["-club_choir"]},

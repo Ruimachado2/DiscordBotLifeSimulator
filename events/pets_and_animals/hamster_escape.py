@@ -9,11 +9,7 @@ EVENT = {
     "id": "pet_hamster_escape",
     "title": "The Hamster's Escape Plan",
     "description": (
-        "Cleaning out your little brother's hamster cage, you find a set of "
-        "tiny blueprints hidden under the sawdust. They show the house, the "
-        "garden and an arrow pointing to the airport.\n\n"
-        "The hamster, Gerald, is watching you very still. He has a tiny "
-        "rucksack."
+        "Cleaning out your little brother's hamster cage, you find some tiny secret plans hidden under the sawdust. They show the house, the garden and an arrow pointing to the airport.\n\nThe hamster, Gerald, is watching you and keeping very still. He has a tiny rucksack."
     ),
     "stages": ["teen"],
     # Once he's got away, there's no hamster in the cage to plot.
@@ -51,15 +47,16 @@ EVENT = {
             "effects": {"social": "+M"},
         },
         {
-            "label": "Take the blueprints to school",
+            "label": "Take the plans to school",
+            "key": "take_the_blueprints_to_school",
             "description": "This is a science project now.",
-            "critical_success": "Your project 'The Engineering Hamster' wins the national science fair, and a summer with real engineers leaves you far cleverer. Gerald gets a medal too.",
-            "success": "Your teacher is amazed. You get top marks and Gerald's blueprints are pinned on the wall.",
-            "mild_success": "Good marks, but your teacher asks for 'fewer hamster-based sources' next time.",
+            "critical_success": "Your project 'The Hamster Who Builds Things' wins the national science fair, and a summer with real engineers leaves you far cleverer. Gerald gets a medal too.",
+            "success": "Your teacher is amazed. You get top marks and Gerald's plans are pinned on the wall.",
+            "mild_success": "Good marks, but your teacher asks you to use 'fewer hamsters' next time.",
             "mild_failure": "Your class think you drew them yourself and start calling you 'Hamster Brain'.",
-            "failure": "The blueprints are confiscated. Gerald will never forgive you.",
+            "failure": "The teacher takes the plans away. Gerald will never forgive you.",
             "critical_failure_effects": {"social": -35},
-            "critical_failure": "The blueprints include your own bedroom and a list of your secrets. The whole class reads them.",
+            "critical_failure": "The plans include your own bedroom and a list of your secrets. The whole class reads them.",
             "checks": {"intelligence": 1},
             "critical_success_effects": {"intelligence": 25},
             "effects": {"intelligence": "+M", "academics": "+M", "social": "+S"},

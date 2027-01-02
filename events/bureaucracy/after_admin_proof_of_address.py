@@ -28,13 +28,13 @@ EVENT = {
     "options": [
         {
             "label": "Confront him",
-            "description": "Politely, but with eyebrows",
-            "critical_success": "He crumples, apologises and hands over a wad of notes and a flapjack.",
-            "success": "He sheepishly gives you something back.",
+            "description": "Politely, but with a stern look",
+            "critical_success": "He gives in, says sorry and hands over a wad of notes and a flapjack.",
+            "success": "Looking ashamed, he gives you something back.",
             "mild_success": "He gives you half back and a very long story.",
             "mild_failure": "He says he has never seen you, and asks for your proof that he has.",
             "failure": "He sells you a receipt for the first fee.",
-            "critical_failure": "He runs, you chase, and you go full length over a bollard.",
+            "critical_failure": "He runs, you chase, and you fall flat over a post in the pavement.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+S", "success": "+S", "mild_success": "+XS"},

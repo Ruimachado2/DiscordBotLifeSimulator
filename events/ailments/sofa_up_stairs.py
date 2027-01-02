@@ -11,7 +11,7 @@ EVENT = {
     "title": "The Sofa and the Stairs",
     "stages": ["young_adult", "adult", "senior"],
     "weight": 3,
-    "description": "A neighbour has bought a sofa the size of a small ferry. It has to go up their stairs today, and they're looking hopefully at you.",
+    "description": "A neighbour has bought a huge sofa, as big as a small boat. It has to go up their stairs today, and they're looking hopefully at you.",
     "options": [
         {
             "label": "Take the bottom end",
@@ -20,7 +20,7 @@ EVENT = {
             "success": "Up it goes, with only a little swearing.",
             "mild_success": "It gets there, slightly wedged.",
             "mild_failure": "Something in your back goes 'ping'.",
-            "failure": "The sofa slides and pins you to the newel post.",
+            "failure": "The sofa slides and traps you against the post at the bottom of the handrail.",
             "deadly": "Took the bottom end of a sofa on the stairs",
             "critical_failure": "The whole sofa comes down the stairs with you underneath it. It stops at the bottom, comfortably, and there it stays.",
             "checks": {"fitness": 1},
@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Direct from the top",
-            "description": "Someone has to shout 'pivot'.",
+            "description": "Someone has to shout 'turn it'.",
             "critical_success": "Your instructions are flawless. You're asked to direct all future sofas.",
             "success": "You steer it in with calm authority.",
             "mild_success": "It goes in eventually, minus some paint.",
@@ -79,7 +79,7 @@ EVENT = {
             "success": "They believe you and find someone else.",
             "mild_success": "They're not sure, but they let it go.",
             "mild_failure": "They saw you jogging yesterday. Awkward.",
-            "failure": "You're caught out, and the whole street is cool with you all week.",
+            "failure": "You're caught out, and the whole street is unfriendly to you all week.",
             "critical_failure": "Limping theatrically, you trip over your own act and really do go down.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},

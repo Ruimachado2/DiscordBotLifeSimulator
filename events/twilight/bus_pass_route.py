@@ -12,12 +12,12 @@ EVENT = {
         {
             "label": "Ride the route end to end",
             "description": "Because it is there.",
-            "critical_success": "You ride to the terminus and back, and see parts of the county you never knew existed. A woman gives you a flapjack at the end.",
+            "critical_success": "You ride to the end of the line and back, and see parts of the county you never knew existed. A woman gives you a flapjack at the end.",
             "success": "A lovely long ride past fields and a surprising amount of garden gnomes. You get home in time for tea.",
             "mild_success": "The bus is slow, but the seat is warm and the driver plays the radio.",
             "mild_failure": "You fall asleep and wake up at the depot. The driver waves goodbye.",
             "failure": "The bus breaks down at the far end and you wait three hours in the rain for a replacement.",
-            "critical_failure": "You get off at the terminus, which is a car park, a bin and a very sad pigeon. The last bus has gone.",
+            "critical_failure": "You get off at the last stop, which is a car park, a bin and a very sad pigeon. The last bus has gone.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["bucket_road_trip"]},
@@ -42,7 +42,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["driving"]},
                     "success": "You swap driving-test stories for the length of the route. He says nobody has mentioned a three-point turn to him in years.",
-                    "mild_success": "You give a few helpful tips on his clutch control. He takes them quite well, considering.",
+                    "mild_success": "You give a few helpful tips on how he uses the clutch. He takes them quite well, considering.",
                     "mild_failure": "You tell him how you'd have taken that corner. He asks if you'd like to walk.",
                     "failure": "You reach over to show him the right gear. The bus takes the wrong turn. A passenger is not amused.",
                 },
@@ -84,7 +84,7 @@ EVENT = {
             "success": "The driver lets you do one lap of the car park. You ring the bell yourself. A glorious day.",
             "mild_success": "You manage the car park lap with only one bollard involved. He says it was due to be replaced.",
             "mild_failure": "You can't find the handbrake. The driver finds it for you, very firmly.",
-            "failure": "You stall across two bays and the passengers clap slowly.",
+            "failure": "The engine stops with the bus across two parking spaces and the passengers clap slowly.",
             "critical_failure": "You take the bus through the garden centre gates. The bus company writes to you, at length. The last page is the bill for the gates.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "stress": "+XS"},

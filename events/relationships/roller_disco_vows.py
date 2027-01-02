@@ -19,7 +19,7 @@ EVENT = {
             "critical_success": "You skate like a dream and lead the whole room in a conga on wheels. You're the coolest person in town by Monday.",
             "success": "You glide around the rink with your parents. It's surprisingly lovely. Your friends think it's brilliant.",
             "mild_success": "You stay upright most of the time. Your mum cries happy tears. Your mates only laugh a little.",
-            "mild_failure": "You fall over during the first dance and take your dad's toupee with you.",
+            "mild_failure": "You fall over during the first dance and take your dad's wig with you.",
             "failure": "You skate straight into the cake. The cake is three tiers and full of jam. So are you.",
             "critical_failure": "You fall, take out the DJ and the music stops. Your parents renew their vows to the sound of you crying.",
             "checks": {"fitness": 1, "happiness": 1},

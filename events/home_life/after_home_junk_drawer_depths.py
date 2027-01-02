@@ -29,8 +29,8 @@ EVENT = {
         {
             "label": "Go in with oven gloves",
             "description": "Protection first.",
-            "critical_success": "You retrieve the key and an envelope of forgotten money, and the drawer submits for ever.",
-            "success": "Key acquired, fingers intact.",
+            "critical_success": "You get the key and an envelope of forgotten money, and the drawer gives up for good.",
+            "success": "You get the key and keep all your fingers.",
             "mild_success": "You get the key, along with a fistful of old batteries.",
             "mild_failure": "The gloves are too thick to pick anything up.",
             "failure": "The drawer takes a glove.",

@@ -11,10 +11,7 @@ EVENT = {
     "id": "dare_backflip_boast",
     "title": "You Said You Could Do a Backflip",
     "description": (
-        "At a party, {name} said, very loudly, that they could do a backflip. They cannot do "
-        "a backflip. They've never done a backflip. But everyone has heard, the furniture has "
-        "been pushed back, and twenty phones are pointing at you.\n\n"
-        "Someone starts a slow clap."
+        "At a party, {name}, you said, very loudly, that you could do a backflip. You cannot do a backflip. You've never done a backflip. But everyone has heard, the furniture has been pushed back, and twenty phones are pointing at you.\n\nSomeone starts a slow clap."
     ),
     "stages": ["teen", "young_adult"],
     "options": [

@@ -26,7 +26,7 @@ EVENT = {
                     "failure": "You suggest somewhere you loved on your travels. In sorting the tab, you delete the budget.",
                 }
             ],
-            "description": "Diligent and boring.",
+            "description": "Careful and boring.",
             "critical_success": "Your tab is so tidy it gets used as the template. You are asked to run the next trip, and you are secretly delighted.",
             "success": "You fill in every cell. Your friend sends you a thumbs-up and a single tear emoji.",
             "mild_success": "You fill most of it in. The 'Vibes' column remains a mystery.",
@@ -46,17 +46,18 @@ EVENT = {
                 }
             ],
             "description": "It will sort itself out.",
-            "critical_success": "Somebody else fills in your cells and gets everything right. You are praised for your 'relaxed energy'.",
+            "critical_success": "Somebody else fills in your boxes and gets everything right. You are praised for being so relaxed.",
             "success": "You fill it in at the last minute and it is surprisingly fine.",
             "mild_success": "You make the deadline by six minutes. Nobody says anything, but they all saw.",
             "mild_failure": "You miss it by an hour and get a pointed message with three full stops.",
             "failure": "The group books without you. You are given the sofa bed and a pillow shaped like a banana.",
-            "critical_failure": "The spreadsheet has already been moved to a new document. Nobody told you. You are officially disinvited by default.",
+            "critical_failure": "The spreadsheet has already been moved to a new document. Nobody told you. It looks like you are no longer invited.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "-S"},
         },
         {
-            "label": "Add a ludicrous tab",
+            "label": "Add a silly tab",
+            "key": "add_a_ludicrous_tab",
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
@@ -87,7 +88,7 @@ EVENT = {
             "mild_success": "You take over, but now everyone messages you with questions at 11pm.",
             "mild_failure": "The organiser feels undermined and makes you a 'View only' user.",
             "failure": "The group splits into two camps: Spreadsheet and Chaos. You are Chaos's reluctant leader.",
-            "critical_failure": "Your edits trigger a war of comments. Eleven friends are not speaking to each other by teatime.",
+            "critical_failure": "Your changes start a war of comments. By teatime, eleven friends are not speaking to each other.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+M"},
         },

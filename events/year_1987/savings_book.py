@@ -32,7 +32,7 @@ EVENT = {
             "critical_success": "She buys them that lunchtime. She'll have a villa by the nineties, and gives you her sandwich.",
             "success": "She writes it all down, thanks you and splits the petty cash with you.",
             "mild_success": "She buys one share, to be polite, and gives you a mint.",
-            "mild_failure": "She's heard of computers. She thinks they're a phase.",
+            "mild_failure": "She's heard of computers. She thinks they won't last.",
             "failure": "You mix up two companies. One of them made fax machines.",
             "critical_failure": "A man in a camel coat overhears, buys the lot and buys the bank, and has you shown out.",
             "checks": {"social": 1},

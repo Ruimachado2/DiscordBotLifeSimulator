@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Fake Moustache",
     "description": (
-        "The new horror film at the cinema is an 18. You're not 18. But "
-        "you have a fake moustache from a joke shop, a trench coat from "
-        "your grandad and a friend who's willing to sit on your shoulders.\n\n"
-        "The usher is fourteen-stone Maureen. She has seen it all."
+        "The new horror film at the cinema is only for over-18s. You're not 18. But you have a fake moustache from a joke shop, a long coat from your grandad and a friend who's willing to sit on your shoulders.\n\nThe woman checking tickets is Maureen. She is very big and she has seen it all."
     ),
     "options": [
         {
@@ -30,14 +27,15 @@ EVENT = {
             "failure_effects": {"social": "-S"},
         },
         {
-            "label": "Two in a trench coat",
+            "label": "Two in one long coat",
+            "key": "two_in_a_trench_coat",
             "description": "Your friend on your shoulders. Classic.",
             "critical_success": "Maureen is so impressed by the effort that she lets you both in and gives you a round of applause.",
             "success": "It works! You watch the whole film as one very tall person.",
             "mild_success": "You get in, but have to stay in the coat the whole time. It's hot. Very hot.",
             "mild_failure": "You make it to the ticket desk before your friend sneezes and you both topple over.",
             "failure": "You fall down the cinema steps in a single heap of coat.",
-            "critical_failure": "The top half of the coat topples into the pick-and-mix wall. It all comes down, forty drawers of it, and you are at the bottom. They find the moustache first.",
+            "critical_failure": "The top half of the coat falls into the sweet shelves. They all come down, forty drawers of sweets, and you are at the bottom. They find the moustache first.",
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-XS"},
@@ -70,11 +68,11 @@ EVENT = {
         },
         {
             "label": "Watch it at a mate's house",
-            "description": "Their big brother has it on a dodgy disc.",
-            "critical_success": "Best night ever. Popcorn, screaming and a sleepover. The disc is even the right film.",
+            "description": "Their big brother has a dodgy copy of it.",
+            "critical_success": "Best night ever. Popcorn, screaming and a sleepover. The copy is even the right film.",
             "success": "A great film and a great night. Nobody needed a moustache.",
-            "mild_success": "Half the film is in Portuguese, but you get the gist.",
-            "mild_failure": "The disc is a recording of somebody's wedding. You watch it anyway. It's quite moving.",
+            "mild_success": "Half the film is in Portuguese, but you can still follow it.",
+            "mild_failure": "The disc turns out to be a video of somebody's wedding. You watch it anyway. It's quite moving.",
             "failure": "The film is so scary you don't sleep for a week.",
             "critical_failure": "You're so scared you scream and fall backwards through the mate's mum's glass coffee table.",
             "checks": {"social": 1, "stress": -1},

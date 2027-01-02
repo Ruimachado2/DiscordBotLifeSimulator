@@ -18,11 +18,11 @@ EVENT = {
     "options": [
         {
             "label": "Wave like royalty",
-            "description": "Commit fully to whatever this is.",
+            "description": "Join in completely, whatever this is.",
             "critical_success": "You're crowned Marrow Monarch for life. Every year they carve your face into a marrow, and strangers leave you vegetables.",
             "success": "The crowd adores you. By the end of the route you have been crowned Marrow Monarch and given the key to the city. It's a big wooden marrow.",
             "mild_success": "The crowd likes you, but you're made Deputy Marrow, which mostly means carrying the giant vegetable's watering can.",
-            "mild_failure": "You wave a bit too hard and hit a trombonist in the face. The parade carries on, slightly off-key.",
+            "mild_failure": "You wave a bit too hard and hit a trombonist in the face. The parade carries on, slightly out of tune.",
             "failure": "You wave so enthusiastically that you knock the head off the papier-mâché marrow. A silence falls. Old women weep.",
             "critical_failure": "Your sash snags on the marrow float and drags you the length of the route, over the cobbles and off the end of the pier. The marrow takes a bow. You don't come up.",
             "checks": {"social": 1, "happiness": 1},
@@ -40,7 +40,7 @@ EVENT = {
             "label": "Do a dance routine",
             "description": "You know about four moves. Use them all.",
             "critical_success": "Your four moves become the national dance. A statue of you mid-move goes up in the square and you're invited back every year.",
-            "success": "Your interpretive 'dance of the hungry gardener' goes viral. The festival makes it the official dance. Children learn it in schools.",
+            "success": "Your 'dance of the hungry gardener' goes viral. The festival makes it the official dance. Children learn it in schools.",
             "mild_success": "The crowd cheers your first three moves. The fourth goes wrong, but they assume it's the comedy bit.",
             "mild_failure": "You run out of moves halfway down the street and start repeating them. The crowd begins calling out the steps, with a hint of pity.",
             "failure": "You pull a muscle in the first ten seconds and finish the parade being carried on the float, propped up next to the marrow like a second, sadder vegetable.",

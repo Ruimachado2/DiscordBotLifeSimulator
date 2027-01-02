@@ -27,7 +27,7 @@ EVENT = {
             "success": "A lovely long walk. You both feel better for it.",
             "mild_success": "A short walk and a lot of weather talk.",
             "mild_failure": "He keeps stopping to let you sniff things. Old habits.",
-            "failure": "He calls you a good one in front of people you know.",
+            "failure": "He calls you 'good dog' in front of people you know.",
             "critical_failure": "He throws a stick without thinking, and you fetch it without thinking.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "checks": {"social": 1},

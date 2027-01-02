@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Offer to help, for a fee",
             "description": "Consultants charge by the hour.",
-            "critical_success": "You rebuild all four quarters from memory and bill accordingly. Bartleby signs the cheque with a hoof, and adds a nought.",
+            "critical_success": "You rebuild all four quarters from memory and charge a lot for it. Bartleby signs the cheque with a hoof, and adds an extra zero.",
             "success": "A few days of consultancy and a very nice invoice.",
             "mild_success": "You're paid, but only for the quarters he hadn't fully swallowed.",
             "mild_failure": "He eats your invoice. You send another, which he also enjoys.",
@@ -56,9 +56,9 @@ EVENT = {
         },
         {
             "label": "Go and see how he's doing",
-            "description": "He sounded small. For a manager.",
+            "description": "He sounded very sad. For a manager.",
             "critical_success": "You find him asleep on your old chair. You share a biscuit, he shares some advice, and it is surprisingly good advice.",
-            "success": "A nice visit. It's oddly healing to see the job is hard for everybody.",
+            "success": "A nice visit. It oddly helps to see that the job is hard for everybody.",
             "mild_success": "He's pleased to see you, and keeps your scarf.",
             "mild_failure": "He's in a meeting. He's in it for three hours.",
             "failure": "Reception won't let you in without a lanyard. The goat has yours.",
@@ -77,7 +77,7 @@ EVENT = {
         },
         {
             "label": "Hang up",
-            "description": "He made his bed. Then ate it.",
+            "description": "He made this mess. Then ate it.",
             "critical_success": "You hang up with such style that you feel five years younger.",
             "success": "Click. Very satisfying.",
             "mild_success": "You hang up, then wonder all evening how he is.",

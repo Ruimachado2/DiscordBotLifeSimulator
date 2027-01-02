@@ -22,9 +22,9 @@ EVENT = {
             "description": "It's here now. Give it a bow tie.",
             "critical_success": "The goat carries the rings, eats only the weeds and poses for every photo. The photographer wins an award. The goat takes the credit, and the taxi home.",
             "success": "The goat walks down the aisle with the rings. Everybody agrees it's the best wedding they've ever been to. The goat goes home with you, in the taxi.",
-            "mild_success": "The goat carries the rings down the aisle, then eats the bouquet. Nobody catches it, because the goat already has. It follows you home afterwards.",
+            "mild_success": "The goat carries the rings down the aisle, then eats the bouquet. Nobody gets to catch it, because the goat already has. It follows you home afterwards.",
             "mild_failure": "The goat eats the order of service and headbutts the best man. You get married anyway, with some improvised hymns.",
-            "failure": "The goat eats the rings, the vows and the vicar's notes. You get married anyway, off by heart.",
+            "failure": "The goat eats the rings, the vows and the vicar's notes. You get married anyway, from memory.",
             "critical_failure": "The goat eats the rings, the vows, the vicar's robe and most of the marquee. You get married in a field, in the rain, with the goat as witness.",
             "text_variants": [
                 {
@@ -62,11 +62,11 @@ EVENT = {
         {
             "label": "Elope right now",
             "description": "Grab {partner}. Leave out the back.",
-            "critical_success": "You marry on a beach, the ice cream man gives you a free 99 each, and the guests send a postcard: 'we kept the goat'.",
-            "success": "You run off and get married on a beach by a man selling ice cream. It's perfect. The guests eat the rest of the goat's leftovers.",
+            "critical_success": "You marry on a beach, the ice cream man gives you each a free ice cream, and the guests send a postcard: 'we kept the goat'.",
+            "success": "You run off and get married on a beach by a man selling ice cream. It's perfect. The guests eat what the goat didn't.",
             "mild_success": "You marry on the beach, but it's freezing. The ice cream man's hands are shaking too much to hold the vows. It's still lovely.",
-            "mild_failure": "You get as far as the motorway services before the vicar rings. You turn back. Nobody says anything, which is worse.",
-            "failure": "The vicar catches you at the car park. You are marched back inside by the elbow.",
+            "mild_failure": "You get as far as the motorway service station before the vicar rings. You turn back. Nobody says anything, which is worse.",
+            "failure": "The vicar catches you at the car park. You are walked back inside, held by the elbow.",
             "critical_failure": "You slip on goat leftovers sprinting to the car. The vicar finds you flat on your back and delivers a lecture right there.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
@@ -86,7 +86,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "family_extreme_grandparent"}]},
-                    "success": "Grandma, known online as xX_DeathNana_Xx, clears the goat, the cake and the DJ in one combo. Her fans send a toaster.",
+                    "success": "Grandma, known online as xX_DeathNana_Xx, clears the goat, the cake and the DJ all in one go. Her fans send a toaster.",
                     "mild_success": "Grandma sorts most of it between rounds on her handheld.",
                     "failure": "Grandma live-streams the goat. Forty thousand strangers vote for it to come on the honeymoon, and she lets it.",
                 }
@@ -102,8 +102,8 @@ EVENT = {
             "failure": "Chapter four is about your feet.",
             "mild_failure": "It goes on until the food is cold.",
             "mild_success": "A decent speech with one awkward bit.",
-            "success": "Not a dry eye in the marquee, the goat's included.",
-            "critical_success": "The finest best man speech ever given. People ask to book them.",
+            "success": "Everyone in the marquee cries, even the goat.",
+            "critical_success": "The finest best man speech ever given. People ask your friend to speak at their weddings too.",
             "conditions": {
                 "flags": ["best_friend"],
             },

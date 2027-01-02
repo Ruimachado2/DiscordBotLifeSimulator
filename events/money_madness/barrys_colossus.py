@@ -9,7 +9,7 @@ EVENT = {
     "id": "money_barrys_colossus",
     "stages": ["young_adult", "adult"],
     "title": "The Colossus of Barry",
-    "description": "Your intervention, as you will remember, did not work. Now there is a fifty-foot wire frame behind the garden centre, shaped like Uncle Barry holding a trowel. It has one leg.\n\nThere has been a planning meeting. You were minuted as doing the left one.",
+    "description": "As you will remember, your attempt to stop Uncle Barry did not work. Now there is a fifty-foot wire frame behind the garden centre, shaped like Uncle Barry holding a trowel. It has one leg.\n\nThere has been a planning meeting. The notes say you will make the left leg.",
     "after": {
         "event": "money_barrys_sphinx",
         "option": "stage_an_intervention",
@@ -20,13 +20,13 @@ EVENT = {
     "options": [
         {
             "label": "Build the left leg",
-            "description": "You were minuted.",
+            "description": "The meeting notes say it is your job.",
             "critical_success": "Your leg is so good that a sculpture trust buys the whole Colossus and pays the builders. Barry weeps into the trowel.",
             "success": "A fine leg. The Colossus stands, coach parties come, and the family takings are shared.",
-            "mild_success": "It's shorter than the right one. Barry says it's 'striding'.",
+            "mild_success": "It is shorter than the right one. Barry says the statue is taking a big step.",
             "mild_failure": "The knee is on backwards. Barry likes it, sadly.",
             "failure": "The leg folds in a breeze and takes the trowel with it.",
-            "deadly": "Sat on by their own half of a colossus",
+            "deadly": "Sat on by their own half of a giant statue",
             "critical_failure": "The whole Colossus sits down on the garden centre, left leg first. You're under the left leg. Barry says, very quietly, that he did ask about the screws.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "+M", "fitness": "+S"},
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Bring your mum to the meeting",
-            "description": "Bring out the big guns.",
+            "description": "Call the one person he listens to.",
             "critical_success": "Mum says 'Barry.' Only that. He sells the pallets and hands you the profit for your trouble.",
             "success": "Mum looks at the leg, then at Barry. The project is over by lunch.",
             "mild_success": "Mum agrees he can finish the trowel and nothing else.",
@@ -47,7 +47,8 @@ EVENT = {
             "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
-            "label": "Move the meeting and don't tell him",
+            "label": "Move the meeting and do not tell him",
+            "key": "move_the_meeting_and_don_t_tell_him",
             "description": "No meeting, no leg.",
             "critical_success": "Barry turns up to an empty room, takes it as a sign and takes up very small model villages instead.",
             "success": "The project stalls. The one leg becomes a popular bird perch.",

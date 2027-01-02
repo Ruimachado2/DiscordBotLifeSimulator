@@ -8,19 +8,14 @@ EVENT = {
     "once": True,
     "title": "The Witch's Parking Space",
     "description": (
-        "You're standing in the last space in the supermarket car park, "
-        "minding your own business, when an old woman on a broomstick "
-        "lands right next to you.\n\n"
-        "'That,' she says, pointing a gnarled finger, 'is MY space. Ask anyone "
-        "about {witch}.' There is a small sign that says 'RESERVED: WITCH'. You "
-        "hadn't noticed it."
+        "You're standing in the last space in the supermarket car park, minding your own business, when an old woman on a broomstick lands right next to you.\n\n'That,' she says, pointing a bony finger, 'is MY space. Ask anyone about {witch}.' There is a small sign that says 'RESERVED: WITCH'. You hadn't noticed it."
     ),
     "options": [
         {
             "label": "Get out of the way at once",
             "key": "move_the_car_straight_away",
-            "description": "Grovel. Apologise. Shift.",
-            "critical_success": "The witch is so charmed by your grovelling that you get a cough sweet, a spell for perfect parking and a broom-shaped air freshener.",
+            "description": "Beg. Apologise. Move.",
+            "critical_success": "The witch is so charmed by your begging that you get a cough sweet, a spell for perfect parking and a broom-shaped air freshener.",
             "success": "She softens and gives you a cough sweet. It cures a cold you didn't know you had.",
             "mild_success": "The witch accepts your apology but wants the space swept. You do it with the broomstick, which keeps trying to fly off with you.",
             "mild_failure": "You move, but you trip over the broomstick on the way. One flick of the wand later, you're a frog. A slightly apologetic frog.",
@@ -37,17 +32,17 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["elected_councillor"]},
-                    "success": "You know the parking bylaws; you voted on them. She's so impressed she offers you a job as her lawyer.",
+                    "success": "You know the parking rules; you voted on them. She's so impressed she offers you a job as her lawyer.",
                     "failure": "'Councillor, are you?' she says. 'Then you should have known.' Ribbit.",
                 }
             ],
             "description": "That sign is far too small. Legally.",
-            "critical_success": "You argue so brilliantly that the witch hires you as legal counsel for the whole coven, with a generous retainer and a cloak.",
-            "success": "You win the argument on a technicality. She's so impressed she offers you a job as her lawyer.",
-            "mild_success": "You win on a technicality. The witch pays you to repaint the signage, which is the most stressful paid work you've ever done.",
+            "critical_success": "You argue so brilliantly that the witch hires you as the lawyer for her whole group of witches, with good pay and a cloak.",
+            "success": "You win the argument on a tiny detail of the rules. She's so impressed she offers you a job as her lawyer.",
+            "mild_success": "You win on a tiny detail of the rules. The witch pays you to repaint the sign, which is the most stressful paid work you've ever done.",
             "mild_failure": "You quote the parking regulations. The witch quotes a spell. Ribbit. At least you were right about the sign.",
-            "failure": "She doesn't care about technicalities. Ribbit.",
-            "critical_failure": "You threaten to sue. You're turned into a frog, and a tiny sign is stuck on your back that says 'RESERVED: WITCH'.",
+            "failure": "She doesn't care about the details. Ribbit.",
+            "critical_failure": "You threaten to take her to court. You're turned into a frog, and a tiny sign is stuck on your back that says 'RESERVED: WITCH'.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "money": "+M"},
@@ -65,7 +60,7 @@ EVENT = {
                             }
                         ],
                     },
-                    "success": "It's the witch from plot 14. She lets you keep the space, for old marrow's sake, and teaches you a spell for finding lost keys.",
+                    "success": "It's the witch from plot 14. Because you both know about the big marrow, she lets you keep the space and teaches you a spell for finding lost keys.",
                     "failure": "It's the witch from plot 14, and she hasn't forgotten the marrow business. You drop a live toad. Ribbit.",
                     "critical_failure": "The witch from plot 14 takes one look at you with her toads all over the tarmac and settles every old allotment score at once. Ribbit.",
                 },

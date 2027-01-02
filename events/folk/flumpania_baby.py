@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Say yes, let's",
             "description": "A family.",
-            "critical_success": "A bonny baby whose first word is all three words at once.",
+            "critical_success": "A healthy, happy baby whose first word is all three words at once.",
             "success": "A healthy, hungry child.",
             "mild_success": "A baby who dislikes soup, briefly.",
             "mild_failure": "A baby and a goat, as is customary.",

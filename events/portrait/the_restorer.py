@@ -10,7 +10,7 @@ EVENT = {
             "label": "Lie back and enjoy it",
             "description": "People pay for this.",
             "critical_success": "He finds a smile under the varnish that nobody knew was there. You'd forgotten it yourself.",
-            "success": "A hundred years of gloom come off on a cotton bud. You're *glowing*.",
+            "success": "A hundred years of dirt and gloom come off on a cotton bud. You're *glowing*.",
             "mild_success": "You come up a bit brighter, though you miss the dust.",
             "mild_failure": "He gives you a new nose. It's a perfectly nice nose. It isn't yours.",
             "failure": "He takes off some dirt, some varnish and a bit of your chin.",

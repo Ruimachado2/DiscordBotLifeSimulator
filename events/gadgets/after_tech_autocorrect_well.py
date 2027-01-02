@@ -29,7 +29,7 @@ EVENT = {
             "label": "Let the phone decide",
             "description": "Type politely and see what comes out.",
             "critical_success": "It sends such exactly right words that two old friends make it up and buy you lunch.",
-            "success": "Blunt, fair and very well received.",
+            "success": "Honest, fair and very well received.",
             "mild_success": "It's mostly right, apart from one 'trousers'.",
             "mild_failure": "It tells someone their haircut 'happened'.",
             "failure": "It sends the whole thing to the person in question.",

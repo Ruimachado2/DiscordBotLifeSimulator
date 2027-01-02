@@ -69,7 +69,7 @@ EVENT = {
         {
             "label": "Talk marrows with them",
             "description": "As one large-vegetable person to another.",
-            "critical_success": "You describe, purely hypothetically, how one moves a marrow past a sleeping guard. They are enthralled and make you their show manager.",
+            "critical_success": "You describe, just as an idea, how someone might move a marrow past a sleeping guard. They are fascinated and put you in charge of their prize vegetables.",
             "success": "You swap marrow talk until dark. They have never had such a good listener.",
             "mild_success": "You almost say 'golden' and turn it into a cough.",
             "mild_failure": "They ask how you know so much about marrow security.",

@@ -39,7 +39,7 @@ EVENT = {
                         ]
                     },
                     "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
-                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
+                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a lovely cheese you missed.",
                     "failure": "You remember, too late, that a wheel like this weighs about as much as a Year 11. You are run over by the cheese.",
                 },
                 {
@@ -49,7 +49,7 @@ EVENT = {
                         ]
                     },
                     "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
-                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
+                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a lovely cheese you missed.",
                     "failure": "You remember, too late, that a wheel like this weighs about as much as a Year 11. You are run over by the cheese.",
                 },
                 {
@@ -59,7 +59,7 @@ EVENT = {
                         ]
                     },
                     "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
-                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
+                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a lovely cheese you missed.",
                     "failure": "You remember, too late, that a wheel like this weighs about as much as a Year 11. You are run over by the cheese.",
                 },
             ],
@@ -68,11 +68,11 @@ EVENT = {
             "label": "Roll down like a log",
             "description": "Become the cheese. Think like the cheese.",
             "critical_success": "You roll so perfectly you overtake the cheese, the crowd and a low-flying pigeon. The judges invent a new category just to give you a trophy.",
-            "success": "Your aerodynamic roll is flawless. You reach the bottom before the cheese has even started. The judges are baffled but award you a medal.",
+            "success": "Your smooth roll is perfect. You reach the bottom before the cheese has even started. The judges are confused but give you a medal.",
             "mild_success": "You roll straight down and finish third. You can't stand up for twenty minutes, but you get a bronze medal and a lot of applause.",
             "mild_failure": "You roll straight, then sideways, then into the commentary box. The microphone picks up every word you say. Local radio apologises.",
             "failure": "You roll off course, through a hedge, through a garden party and into a duck pond. The ducks award you nothing.",
-            "critical_failure": "You roll off the side of the hill, through a farmyard and into the back of a lorry heading north. You're returned two days later by a baffled driver.",
+            "critical_failure": "You roll off the side of the hill, through a farmyard and into the back of a lorry heading north. A confused driver brings you back two days later.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
         },
@@ -80,8 +80,8 @@ EVENT = {
             "label": "Bring a snowboard",
             "description": "Technically not against the rules.",
             "critical_success": "You land a spinning trick, catch the cheese one-handed and glide into the car park. A sponsor signs you on the spot.",
-            "success": "You carve down the hill in style, grab the cheese mid-air and land a perfect trick. The village changes the rules the next morning.",
-            "mild_success": "You get halfway down in style, then wipe out, but the cheese bounces off your head into your arms. It counts. Just.",
+            "success": "You surf down the hill in style, grab the cheese mid-air and land a perfect trick. The village changes the rules the next morning.",
+            "mild_success": "You get halfway down in style, then fall, but the cheese bounces off your head into your arms. It counts. Just.",
             "mild_failure": "The snowboard sticks in the wet grass and you slide the rest of the way on your bottom. You finish, technically, without the board.",
             "failure": "The snowboard has no idea what to do on grass. You stop instantly while your body continues without you, cheese-first, into a tent of morris dancers.",
             "critical_failure": "The board finds grip at exactly the wrong moment and launches you over the crowd, a hedge and into the vicar's garden party. Into the trifle.",
@@ -93,8 +93,8 @@ EVENT = {
         {
             "label": "Run the cheese betting stall",
             "description": "Let others risk their necks. You hold the money.",
-            "critical_success": "The council asks you to run the book every year. You go home with a bulging cash box and a free wheel of cheese.",
-            "success": "You run the most profitable cheese book in history and buy everyone in the ambulance a cup of tea.",
+            "critical_success": "The council asks you to run the betting every year. You go home with a very full cash box and a free wheel of cheese.",
+            "success": "Your cheese betting stall makes more money than any before it, and you buy everyone in the ambulance a cup of tea.",
             "mild_success": "An outsider wins and you have to pay out a lot. You go home with a small profit and some cheese.",
             "mild_failure": "A gust of wind scatters half your betting slips. To be fair, you pay out on everything and barely break even.",
             "failure": "A rogue cheese crashes through your stall at 70mph. Your money is scattered across three fields and partly eaten by a cow.",

@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "Test Reader Wanted",
-    "description": "Your optician hasn't forgotten how gamely you read her chart, and she's asked you back. She's ordered **a new chart** and wants a good pair of eyes on it before anyone else sees it.\n\nShe's rolled it up very tightly, and it's twitching.",
+    "description": "Your optician hasn't forgotten how bravely you read her chart, and she's asked you back. She's ordered **a new chart** and wants someone with good eyes to check it before anyone else sees it.\n\nShe's rolled it up very tightly, and it's twitching.",
     "options": [
         {
             "label": "Read every line",
@@ -44,7 +44,7 @@ EVENT = {
             "critical_success": "Her patients leave beaming, and she sends you free frames as a thank you.",
             "success": "It now says WELL DONE at the bottom.",
             "mild_success": "She accepts one smiley face.",
-            "mild_failure": "Her patients can't get past laughing at line three.",
+            "mild_failure": "Her patients laugh so much at line three that they can't go on.",
             "failure": "Your suggestion turns out to be rude in Flumpanian.",
             "critical_failure": "The new chart is so upsetting that a man faints, and your name is on it.",
             "effects": {"happiness": "+M", "social": "+S"},
@@ -58,7 +58,7 @@ EVENT = {
             "critical_success": "You read it from the bakery opposite. A crowd gathers, and the baker hands you a bun for the entertainment.",
             "success": "Most of it, from the pavement. Not bad.",
             "mild_success": "You get the big E from very far away.",
-            "mild_failure": "You walk into a bollard.",
+            "mild_failure": "You walk into a post on the pavement.",
             "failure": "You're seen peering through windows and have to explain.",
             "critical_failure": "You step backwards for distance and end up in the bakery's cream cakes, which you then buy.",
             "effects": {"social": "+S", "happiness": "+S"},

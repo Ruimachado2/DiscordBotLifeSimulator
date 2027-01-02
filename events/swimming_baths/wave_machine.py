@@ -4,7 +4,7 @@ EVENT = {
     "id": "swim_wave_machine",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Waves in Five Minutes",
-    "description": "A klaxon sounds. The wave machine is about to come on, and today someone has turned the dial past the little drawing of a duck.",
+    "description": "A loud horn sounds. The wave machine is about to come on, and today someone has turned the dial past the little drawing of a duck.",
     "options": [
         {
             "label": "Stand at the deep end",
@@ -38,7 +38,7 @@ EVENT = {
             "mild_success": "Nice enough, though a floating plaster keeps following you.",
             "mild_failure": "A wave comes much further up than advertised and takes your towel.",
             "failure": "You're knocked over in eight inches of water, in front of people.",
-            "critical_failure": "You sit down as the big one arrives and are filled with water from places unexpected.",
+            "critical_failure": "You sit down as the big one arrives and get filled with water in places you didn't expect.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-S",
@@ -52,7 +52,7 @@ EVENT = {
             "description": "Someone did this.",
             "critical_success": "You find the culprit, a pensioner with a grin, and she teaches you her secret surfing stance.",
             "success": "You point it out in time and the staff thank you with a free swim voucher and a warm handshake.",
-            "mild_success": "They turn it down a bit. The duck drawing is restored to honour.",
+            "mild_success": "They turn it down a bit. The little duck drawing is respected again.",
             "mild_failure": "Nobody will admit to anything and the waves carry on.",
             "failure": "You lean over to look at the dial and accidentally turn it further.",
             "critical_failure": "You're blamed. Your photo goes by the dial with the words Not This One.",

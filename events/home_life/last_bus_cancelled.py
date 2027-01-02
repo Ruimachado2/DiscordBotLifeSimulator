@@ -11,11 +11,11 @@ EVENT = {
     },
     "weight": 4,
     "title": "The Number Nine Is No More",
-    "description": "A notice on the bus shelter says the number nine has been 'rested'. It was your only bus.",
+    "description": "A notice on the bus shelter says the number nine has been 'rested', which means stopped. It was your only bus.",
     "options": [
         {
             "label": "Learn to drive at last",
-            "description": "Become the number nine.",
+            "description": "Be your own bus.",
             "critical_success": "You pass first time and give half the bus queue a lift. They cheer.",
             "standing": {
                 "critical_success": {
@@ -24,7 +24,7 @@ EVENT = {
             },
             "success": "You pass, and never wait in the rain again.",
             "mild_success": "You pass on a second go.",
-            "mild_failure": "You fail on a three point turn that took nine points.",
+            "mild_failure": "A turn in the road should take three moves. Yours takes nine, and you fail.",
             "failure": "You fail, and walk home.",
             "critical_failure": "You stall across the bus lane that no longer has a bus.",
             "sets": {
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Campaign for the bus",
-            "description": "Placards at dawn.",
+            "description": "Protest signs, early in the morning.",
             "critical_success": "The number nine returns with your name on the front, to the council's great annoyance.",
             "success": "The bus comes back on alternate days.",
             "mild_success": "A minibus appears on Fridays.",
@@ -86,12 +86,12 @@ EVENT = {
         {
             "label": "Ride your bike",
             "description": "Mind the hill.",
-            "critical_success": "You freewheel to town singing.",
+            "critical_success": "You roll downhill to town, singing.",
             "success": "A very pleasant ride.",
             "mild_success": "You push it up the hill.",
             "mild_failure": "A flat tyre.",
             "failure": "You meet a pothole.",
-            "critical_failure": "You meet the pothole's larger relative.",
+            "critical_failure": "You meet an even bigger pothole.",
             "effects": {
                 "fitness": "+M",
                 "happiness": "+M",

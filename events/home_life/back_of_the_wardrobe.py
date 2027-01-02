@@ -55,7 +55,7 @@ EVENT = {
                     "success": "You know exactly where those coats go, and you have things to do. You lean until the clinking stops.",
                 },
             ],
-            "description": "Nope. Absolutely not. Not today.",
+            "description": "No. Absolutely not. Not today.",
             "critical_success": "You slam the door, wedge a chair under the handle and make a cup of tea. Later you find your jumper in the drawer, where it always was.",
             "success": "You shut the wardrobe and back away. The clinking stops. You decide you didn't need a jumper that badly.",
             "mild_success": "You shut the door. It creaks open again. You shut it again, and tape it, and it stays shut. Probably.",

@@ -11,10 +11,7 @@ EVENT = {
     "id": "chase_egg_hen_1",
     "title": "Bertha Is Coming",
     "description": (
-        "CHASE. The giant hen has followed you home. You know because she has just "
-        "pecked through your front door. She is the size of a Labrador and has the "
-        "temper of a wasp. Her name, according to the tag on her leg, is Bertha.\n\n"
-        "Bertha wants her egg back, or something just as good."
+        "CHASE. The giant hen has followed you home. You know because she has just pecked through your front door. She is the size of a big dog and as angry as a wasp. Her name, according to the label on her leg, is Bertha.\n\nBertha wants her egg back, or something just as good."
     ),
     "followup_only": True,
     "no_tokens": True,
@@ -24,16 +21,16 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_a_chase"]},
-                    "success": "You've outrun worse. You vault the fence without looking and Bertha loses interest in favour of a bag of crisps. You're free.",
-                    "failure": "You've got away from things before. Bertha has got things before. She cuts you off at the gate and pecks you smartly on the backside.",
+                    "success": "You've escaped worse. You jump the fence without looking and Bertha forgets you when she sees a bag of crisps. You're free.",
+                    "failure": "You've run away from things before. Bertha has caught things before. She blocks you at the gate and pecks you hard on the bottom.",
                 }
             ],
             "description": "Hens can't climb fences. Can they?",
             "critical_success": "You vault the fence and catch a passing bus. Bertha stands at the stop, furious, as you pull away. She won't find you now.",
-            "success": "You run until Bertha loses interest in favour of a bag of crisps someone dropped. You're free.",
+            "success": "You run until Bertha sees a bag of crisps someone dropped and forgets about you. You're free.",
             "mild_success": "You hide in next door's greenhouse until Bertha wanders off. You've lost her.",
             "mild_failure": "Bertha can climb fences. Bertha can climb everything. She's still after you.",
-            "failure": "Bertha cuts you off at the gate and pecks you smartly on the backside as you flee. She follows.",
+            "failure": "Bertha blocks you at the gate and pecks you hard on the bottom as you run away. She follows.",
             "critical_failure": "Bertha lands on you from the shed roof. You escape, but you're hurt, and she's still coming.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
@@ -45,7 +42,7 @@ EVENT = {
             "description": "A whole bag. Scatter it everywhere.",
             "critical_success": "Bertha forgets you completely. She eats the corn, has a nap in your flowerbed and goes home in the morning, content.",
             "success": "The corn works. Bertha pecks it up for an hour, then wanders off home.",
-            "mild_success": "She eats the corn and gives you a long look, then leaves. Truce.",
+            "mild_success": "She eats the corn and gives you a long look, then leaves. Peace, for now.",
             "mild_failure": "Bertha eats the corn, then looks at you for more. You haven't got any more.",
             "failure": "Bertha eats the corn, the bag, and the hand you were holding it with. Nearly. She's still here.",
             "critical_failure": "It wasn't corn, it was popcorn kernels, and you've just angered a giant hen with snacks. She chases you.",
@@ -64,18 +61,18 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You've managed five geese with a booking form. One hen is easy. She eats the corn and wanders off.",
+                    "success": "You've given orders to five geese. One hen is easy. She eats the corn and wanders off.",
                 },
             ],
         },
         {
             "label": "Pay the farmer for the egg",
-            "description": "Ring the number on Bertha's tag and settle up.",
-            "critical_success": "The farmer laughs, takes a fair price and whistles. Bertha trots home like a lamb. It's over.",
+            "description": "Ring the number on Bertha's label and pay.",
+            "critical_success": "The farmer laughs, takes a fair price and whistles. Bertha walks home quietly. It's over.",
             "success": "You pay the farmer the egg's full value. Bertha is called off. It's over.",
             "mild_success": "You pay, plus extra for the door. Bertha leaves, still muttering. It's over.",
             "mild_failure": "You pay, but Bertha takes a final peck before she goes. It's over.",
-            "failure": "You pay, and the farmer charges a 'Bertha callout fee'. It's over.",
+            "failure": "You pay, and the farmer charges extra for coming to collect Bertha. It's over.",
             "critical_failure": "You pay, and Bertha lays a normal egg on your sofa as a parting insult. It's over.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "stress": "-M"},
@@ -89,7 +86,7 @@ EVENT = {
             "mild_failure": "You take a wrong turn and meet Bertha head on.",
             "mild_success": "You get away with the handbrake on and the engine complaining.",
             "success": "You sail off. Bertha shrinks in the mirror. You're free.",
-            "critical_success": "Windows down, radio up, feathers on the wipers. The finest getaway ever made.",
+            "critical_success": "Windows down, radio up, feathers on the window. The best escape ever made.",
             "conditions": {
                 "flags": ["item_car"],
                 "experiences": ["driving"],
@@ -112,7 +109,7 @@ EVENT = {
         },
         {
             "label": "Drop to all fours and run",
-            "description": "The wolf is very good at this.",
+            "description": "The wolf in you is very good at this.",
             "critical_failure": "You stop to chase a cat and Bertha catches you.",
             "failure": "You catch a smell of sausages and lose your head.",
             "mild_failure": "You run in a big circle out of habit.",

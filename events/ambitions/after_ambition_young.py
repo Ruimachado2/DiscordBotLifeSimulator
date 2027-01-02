@@ -17,12 +17,12 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Somebody's Noticed You Looking",
-    "description": "You've begun poking into the oddities of this town, and it has gone rather well. This morning there's an envelope under your door: **'We see you're interested. Please stop, or come to tea.'**",
+    "description": "You've started looking into the strange things in this town, and it has gone rather well. This morning there's an envelope under your door: **'We see you're interested. Please stop, or come to tea.'**",
     "options": [
         {
             "label": "Go to tea",
             "description": "Bring your notebook and an open mind.",
-            "critical_success": "Three very old people, excellent scones and one answer to a question you hadn't asked yet. You leave fizzing.",
+            "critical_success": "Three very old people, excellent scones and one answer to a question you hadn't asked yet. You leave very excited.",
             "success": "Nobody explains anything, but they're delightful and you take home cake.",
             "mild_success": "Good tea, and they only talk about hedges.",
             "mild_failure": "They ask all the questions, and write down your answers.",
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Stake out your own door",
             "description": "See who delivers the next one.",
-            "critical_success": "You catch them in the act: a hedgehog with a tiny satchel. It's the best thing you've ever seen.",
+            "critical_success": "You catch them in the act: a hedgehog with a tiny bag. It's the best thing you've ever seen.",
             "success": "You see a shape and a scarf, and get it all in your notebook.",
             "mild_success": "You doze, but there's a footprint in the morning.",
             "mild_failure": "You watch the door. They use the window.",

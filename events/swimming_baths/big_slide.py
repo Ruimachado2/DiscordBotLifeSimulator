@@ -13,7 +13,7 @@ EVENT = {
             "success": "You shoot out like a greased otter to real applause. Worth every telling-off.",
             "mild_success": "A fine run, apart from the last bend, which you take mostly on your nose.",
             "mild_failure": "You stall halfway and have to wriggle down on your elbows while a queue shouts up the tube.",
-            "failure": "You go round one bend backwards and arrive with your trunks of dignity somewhere else.",
+            "failure": "You go round one bend backwards and arrive with your trunks and your dignity somewhere else.",
             "critical_failure": "You leave the flume sideways, clear the pool entirely and meet the vending machine.",
             "checks": {
                 "fitness": 1,
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Walk back down the stairs",
             "description": "Past the whole queue.",
-            "critical_success": "Someone near the bottom was about to chicken out too, and thanks you for your courage.",
+            "critical_success": "Someone near the bottom was about to give up too, and thanks you for your courage.",
             "success": "You get down with your head high and buy a hot chocolate to celebrate being alive.",
             "mild_success": "You escape, though a toddler asks loudly what's wrong with you.",
             "mild_failure": "The stairs are wet and narrow and everyone has an opinion.",

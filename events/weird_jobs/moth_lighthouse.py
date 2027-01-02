@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Lighthouse for Moths",
     "description": (
-        "You've become keeper of the world's only lighthouse for moths: a lamp post-sized "
-        "tower in a field that guides lost moths safely home at night. The last keeper left "
-        "you a very serious handbook and a jar of spare bulbs.\n\n"
-        "Tonight is foggy. Somewhere out there, a great flight of moths is on its way."
+        "You've become keeper of the world's only lighthouse for moths: a tower the size of a lamp post in a field, which guides lost moths safely home at night. The last keeper left you a very serious handbook and a jar of spare bulbs.\n\nTonight is foggy. Somewhere out there, a huge group of moths is on its way."
     ),
     "options": [
         {
@@ -31,7 +28,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_lintwold"]},
-                    "success": "Every moth makes it home. The last one is wearing a tiny cardigan, and it stops to nod at you like an old acquaintance from the lint hills.",
+                    "success": "Every moth makes it home. The last one is wearing a tiny cardigan, and it stops to nod at you like someone who knows you from the lint hills.",
                     "mild_success": "Most make it home. A few in cardigans recognise you and want to stop and chat.",
                     "failure": "The bulb blows. In the dark you hear tiny voices saying this is the one who was in Lintwold, and tutting.",
                 }
@@ -53,7 +50,7 @@ EVENT = {
         {
             "label": "Go out into the fog to guide them",
             "description": "With a lantern on a stick.",
-            "critical_success": "You lead the moths home like a pied piper of the night. A nature programme films it. You're on telly.",
+            "critical_success": "You lead the moths home in a long, magical line through the night. A nature programme films it. You're on telly.",
             "success": "The moths follow your lantern home through the fog. It's the most magical night of your life.",
             "mild_success": "You lead the moths home, but also a confused owl, who follows you around for a week.",
             "mild_failure": "You get lost in the fog and the moths have to guide you back to the lighthouse.",

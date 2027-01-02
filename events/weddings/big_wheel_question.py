@@ -35,13 +35,13 @@ EVENT = {
         },
         {
             "label": "Ask what they'd like, someday",
-            "description": "Test the water.",
+            "description": "Find out what they think first.",
             "critical_success": "You plan an entire imaginary life and agree on every bit of it.",
             "success": "A lovely honest chat with a very good view.",
             "mild_success": "A nice chat, cut short by a gull.",
             "mild_failure": "They think you're asking about lunch.",
             "failure": "You end up arguing about where to keep the bins.",
-            "critical_failure": "You discover you disagree about everything, at altitude.",
+            "critical_failure": "High up in the air, you find that you disagree about everything.",
             "effects": {
                 "happiness": "+M",
                 "social": "+S",
@@ -53,8 +53,8 @@ EVENT = {
         },
         {
             "label": "Climb down and get help",
-            "description": "Heroics.",
-            "critical_success": "You shin down like a monkey and get free rides for life.",
+            "description": "Be a hero.",
+            "critical_success": "You climb down like a monkey and get free rides for life.",
             "success": "You reach the ground and pull the right lever.",
             "mild_success": "You get halfway and are talked back.",
             "mild_failure": "You get one leg over and think again.",

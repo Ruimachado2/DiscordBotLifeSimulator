@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Ask a stronger person to help",
-            "description": "No shame in it. Some shame in it.",
+            "description": "It's nothing to be ashamed of. Well, a bit.",
             "critical_success": "The helper opens it with one finger. They are modest, you share the onions and you have a lovely chat.",
             "success": "A flex, a twist and it's open. A good afternoon with a stranger.",
             "mild_success": "They take a couple of attempts, then it opens. Their pride is slightly hurt.",

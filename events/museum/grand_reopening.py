@@ -7,7 +7,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Ribbon at the Museum",
+    "title": "Cutting the Ribbon",
     "description": "The new Toilet Wing is opening, and Mayor {mayor} has a cold. Somebody has to cut the ribbon, and {neighbour} has arrived early with scissors of their own.",
     "conditions": {
         "cast": {
@@ -17,7 +17,7 @@ EVENT = {
     "options": [
         {
             "label": "Cut the ribbon yourself",
-            "description": "Snatch the glory.",
+            "description": "Take the glory.",
             "critical_success": "One clean snip, a perfect speech, and your photo hangs above the hand dryer for ever.",
             "success": "You cut it to warm applause. {neighbour} claps, eventually.",
             "mild_success": "It takes five goes with blunt scissors, but it's cut.",

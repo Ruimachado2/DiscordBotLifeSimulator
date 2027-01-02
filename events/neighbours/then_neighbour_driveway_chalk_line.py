@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Hopscotch Championship",
-    "description": "Your hopscotch over the chalk war got hopped on. Now there is talk of **a championship**, and the neighbours want to know if you'll run it.",
+    "description": "Your hopscotch game, drawn over the chalk line, has been a success. Now there is talk of **a championship**, and the neighbours want to know if you'll run it.",
     "options": [
         {
             "label": "Organise it",
@@ -32,7 +32,7 @@ EVENT = {
             "mild_success": "A decent turnout and a long dispute about one square.",
             "mild_failure": "Nobody can agree on the rules.",
             "failure": "It rains off the whole course.",
-            "critical_failure": "The final ends in a brawl with sticks of chalk, and a flowerpot goes.",
+            "critical_failure": "The final ends in a fight with sticks of chalk, and a flowerpot gets broken.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
@@ -58,9 +58,9 @@ EVENT = {
         },
         {
             "label": "Wash it all away",
-            "description": "End on a high",
+            "description": "Finish while it's good",
             "critical_success": "You all scrub together, share bacon rolls and the drive has never looked so friendly.",
-            "success": "A clean drive and a clean slate.",
+            "success": "A clean drive and a fresh start.",
             "mild_success": "Most of it comes off.",
             "mild_failure": "A child cries.",
             "failure": "They draw it again, over your doorstep.",

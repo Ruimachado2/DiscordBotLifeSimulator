@@ -394,20 +394,15 @@ again in three ways:
 So it's worth remembering what the character has been up to. A new life
 starts with a clean slate.
 
-The bot tells you when a choice matters:
+The bot never says what a choice may lead to, so that it doesn't sway the
+vote. It tells you when something **links to the past**:
 
-- **🧵 Because of an earlier choice**, on a poll: the day, the event and
+- **🧵 This links to your past**, on a poll: the day, the event and
   the pick that led to today's event.
 - **⚖️ under an option**: the one or two things about the character that
   sway the roll most, good or bad.
 - **🔓 Only possible because of...**, under an option: the earlier choice
   that opened it.
-- **📌 Counts for something however it goes**, under an option: picking it
-  changes something by itself, even if the roll fails.
-- **🐘 Could come back later**, under an option: at least one of its
-  results can lead to something. It never says what, or which.
-- **🐘 To be continued**, on a result: this one will matter later. It
-  never says how.
 - **⚖️ Without … this would have failed** (or worked), on a result: the
   one bonus or penalty that tipped the roll. When it isn't there, the
   dice alone decided.

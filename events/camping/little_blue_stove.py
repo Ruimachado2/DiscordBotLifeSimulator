@@ -14,8 +14,8 @@ EVENT = {
         {
             "label": "Lend him the stove",
             "description": "You can eat after him.",
-            "critical_success": "He's so touched he cries into his beans and swears on his mallet to repay you handsomely.",
-            "success": "He thanks you warmly, takes the stove next door and promises to see you right.",
+            "critical_success": "He's so touched that he cries into his beans and promises on his mallet to pay you back well.",
+            "success": "He thanks you warmly, takes the stove next door and promises to repay you.",
             "mild_success": "He takes the stove with a nod. You get it back later, you hope.",
             "mild_failure": "He burns the beans on it and hands them to you as if that's a present.",
             "failure": "He boils it dry, sets fire to a tea towel and blames your stove.",
@@ -54,7 +54,7 @@ EVENT = {
             "mild_success": "Black on one side, pink on the other. Average them out.",
             "mild_failure": "The matches fail. You eat a cold sausage and tell yourself it's continental.",
             "failure": "The stove flares and takes your left eyebrow with it.",
-            "critical_failure": "The sausages, the stove and the picnic blanket all go up together. The warden charges you for the scorched grass.",
+            "critical_failure": "The sausages, the stove and the picnic blanket all catch fire together. The warden charges you for the burnt grass.",
             "checks": {
                 "intelligence": 1,
                 "stress": -1,
@@ -88,7 +88,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "A small striped guard takes up position around the pan. Nobody comes near, and you eat six perfect sausages in total peace.",
+                    "success": "A small striped guard of wasps flies round the pan. Nobody comes near, and you eat six perfect sausages in total peace.",
                     "failure": "The wasp guard arrives to protect your sausages and mistakes you for a threat to them. You eat from a distance, badly.",
                 },
             ],

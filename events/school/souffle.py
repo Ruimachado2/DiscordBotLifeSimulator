@@ -4,7 +4,7 @@ EVENT = {
     "id": "school_souffle",
     "stages": ["teen"],
     "title": "Food Technology",
-    "description": "Today is soufflé. Mrs Gadd says the word quietly, as if it might hear. You have six eggs, an oven with opinions and a cooking partner who has already gone to the toilet.",
+    "description": "Today is soufflé. Mrs Gadd says the word quietly, as if it might hear. You have six eggs, an oven that does what it likes and a cooking partner who has already gone to the toilet.",
     "options": [
         {
             "label": "Follow the recipe exactly",
@@ -12,7 +12,7 @@ EVENT = {
             "critical_success": "It rises like a golden hat and Mrs Gadd calls the head in to see it.",
             "success": "It's puffy, golden and delicious.",
             "mild_success": "It rises on one side.",
-            "mild_failure": "It rises, then thinks better of it.",
+            "mild_failure": "It rises, then changes its mind and sinks.",
             "failure": "You use salt for sugar.",
             "critical_failure": "It rises for so long that it meets the grill.",
             "checks": {"intelligence": 1, "stress": -1},
@@ -25,7 +25,7 @@ EVENT = {
             "success": "It's gooey and the whole class wants a spoon.",
             "mild_success": "It's a nice chocolate pancake.",
             "mild_failure": "It's chocolate scrambled egg.",
-            "failure": "It welds itself to the tin.",
+            "failure": "It sticks to the tin for ever.",
             "critical_failure": "The fire alarm sends nine hundred people into the car park, all looking at you.",
             "checks": {"happiness": 1, "intelligence": 1},
             "effects": {"happiness": "+L"},
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Keep watch by the oven door",
             "description": "Guard it with your life.",
-            "critical_success": "Your vigil is so devoted that everyone gathers round, and the soufflé performs for its audience.",
+            "critical_success": "You watch it so carefully that everyone gathers round, and the soufflé performs for its audience.",
             "success": "Nobody is allowed to slam anything, and it works.",
             "mild_success": "It survives until the bell.",
             "mild_failure": "Somebody slams a door.",

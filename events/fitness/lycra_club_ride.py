@@ -11,22 +11,18 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Sunday Club Ride",
     "description": (
-        "The Little Grumbling Cycling Club meets at the garage at eight. They all wear "
-        "matching lycra, they all have names like 'Big Keith' and they have invited you "
-        "for a 'gentle thirty miles'.\n\n"
-        "Nobody has told you what gentle means to them. Keith is already looking at your "
-        "tyres."
+        "The Little Grumbling Cycling Club meets at the garage at eight. They all wear matching lycra sports clothes, they all have names like 'Big Keith' and they have invited you for a 'gentle thirty miles'.\n\nNobody has told you what gentle means to them. Keith is already looking at your tyres."
     ),
     "options": [
         {
             "label": "Join the main group",
             "description": "Keep up. Somehow.",
-            "critical_success": "You hold the wheel of Big Keith for twenty miles and finish first up the last hill. The club gives you a jersey and a lot of respect.",
-            "success": "A tough but wonderful ride. You stay with the pack and enjoy a very large breakfast at the end.",
-            "mild_success": "You get dropped at mile twenty but still make it home. Keith says you're 'a trier', which you take as praise.",
-            "mild_failure": "You are dropped at mile five and spend the day following the club's discarded banana skins.",
+            "critical_success": "You stay right behind Big Keith for twenty miles and finish first up the last hill. The club gives you a jersey and a lot of respect.",
+            "success": "A tough but wonderful ride. You keep up with the group and enjoy a very large breakfast at the end.",
+            "mild_success": "The others leave you behind at mile twenty, but you still make it home. Keith says you're 'a trier', which you take as praise.",
+            "mild_failure": "The others leave you behind at mile five and you spend the day following the banana skins they dropped.",
             "failure": "Your chain comes off and you are left standing in a lay-by, covered in oil, waving at the pack.",
-            "critical_failure": "You ride into the tail of the pack, bounce off Big Keith, who doesn't move at all, and go over the sea wall, bike and everything.",
+            "critical_failure": "You ride into the back of the group, bounce off Big Keith, who doesn't move at all, and go over the sea wall, bike and everything.",
             "deadly": "Rode into Big Keith at thirty miles an hour",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+L", "social": "+M", "happiness": "+S"},
@@ -34,8 +30,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["ran_a_10k"]},
-                    "success": "Your 10K lungs turn out to work sitting down. You stay with the pack and earn an enormous breakfast.",
-                    "mild_success": "'He runs,' someone says of you, which explains it. You're dropped at mile twenty but get home.",
+                    "success": "Your running has made your lungs strong, on a bike too. You keep up and earn an enormous breakfast.",
+                    "mild_success": "'He runs,' someone says of you, which explains it. You're left behind at mile twenty but get home.",
                     "failure": "Running never needed a chain. Yours comes off and you stand in a lay-by, covered in oil.",
                 },
             ],
@@ -60,7 +56,7 @@ EVENT = {
             "mild_success": "You look fine, if a touch shiny. The shorts are a bit tight and you stay on your feet a lot.",
             "mild_failure": "You wear the shorts back to front. Nobody tells you until the café.",
             "failure": "The jersey has a pocket for everything but you cannot reach any of them. You also have no breakfast.",
-            "critical_failure": "The helmet is tiny, the shorts are huge, and every dog on the route barks. You ride in a deep blush.",
+            "critical_failure": "The helmet is tiny, the shorts are huge, and every dog on the route barks. Your face is bright red the whole ride.",
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "happiness": "+M", "social": "+S"},
         },

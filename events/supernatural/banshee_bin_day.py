@@ -10,7 +10,7 @@ EVENT = {
     "faction": "neighbours",
     "stages": ["adult", "senior"],
     "title": "The Banshee Next Door",
-    "description": "The new neighbour is a banshee. Traditionally, banshees wail to warn of doom. This one mostly wails about bin day, the recycling rules and the state of the hedge.\n\nIt's 6 a.m. She's wailing at your recycling box. Loudly. In a minor key.",
+    "description": "The new neighbour is a banshee. Traditionally, banshees wail to warn of doom. This one mostly wails about bin day, the recycling rules and the state of the hedge.\n\nIt's 6 a.m. She's wailing at your recycling box. Loudly. In a sad tune.",
     "options": [
         {
             "label": "Sort your recycling properly",
@@ -18,7 +18,7 @@ EVENT = {
             "critical_success": "Your recycling is so perfect she wails a short song of joy. The whole street gets the best sleep in years.",
             "success": "She inspects the box, nods and floats off. Silence. Glorious silence.",
             "mild_success": "She approves of the glass but wails softly about a crisp packet for an hour.",
-            "mild_failure": "You flatten every box, but she still finds a yoghurt pot with the foil on. The wailing goes up an octave.",
+            "mild_failure": "You flatten every box, but she still finds a yoghurt pot with the foil on. The wailing gets much higher.",
             "failure": "She wails so loudly every window on the street cracks. Your recycling is fine. Your windows are not.",
             "critical_failure": "She wails a prophecy: your recycling will never be good enough. It turns out to be true.",
             "checks": {"intelligence": 1},
@@ -27,7 +27,7 @@ EVENT = {
         },
         {
             "label": "Wail back",
-            "description": "Two can play at that game.",
+            "description": "If she can wail, so can you.",
             "critical_success": "Your wail is magnificent. She's so impressed she asks you to join her choir. It performs at funerals and weddings, sometimes both.",
             "success": "You hold the note longer than her. She bows, defeated, and moves her wailing to Thursdays only.",
             "mild_success": "It turns into a duet. It's not bad, actually. The neighbours disagree.",
@@ -76,7 +76,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "'You've had Himself round,' she says, sniffing the cup. 'We're in the same line.' She only wails once, politely.",
+                    "success": "'You've had Himself round,' she says, sniffing the cup. 'We're in the same line of work.' She only wails once, politely.",
                     "failure": "She spots the cup Death used and wails for nine hours about how HE never calls her.",
                 }
             ],
@@ -99,7 +99,7 @@ EVENT = {
         {
             "label": "Have Gerald moan back",
             "description": "He's had lessons.",
-            "critical_success": "Gerald lets rip. The banshee drops her bin lid, asks who trained him, and they start a choir that only rehearses somewhere else.",
+            "critical_success": "Gerald moans as loud as he can. The banshee drops her bin lid, asks who trained him, and they start a choir that only rehearses somewhere else.",
             "success": "Gerald moans in a lower key. She's charmed and takes it indoors.",
             "mild_success": "He manages one 'woo' and she's too surprised to carry on.",
             "mild_failure": "He apologises halfway through.",

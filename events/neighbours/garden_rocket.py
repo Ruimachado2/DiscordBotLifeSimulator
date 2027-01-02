@@ -10,11 +10,7 @@ EVENT = {
     "weight": 0.5,
     "title": "Countdown Next Door",
     "description": (
-        "For months your neighbour Dolores has been building something huge "
-        "under a tarpaulin in her back garden. Today she pulls the cover off: "
-        "it's a forty-metre rocket made of bin lids and old washing machines.\n\n"
-        'She knocks on your door. "Launch is at teatime. I need a co-pilot. '
-        'Bring snacks."'
+        'For months your neighbour Dolores has been building something huge under a big plastic sheet in her back garden. Today she pulls the sheet off: it\'s a forty-metre rocket made of bin lids and old washing machines.\n\nShe knocks on your door. "Launch is at teatime. I need a co-pilot. Bring snacks."'
     ),
     "options": [
         {
@@ -22,17 +18,17 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["saucer_pilot"]},
-                    "success": "You've flown a saucer, so bin lids hold no fear. You orbit the town twice and land gently in the park.",
-                    "failure": "You reach for controls that a saucer would have. The rocket has a mangle handle. It spins like a washing machine and drops.",
+                    "success": "You've flown a saucer, so bin lids don't scare you. You go twice round the Earth over your town and land gently in the park.",
+                    "failure": "You reach for controls that a saucer would have. The rocket only has a handle for wringing washing. It spins like a washing machine and drops.",
                 }
             ],
             "description": "One small step for your street.",
             "critical_success": "The rocket reaches the Moon. You plant a bin lid with your street's name on it, eat the snacks in zero gravity and are home in time for tea.",
             "success": "The rocket actually works. You orbit the town twice, wave at the school and land gently in the park. Dolores lets you keep the helmet.",
-            "mild_success": "You make it into orbit, but the snacks float off and so does the steering wheel. You land in a farmer's field, bruised but thrilled.",
-            "mild_failure": "The rocket rises a few metres, belches smoke and settles in the next garden. You climb out with a twisted ankle, singed eyebrows and a story.",
+            "mild_success": "You make it into space, but the snacks float off and so does the steering wheel. You land in a farmer's field, bruised but thrilled.",
+            "mild_failure": "The rocket rises a few metres, puffs out smoke and comes down in the next garden. You climb out with a twisted ankle, burnt eyebrows and a story.",
             "failure": "The rocket gets about two metres up, spins like a washing machine on full cycle and drops you both into Dolores's greenhouse. Everyone is fine. The tomatoes are not.",
-            "critical_failure": "The rocket corkscrews into the sky, loops the church spire and drops into the river. A rowing club fishes you out, frozen and covered in bandages.",
+            "critical_failure": "The rocket spins into the sky, circles the church tower and drops into the river. A rowing club fishes you out, frozen and covered in bandages.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M"},
@@ -40,9 +36,10 @@ EVENT = {
             "deadly": "Launched into orbit in a rocket made of bin lids. Technically still up there",
         },
         {
-            "label": "Run mission control",
+            "label": "Direct it from the ground",
+            "key": "run_mission_control",
             "description": "Headset on. Lots of serious nodding.",
-            "critical_success": "Your countdown is so precise a space agency rings to ask for your notes. Dolores radios down from orbit to call you the best mission control on the street.",
+            "critical_success": "Your countdown is so exact that a space agency rings to ask for your notes. Dolores calls on the radio from space to say you're the best helper on the street.",
             "success": 'You count down perfectly from your kitchen table. The launch is flawless and you get to say "We have liftoff" into a hairbrush.',
             "mild_success": "The launch goes well, but you lose radio contact for an hour and spend it shouting into a hairbrush. Dolores lands safely in a car park.",
             "mild_failure": "You accidentally count down in French. The rocket launches late and Dolores has to land it while reading the manual.",
@@ -74,7 +71,7 @@ EVENT = {
                 }
             ],
             "description": "There must be a form for this.",
-            "critical_success": "The council grants Dolores a launch licence and names you the town's official Space Safety Officer, with a hi-vis jacket and a small fee.",
+            "critical_success": "The council lets Dolores launch and names you the town's official Space Safety Officer, with a bright yellow jacket and a small fee.",
             "success": "A council inspector arrives, examines the rocket and is so impressed he signs up as a passenger. You get a thank-you letter.",
             "mild_success": "The council approves the launch on condition you stand next to it holding a fire extinguisher. You do. It's quite relaxing.",
             "mild_failure": "The council sends a form. Then another form. You fill in forty pages, and by the time it's approved the rocket has already gone.",
@@ -94,7 +91,7 @@ EVENT = {
             "critical_success": "She moves the washing drums, adds a rudder and the thing flies like a dream. The Moon suddenly looks possible.",
             "success": "She takes notes on the back of a bin lid and the launch is smooth.",
             "mild_success": "She takes half the advice. It flies, in a half-advised sort of way.",
-            "mild_failure": "Saucer advice does not suit bin lids. It goes sideways into the washing line.",
+            "mild_failure": "Saucer advice does not work for bin lids. It goes sideways into the washing line.",
             "failure": "She says a saucer is cheating, and takes it personally.",
             "critical_failure": "You demonstrate with the big lever. It was the launch lever.",
             "conditions": {"experiences": ["saucer_pilot"]},

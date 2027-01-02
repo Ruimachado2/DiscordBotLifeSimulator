@@ -10,7 +10,7 @@
 EVENT = {
     "id": "manor_clive_calls",
     "title": "Clive Loves a Project",
-    "description": "It's Clive, who bought Mallowmere Hall off you without seeing it. He sounds tired. 'Lovely place,' he says. 'Just a quick one. There's a see-through man in a tailcoat and he says I hold my spoon like a navvy. Is that included?'",
+    "description": "It's Clive, who bought Mallowmere Hall off you without seeing it. He sounds tired. 'Lovely place,' he says. 'Just a quick one. There's a see-through man in a tailcoat and he says I hold my spoon like a builder. Is that included?'",
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "after": {
@@ -25,9 +25,9 @@ EVENT = {
             "conduct": "kind",
             "description": "You've never even seen the place.",
             "critical_success": "You and the butler, Spindle, get on at once. Clive is so relieved he pays you a consultancy fee you could live on for a while.",
-            "success": "You broker a peace over tea. Clive pays for your time.",
+            "success": "You help them make peace over tea. Clive pays for your time.",
             "mild_success": "Spindle agrees to stop mentioning spoons before noon.",
-            "mild_failure": "Spindle takes against your shoes as well. Now he has two projects.",
+            "mild_failure": "Spindle starts to hate your shoes as well. Now he has two things to fix.",
             "failure": "Clive locks you in with the ghost and goes on holiday.",
             "critical_failure": "Spindle follows you home for the weekend, tutting.",
             "checks": {
@@ -39,13 +39,14 @@ EVENT = {
             },
         },
         {
-            "label": "Say it's a listed ghost",
-            "description": "He should have read the listing.",
-            "critical_success": "Clive is delighted: listed means grants. He sends you a hamper.",
+            "label": "Say the ghost is protected",
+            "key": "say_it_s_a_listed_ghost",
+            "description": "Old buildings can be protected. Why not ghosts?",
+            "critical_success": "Clive is delighted: protected things get money from the government. He sends you a hamper.",
             "success": "Clive accepts this completely and hangs up happier.",
             "mild_success": "Clive says he'll check. He won't.",
             "mild_failure": "Clive asks for the certificate. You draw one. It's not your best.",
-            "failure": "Clive rings his solicitor, who rings yours, who you haven't got.",
+            "failure": "Clive rings his solicitor, who rings yours. You haven't got one.",
             "critical_failure": "Clive turns up on your doorstep with his suitcase. And the butler.",
             "checks": {
                 "intelligence": 1,
@@ -57,7 +58,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["mus_volunteer"]},
-                    "success": "You say it with all the weight of a museum volunteer. Clive accepts this completely and hangs up happier.",
+                    "success": "You say it very seriously, like a museum guide. Clive accepts this completely and hangs up happier.",
                 }
             ],
         },

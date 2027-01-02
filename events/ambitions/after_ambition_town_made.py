@@ -40,7 +40,7 @@ EVENT = {
             "critical_success": "Your stripes are perfect, traffic stops out of pure admiration and a driver tips you.",
             "success": "A neat job. People cross, and live to tell of it.",
             "mild_success": "Four good stripes and one that wanders.",
-            "mild_failure": "A goose walks through the wet paint and takes legal advice.",
+            "mild_failure": "A goose walks through the wet paint and goes to see a lawyer.",
             "failure": "You paint yourself to the kerb.",
             "critical_failure": "You paint it on the mayor's parked car, and the council sends the bill.",
             "effects": {"happiness": "+M", "fitness": "+S"},

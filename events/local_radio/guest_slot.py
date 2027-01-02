@@ -26,7 +26,7 @@ EVENT = {
             "success": "The calls pour in. You're wise, warm and only slightly made up.",
             "mild_success": "Some good advice and one very bad tip about damp.",
             "mild_failure": "Your only caller wants a taxi.",
-            "failure": "Somebody follows your advice to the letter and comes to discuss it.",
+            "failure": "Somebody does exactly what you told them to and comes to discuss it.",
             "critical_failure": "You give marriage advice to two halves of the same couple, separately.",
             "checks": {
                 "intelligence": 1,
@@ -46,7 +46,7 @@ EVENT = {
         {
             "label": "Play your own records",
             "description": "Three hours of what you like.",
-            "critical_success": "Insomniacs everywhere adore it. Fan mail arrives by the sack.",
+            "critical_success": "People who can't sleep love it. Fan mail arrives in big sacks.",
             "success": "A lovely, gentle show. You've never been happier.",
             "mild_success": "Good, although one record sticks for eight minutes.",
             "mild_failure": "Your taste is questioned by a man who rings every week.",

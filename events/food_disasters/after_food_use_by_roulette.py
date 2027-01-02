@@ -59,7 +59,7 @@ EVENT = {
             "description": "Let nature decide.",
             "critical_success": "A passing chef sniffs it, gasps and pays you for the culture.",
             "success": "By morning the pan is clean and a fox looks very thoughtful.",
-            "mild_success": "It is still there, but it is someone else's weather now.",
+            "mild_success": "It is still there, but now it is someone else's problem.",
             "mild_failure": "The neighbours ask, politely, what that is.",
             "failure": "The wind changes and the whole street knows where it came from.",
             "critical_failure": "It crawls next door. There is a meeting about it, and you are the only item.",

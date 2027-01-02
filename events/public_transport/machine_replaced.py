@@ -24,7 +24,7 @@ EVENT = {
             "description": "Save our machine.",
             "critical_success": "Half the town signs. The machine stays, and prints you a golden ticket that knocks pounds off your travel.",
             "success": "The machine is saved and gratefully coughs up a refund it has been holding.",
-            "mild_success": "It gets a stay of execution until spring.",
+            "mild_success": "It's allowed to stay until spring.",
             "mild_failure": "Only nine people sign, two of them as a joke.",
             "failure": "The petition is refused because you didn't buy it on the app.",
             "critical_failure": "Your petition gets the trolley brought forward.",
