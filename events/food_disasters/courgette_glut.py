@@ -17,13 +17,13 @@ EVENT = {
     "options": [
         {
             "label": "Cook your way through them",
-            "description": "Courgette cake, courgette fritters, courgette regret.",
+            "description": "Courgette cake, courgette fritters, courgette sorrow.",
             "critical_success": "Your courgette brownies are so good that the whole road asks for the recipe. Nobody can tell, which is the best bit.",
             "success": "You work through the lot: soup, fritters and a loaf that is mostly green. You feel virtuous and slightly smug.",
             "mild_success": "You get through seven. The loaf is dense, but edible, and you freeze the rest in a spirit of hope.",
             "mild_failure": "The fritters are soggy and the kitchen smells of wet lawn. You eat them anyway out of respect for the courgette.",
             "failure": "Your courgette cake collapses in the middle. It tastes of sweet grass and you eat a third of it out of pride.",
-            "critical_failure": "The cricket bat one goes in the oven and comes out as a sort of marrow brick. You break a tooth-shaped hole in your pride and a bit of your actual tooth.",
+            "critical_failure": "The cricket bat one goes in the oven and comes out as hard as a brick. You hurt your pride and break a bit off your actual tooth.",
             "checks": {"intelligence": 1, "health": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"health": "+S", "happiness": "+S", "stress": "+XS"},
@@ -35,7 +35,7 @@ EVENT = {
                         ]
                     },
                     "success": "You have done this once before. Soup, fritters and green loaf go by like old friends.",
-                    "failure": "Not again. The first courgette cake collapses and something inside you goes with it.",
+                    "failure": "Not again. The first courgette cake collapses and so does something inside you.",
                 }
             ],
         },
@@ -43,7 +43,7 @@ EVENT = {
             "label": "Leave them on someone else's step",
             "conduct": "selfish",
             "description": "Pass it on. That is how it works.",
-            "critical_success": "You pass the whole lot on in the dark and nobody spots you. By morning the glut has moved three streets over and you feel like a legend.",
+            "critical_success": "You pass the whole lot on in the dark and nobody spots you. By morning the courgettes have moved three streets away and you feel like a legend.",
             "success": "You spread the courgettes across four doorsteps and get away clean. Three doors down someone leaves you a jar of chutney by way of thanks.",
             "mild_success": "You leave a few on a step and slink off. Someone waves at you the next day, which could mean anything.",
             "mild_failure": "A doorbell camera catches you in your dressing gown. The footage goes up on the street group with the caption 'Courgette Bandit'.",
@@ -62,19 +62,19 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "An old hand at the dawn doorstep drop, you shift the lot unseen. A jar of chutney turns up later.",
+                    "success": "You've left vegetables on doorsteps at dawn before, so you get rid of the lot unseen. A jar of chutney turns up later.",
                 }
             ],
         },
         {
             "label": "Set up a stall at the gate",
             "description": "Fifty pence each. Honesty box.",
-            "critical_success": "The cricket bat courgette sells for a tenner to a man who says it is for a village show. The rest go by lunchtime.",
+            "critical_success": "The cricket bat courgette sells for ten pounds to a man who says it is for a village show. The rest go by lunchtime.",
             "success": "The honesty box fills up nicely and nobody steals the tin. A faint pride in the neighbourhood settles over you.",
-            "mild_success": "You sell about half and the box holds a few quid, a button and a very small note that says 'sorry'.",
+            "mild_success": "You sell about half and the box holds a few pounds, a button and a very small note that says 'sorry'.",
             "mild_failure": "Someone takes four courgettes and leaves a bus ticket. You consider this to be a form of currency.",
             "failure": "It rains all day. The courgettes get wet, the box gets wet, and you lose the tin to a passing dog.",
-            "critical_failure": "Someone leaves a ten-pound note for a single courgette, and then someone nicks the whole stall including the box and the table.",
+            "critical_failure": "Someone leaves a ten-pound note for a single courgette, and then someone steals the whole stall including the box and the table.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "stress": "+XS"},
         },

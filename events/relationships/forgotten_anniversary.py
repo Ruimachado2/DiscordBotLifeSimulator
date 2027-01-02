@@ -59,7 +59,7 @@ EVENT = {
             "success": "{partner} appreciates the honesty. You spend the day together doing whatever they like. It's lovely.",
             "mild_success": "{partner} forgives you, eventually, but books the most expensive restaurant in town. On you.",
             "mild_failure": "{partner} forgives you in words. In actions, they hide the remote for a week.",
-            "failure": "{partner} lists every other date you've forgotten. It takes forty minutes. There's a laminated chart.",
+            "failure": "{partner} lists every other date you've forgotten. It takes forty minutes. There's a printed chart.",
             "critical_failure": "{partner} has recorded your confession and plays it at every family gathering from now on.",
             "text_variants": [
                 {

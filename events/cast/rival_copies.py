@@ -3,7 +3,7 @@
 EVENT = {
     "id": "cast_rival_copies",
     "title": "Anything You Can Do",
-    "description": "{rival} has arrived looking exactly like you do now, only done with felt, face paint and a great deal of effort.",
+    "description": "{rival} has arrived looking exactly like you do now, using felt, face paint and a great deal of effort.",
     "forms": ["vampire", "werewolf", "zombie", "frog"],
     "weight": 3,
     "conditions": {

@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Water from the doorway",
             "description": "Aim high.",
-            "critical_success": "A perfect arc. Somewhere far off a tree applauds.",
+            "critical_success": "A perfect throw of water. Somewhere far off a tree claps.",
             "success": "Good enough. A contented rustle comes back.",
             "mild_success": "You water the doormat thoroughly.",
             "mild_failure": "The draught blows it back over you.",

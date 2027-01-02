@@ -78,7 +78,7 @@ EVENT = {
             "label": "Bounce up to the table",
             "description": "Falling off things has stopped mattering.",
             "critical_failure": "You bounce out of the window and spend all day bouncing back.",
-            "failure": "You ricochet round the kitchen and never once hit the table.",
+            "failure": "You bounce all round the kitchen and never once hit the table.",
             "mild_failure": "You keep bouncing just short of the edge.",
             "mild_success": "Twenty bounces and you snatch a few crumbs on the way past.",
             "success": "One great boing and you're on the biscuit. Getting down is the fun part.",
@@ -105,7 +105,7 @@ EVENT = {
             "failure": "Your hands get in a knot and you slide into the sugar.",
             "mild_failure": "You reach the top and drop the biscuit off the far side.",
             "mild_success": "Up you go, and come back with what one hand can carry.",
-            "success": "You swarm up the cloth and bring the biscuit down in style.",
+            "success": "You climb quickly up the cloth and bring the biscuit down in style.",
             "critical_success": "You're up and down three times before lunch and stock a whole larder.",
             "conditions": {
                 "flags": ["mut_third_arm"],

@@ -53,9 +53,9 @@ EVENT = {
         },
         {
             "label": "Stay home with the kettle",
-            "description": "The sea can manage without you.",
+            "description": "The shanties can manage without you.",
             "critical_success": "You have the quietest, loveliest Friday, and they send a crisp packet signed by all to say no hard feelings.",
-            "success": "A peaceful night. Not one heave.",
+            "success": "A peaceful night. Not one 'heave ho'.",
             "mild_success": "Peaceful, apart from a voice note of them singing.",
             "mild_failure": "They ring you for the chorus, loudly.",
             "failure": "They decide you're sulking.",

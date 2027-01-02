@@ -16,12 +16,12 @@ EVENT = {
         "outcome": "loss",
     },
     "title": "The Return Visit",
-    "description": "The library has not let 'Advanced Hedge Law' go. A **very small librarian** has brought a folding chair and a flask, and says there is no hurry whatsoever.",
+    "description": "The library has not forgotten about 'Advanced Hedge Law'. A **very small librarian** has brought a folding chair and a flask, and says there is no hurry at all.",
     "options": [
         {
             "label": "Invite them in",
             "description": "Surrender nicely.",
-            "critical_success": "Over tea they strike off your fine, and recommend you for a paid job reading to the returns trolley.",
+            "critical_success": "Over tea they cancel your fine, and recommend you for a paid job reading to the returns trolley.",
             "success": "A lovely chat. The fine is halved and paid in biscuits.",
             "mild_success": "They stay for one cup.",
             "mild_failure": "They stay for supper.",
@@ -40,7 +40,7 @@ EVENT = {
             "success": "Paid. The chair folds up at once.",
             "mild_success": "Paid, with a small extra charge.",
             "mild_failure": "It costs more than you thought.",
-            "failure": "You pay and they stay, for the interest.",
+            "failure": "You pay and they stay, to collect the extra charges.",
             "critical_failure": "You pay for the wrong book.",
             "money_lost": {
                 "success": "-M",
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Sneak out the back",
             "description": "Over the fence.",
-            "critical_success": "You land in a skip holding the very book. Returned by teatime, with a finder's bounty.",
+            "critical_success": "You land in a skip holding the very book. It's returned by teatime, and you get a reward for finding it.",
             "success": "You get clean away, and they give up.",
             "mild_success": "You get away for the afternoon.",
             "mild_failure": "You're seen on the fence.",

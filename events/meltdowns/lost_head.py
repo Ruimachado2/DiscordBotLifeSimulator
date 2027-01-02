@@ -17,7 +17,7 @@ EVENT = {
             "failure": "You run into a lamp post. It runs on.",
             "mild_failure": "A dog gets there first.",
             "mild_success": "You follow the swearing and find it.",
-            "success": "You scoop it up without breaking stride. Oddly relaxing.",
+            "success": "You pick it up without even stopping. Oddly relaxing.",
             "critical_success": "Head back on, facing the right way, and the whole rage has rolled out of it.",
             "checks": {
                 "fitness": 1,
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "It's kicked about by children.",
             "mild_failure": "You wait all night in the drizzle.",
             "mild_success": "A neighbour brings it back.",
-            "success": "It rolls home, sheepish.",
+            "success": "It rolls home, looking a bit ashamed.",
             "critical_success": "The quiet is so lovely that you both feel reborn.",
             "checks": {
                 "stress": -1,

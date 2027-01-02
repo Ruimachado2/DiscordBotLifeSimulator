@@ -24,7 +24,7 @@ EVENT = {
             "success": "You reach the top and the view is stunning. The keeper laughs at your story and asks you out. You start dating. Beryl is happy for you.",
             "mild_success": "You make it to the top, wheezing. The keeper brings you a cup of tea and asks to see you again, somewhere with a lift.",
             "mild_failure": "You make it halfway and sit on step 156 for an hour. Beryl flashes at you sympathetically.",
-            "failure": "You slip on step 300 and bounce all the way down. Beryl watches the whole thing. She's very bright about it.",
+            "failure": "You slip on step 300 and bounce all the way down. Beryl watches the whole thing. She's very cheerful about it.",
             "critical_failure": "You lean out to wave at a ship and fall off the top of a lighthouse on a second date.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Reply in Morse code",
             "description": "Torch. Window. Romance.",
-            "critical_success": "Your flashes are so eloquent that ships stop to read them. A sailor who saw them all rows to your door with flowers. You start dating.",
+            "critical_success": "Your flashes are so beautiful that ships stop to read them. A sailor who saw them all rows to your door with flowers. You start dating.",
             "success": "You flash back all night. A fisherman reading along thinks it's for him and asks you out. He's lovely. You start dating.",
             "mild_success": "Your Morse is clumsy, but a coastguard decodes it, finds it charming and asks you for a drink.",
             "mild_failure": "You accidentally flash 'SOS'. A lifeboat arrives. They are not amused.",

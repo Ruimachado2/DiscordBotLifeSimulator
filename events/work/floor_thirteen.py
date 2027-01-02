@@ -36,7 +36,7 @@ EVENT = {
             "conduct": "honest",
             "description": "It's not yours. Do the right thing.",
             "critical_success": "Reception thanks you and gives you a reward: a lifetime pass to the staff canteen's secret menu.",
-            "success": "Reception gives you a gold star sticker and a slightly unnerving wink.",
+            "success": "Reception gives you a gold star sticker and a slightly creepy wink.",
             "mild_success": "Reception takes the lanyard and says 'we've been waiting for you'. You choose not to ask.",
             "mild_failure": "Reception says there's no such floor and hands you the lanyard back. It's warm.",
             "failure": "The lanyard keeps turning up in your pocket, your desk drawer and your lunch. It wants you to use it.",

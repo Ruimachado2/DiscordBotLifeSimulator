@@ -29,7 +29,7 @@ EVENT = {
             "description": "Chips, ducks, a bench",
             "critical_success": "Trevor-9 has the finest day of his existence and, on the way home, quietly loses every bill with your name on it and refunds an old one.",
             "success": "Ducks are explained. He's delighted.",
-            "mild_success": "He enjoys the bench and queries the ducks.",
+            "mild_success": "He enjoys the bench and asks lots of questions about the ducks.",
             "mild_failure": "He tries to fine a duck.",
             "failure": "He's rained on and fizzes for an hour.",
             "critical_failure": "He issues tickets to the whole pier and tells them he's with you.",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Teach him to do nothing",
             "description": "The hardest skill",
-            "critical_success": "You both do nothing so thoroughly that you feel rested to the bone, and Trevor-9 calls you a genius.",
+            "critical_success": "You both do nothing so well that you feel completely rested, and Trevor-9 calls you a genius.",
             "success": "A long, quiet afternoon at the bus stop.",
             "mild_success": "He manages four minutes.",
             "mild_failure": "He files a report on the nothing.",

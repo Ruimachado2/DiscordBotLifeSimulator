@@ -11,7 +11,7 @@
 EVENT = {
     "id": "song_writing",
     "title": "Three Chords and a Deadline",
-    "description": "You have a kitchen table, a borrowed keyboard with no F, and until teatime.\n\nThe rules arrive by post. Three minutes at most. No live swans. Nothing that could be understood as a threat to Muddle Junction.\n\nWhat is the town's song about?",
+    "description": "You have a kitchen table, a borrowed keyboard with no F, and until teatime.\n\nThe rules arrive by post. Three minutes at most. No live swans. Nothing that could sound like a threat to Muddle Junction.\n\nWhat is the town's song about?",
     "followup_only": True,
     "faction": None,
     "after": [
@@ -34,9 +34,9 @@ EVENT = {
             "description": "'You Said Tuesday (But You Never Came)'",
             "critical_success": "You play it once with the window open. Every bin on the street has been put out, lovingly, by teatime.",
             "success": "By the second chorus you've got goosebumps. By the third, a neighbour is crying through the wall.",
-            "mild_success": "It rhymes 'recycling' with 'cycling'. It'll do, and people hum it without meaning to.",
+            "mild_success": "It rhymes 'recycling' with 'cycling'. It's good enough, and people hum it without meaning to.",
             "mild_failure": "The verses are fine. The chorus is just the collection calendar.",
-            "failure": "It's four minutes of recycling. You cut one, and it was the good one.",
+            "failure": "It's four minutes of recycling. You cut one minute, and it was the good one.",
             "critical_failure": "You make yourself cry so hard that the keyboard loses its G as well. What's left is a ballad with gaps.",
             "checks": {
                 "happiness": 1,
@@ -59,12 +59,13 @@ EVENT = {
             },
         },
         {
-            "label": "A stomper with a dance",
+            "label": "A loud song with a dance",
+            "key": "a_stomper_with_a_dance",
             "description": "'Do the Roundabout'. Arms are involved.",
             "critical_success": "By evening four strangers are doing it at the bus stop. One of them is the bus driver.",
             "success": "You try it on the postie. She does the roundabout all the way down the street.",
             "mild_success": "Two steps, one clap and a turn. Even you can do it, mostly.",
-            "mild_failure": "It's catchy in the way a cough is.",
+            "mild_failure": "It spreads like a cough, and is about as nice.",
             "failure": "The dance needs three arms. The song needed a tune.",
             "critical_failure": "You test the dance in the kitchen and take out the light. The song survives. It shouldn't have.",
             "checks": {
@@ -96,7 +97,7 @@ EVENT = {
             "critical_success": "It's so good that somebody fills in the pothole. The street carries you round it. The council says it was always going to.",
             "success": "The street is singing it by six o'clock. The council issues a statement about the second verse.",
             "mild_success": "It's short and cross, with a decent whistle in the middle. The street approves and the council doesn't.",
-            "mild_failure": "The anger is there. The tune is out on loan. The council has noticed anyway, and so has the street.",
+            "mild_failure": "The anger is there. The tune isn't. The council has noticed anyway, and so has the street.",
             "failure": "It has eleven verses and no chorus, like the pothole. The council is hurt. The street likes the idea of it.",
             "critical_failure": "It names names. One of them is yours, by mistake. The council has a copy, and the street can't stop repeating it.",
             "checks": {
@@ -126,7 +127,7 @@ EVENT = {
         },
         {
             "label": "Let Crumbles write it",
-            "description": "It's been humming at 50 hertz all week.",
+            "description": "It's been humming all week.",
             "conditions": {
                 "flags": [
                     "pet_toaster",

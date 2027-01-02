@@ -36,7 +36,7 @@ EVENT = {
             "critical_success": "The spreadsheet is so beautiful that {partner} laughs, adds a pie chart, and you sign a ceasefire. You frame both.",
             "success": "The spreadsheet is so thorough you both start laughing. You frame it. The war is over.",
             "mild_success": "The spreadsheet ends the war, but {partner} insists on a weekly review meeting. It has minutes. Someone has to take the minutes.",
-            "mild_failure": "{partner} finds a formula error in your spreadsheet. The war isn't over, but it has moved to email.",
+            "mild_failure": "{partner} finds a mistake in your spreadsheet. The war isn't over, but it has moved to email.",
             "failure": "They make a counter-spreadsheet with charts. It's better than yours. Things get worse.",
             "critical_failure": "{partner} replies with a forty-page report and a laminated chart. Your spreadsheet crashes the computer, and somehow the boiler.",
             "checks": {"intelligence": 1},

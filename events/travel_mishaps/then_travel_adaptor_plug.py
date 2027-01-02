@@ -43,7 +43,7 @@ EVENT = {
             "label": "Ask for a free night",
             "description": "To research it properly",
             "critical_success": "They give you a suite, a breakfast and a socket of your own, and you sleep like royalty.",
-            "success": "A comfy night's fieldwork.",
+            "success": "A comfy night of research.",
             "mild_success": "They offer the room by the lift.",
             "mild_failure": "They offer a discount on the car park.",
             "failure": "They say you've done enough research.",
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Politely decline",
             "description": "Let the incident rest",
-            "critical_success": "They reply so sweetly, enclosing a box of fancy chocolates, that you feel fondly about the whole affair.",
+            "critical_success": "They reply so sweetly, with a box of fancy chocolates, that you think kindly of the whole thing.",
             "success": "No hard feelings on either side.",
             "mild_success": "They use one of your sentences anyway.",
             "mild_failure": "They ask if it's something they said.",

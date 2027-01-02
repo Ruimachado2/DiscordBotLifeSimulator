@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Chase the bus",
             "description": "Run! The goat has your whole life.",
-            "critical_success": "You catch the bus, find the goat and somehow get your passport back in one piece. The goat buys you a coffee by way of apology.",
+            "critical_success": "You catch the bus, find the goat and somehow get your passport back in one piece. The goat buys you a coffee to say sorry.",
             "success": "You catch up at the next stop and get your backpack back. The passport's a bit chewed but works.",
             "mild_success": "You get your sunglasses back. The goat keeps the passport, but you get a nice photo with it.",
             "mild_failure": "You run five miles and the goat waves at you from the back window.",

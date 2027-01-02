@@ -47,8 +47,8 @@ EVENT = {
     "options": [
         {
             "label": "Send him a biscuit",
-            "description": "Recorded delivery, asbestos envelope.",
-            "critical_success": "A whole hamper of underworld sweets comes back, with IOU NO PRANKS written on the lid. It appears to be legally binding.",
+            "description": "Recorded delivery, fireproof envelope.",
+            "critical_success": "A whole hamper of underworld sweets comes back, with 'I OWE YOU: NO PRANKS' written on the lid. It appears to be legally binding.",
             "success": "A sooty thank-you arrives. He's drawn you with horns, as a compliment.",
             "mild_success": "He replies that it arrived slightly toasted and therefore perfect.",
             "mild_failure": "It comes back unopened, then opened, then empty.",
@@ -70,7 +70,7 @@ EVENT = {
             "mild_success": "He sends a doodle. It's mostly you, falling over.",
             "mild_failure": "He returns it marked for spelling, in red glitter.",
             "failure": "He reads it aloud at a party and you can hear them laughing from here.",
-            "critical_failure": "He mistakes it for a contract and countersigns. You'll worry about that later.",
+            "critical_failure": "He thinks it's a contract and signs it too. You'll worry about that later.",
             "checks": {
                 "intelligence": 1,
             },

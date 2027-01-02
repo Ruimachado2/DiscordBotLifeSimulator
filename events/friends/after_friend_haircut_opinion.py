@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Go and reveal",
             "description": "Hats off, together.",
-            "critical_success": "Everyone's howling, and by closing time a hairdresser at the next table fixes you both for free.",
+            "critical_success": "Everyone is crying with laughter, and by closing time a hairdresser at the next table fixes you both for free.",
             "success": "A good laugh, and it stops mattering.",
             "mild_success": "You lift the brim briefly, then put it back.",
             "mild_failure": "Yours gets the bigger gasp.",

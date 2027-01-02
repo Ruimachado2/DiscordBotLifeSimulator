@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Apologise to Gary",
             "description": "In front of everyone.",
-            "critical_success": "It's so handsome an apology that the strangers applaud and have a whip-round for the holiday after all.",
+            "critical_success": "Your sorry is so good that the strangers clap and all put money in for the holiday after all.",
             "success": "Gary forgives you. His friends stay for a lovely evening.",
             "mild_success": "Gary accepts, on condition of a day out.",
             "mild_failure": "Gary says he'll think about it, loudly, to someone else.",
@@ -82,7 +82,7 @@ EVENT = {
         },
         {
             "label": "Put a tea towel over him",
-            "description": "Like a budgie.",
+            "description": "Like covering a pet bird's cage.",
             "critical_success": "He falls fast asleep and wakes so refreshed that he's forgotten the whole quarrel.",
             "success": "Silence. The guests take the hint.",
             "mild_success": "He keeps talking, but muffled.",

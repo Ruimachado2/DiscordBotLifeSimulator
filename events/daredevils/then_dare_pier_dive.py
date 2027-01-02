@@ -31,7 +31,7 @@ EVENT = {
             "success": "They grow in confidence by the day.",
             "mild_success": "They manage short signs in a small voice.",
             "mild_failure": "They whisper so softly that a man walks into the sea.",
-            "failure": "They lose their nerve and you have to finish.",
+            "failure": "They get too scared and you have to finish.",
             "critical_failure": "They copy your worst habits exactly.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"form": "human"},
     "title": "Opening Night",
-    "description": "You sat for a very small portrait and came away with all of yourself. Now the painter is putting that **little likeness** in her new show, and wants you at the opening.",
+    "description": "You sat for a very small portrait and none of you was lost to it. Now the painter is putting that **little painting of you** in her new show, and wants you at the opening night.",
     "options": [
         {
             "label": "Stand beside it",
@@ -38,7 +38,7 @@ EVENT = {
             "label": "Ask what's in her paint",
             "description": "Professional curiosity",
             "critical_success": "She shows you everything and you learn to mix a colour nobody has seen. She pays you for the recipe.",
-            "success": "A fascinating chat about ears and ochre.",
+            "success": "A fascinating chat about ears and brown paint.",
             "mild_success": "She tells you half and winks.",
             "mild_failure": "She says 'sitters', and won't elaborate.",
             "failure": "You knock a jar and your shoe turns permanently pink.",
@@ -57,7 +57,7 @@ EVENT = {
             "mild_success": "Lovely nibbles, long speeches.",
             "mild_failure": "The olives were a still life.",
             "failure": "You eat a wax apple in front of the artist.",
-            "critical_failure": "You back into an easel and topple six paintings. All of them complain.",
+            "critical_failure": "You walk backwards into a painting stand and knock over six paintings. All of them complain.",
             "effects": {"happiness": "+S", "health": "+XS"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-M"},

@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "The antidote works and you're alive again, but you glow faintly green in the dark. You're human, and a very good night light.",
             "mild_failure": "You grab the wrong vial and splash yourself with something fizzy. You escape still dead, slightly dissolved, with alarms ringing behind you.",
             "failure": "You set off every alarm and leave behind a finger. They'll be able to identify you.",
-            "critical_failure": "You trip the alarm, get locked in the cold store and are catalogued as a specimen for two days. You escape short one toe and still very dead.",
+            "critical_failure": "You trip the alarm, get locked in the cold store and are labelled as a science sample for two days. You escape short one toe and still very dead.",
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"health": "+L", "happiness": "+L"},
@@ -42,7 +42,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["master_baker"]},
                     "success": "You bake the bread to go with Grandma's soup, and between you it works. 'Proper crust,' she says, as your heart restarts.",
-                    "critical_success": "Your loaf and her soup are so good that your pulse returns with seconds. Grandma demands the recipe.",
+                    "critical_success": "Your loaf and her soup are so good that your pulse returns while you're having second helpings. Grandma demands the recipe.",
                     "failure": "The soup is delicious but you're still dead. Grandma asks why you didn't bring one of your loaves.",
                 },
             ],

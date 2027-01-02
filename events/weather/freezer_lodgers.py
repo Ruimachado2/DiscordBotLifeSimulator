@@ -15,12 +15,11 @@ EVENT = {
     },
     "once": True,
     "title": "Complaints From Next Door's Freezer",
-    "description": "The neighbour who took in your tiny family is on the step with a carrier bag. "
-    "'Your people,' they say, 'have had a baby, held a dance and annexed the bottom "
-    "drawer.'",
+    "description": "The neighbour who took in your tiny family is at your door with a carrier bag. 'Your people,' they say, 'have had a baby, held a dance and taken over the bottom drawer.'",
     "options": [
         {
-            "label": "Broker a drawer treaty",
+            "label": "Make peace in the drawer",
+            "key": "broker_a_drawer_treaty",
             "description": "Peas on one side, people on the other.",
             "critical_success": "A border is agreed, a tiny flag goes up and your neighbour is "
             "made honorary mayor. They're thrilled with you.",
@@ -28,9 +27,8 @@ EVENT = {
             "calms right down.",
             "mild_success": "A treaty is signed, apart from the waffles.",
             "mild_failure": "The talks stall over a fish finger.",
-            "failure": "The tiny people walk out and your neighbour blames your chairing.",
-            "critical_failure": "You shut the drawer on the delegation. Nobody is speaking to "
-            "you, at either size.",
+            "failure": "The tiny people walk out and your neighbour says you ran the meeting badly.",
+            "critical_failure": "You shut the drawer on the people who came to talk. Nobody is speaking to you, at either size.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -43,9 +41,8 @@ EVENT = {
         {
             "label": "Take them home again",
             "description": "Your power is back on.",
-            "critical_success": "They ride home in style and leave your neighbour a minute gold "
-            "coin. It buys a lot of goodwill, and one comes your way too.",
-            "success": "They're glad to be back, and your neighbour is gladder.",
+            "critical_success": "They ride home in style and leave your neighbour a tiny gold coin. It makes your neighbour very friendly, and one comes your way too.",
+            "success": "They're glad to be back, and your neighbour is even happier.",
             "mild_success": "Most of them come home. The dancers stay.",
             "mild_failure": "They won't leave until the party's over, which is Friday.",
             "failure": "You carry them home and one of them is sick on the peas.",

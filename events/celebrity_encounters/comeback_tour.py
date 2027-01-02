@@ -8,7 +8,7 @@
 EVENT = {
     "id": "celeb_comeback_tour",
     "title": "The Comeback Tour",
-    "description": "The label has rung. They want one more tour. You want to know whether the venues have somewhere to sit.",
+    "description": "Your record company has rung. They want you to do one more tour. You want to know if the concert halls have somewhere to sit.",
     "stages": ["senior"],
     "weight": 3,
     "conditions": {
@@ -16,13 +16,14 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Play the loud ones",
+            "label": "Play the loud songs",
+            "key": "play_the_loud_ones",
             "description": "All of them.",
             "critical_failure": "Your hip goes during the solo and takes the drum kit with it.",
             "failure": "You forget the words and the key.",
             "mild_failure": "Two songs, then a lie down.",
-            "mild_success": "A solid, creaky show.",
-            "success": "You bring the house down, carefully.",
+            "mild_success": "A good show, with a few creaks from your body.",
+            "success": "The crowd goes wild, and you're careful not to hurt yourself.",
             "critical_success": "The greatest night of your career, with a stairlift on stage.",
             "difficulty": "hard",
             "checks": {
@@ -39,13 +40,13 @@ EVENT = {
         },
         {
             "label": "Do it sitting down",
-            "description": "An intimate evening.",
+            "description": "A small, quiet show.",
             "critical_failure": "You nod off in verse two, live on the radio.",
             "failure": "The chair collapses.",
             "mild_failure": "A quiet night, with coughing.",
             "mild_success": "A warm, gentle set.",
             "success": "They sing every word back to you.",
-            "critical_success": "A live record that outsells everything you made young.",
+            "critical_success": "You record the show, and it sells more than anything you made when you were young.",
             "checks": {
                 "social": 1,
             },

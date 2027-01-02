@@ -17,7 +17,8 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Wing it",
+            "label": "Make it up as you go",
+            "key": "wing_it",
             "text_variants": [
                 {
                     "conditions": {
@@ -25,7 +26,7 @@ EVENT = {
                             "degree",
                         ],
                     },
-                    "success": "You fall back on three years of bluffing seminars. Your boss is impressed and gives you a small raise.",
+                    "success": "You use three years of practice at pretending to know things at university. Your boss is impressed and gives you a small raise.",
                 },
                 {
                     "conditions": {
@@ -40,10 +41,10 @@ EVENT = {
             ],
             "description": "Who needs slides anyway?",
             "difficulty": "hard",
-            "critical_success": "You give the speech of your life with no slides, no notes and a burnt shirt. The boss calls it 'bold' and gives you a pay rise. Crumbles is livid.",
+            "critical_success": "You give the speech of your life with no slides, no notes and a burnt shirt. The boss calls it 'bold' and gives you a pay rise. Crumbles is furious.",
             "success": "You make it up as you go along and it works. Your boss is impressed and gives you a small raise. Take that, Crumbles.",
             "mild_success": "You get through it. People think the bread slides were an 'artistic choice'. The boss even gives you a small raise.",
-            "mild_failure": "You ramble. Somewhere along the way you start talking about bread. You can't stop. It's a pay cut kind of day.",
+            "mild_failure": "You talk and talk without a point. Somewhere along the way you start talking about bread. You can't stop. It costs you some pay.",
             "failure": "You go completely blank. The bread slides play behind you in silence. Your boss mutters something about 'a little chat' and your pay.",
             "critical_failure": "In a panic you blame your toaster. Out loud. In front of the board. They move you to a smaller desk next to the bins, on smaller pay.",
             "performance_lost": {"failure": "-S", "critical_failure": "-S"},
@@ -55,12 +56,12 @@ EVENT = {
         },
         {
             "label": "Call in sick",
-            "description": "Live to fight another day.",
+            "description": "Try again another day.",
             "critical_success": "Your boss says take all the time you need. You spend the day plotting your revenge on Crumbles in your pyjamas, which feels great.",
             "success": "You call in sick. The presentation gets moved to next week. Crumbles has bought you time, not ruined you.",
             "mild_success": "Your boss sounds suspicious, but lets it go. You hide from Crumbles in the bedroom all day.",
             "mild_failure": "Your boss asks for a sick note. Crumbles has hidden your phone, so you can't book a doctor.",
-            "failure": "Your boss sees you on the doorbell livestream, not sick at all, chasing a toaster round the garden.",
+            "failure": "Your boss sees you on a doorbell camera, not sick at all, chasing a toaster round the garden.",
             "critical_failure": "Crumbles calls your boss back pretending to be you and says you 'quit, effective immediately, to pursue toast'. It takes days to fix.",
             "performance_lost": {"failure": "-S", "critical_failure": "-S"},
             "checks": {"social": 1, "stress": -1},

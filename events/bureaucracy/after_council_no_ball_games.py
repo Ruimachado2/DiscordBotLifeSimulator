@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Captain a team",
             "description": "Glory awaits",
-            "critical_success": "A last-gasp catch behind the back. You're carried round the green.",
+            "critical_success": "A catch behind your back at the very last second. You're carried round the green.",
             "success": "A hard game, a sweet win.",
             "mild_success": "A draw, and everyone gets squash.",
             "mild_failure": "You drop the sock at the vital moment.",

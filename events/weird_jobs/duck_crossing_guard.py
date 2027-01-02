@@ -5,9 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Duck Crossing Guard",
     "description": (
-        "You have been hired by the village green committee to stop traffic so ducks can cross the road to the pond. "
-        "You have a hi-vis vest, a lollipop sign and a whistle that nobody has explained.\n\n"
-        "Today, eleven ducklings are queuing at the kerb. A bus is approaching."
+        "You have been hired by the village green committee to stop traffic so ducks can cross the road to the pond. You have a bright yellow vest, a stop sign on a stick and a whistle that nobody has explained.\n\nToday, eleven ducklings are queuing at the kerb. A bus is approaching."
     ),
     "options": [
         {
@@ -45,8 +43,8 @@ EVENT = {
                         ],
                     },
                     "success": "You learned a lot of Duck from Professor Waddle's chapters. The ducklings cross in formation and one asks for an autograph.",
-                    "mild_success": "Your dissertation Duck is a bit academic, but they get across.",
-                    "failure": "You quote Professor Waddle. These ducks are from a rival school of thought.",
+                    "mild_success": "The Duck you learned for your studies is a bit too formal, but they get across.",
+                    "failure": "You quote Professor Waddle. These ducks don't agree with him at all.",
                 },
             ],
         },
@@ -64,12 +62,12 @@ EVENT = {
         },
         {
             "label": "Write a strongly worded sign",
-            "description": "Change the culture.",
+            "description": "Change how people behave.",
             "critical_success": "Your sign, 'SLOW DOWN: YOU ARE A GUEST HERE', becomes a village landmark. Drivers slow for it out of shame.",
             "success": "The sign works. Cars slow down and a few drivers even wave.",
             "mild_success": "The sign is read by two people and a dog. It is a start.",
             "mild_failure": "The sign is misspelled and says 'DUCKS CROSING: PLEASE STOP OR ELSE'. It sounds like a threat.",
-            "failure": "The committee asks you to remove it, citing 'tone'.",
+            "failure": "The committee asks you to take it down because it sounds rude.",
             "critical_failure": "Someone adds a rude word to your sign overnight and the committee blames you for it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-XS", "happiness": "+S"},

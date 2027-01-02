@@ -18,16 +18,16 @@ EVENT = {
     },
     "followup_only": True,
     "title": "The Picket Line",
-    "description": "It's drizzling. The placards say 'TWO KETTLES' and, on the back of an old one, 'HAPPY 40TH SHARON'.",
+    "description": "It's drizzling. The strike signs say 'TWO KETTLES' and, on the back of an old one, 'HAPPY 40TH SHARON'.",
     "options": [
         {
             "label": "Stand firm all day",
             "description": "In the rain.",
             "critical_success": "Three kettles, a rise and your name on a plaque.",
             "success": "Total victory. Two kettles and a pay rise.",
-            "mild_success": "The second kettle returns, at a cost in soggy socks.",
-            "mild_failure": "A compromise: one kettle and a travel urn.",
-            "failure": "Head office waits you out. They have a kettle.",
+            "mild_success": "The second kettle returns, but your socks are soaked.",
+            "mild_failure": "A deal: one kettle and a small hot water boiler.",
+            "failure": "Head office waits until you give up. They have a kettle.",
             "critical_failure": "You're the only one who turned up, and it's photographed by head office.",
             "effects": {
                 "happiness": "+M",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Organise bacon rolls",
-            "description": "An army marches on its stomach.",
+            "description": "People fight better after food.",
             "critical_success": "The rolls make the local news and head office surrenders.",
             "success": "The boss comes out for a roll and gives in with his mouth full.",
             "mild_success": "Spirits lift and the kettle is promised.",
@@ -72,7 +72,7 @@ EVENT = {
             "mild_success": "A productive, lonely day.",
             "mild_failure": "You work alone with no kettle at all.",
             "failure": "You get in. So does a photographer.",
-            "critical_failure": "You're caught in the bin store dressed as a delivery.",
+            "critical_failure": "You're caught in the bin store dressed as a delivery driver.",
             "effects": {
                 "job_performance": "+M",
                 "social": "-M",

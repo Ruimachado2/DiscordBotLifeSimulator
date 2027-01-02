@@ -25,7 +25,7 @@ EVENT = {
             "mild_success": "You agree on a middle name.",
             "mild_failure": "Every name reminds one of you of a bully.",
             "failure": "The list becomes two rival lists.",
-            "critical_failure": "You fill in the form in jest and nearly post it with 'Sprout'.",
+            "critical_failure": "For a joke you write 'Sprout' on the form as the name, and nearly post it.",
             "effects": {
                 "happiness": "+L",
                 "intelligence": "+S",

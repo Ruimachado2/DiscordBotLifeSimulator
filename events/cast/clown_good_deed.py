@@ -20,7 +20,7 @@ EVENT = {
             "success": "Everything goes your way all day. The printer works. The meeting is cancelled. You find £10 in the lift. {clown} winks at you on the bus home.",
             "mild_success": "A perfectly fine day. You're fairly sure {clown} sorted out the stapler, at least.",
             "mild_failure": "{clown} gets bored and rearranges your colleague's desk. Everyone blames the new intern, but {clown} looks a bit guilty.",
-            "failure": "{clown} climbs out during a video call and waves at the whole company. HR would like a word about 'the doll'. {clown} is offended by 'doll'.",
+            "failure": "{clown} climbs out during a video call and waves at the whole company. The staff office wants a word about 'the doll'. {clown} is upset at being called a doll.",
             "critical_failure": "{clown} gets locked in the office overnight and sets off every alarm in the building. You have to collect it from security. It is not speaking to you.",
             "performance_lost": {"critical_failure": "-M", "failure": "-S", "mild_failure": "-XS"},
             "checks": {"social": 1, "intelligence": 1},
@@ -35,13 +35,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"cast": {"rival": "met"}},
-                    "success": "You come home to a hoovered carpet and {rival} on the path, very pale, saying something small and china chased them off.",
+                    "success": "You come home to a clean carpet and {rival} on the path, very pale, saying something small and made of china chased them off.",
                     "failure": "{clown} scares off the burglars, and {rival}, who has now told the whole street you keep a haunted doll.",
                 }
             ],
             "description": "Nobody burgles a house with a clown in the window.",
             "critical_success": "Two burglars try your back door, see {clown} in the window and hand themselves in at the police station, sobbing. The street throws you a little party.",
-            "success": "You come home to a spotless house and a hoovered carpet. {clown} is back on the mantelpiece, pretending it didn't do anything.",
+            "success": "You come home to a very clean house and a vacuumed carpet. {clown} is back on the mantelpiece, pretending it didn't do anything.",
             "mild_success": "The house is fine. The postman now leaves parcels at the end of the drive and won't say why.",
             "mild_failure": "{clown} takes guarding too seriously and won't let you back in until you give the password. There is no password.",
             "failure": "{clown} scares off the burglars, and the window cleaner, and the gas man, and the lady from next door, who is very upset.",
@@ -88,7 +88,7 @@ EVENT = {
             "success": "{clown} nods and goes back to its mantelpiece, quite content. You have a nice, normal day.",
             "mild_success": "{clown} looks a bit disappointed, but leaves you a biscuit, so you're still friends.",
             "mild_failure": "{clown} sulks. Your toast comes out burnt all week, and you don't think that's the toaster.",
-            "failure": "{clown} takes it as a rejection. Your keys go missing, then your shoes, then one of each of your socks.",
+            "failure": "{clown} thinks you don't want it. Your keys go missing, then your shoes, then one of each of your socks.",
             "critical_failure": "{clown} is deeply hurt. It turns its face to the wall and puts on a black hat, for mourning. The house feels colder.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},

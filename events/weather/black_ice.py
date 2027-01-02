@@ -8,9 +8,9 @@ EVENT = {
     "options": [
         {
             "label": "Glide with style",
-            "description": "Lean into it.",
-            "critical_success": "You skate the length of the street in one go, pirouette and receive scores from every window.",
-            "success": "An elegant journey. You arrive early and exhilarated.",
+            "description": "Enjoy the slide.",
+            "critical_success": "You skate the length of the street in one go, do a spin and people at every window hold up scores.",
+            "success": "A very graceful journey. You arrive early and very excited.",
             "mild_success": "You arrive, mostly upright, waving your arms like a windmill.",
             "mild_failure": "You make a long, slow tour of other people's gates.",
             "failure": "You land on your backside, twice in the same place.",
@@ -36,7 +36,7 @@ EVENT = {
             "label": "Put socks over your shoes",
             "description": "An old trick.",
             "critical_success": "It works so well that you start a craze, and sell your spare socks at the corner.",
-            "success": "Grip like a gecko.",
+            "success": "Your feet stick to the ice like a lizard's to a wall.",
             "mild_success": "One sock stays on.",
             "mild_failure": "The socks freeze to the pavement, with you in them.",
             "failure": "You fall over while putting the second one on.",
@@ -69,7 +69,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The sock collector's neatly sorted pile is just the thing. Grip like a gecko.",
+                    "success": "The sock collector's neatly sorted pile is just the thing. Your feet stick to the ice like a lizard's to a wall.",
                     "failure": "You fall over hunting for a matching one, which the collector would have wanted.",
                 },
             ],
@@ -77,12 +77,12 @@ EVENT = {
         {
             "label": "Grit the whole street yourself",
             "description": "Someone has to.",
-            "critical_success": "The close names a bin after you. A very good bin.",
-            "success": "Pensioners bring you tea and you're thought very well of.",
+            "critical_success": "The street names a bin after you. A very good bin.",
+            "success": "Pensioners bring you tea and everyone likes you.",
             "mild_success": "You grit half and run out.",
             "mild_failure": "You were using sugar.",
             "failure": "You put your back out.",
-            "critical_failure": "You were using the plaster of Paris. The postman is still there.",
+            "critical_failure": "You were using plaster. The postman is still stuck there.",
             "critical_failure_effects": {"social": -20},
             "checks": {
                 "health": 1,

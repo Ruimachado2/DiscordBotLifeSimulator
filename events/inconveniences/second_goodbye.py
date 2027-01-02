@@ -38,7 +38,7 @@ EVENT = {
             "failure": "They need the same shop.",
             "mild_failure": "You buy batteries you don't need.",
             "mild_success": "A short wait by the crisps and they've gone.",
-            "success": "A clean escape.",
+            "success": "You get away.",
             "critical_success": "You buy a scratch card to look busy and it wins.",
             "effects": {
                 "stress": "-S",

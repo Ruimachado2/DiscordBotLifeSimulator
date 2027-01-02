@@ -16,12 +16,12 @@ EVENT = {
     "options": [
         {
             "label": "Complain to the council",
-            "description": "Forms. Phone calls. A long hold queue.",
+            "description": "Forms. Phone calls. A long wait on hold.",
             "critical_success": "The council sends an inspector who orders the extension to shrink back. It does, sheepishly, and leaves you a patio as an apology.",
             "success": "The council orders the extension to stop. It stops, sulking at the fence.",
             "mild_success": "The council says the extension can stay, but must stop growing. It agrees, but keeps peeking over the fence.",
             "mild_failure": "The council says they need a form for a self-growing extension. There isn't one. They'll make one. It'll take a year.",
-            "failure": "The council sides with the extension. It's apparently listed. It's grown a blue plaque.",
+            "failure": "The council sides with the extension. It turns out it's a protected building. It's grown a blue plaque.",
             "critical_failure": "The inspector goes into the extension to look around and is never seen again. The council blames you and sends you the bill for him.",
             "critical_failure_effects": {"stress": 35},
             "money_lost": {"critical_failure": -200},

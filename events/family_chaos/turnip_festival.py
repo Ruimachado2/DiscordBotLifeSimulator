@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "once": True,
     "title": "The Turnip Festival",
-    "description": "The county Turnip Festival has your mum down to headline, and the paperwork has your name on it as her manager.\n\nThere is a stage made of pallets, a man dressed as a turnip and a crowd that already knows the move.",
+    "description": "The county Turnip Festival wants your mum as its star act, and the paperwork has your name on it as her manager.\n\nThere is a stage made of pallets, a man dressed as a turnip and a crowd that already knows the move.",
     "after": [
         {
             "event": "family_mum_viral",
@@ -41,11 +41,11 @@ EVENT = {
         {
             "label": "Dance with her",
             "description": "Back her up properly.",
-            "critical_success": "The two of you bring the tent down. A clip goes round the world, and this time you've got trousers on.",
+            "critical_success": "The two of you make the whole tent go wild. A clip goes round the world, and this time you've got trousers on.",
             "success": "You do the turnip move side by side. It's the nicest thing you've done together in ages.",
             "mild_success": "You're half a beat behind all the way through, and she loves it.",
             "mild_failure": "You knock over the man in the turnip costume. He cannot get up.",
-            "failure": "You freeze in front of everyone while Mum dances round you like a maypole.",
+            "failure": "You freeze in front of everyone while Mum dances round and round you.",
             "critical_failure": "The pallets give way mid-move. The clip is called 'turnip mum falls with child'.",
             "checks": {"health": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},

@@ -20,7 +20,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Shake School",
-    "description": "Your home-made shake is still talked about in hushed voices. Tiny Desmond, who is not tiny, has arrived with a blender and a kind face to give you **remedial shake lessons**.",
+    "description": "People still whisper about your home-made shake. Tiny Desmond, who is not tiny, has arrived with a blender and a kind face to give you **extra shake lessons**.",
     "options": [
         {
             "label": "Pay attention",
@@ -30,7 +30,7 @@ EVENT = {
             "mild_success": "Drinkable, with only two lumps.",
             "mild_failure": "You forget the lid.",
             "failure": "You add the oats to the motor instead of the jug.",
-            "critical_failure": "The blender leaves this world in a puff of smoke, taking your worktop finish with it.",
+            "critical_failure": "The blender dies in a puff of smoke, and damages your kitchen top on the way.",
             "effects": {"health": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
@@ -47,7 +47,7 @@ EVENT = {
             "success": "You swap recipes and both enjoy the afternoon.",
             "mild_success": "He likes it, but puts a scoop of powder in.",
             "mild_failure": "He politely crushes the mug by accident.",
-            "failure": "He thinks you're turning your back on the circle.",
+            "failure": "He thinks you're leaving the shake circle for good.",
             "critical_failure": "He tries to make you tea in the blender.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Invent something new again",
-            "description": "Third time lucky, or second",
+            "description": "Maybe this time it works",
             "critical_success": "Somehow it's delicious. A health shop offers to buy the recipe on the spot.",
             "success": "It's green, it's lovely and it stays in the glass.",
             "mild_success": "It tastes of pond, but Desmond says pond is good for you.",

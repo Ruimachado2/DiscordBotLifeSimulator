@@ -13,8 +13,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "A Donation to the Nation",
-    "description": "The museum is appealing for items of local interest. You have a drawer. The drawer has a bus ticket, something brown and, most of the time, a bent spoon.",
+    "title": "A Present to the Nation",
+    "description": "The museum is asking people for interesting local things. You have a drawer. In the drawer there is a bus ticket, something brown and, most of the time, a bent spoon.",
     "options": [
         {
             "label": "Donate the spoon",
@@ -23,11 +23,11 @@ EVENT = {
                     {"event": "mus_donate_junk", "option": "donate_the_spoon", "outcome": "win"}
                 ]
             },
-            "description": "It has a certain presence.",
+            "description": "It looks somehow important.",
             "critical_success": "The curator goes pale: it's Mayor {mayor}'s Spoon, missing since the flood. It goes straight on display with your name.",
             "success": "They accept it for the Kitchen Life cabinet, with a little card bearing your name.",
             "mild_success": "They accept it, for the cabinet by the toilets.",
-            "mild_failure": "They say they have forty spoons, and show you all of them.",
+            "mild_failure": "They say they have forty spoons already, and show you all of them.",
             "failure": "The curator identifies it as a spoon from their own café, taken recently.",
             "critical_failure": "It's the café's spoon, and there's a poster with your face on it by the afternoon.",
             "checks": {
@@ -73,8 +73,8 @@ EVENT = {
         },
         {
             "label": "Keep your treasures",
-            "description": "Posterity can wait.",
-            "critical_success": "Clearing the drawer instead, you find money in an old envelope.",
+            "description": "The museum can wait.",
+            "critical_success": "You tidy the drawer instead and find money in an old envelope.",
             "success": "Your drawer remains complete.",
             "mild_success": "You keep the lot, and feel a bit mean.",
             "mild_failure": "The drawer jams with everything inside.",

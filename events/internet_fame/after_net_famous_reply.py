@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Praise the song",
             "description": "A full change of heart.",
-            "critical_success": "You're so gushing that Dazzle sends you a signed kettle and all is well.",
+            "critical_success": "You praise it so much that Dazzle sends you a signed kettle and all is well.",
             "success": "Her fans forgive you on the spot.",
             "mild_success": "Most of them forgive you.",
             "mild_failure": "Nobody believes a word of it.",

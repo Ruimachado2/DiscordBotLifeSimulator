@@ -24,7 +24,7 @@ EVENT = {
             "critical_success": "Three hundred turn up. The windows hum. The frogs will be telling their many, many children about this.",
             "success": "They come in on the beat, low and enormous. The frogs are honoured to have been asked.",
             "mild_success": "Eleven frogs agree to be four. They come in slightly late, together.",
-            "mild_failure": "They're wonderful for a minute, and then it rains and they all go out.",
+            "mild_failure": "They're wonderful for a minute, and then it rains and they all wander off.",
             "failure": "They insist on a pond. You can't get a pond on the bus.",
             "critical_failure": "You call one of them a toad. The chorus leaves in single file, and it takes an hour.",
             "checks": {
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Ask the lads from the gym",
-            "description": "They cry on key.",
+            "description": "They can cry exactly on cue.",
             "conditions": {
                 "flags": [
                     "item_gym",
@@ -66,8 +66,8 @@ EVENT = {
             "success": "Four enormous men, one enormous chord. Tiny Desmond takes the high part.",
             "mild_success": "They hum, and they lift you gently on the last note. That'll do nicely.",
             "mild_failure": "They get the giggles, then the hugs. You leave rehearsal with a sore rib and no harmony.",
-            "failure": "They're so moved by verse one that nobody has ever heard them reach verse two.",
-            "critical_failure": "Big Winston reads the lyrics and has to be sat down. Then the bench does. They can't sing through it, they're so sorry.",
+            "failure": "They're so touched by verse one that they have never once got to verse two.",
+            "critical_failure": "Big Winston reads the lyrics and has to sit down. Then the bench needs to sit down too. They can't sing through it, they're so sorry.",
             "checks": {
                 "social": 1,
             },
@@ -93,9 +93,9 @@ EVENT = {
         {
             "label": "Audition the street",
             "description": "Everybody on it believes they're the good one.",
-            "critical_success": "Number 7 to number 13 turn out to have been a barbershop quartet for years and never told anyone. The street is beside itself.",
-            "success": "Under the bickering is a choir. You find it by asking them to complain in thirds.",
-            "mild_success": "Four volunteers, three notes. They're keen, and keen carries.",
+            "critical_success": "Number 7 to number 13 turn out to have been a singing group for years and never told anyone. The street is very excited.",
+            "success": "Under all the arguing is a choir. You find it by asking them to complain together, in harmony.",
+            "mild_success": "Four volunteers, three notes. They're keen, and that counts for a lot.",
             "mild_failure": "You find four singers and one feud. The feud is louder.",
             "failure": "They're all sopranos. All of them. Even the man from number 30.",
             "critical_failure": "You say 'thank you, next' to somebody who has your spare key. The whole street hears about it, in four-part harmony.",
@@ -126,11 +126,11 @@ EVENT = {
         {
             "label": "Do your own backing",
             "description": "You, a tape recorder and three hats.",
-            "critical_success": "The four of you are so tight that you catch yourself waiting for the others at the bus stop.",
+            "critical_success": "The four of you sing so well together that you catch yourself waiting for the others at the bus stop.",
             "success": "You sound like a family that gets on. It's rather lovely.",
             "mild_success": "There are four of you now, and most of you are in tune.",
             "mild_failure": "You get one good harmony, and then record over it with the news.",
-            "failure": "You record yourself three times, slightly out each time. It sounds like an argument in a lift.",
+            "failure": "You record yourself three times, slightly wrong each time. It sounds like an argument in a lift.",
             "critical_failure": "The tape plays back a voice that isn't yours. It's better than you. It won't do it again.",
             "checks": {
                 "intelligence": 1,

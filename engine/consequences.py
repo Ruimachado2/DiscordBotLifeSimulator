@@ -4,12 +4,11 @@ each flag, opinion, standing and booked event ("causes"), so it can say:
 
 - when drawing the day's event, which ones follow from the past, so
   they're likelier (follows_from_past(), event_draw.py);
-- on a poll, under each option, which earlier choice opened it and
-  whether it can matter after today (option_stakes());
+- on a poll, under each option, which earlier choice opened it
+  (option_stakes());
 - on a poll, which earlier choice today's event follows from
   (event_cause());
-- on a result, that it will matter later (memory_hint(), without
-  saying how) and which modifier made the difference (deciding_text());
+- on a result, which modifier made the difference (deciding_text());
 - at the end of a life, which choices shaped it (turning_points()).
 
 The causes and links are in the database (database/consequences.py) and
@@ -24,23 +23,17 @@ from typing import Any, cast
 import database
 from events import EVENTS
 
-from .chains import follows_option
 from .conditional_stats import has_job
 from .data.consequences import (
-    BOOKED_HINT,
     CONSEQUENCES_SHOWN,
     LIFE_TURNS,
-    MAY_MATTER_HINT,
     ORDINARY_FLAGS,
     PICKED_BY,
-    REMEMBERED_HINT,
     SCORE_PER_BIG_CHANGE,
     SCORE_PER_LATER_EVENT,
     SCORE_PER_NATURAL_20_OR_1,
-    STICKS_HINT,
     TURNING_POINTS_SHOWN,
 )
-from .data.constants import UNIVERSITY_EVENT_ID
 from .data.emojis import EMOJI
 from .data.forms import FORMS
 from .data.past import OUTCOME_WORDS
@@ -143,6 +136,10 @@ def follows_from_past(event: Event, causes: Container[str]) -> bool:
 
 
 _CAN_WAIT = frozenset(event["id"] for event in EVENTS if event.get("can_wait"))
+# Booked because of today's big moment: reactions, and something on their mind.
+_AFTERMATH = frozenset(
+    event["id"] for event in EVENTS if event.get("reaction") or event["id"].startswith("mind_")
+)
 
 
 def quiet_days(character: Character) -> int:
@@ -153,7 +150,9 @@ def quiet_days(character: Character) -> int:
     a baby, would hardly ever be due.
     """
 
-    days = [row["day"] for row in database.get_links() if row["event_id"] not in _CAN_WAIT]
+    days = [
+        row["day"] for row in database.get_links() if row["event_id"] not in _CAN_WAIT | _AFTERMATH
+    ]
     return character["day"] - max(days, default=1)
 
 
@@ -206,14 +205,15 @@ def _past_cause(conditions: Any) -> Cause | None:
 
 
 # -----------------------------------
-# WHAT AN OPTION OWES, AND WHAT IT MAY LEAD TO
+# WHAT AN OPTION OWES TO THE PAST
 # -----------------------------------
 
 
 def option_stakes(option: Option) -> list[str]:
     """
     For the poll, before anyone votes: which earlier choice opened this
-    option, and whether picking it can matter after today.
+    option, and whether picking it loses a wager. Nothing says what it may
+    lead to later, so that it doesn't sway the vote.
     """
 
     lines = []
@@ -234,35 +234,7 @@ def option_stakes(option: Option) -> list[str]:
                 f"**{opened['event_title']}**: {opened['option_label']}"
             )
 
-    if option.get("choice_sets") or option.get("conduct"):
-        lines.append(f"{EMOJI.STICKS} {STICKS_HINT}")
-    elif _may_matter_later(option):
-        lines.append(f"{EMOJI.MATTERS_LATER} {MAY_MATTER_HINT}")
-
     return lines
-
-
-def _may_matter_later(option: Option) -> bool:
-    """Can some result of this option book something, or be looked back at by a later card?"""
-
-    if option.get("followup") or option.get("failure_followup"):
-        return True
-
-    event_id = option.get("event_id", "")
-    flags = [
-        flag
-        for field in SETS_FIELDS
-        for flag in cast(dict[str, Any], option.get(field) or {}).get("flags", [])
-    ]
-
-    return (
-        any(flag in _FLAGS_USED_LATER for flag in flags)
-        or any(
-            entry.get("option") in (None, option.get("key"))
-            for entry in _PAST_USED_LATER.get(event_id, [])
-        )
-        or follows_option(event_id, option.get("key"))
-    )
 
 
 def _cause(row: Row) -> Cause:
@@ -368,6 +340,32 @@ def record_day_causes(report: DayReport) -> None:
     )
 
 
+def record_aftermath_causes(report: DayReport) -> None:
+    """
+    The cards booked at the end of the day because of today (something on
+    their mind, someone's reaction) link back to today's choice too.
+    """
+
+    option = report["option"]
+
+    if option is None:
+        return
+
+    event = report["event"]
+    picked_by = "fate" if report["fate"] else "chance" if report["no_vote"] else "channel"
+
+    for booked, _ in report["scheduled"]:
+        if booked in _AFTERMATH:
+            database.set_cause(
+                f"event:{booked}",
+                report["character_before"]["day"],
+                event["id"],
+                event["title"],
+                option["label"],
+                picked_by,
+            )
+
+
 def record_menu_causes(report: MenuReport) -> None:
     """Remember what a choice in the shop or activity menu brought about."""
 
@@ -394,73 +392,6 @@ def note_link(report: DayReport) -> None:
             cause["event_title"],
             cause["option_label"],
         )
-
-
-# -----------------------------------
-# HINTS ON A RESULT
-# -----------------------------------
-
-
-def _later_uses() -> tuple[set[str], dict[str, list[dict[str, Any]]]]:
-    """
-    Everything a later card looks back at: the flags cards need, and the
-    "happened" entries by event. Found once, when the cards load.
-    """
-
-    flags: set[str] = set()
-    past: dict[str, list[dict[str, Any]]] = defaultdict(list)
-
-    def look(conditions: Any) -> None:
-        conditions = conditions or {}
-        flags.update(f for f in conditions.get("flags", []) if not f.startswith("-"))
-
-        for field in ("happened", "not_happened"):
-            for entry in _as_list(conditions.get(field)):
-                past[entry["event"]].append(entry)
-
-    for event in EVENTS:
-        look(event.get("conditions"))
-
-        for option in event["options"]:
-            look(option.get("conditions"))
-
-            for variant in option.get("text_variants", []):
-                look(variant["conditions"])
-
-    return flags - ORDINARY_FLAGS, past
-
-
-_FLAGS_USED_LATER, _PAST_USED_LATER = _later_uses()
-
-
-def memory_hint(report: DayReport) -> str | None:
-    """
-    A spoiler-free line for a result that will matter later: something is
-    booked, or a later card looks back at it. None if nothing does.
-    """
-
-    option, result = report["option"], report["result"]
-
-    if option is None or result is None or report["died"]:
-        return None
-
-    if any(event_id != UNIVERSITY_EVENT_ID for event_id, _ in report["scheduled"]):
-        return BOOKED_HINT
-
-    had = report["character_before"]["flags"]
-
-    if any(flag in _FLAGS_USED_LATER and flag not in had for flag in report["flag_changes"]):
-        return REMEMBERED_HINT
-
-    for entry in _PAST_USED_LATER.get(report["event"]["id"], []):
-        outcomes = _outcomes(entry)
-
-        if entry.get("option") in (None, option.get("key")) and (
-            outcomes is None or result["outcome"] in outcomes
-        ):
-            return REMEMBERED_HINT
-
-    return None
 
 
 def deciding_text(report: DayReport) -> str | None:

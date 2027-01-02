@@ -4,7 +4,7 @@ EVENT = {
     "id": "weird_jobs_living_statue",
     "stages": ["young_adult", "adult"],
     "title": "Living Statue Wanted",
-    "description": "A sign outside the café says LIVING STATUE, ONE AFTERNOON, OWN PAINT. There is a silver bucket and a plinth that was once a crate of lemons. A small child is already waiting to see if you'll blink.",
+    "description": "A sign outside the café says LIVING STATUE, ONE AFTERNOON, BRING YOUR OWN PAINT. There is a silver bucket and a stand that used to be a crate of lemons. A small child is already waiting to see if you'll blink.",
     "options": [
         {
             "label": "Stand perfectly still",
@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "You only move when you sneeze.",
             "mild_failure": "Your arm sinks slowly until you are pointing at your own shoe.",
             "failure": "Cramp strikes and you hop off the crate screaming in silver.",
-            "critical_failure": "You stand so long that the council lists you as public art and someone hangs a traffic cone on you.",
+            "critical_failure": "You stand so long that the council puts you on its list of public art, and someone hangs a traffic cone on you.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-S", "fitness": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
@@ -46,7 +46,8 @@ EVENT = {
             "effects": {"happiness": "+M", "intelligence": "+S"},
         },
         {
-            "label": "Pack it in and have a coffee",
+            "label": "Stop and have a coffee",
+            "key": "pack_it_in_and_have_a_coffee",
             "description": "Art can wait.",
             "critical_success": "You sip coffee in full silver paint and somebody pays you just for that.",
             "success": "The café gives you a free slice for being interesting.",

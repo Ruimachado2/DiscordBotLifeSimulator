@@ -12,7 +12,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "conditions": {"living": "parents"},
     "weight": 6,
-    "title": "Flying the Nest",
+    "title": "Time to Leave Home",
     "description": (
         "You come home to find your bedroom has been turned into a "
         "home gym. Your bed is now in the garden shed. Your dad has "
@@ -28,7 +28,7 @@ EVENT = {
             "success": "Your new flat is tiny, but it's YOURS. You eat cereal for dinner on the floor and it's glorious.",
             "mild_success": "Your new flat is lovely, but the 'kitchen' is a kettle on the windowsill. You live on toast and pride.",
             "mild_failure": "The flat is yours, but the walls are so thin you can hear your neighbour think. They think about crisps a lot.",
-            "failure": "The flat has a resident pigeon that came with the lease. It pays no rent and has more rights than you.",
+            "failure": "The flat has a pigeon that came with the place. It pays no rent and has more rights than you.",
             "critical_failure": "The flat floods, the pigeon moves its family in and the landlord turns out to be your old head teacher. You've signed for a year.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "money": "-XL", "stress": "+S"},
@@ -72,7 +72,7 @@ EVENT = {
                     },
                     "mild_success": "You move in with the parts left over from building your Automatic Everything Machine. They hum at night.",
                     "success": "You rig up the parts left over from your Automatic Everything Machine to make your bed every morning. Your parents are jealous.",
-                    "failure": "The leftover parts from your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
+                    "failure": "The leftover parts from your machine do not want a lodger. Nor do the hedgehogs. They've teamed up.",
                 },
             ],
             "description": "Technically you've moved out.",
@@ -80,7 +80,7 @@ EVENT = {
             "success": "You fit the shed with fairy lights and a beanbag. Your parents admit it looks better than the house.",
             "mild_success": "The shed is cosy, but the lawnmower lives there too and refuses to budge. You fall asleep next to it every night.",
             "mild_failure": "The shed is fine until it rains. Then it is a small, damp boat with your bed in it.",
-            "failure": "A family of hedgehogs disputes your claim to the shed. They have the numbers.",
+            "failure": "A family of hedgehogs says the shed is theirs. There are more of them than you.",
             "critical_failure": "The hedgehogs take the shed, the lawnmower and your duvet. You spend the night on the trampoline under a beach towel.",
             "checks": {"happiness": 1},
             "difficulty": "easy",

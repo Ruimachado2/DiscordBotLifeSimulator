@@ -9,10 +9,7 @@ EVENT = {
     "id": "phoenix_museum_curator",
     "title": "The Museum Would Like a Word About Your Amulet",
     "description": (
-        "A man in a tweed jacket with leather elbows is on your doorstep. He's from "
-        "the City Museum, and he's holding a photograph of an empty glass case with "
-        "a label that says 'PHOENIX AMULET (on loan to the afterlife)'.\n\n"
-        "'We'd very much like it back,' he says, staring at your pocket. 'Or to borrow it. Or to touch it.'"
+        "A man in an old wool jacket with patches on the elbows is on your doorstep. He's from the City Museum, and he's holding a photograph of an empty glass case with a label that says 'PHOENIX AMULET (on loan to the afterlife)'.\n\n'We'd very much like it back,' he says, staring at your pocket. 'Or to borrow it. Or to touch it.'"
     ),
     "weight": 0.4,
     "conditions": {"flags": ["item_phoenix_amulet"]},
@@ -20,12 +17,12 @@ EVENT = {
         {
             "label": "Sell it to the museum",
             "description": "Immortality is nice. Money is also nice, and you can spend it.",
-            "critical_success": "The curator weeps, writes a cheque with a lot of noughts, and names a bench after you. The amulet is gone, safely behind glass.",
+            "critical_success": "The man from the museum cries, writes you a very big cheque and names a bench after you. The amulet is gone, safely behind glass.",
             "success": "You agree a very fair price. The amulet goes back into its case, and you go back to being mortal.",
             "mild_success": "You don't get as much as you hoped, but it's a good sum. The amulet is gone.",
-            "mild_failure": "The museum's budget turns out to be eleven pounds and a tote bag. You keep the amulet.",
+            "mild_failure": "The museum turns out to have only eleven pounds and a cloth bag to give. You keep the amulet.",
             "failure": "The curator offers you a lifetime membership instead of money. You keep the amulet, and the awkward silence.",
-            "critical_failure": "The curator offers 'exposure'. You shut the door so hard the knocker falls off. You keep the amulet.",
+            "critical_failure": "The man offers to pay you by telling people about you. You shut the door so hard the knocker falls off. You keep the amulet.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+XL", "happiness": "+S"},
             "failure_effects": {"stress": 15},
@@ -34,12 +31,12 @@ EVENT = {
         {
             "label": "Lend it for one exhibition",
             "description": "Just a fortnight. What could happen in a fortnight?",
-            "critical_success": "The exhibition is a hit, you're invited to the opening night, and the amulet comes back polished. Free canapés, too.",
+            "critical_success": "The show is a success, you're invited to the opening night, and the amulet comes back polished. Free snacks, too.",
             "success": "The amulet draws huge crowds and comes back in a nice box. You get two free tickets.",
             "mild_success": "The amulet comes back with a small sticker on it that says 'Do Not Touch'. You keep the sticker.",
-            "mild_failure": "The museum loses the amulet in the stores and sends you a replica from the gift shop. The real one is gone.",
+            "mild_failure": "The museum loses the amulet in its storeroom and sends you a copy from the gift shop. The real one is gone.",
             "failure": "A school trip visits the exhibition. The amulet doesn't come back. Neither does one of the children, briefly.",
-            "critical_failure": "The museum is burgled on the last night of the exhibition. The burglar left a thank-you note. The amulet is gone.",
+            "critical_failure": "Thieves break into the museum on the last night of the show. They leave a thank-you note. The amulet is gone.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},

@@ -14,7 +14,7 @@ EVENT = {
     "after": {"event": "path_crime_1", "in_days": [5, 12]},
     "conditions": {"flags": ["path_crime"]},
     "title": "The Inspector Calls",
-    "description": "**Inspector Dimmock** is at the door with a notebook and an empty stomach. The back room is full.",
+    "description": "**Inspector Dimmock**, a police officer, is at the door with a notebook and an empty stomach. The back room is full.",
     "options": [
         {
             "label": "Offer a big lunch",
@@ -49,7 +49,7 @@ EVENT = {
             "success": "A clean break, and a good night's sleep.",
             "mild_success": "They let you go, sulkily.",
             "mild_failure": "You leave, but forget your coat and have to go back.",
-            "failure": "Leaving takes four meetings.",
+            "failure": "It takes four meetings before you're allowed to leave.",
             "critical_failure": "They take it badly and follow you about for a week.",
             "choice_sets": {"flags": ["-path_crime"]},
             "effects": {"stress": "-M"},

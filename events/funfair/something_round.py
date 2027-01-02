@@ -38,7 +38,7 @@ EVENT = {
         },
         {
             "label": "Step aside",
-            "description": "A prophecy is not an order.",
+            "description": "A fortune is not an order.",
             "critical_success": "The cheese stops politely beside you and falls over. Nobody else claims it.",
             "success": "You watch it go by and feel you have outwitted the future.",
             "mild_success": "It misses you and takes your shopping bag, which you get back.",

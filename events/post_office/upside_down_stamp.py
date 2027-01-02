@@ -40,7 +40,7 @@ EVENT = {
             "label": "Start a collection",
             "description": "One stamp is a fluke. Two is a hobby.",
             "critical_success": "Your album wins a regional rosette, with a cheque attached, and grown collectors call you sir or madam.",
-            "success": "You find it soothing. Tweezers, hush, little perforations.",
+            "success": "You find it relaxing. Tweezers, quiet, tiny stamps.",
             "mild_success": "You collect eleven ordinary stamps and feel fine about it.",
             "mild_failure": "You sneeze during the sorting.",
             "failure": "The stamp sticks to your sleeve and goes out with the washing.",

@@ -30,10 +30,10 @@ EVENT = {
         },
         {
             "label": "Enter it in the village fête race",
-            "description": "The other pensioners won't know what hit them.",
+            "description": "The other pensioners are in for a big surprise.",
             "critical_success": "You win by a lap, set a county record and the vicar asks if he can have a go. You're a celebrity at bingo, and the scooter is yours to keep.",
-            "success": "You win the race and a jar of jam. Your rivals are speechless and slightly singed.",
-            "mild_success": "You come second to a man on a turbo stairlift. Fair play to him.",
+            "success": "You win the race and a jar of jam. Your rivals are speechless and slightly burnt.",
+            "mild_success": "You come second to a man on a turbo stairlift. Well done to him.",
             "mild_failure": "You lose control and drive through the tombola. Nobody wins anything.",
             "failure": "You crash into the cake stall. You're banned from the fête and covered in Victoria sponge.",
             "critical_failure": "You win, but the scooter keeps going through the hedge and into the river. The jam is lost.",
@@ -70,7 +70,7 @@ EVENT = {
         {
             "label": "Take the engine out",
             "description": "Back to four miles an hour, like nature intended.",
-            "critical_success": "You take it out and sell the engine to a racing team for a tidy sum. The scooter seems relieved.",
+            "critical_success": "You take it out and sell the engine to a racing team for a lot of money. The scooter seems relieved.",
             "success": "The engine comes out. Your scooter is calm, slow and reliable again.",
             "mild_success": "It's slower, but still has a turbo button you can't quite reach.",
             "mild_failure": "You can't get the engine out. You've now made it a bit louder.",

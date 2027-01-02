@@ -25,7 +25,7 @@ EVENT = {
                     },
                     "mild_failure": "You've fixed one drip before, under this very sink. This one hasn't heard about it.",
                     "success": "You fixed the pipe under the sink. A tap holds no fear for you now. Done in a minute.",
-                    "critical_success": "Two drips, two victories. Your plumbing career goes on the CV in bold.",
+                    "critical_success": "Two drips, two wins. You write 'plumber' in big letters on your CV.",
                 },
                 {
                     "conditions": {
@@ -39,7 +39,7 @@ EVENT = {
                     },
                     "mild_failure": "You remember the flood. Your hands shake, and the drip only slows.",
                     "failure": "The handle comes off in your hand, just like the pipe did. You know this feeling. You hate this feeling.",
-                    "success": "After the business with the flood, you turn the water off first. A quick tweak and it's done. Growth.",
+                    "success": "After the business with the flood, you turn the water off first. A quick tweak and it's done. You're learning.",
                 },
             ],
             "description": "How hard can a washer be?",
@@ -80,8 +80,8 @@ EVENT = {
             "label": "Learn to live with it",
             "description": "Find the rhythm. Become the drip.",
             "critical_success": "You find a deep, strange peace in the drip. By morning you feel calmer than you have in years, and you hum in time with it.",
-            "success": "After a while the drip becomes a sort of lullaby. You sleep like a baby by a gentle stream.",
-            "mild_success": "You stop noticing it for whole minutes at a time. This feels like a very small enlightenment.",
+            "success": "After a while the drip becomes a sort of lullaby. You sleep very well, as if next to a quiet river.",
+            "mild_success": "You stop noticing it for whole minutes at a time. You feel a tiny bit wiser and very calm.",
             "mild_failure": "You can count the drips in your sleep. Each one is a tiny tap on your forehead.",
             "failure": "You lie awake counting. At three thousand you lose count and have to start again.",
             "critical_failure": "By dawn you have started to talk to the tap. It does not answer, but you feel it is listening and judging.",
@@ -94,7 +94,7 @@ EVENT = {
             "critical_success": "One quarter turn, total silence, and you go round the whole house looking for another.",
             "success": "Same trick, same result. You're practically a plumber.",
             "mild_success": "It drips in a slower tempo, just like the other one started to.",
-            "mild_failure": "This one turns the other way. You find out wetly.",
+            "mild_failure": "This one turns the other way. You find out by getting wet.",
             "failure": "The handle comes off. It's a different sort of tap.",
             "critical_failure": "Both taps start dripping, in harmony, at you.",
             "conditions": {

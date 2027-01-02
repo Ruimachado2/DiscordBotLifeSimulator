@@ -4,10 +4,7 @@ EVENT = {
     "id": "pet_badger_tenant",
     "title": "The Badger in the Shed",
     "description": (
-        "A badger has moved into your garden shed. It has put up net "
-        "curtains, hung a little 'Home Sweet Home' sign and installed a "
-        "doorbell. When you knock, it answers wearing your old cardigan.\n\n"
-        "It slides a piece of paper under the door. It's a tenancy agreement."
+        "A badger has moved into your garden shed. It has put up net curtains, hung a little 'Home Sweet Home' sign and installed a doorbell. When you knock, it answers wearing your old cardigan.\n\nIt slides a piece of paper under the door. It's a rent agreement."
     ),
     "stages": ["adult", "senior"],
     "options": [
@@ -18,13 +15,14 @@ EVENT = {
             "success": "The badger is a quiet, tidy tenant. Every month it leaves a small pile of acorns and a polite note.",
             "mild_success": "A decent tenant, though it holds loud parties on full moons.",
             "mild_failure": "The badger pays rent in worms. You aren't sure what to do with them.",
-            "failure": "The badger stops paying rent after a week and claims squatter's rights.",
-            "critical_failure": "The badger sublets the shed to forty other badgers. The garden is now a badger city.",
+            "failure": "The badger stops paying rent after a week and says the shed is its own now.",
+            "critical_failure": "The badger rents out the shed to forty other badgers. The garden is now a badger city.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "+S"},
         },
         {
-            "label": "Evict it",
+            "label": "Make it leave",
+            "key": "evict_it",
             "conduct": "selfish",
             "text_variants": [
                 {
@@ -57,7 +55,7 @@ EVENT = {
         {
             "label": "Move into the shed with it",
             "description": "It looks cosier than the house, honestly.",
-            "critical_success": "You and the badger become best friends and housemates. You've never been so relaxed. It digs up a box of old sovereigns under the floor and goes halves.",
+            "critical_success": "You and the badger become best friends and housemates. You've never been so relaxed. It digs up a box of old gold coins under the floor and shares them with you.",
             "success": "A cosy week in the shed. The badger makes excellent cocoa and tells great stories.",
             "mild_success": "It's lovely, though the badger snores and smells strongly of soil.",
             "mild_failure": "The badger keeps you up all night digging. You get no sleep and a lot of dirt.",
@@ -68,7 +66,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "You and the badger become firm friends and housemates. You've never been so relaxed. It digs up a box of old sovereigns under the floor and goes halves.",
+                    "critical_success": "You and the badger become firm friends and housemates. You've never been so relaxed. It digs up a box of old gold coins under the floor and shares them with you.",
                 }
             ],
             "checks": {"happiness": 1, "stress": -1},
@@ -78,7 +76,7 @@ EVENT = {
         {
             "label": "Call the council",
             "description": "There must be a form for this.",
-            "critical_success": "The council send an expert who moves the badger to a luxury sett. They also fix your fence for free.",
+            "critical_success": "The council send an expert who moves the badger to a fancy badger home. They also fix your fence for free.",
             "success": "The council sort it out within the week. The badger moves on peacefully.",
             "mild_success": "The council send a form. It takes a month, but it gets done.",
             "mild_failure": "The council say the badger is protected and you need to provide it with central heating.",

@@ -6,10 +6,7 @@ EVENT = {
     "forms": ["werewolf"],
     "title": "The Vet Appointment",
     "description": (
-        "A letter arrives: 'Reminder: annual check-up and worming tablet, "
-        "Tuesday 10am.' It's from the vet. It's addressed to you.\n\n"
-        "Your mum, when asked, swears she has no idea how that happened. She "
-        "sounds very shifty."
+        "A letter arrives: 'Reminder: annual check-up and worming tablet, Tuesday 10am.' It's from the vet. It's addressed to you.\n\nYour mum, when asked, swears she has no idea how that happened. She sounds like she's hiding something."
     ),
     "options": [
         {
@@ -37,7 +34,7 @@ EVENT = {
                 },
                 {
                     "conditions": {"flags": ["was_vampire"]},
-                    "success": "The vet's notes go back to your vampire days. 'Teeth much improved,' she says. Glossy coat, no fleas.",
+                    "success": "The vet's notes go back to when you were a vampire. 'Teeth much improved,' she says. Glossy coat, no fleas.",
                     "mild_failure": "The vet looks for your fangs, finds a great many more, and charges by the tooth.",
                     "failure": "The vet takes your temperature in the traditional way. You've been undead and this is still worse.",
                 },
@@ -72,18 +69,19 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You cancel with the crisp tone of one who has written to head office. They don't argue.",
+                    "success": "You cancel in the firm voice of someone who has complained to head office. They don't argue.",
                 },
             ],
         },
         {
-            "label": "Have a stern word with mum",
+            "label": "Tell Mum off",
+            "key": "have_a_stern_word_with_mum",
             "description": "This is not acceptable, mother.",
-            "critical_success": "Mum apologises, makes your favourite dinner and agrees to stop buying squeaky toys. You hug it out.",
+            "critical_success": "Mum apologises, makes your favourite dinner and agrees to stop buying squeaky toys. You have a big hug.",
             "success": "Mum admits she was worried about you. You talk properly for the first time in months.",
             "mild_success": "She apologises, then asks if you'd like a walk later. You say no. You want to say yes.",
             "mild_failure": "She points out you chewed her slippers last week. It's hard to argue with that.",
-            "failure": "You try to have it out, and mum sprays you with the plant mister. It works, sadly.",
+            "failure": "You try to argue it out, and mum sprays you with the plant mister. It works, sadly.",
             "critical_failure": "You nod off on mum's sofa and wake up microchipped. You only find out when the scanner at the library beeps.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},

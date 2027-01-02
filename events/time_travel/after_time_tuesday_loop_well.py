@@ -32,7 +32,7 @@ EVENT = {
             "mild_success": "It eats them and keeps staring.",
             "mild_failure": "It brings friends.",
             "failure": "It only wants pie crust, and complains at dawn.",
-            "critical_failure": "Two hundred pigeons now live on your windowsill, and the smell is considerable.",
+            "critical_failure": "Two hundred pigeons now live on your windowsill, and the smell is very strong.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S", "health": "-S"},
             "conduct": "kind",

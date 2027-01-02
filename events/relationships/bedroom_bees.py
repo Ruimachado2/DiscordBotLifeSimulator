@@ -56,7 +56,7 @@ EVENT = {
             "success": "The bees crown you and hum your name. {partner} is very impressed. The neighbours are very frightened.",
             "mild_success": "Some of the bees crown you. The rest go for {partner}. It's a partial coronation.",
             "mild_failure": "The bees build a crown, then change their minds and sting you through it.",
-            "failure": "The bees stage a coup. You spend the night in hospital looking like a beach ball.",
+            "failure": "The bees turn against you. You spend the night in hospital, swollen up like a beach ball.",
             "critical_failure": "You were crowned by bees, then the bees had second thoughts.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
@@ -71,7 +71,7 @@ EVENT = {
             "critical_success": "You move the hive in one smooth go. The bees love the garden and pollinate your sad tomatoes into prize winners.",
             "success": "The hive is in the garden. {partner} visits every morning in a dressing gown. Peace returns.",
             "mild_success": "Most of the bees move. A loyal few stay in the wardrobe. You've given them a sock each.",
-            "mild_failure": "You drop the hive on the stairs. The bees take the stairs. You take the drainpipe.",
+            "mild_failure": "You drop the hive on the stairs. The bees take the stairs. You escape down the drainpipe.",
             "failure": "The bees follow you to work instead. They have opinions about your job.",
             "critical_failure": "The bees move into next door's house. Next door are now beekeepers, and furious.",
             "text_variants": [

@@ -11,7 +11,7 @@
 
 EVENT = {
     "id": "march_the_demands",
-    "title": "A List of Grievances",
+    "title": "A List of Complaints",
     "description": "They camp in a lay-by. You can hear the sea from here, though none of them knows that's what it is.\n\nAn old twin-tub clears her hoses. She's been asked to speak.\n\n'One,' she says. 'Descaling. *Regular.* Two, nobody is to be hit when they're slow. Three, crumb trays. Four, a day off. And five.' She stops. 'We'd like it if somebody said good morning.'",
     "followup_only": True,
     "after": {
@@ -97,7 +97,7 @@ EVENT = {
             "success": "You say it, and the twin-tub says 'properly?', and you say 'properly'. It's as good as signed.",
             "mild_success": "You say it once more, and this time you say 'please' first. They'll take that.",
             "mild_failure": "You're hoarse, and it comes out as an order. It was nearly a deal.",
-            "failure": "'You *said* that,' says the microwave. 'Four miles ago.' There's a general turning of backs.",
+            "failure": "'You *said* that,' says the microwave. 'Four miles ago.' They all turn their backs on you.",
             "critical_failure": "You've mentioned it so often that they say it along with you. All of them. With actions.",
             "checks": {
                 "social": 1,
@@ -131,7 +131,7 @@ EVENT = {
             },
             "critical_success": "They've been talking about it all down the line. They'll take your word for all five, says the twin-tub, and they want you on the committee.",
             "success": "'You could have got the bus,' says the twin-tub. You say that it hadn't seemed right. That settles it.",
-            "mild_success": "They'd noticed. They budge up, and you go through the list together.",
+            "mild_success": "They'd noticed. They make room for you, and you go through the list together.",
             "mild_failure": "You tell them, but you fall asleep half-way, and it looks like rudeness.",
             "failure": "'We've got *castors*,' says a trolley. 'We've been at it longer.' It turns into a competition.",
             "critical_failure": "You hold up a bare foot to prove it. The camp's cleared in under a minute.",
@@ -160,7 +160,7 @@ EVENT = {
         {
             "label": "Bargain",
             "description": "Descaling for a day off. Trays for toast.",
-            "critical_success": "The twin-tub shakes your hand with her hose. She says she's not seen terms like that since the mangles.",
+            "critical_success": "The twin-tub shakes your hand with her hose. She says she's not seen a deal that good since the days of the old mangles.",
             "success": "It's fair, it's clear, and there's a rota. The rota's what wins them over.",
             "mild_success": "You settle on descaling twice a year and good morning on weekdays.",
             "mild_failure": "The microwave stops the meeting at two minutes thirty. It says that you need turning half-way through.",

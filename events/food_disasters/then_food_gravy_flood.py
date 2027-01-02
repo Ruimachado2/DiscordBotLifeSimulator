@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Chef at the Door",
-    "description": "Trying to **sell the recipe for Floor Gravy** went badly. Now there's a chef on your step, in full whites, arms folded. 'I want to see it made,' she says, 'before anybody else in this town believes it.'",
+    "description": "Trying to **sell the recipe for Floor Gravy** went badly. Now there's a chef on your doorstep, in full white uniform, arms folded. 'I want to see it made,' she says, 'before anybody else in this town believes it.'",
     "options": [
         {
             "label": "Cook it for her",
@@ -53,7 +53,7 @@ EVENT = {
             "critical_success": "By evening you can make a gravy so good that it needs no floor at all.",
             "success": "A patient lesson. Your gravy is now thick and reliable.",
             "mild_success": "You learn one good thing, about onions.",
-            "mild_failure": "She gives up at the roux.",
+            "mild_failure": "She gives up when you reach the butter and flour paste.",
             "failure": "You stir when she says wait and wait when she says stir.",
             "critical_failure": "She leaves without her whisk and with a very low opinion of you.",
             "effects": {"intelligence": "+M", "happiness": "+S"},

@@ -6,7 +6,7 @@ EVENT = {
     "place": "frozen_town",
     "weight": 4,
     "conditions": {"flags": ["-frozen_prints_found"]},
-    "description": "Small paw prints cross the frost, neat as stitching. They have a faint blue edge.",
+    "description": "Small paw prints cross the frost, in a very neat line. They are a little blue round the edges.",
     "options": [
         {
             "label": "Track them carefully",

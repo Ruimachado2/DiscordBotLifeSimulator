@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Do the face",
             "description": "Give the public what it wants.",
-            "critical_success": "The whole food court applauds and a talent scout presses a fee and a card into your hand.",
+            "critical_success": "The whole food court applauds and a man looking for new stars presses some money and his card into your hand.",
             "success": "A cheer goes up. You feel properly famous.",
             "mild_success": "They laugh, although one says it's better on the poster.",
             "mild_failure": "You can't quite find the face and pull a different one.",

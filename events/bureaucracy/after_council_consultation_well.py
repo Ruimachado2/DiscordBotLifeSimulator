@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Reliable Resident",
-    "description": "Ticking 'gravel' so briskly has made you a **model consultee** in the town hall's books. An invitation arrives to sit on a panel that decides things.",
+    "description": "Ticking 'gravel' so quickly means the town hall now thinks you are the perfect person to ask. An invitation arrives to join a group that decides things.",
     "options": [
         {
             "label": "Take your seat",

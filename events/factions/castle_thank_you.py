@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Give him a proper bus lesson",
             "description": "With diagrams.",
-            "critical_success": "He masters transfers by midnight and is so overjoyed that he names you Friend of the Castle in front of the whole night.",
+            "critical_success": "He masters changing buses by midnight and is so overjoyed that he names you Friend of the Castle in front of the whole night.",
             "success": "A long, pleasant night at the bus shelter. He gets his first day pass and frames it.",
             "mild_success": "He grasps the number 9 and nothing else.",
             "mild_failure": "You explain contactless and lose him completely.",
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Share the bottle",
             "description": "It's very old.",
-            "critical_success": "It's a cordial laid down in 1743 and it tastes of blackberries and candlelight. You feel marvellous for days.",
+            "critical_success": "It's a sweet drink made in 1743 and it tastes of blackberries and candlelight. You feel marvellous for days.",
             "success": "It's rich, strange and lovely. He tells you about the old town until it's nearly light.",
             "mild_success": "It has gone to vinegar. You both sip politely.",
             "mild_failure": "It turns your tongue black.",
@@ -52,7 +52,7 @@ EVENT = {
             "success": "He bows to the letterbox and sets off.",
             "mild_success": "He reads it upside down, then works it out.",
             "mild_failure": "He posts it back with corrections from 1801.",
-            "failure": "He stands there till sunrise threatens, looking wounded.",
+            "failure": "He stands there until it's nearly sunrise, looking hurt.",
             "critical_failure": "He takes it as a map to your bedroom window.",
             "effects": {"money": "+S", "stress": "-M"},
             "failure_effects": {"stress": 15},

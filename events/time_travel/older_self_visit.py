@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["senior"],
     "weight": 0.6,
     "title": "An Even Older You Pops Round",
-    "description": 'There\'s a knock at the door. It\'s you. Older. Much older. Ninety-eight, by the look of it, with a walking stick, a flask of tea and very strong opinions.\n\n"Right," says older-you, hobbling in. "We need to talk about your knees. And that bucket list."',
+    "description": 'There\'s a knock at the door. It\'s you. Older. Much older. Ninety-eight, by the look of it, with a walking stick, a flask of tea and very strong opinions.\n\n"Right," says older-you, walking slowly in. "We need to talk about your knees. And that bucket list."',
     "options": [
         {
             "label": "Ask for advice",
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Do the bucket list together",
-            "description": "Two of you. Twice the bucket.",
+            "description": "Two of you. Twice the fun.",
             "critical_success": "You tick off five things in one afternoon, including a hot-air balloon. Older-you says this is the best day they remember.",
             "success": "You both go to the seaside and eat ice cream in the rain. Lovely.",
             "mild_success": 'You manage one thing on the list. It\'s "have a nice cup of tea". Still counts.',

@@ -24,7 +24,7 @@ EVENT = {
             "success": "It all adds up. The machine prints you a gold star.",
             "mild_success": "It adds up, apart from a button.",
             "mild_failure": "You lose your place at the door.",
-            "failure": "The wind takes the middle.",
+            "failure": "The wind takes the middle of the roll.",
             "critical_failure": "You tear the only copy and it starts again, aloud, from the beginning.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},

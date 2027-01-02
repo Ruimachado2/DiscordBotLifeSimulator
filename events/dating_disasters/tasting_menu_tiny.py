@@ -21,16 +21,16 @@ EVENT = {
         {
             "label": "Savour it with great seriousness",
             "description": "It is a memory of spring. Treat it as one.",
-            "critical_success": "Your review of the pea is so moving that the chef comes out, weeps a little and gives you a second pea. Your date is awestruck.",
+            "critical_success": "Your review of the pea is so moving that the chef comes out, cries a little and gives you a second pea. Your date is amazed.",
             "success": "You describe the pea as 'brave'. Your date nods slowly and says nobody has ever understood the pea so well.",
-            "mild_success": "You chew the pea for a full minute. Your date copies you and you both nearly crack, but you hold it together.",
+            "mild_success": "You chew the pea for a full minute. Your date copies you and you both nearly laugh, but you hold it together.",
             "mild_failure": "You say the pea is 'nice'. The waiter looks hurt on the pea's behalf.",
             "failure": "You swallow the pea and the smoke and cough for a full minute. Other tables turn round to look.",
             "critical_failure": "You inhale the smoke, sneeze and fire the pea across the room. A man at the next table catches it and puts it in his pocket.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "family_auntie_new_diet"}]},
-                    "success": "After an evening of Auntie Brenda's beige food, one pea with smoke on it is a riot of flavour. Your date says nobody has ever understood the pea so well.",
+                    "success": "After an evening of Auntie Brenda's beige food, one pea with smoke on it is full of flavour. Your date says nobody has ever understood the pea so well.",
                     "mild_success": "You call the pea 'very brave, for a green'. Brenda would not have allowed it.",
                     "mild_failure": "You ask whether the pea counts as white or beige. Your date does not know what you mean, and neither does the waiter.",
                 }
@@ -55,7 +55,7 @@ EVENT = {
             "label": "Quietly eat the garnish too",
             "description": "It is food, technically. The flowers look edible.",
             "critical_success": "The garnish turns out to be the best bit. The waiter says you are the first guest to find the secret course, and brings you the real dessert early.",
-            "success": "Nobody notices you eating the flowers. Your date notices and quietly eats theirs too, with a conspiratorial smile.",
+            "success": "Nobody notices you eating the flowers. Your date notices and quietly eats theirs too, with a secret smile.",
             "mild_success": "The garnish is mostly bitter leaf. You smile through it and pretend that was the intention.",
             "mild_failure": "The garnish is a decorative twig. You chew for several minutes and your date watches.",
             "failure": "The garnish was a candle. Your mouth is waxy and your date asks if that was on purpose.",
@@ -71,7 +71,7 @@ EVENT = {
             "mild_success": "The cereal bar helps, though the crumbs stay on your jumper for the rest of the evening.",
             "mild_failure": "You are gone so long that your date has eaten your fifth course. It was tiny, but still.",
             "failure": "The cereal bar wrapper is very loud. The whole bathroom hears you eating it, and so does the cloakroom.",
-            "critical_failure": "A chef catches you in the corridor and gives you a long, wounded look. Your date later finds the wrapper on your seat.",
+            "critical_failure": "A chef catches you in the corridor and gives you a long, hurt look. Your date later finds the wrapper on your seat.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "health": "+XS"},
         },

@@ -4,23 +4,20 @@ EVENT = {
     "id": "invent_jet_trolley",
     "title": "The Jet-Powered Shopping Trolley",
     "description": (
-        "You've strapped a leaf blower, two fire extinguishers and a "
-        "firework called 'The Neighbour Bother 3000' to a shopping trolley.\n\n"
-        "The trolley is twitching. It wants to go. Some lads from the "
-        "estate have already heard about it and are lining up at the top "
-        "of the hill with their own trolleys."
+        "You've strapped a leaf blower, two fire extinguishers and a firework called 'The Neighbour Bother 3000' to a shopping trolley.\n\nThe trolley is shaking. It wants to go. Some young men from your area have already heard about it and are lining up at the top of the hill with their own trolleys."
     ),
     "stages": ["teen", "young_adult"],
     "options": [
         {
-            "label": "Enter the drag race",
-            "description": "Down the hill, past the chippy, first to the roundabout.",
-            "critical_success": "You break the sound barrier outside the chippy. You win by a mile and the lads carry you home on their shoulders.",
-            "success": "You win by a trolley's length. The chippy gives you free chips for life, or at least for the week.",
+            "label": "Enter the race",
+            "key": "enter_the_drag_race",
+            "description": "Down the hill, past the chip shop, first to the roundabout.",
+            "critical_success": "You break the sound barrier outside the chip shop. You win by a mile and the lads carry you home on their shoulders.",
+            "success": "You win by a trolley's length. The chip shop gives you free chips for life, or at least for the week.",
             "mild_success": "You come second, but your trolley's the only one still in one piece.",
             "mild_failure": "The firework goes off early and you go round the roundabout eleven times.",
-            "failure": "You hit a speed bump at full thrust and fly into the canal. The ducks are judging you.",
-            "critical_failure": "You lose control at the bottom of the hill and go straight through the chippy window. Then the back wall.",
+            "failure": "You hit a speed bump at full speed and fly into the canal. The ducks are judging you.",
+            "critical_failure": "You lose control at the bottom of the hill and go straight through the chip shop window. Then the back wall.",
             "checks": {"fitness": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L", "stress": "+S"},
@@ -40,7 +37,7 @@ EVENT = {
                         ]
                     },
                     "success": "Nobody who took that hill the way you did was going to lose. Free chips, at least for the week.",
-                    "failure": "The hill had no thrust. This does. You leave the speed bump and join the canal.",
+                    "failure": "The hill had no engine. This does. You fly off the speed bump and into the canal.",
                 },
             ],
         },
@@ -74,7 +71,7 @@ EVENT = {
             "label": "Take it apart again",
             "description": "Fire extinguishers are for fires.",
             "critical_success": "You take it apart so neatly that you learn exactly how jet engines work. A college offers you a place on the spot.",
-            "success": "You dismantle it safely and put the trolley back at the shop. You feel quite responsible.",
+            "success": "You take it apart safely and put the trolley back at the shop. You feel quite responsible.",
             "mild_success": "You get it mostly apart. The firework is now in the shed. It's fine. It's probably fine.",
             "mild_failure": "A fire extinguisher goes off. You're white and foamy for the rest of the day.",
             "failure": "The firework goes off in the shed. The shed is now on the other side of the street.",
@@ -87,7 +84,7 @@ EVENT = {
         },
         {
             "label": "Add indicators and drive it",
-            "description": "Mirror, signal, ignite.",
+            "description": "Check mirror, signal, light fuse.",
             "critical_success": "You drive it so beautifully that a man from a car firm offers to buy the idea.",
             "success": "A smooth, legal-looking run to the shops and back.",
             "mild_success": "You signal left and go straight on.",

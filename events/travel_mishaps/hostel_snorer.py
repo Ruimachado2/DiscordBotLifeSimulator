@@ -10,8 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "title": "Bed Seven Is a Chainsaw",
     "description": (
-        "You are in a twelve-bed hostel dorm on a budget trip. The man in bed seven has been asleep for forty minutes and sounds like a small outboard motor.\n\n"
-        "Eleven other people are lying very still, hating him quietly. Somebody has to do something."
+        "You are in a twelve-bed hostel dorm on a cheap trip. The man in bed seven has been asleep for forty minutes and sounds like a small boat engine.\n\nEleven other people are lying very still, hating him quietly. Somebody has to do something."
     ),
     "options": [
         {
@@ -20,7 +19,7 @@ EVENT = {
             "critical_success": "He rolls over and the snoring stops completely. The whole dorm sleeps, and you wake up as a legend with a free breakfast voucher.",
             "success": "He rolls over and goes quiet. Eleven strangers silently thank you.",
             "mild_success": "The snoring drops to a gentle hum. It is good enough to sleep through.",
-            "mild_failure": "He turns over and starts again, in a higher key.",
+            "mild_failure": "He turns over and starts again, higher this time.",
             "failure": "He wakes up, thinks you are a burglar and shouts. The whole dorm is awake.",
             "critical_failure": "He wakes up and mistakes you for his ex. There is a speech. It lasts until dawn.",
             "checks": {"social": 1},

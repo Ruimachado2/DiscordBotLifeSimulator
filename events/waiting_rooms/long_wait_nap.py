@@ -4,11 +4,11 @@ EVENT = {
     "id": "wait_long_wait_nap",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Gone Over the Hour",
-    "description": "The radiator is warm, the clock is slow and the chair has moulded to your shape. Your eyelids have made a decision.",
+    "description": "The radiator is warm, the clock is slow and the chair now fits you perfectly. Your eyes want to close.",
     "options": [
         {
             "label": "Have a proper nap",
-            "description": "Just rest them.",
+            "description": "Just rest your eyes.",
             "critical_success": "You wake refreshed, cured of whatever it was and first in line.",
             "success": "A lovely nap. The nurse wakes you gently for your turn.",
             "mild_success": "A decent nap, with a crease across your face for the appointment.",
@@ -20,7 +20,7 @@ EVENT = {
         },
         {
             "label": "Stay awake with exercises",
-            "description": "Discreet ones.",
+            "description": "Small ones nobody will notice.",
             "critical_success": "Your seated leg lifts inspire a class. The doctor takes your blood pressure and gasps with joy.",
             "success": "You stay alert and your blood gets moving.",
             "mild_success": "You stay awake, mostly out of embarrassment.",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Daydream about revenge",
-            "description": "Against the clock specifically.",
+            "description": "Against the clock on the wall.",
             "critical_success": "You imagine it so vividly that the clock speeds up out of fright.",
             "success": "A satisfying little fantasy. Time passes.",
             "mild_success": "It passes some time, but not enough.",
@@ -67,7 +67,7 @@ EVENT = {
             "success": "A comfy wait and a good song. You stroll in right on time.",
             "mild_success": "Comfy, but you nearly miss your turn.",
             "mild_failure": "The receptionist can't find you and moves on.",
-            "failure": "You flatten the battery with the radio.",
+            "failure": "The radio uses up your car battery.",
             "critical_failure": "You doze off and wake with a parking ticket and no appointment.",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

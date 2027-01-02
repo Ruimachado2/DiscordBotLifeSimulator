@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Join them",
             "description": "Behind the big dryers",
-            "critical_success": "Twenty voices, one spin cycle, pure joy. You walk home feeling ten feet tall.",
+            "critical_success": "Twenty voices, one spin cycle, pure joy. You walk home feeling very proud.",
             "success": "A lovely hum among friends.",
             "mild_success": "It's nice, though one man only knows adverts.",
             "mild_failure": "You're put on low notes, which you haven't got.",
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Give up humming",
             "description": "Whistle instead. No, not that",
-            "critical_success": "You find the inner hum. It's unlicensable and it's wonderful.",
+            "critical_success": "You find the inner hum. Nobody can ever ban it, and it's wonderful.",
             "success": "You feel calm and law-abiding.",
             "mild_success": "You manage until the adverts come on.",
             "mild_failure": "You hum in your sleep and wake yourself up.",

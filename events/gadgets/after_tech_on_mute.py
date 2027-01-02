@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Hold a jumble sale",
             "description": "Let the town's attics pay.",
-            "critical_success": "A vase from the back table sells for a fortune, and there's a finder's share for you.",
+            "critical_success": "An old pot from the back table sells for a fortune, and you get a share for finding it.",
             "success": "A good turnout and a healthy tin.",
             "mild_success": "Enough for half a tile.",
             "mild_failure": "You buy most of it yourself.",

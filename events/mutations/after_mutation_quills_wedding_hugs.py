@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"flags": ["mut_quills"]},
     "title": "The Civic High Five",
-    "description": "Your high fives were the hit of that wedding. The council has heard, and would like you to **teach the mayor** a no-hug greeting before his grand reception.",
+    "description": "Everyone loved your high fives at that wedding. The council has heard, and wants you to **teach the mayor** a way to say hello without hugging, before his grand party.",
     "options": [
         {
             "label": "Coach him properly",
@@ -28,7 +28,7 @@ EVENT = {
             "mild_success": "He manages, though he keeps saying 'five'.",
             "mild_failure": "He goes in for a hug out of habit and regrets it.",
             "failure": "He misses, repeatedly, on the front page.",
-            "critical_failure": "He winds up so far that his chain of office goes through a window.",
+            "critical_failure": "He swings his arm back so far that his mayor's chain goes through a window.",
             "effects": {"money": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
@@ -41,8 +41,8 @@ EVENT = {
         },
         {
             "label": "Invent an elbow tap",
-            "description": "Something more statesmanlike",
-            "critical_success": "The Little Bracing Tap is adopted by the whole county. You're in the minutes for ever.",
+            "description": "Something more fit for a leader",
+            "critical_success": "The Little Bracing Tap is copied all over the county. It is written in the council records for ever.",
             "success": "Simple, dignified, spike-free.",
             "mild_success": "It catches on with one councillor.",
             "mild_failure": "It looks like a chicken dance.",
@@ -58,8 +58,9 @@ EVENT = {
             },
         },
         {
-            "label": "Say quills don't do civic",
-            "description": "You've had enough marquees",
+            "label": "Say people with quills don't do this",
+            "key": "say_quills_don_t_do_civic",
+            "description": "You've had enough big parties",
             "critical_success": "They respect it so much that they send you the reception buffet instead.",
             "success": "Fair enough, says the council. A quiet night in.",
             "mild_success": "They agree, but want a diagram.",

@@ -21,10 +21,10 @@ EVENT = {
         {
             "label": "Plan around the forecast",
             "description": "Trust the voice.",
-            "critical_success": "The forecast is dead right. You pick the only sunny day for a picnic, and the sky obliges so perfectly that strangers ask how you knew.",
-            "success": "You dodge the rain on Thursday by an hour and feel like a prophet with a mac.",
+            "critical_success": "The forecast is exactly right. You pick the only sunny day for a picnic, and the weather is so perfect that strangers ask how you knew.",
+            "success": "You dodge the rain on Thursday by an hour and feel like a weather wizard in a raincoat.",
             "mild_success": "The forecast is mostly right, give or take a cloud. You stay dry, just.",
-            "mild_failure": "It said sun and you wore shorts. There was a brief but bitter hail.",
+            "mild_failure": "It said sun and you wore shorts. There was a short but very cold hail.",
             "failure": "The forecast was for a different Thursday. You get soaked, with a neat umbrella unopened in your bag.",
             "critical_failure": "The forecast turned out to be for the next-but-one Thursday and a dozen other places too. You get drenched twice.",
             "checks": {"intelligence": 1},
@@ -36,7 +36,7 @@ EVENT = {
                             {"event": "time_stale_newspaper", "option": "read_the_whole_thing"}
                         ]
                     },
-                    "success": "You check it against what you remember of next week's newspaper. They agree. You feel like a prophet with a mac.",
+                    "success": "You check it against what you remember of next week's newspaper. They agree. You feel like a weather wizard in a raincoat.",
                     "failure": "The newspaper said one thing and the radio another. You trusted the radio and got soaked.",
                 },
             ],
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Switch off the radio and look out of the window",
             "description": "See for yourself.",
-            "critical_success": "The sky outside is exactly as lovely as the radio said, and you spend the day in the garden feeling gloriously unbothered.",
+            "critical_success": "The sky outside is exactly as lovely as the radio said, and you spend the day in the garden without a care.",
             "success": "You watch the clouds a while and feel a deep sense of calm. The radio stays off.",
             "mild_success": "The weather outside is vaguely the same as before. You make tea, which helps.",
             "mild_failure": "It starts to rain at once. You decide the radio was probably right about something.",
@@ -68,7 +68,7 @@ EVENT = {
         {
             "label": "Record it for later",
             "description": "In case it is useful.",
-            "critical_success": "You record a whole week of forecasts and win a modest bet at the pub on every single day of it. Your friends call you the Barometer.",
+            "critical_success": "You record a whole week of forecasts and win a small bet at the pub on every single day of it. Your friends call you the Weather Machine.",
             "success": "The recordings help you pick a good washing day and a better Saturday.",
             "mild_success": "You catch most of it and it is useful on one day, which is something.",
             "mild_failure": "The recording is mostly static and a man humming a tune. You cannot tell if it is tomorrow.",

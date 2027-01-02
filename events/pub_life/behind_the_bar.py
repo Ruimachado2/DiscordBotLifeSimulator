@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Pull pints",
             "description": "How hard can it be?",
-            "critical_success": "Perfect heads on every one. The bell ringers fill the tip jar and ring a peal in your honour.",
+            "critical_success": "Every pint is perfect. The bell ringers fill the tip jar and ring the church bells for you.",
             "success": "A brisk, tidy hour and a few tips.",
             "mild_success": "Half foam, but cheerfully served.",
             "mild_failure": "The pump wins several rounds.",

@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "It opens an inch.",
             "mild_failure": "It's stuck.",
             "failure": "The owner's hat leaves through it, and you owe him a new one.",
-            "critical_failure": "The cheese rind turns, the owner sends for the guard and you're made to pay for draught damage.",
+            "critical_failure": "The outside of the cheese goes bad, the owner calls the guard and you're made to pay for the damage from the draught.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "money_lost": {"failure": "-XS", "critical_failure": "-M"},

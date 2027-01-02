@@ -4,22 +4,19 @@ EVENT = {
     "id": "travel_coach_tour",
     "title": "The Mystery Coach Tour",
     "description": (
-        "You've booked a 'Mystery Coach Tour of Historic Gardens' with the "
-        "local over-sixties club. So far you've visited a garden centre, a "
-        "different garden centre and a car park. The tour guide, Brian, has "
-        "locked himself in the toilet.\n\n"
-        "Margaret from the back seat is quietly organising a mutiny."
+        "You've booked a 'Mystery Coach Tour of Historic Gardens' with the local over-sixties club. So far you've visited a garden centre, a different garden centre and a car park. The tour guide, Brian, has locked himself in the toilet.\n\nMargaret from the back seat is quietly planning to take over the coach."
     ),
     "stages": ["senior"],
     "options": [
         {
-            "label": "Join the mutiny",
+            "label": "Join the rebellion",
+            "key": "join_the_mutiny",
             "description": "Margaret has a plan and a flask.",
             "critical_success": "You and Margaret take over the coach and drive it to the seaside. Fish and chips for all. The best holiday of your life.",
-            "success": "The mutiny works. Brian is overthrown and the tour visits a real garden at last.",
-            "mild_success": "The mutiny gets halfway before everyone needs a nap. You see one nice hedge.",
+            "success": "The rebellion works. Brian is thrown out of power and the tour visits a real garden at last.",
+            "mild_success": "The rebellion gets halfway before everyone needs a nap. You see one nice hedge.",
             "mild_failure": "Margaret takes the credit and you're blamed for the flask.",
-            "failure": "The mutiny fails. You spend the rest of the trip in the 'naughty seat' at the front.",
+            "failure": "The rebellion fails. You spend the rest of the trip in the 'naughty seat' at the front.",
             "critical_failure": "Margaret betrays you to Brian and becomes his deputy. You're banned from the club.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
@@ -40,7 +37,7 @@ EVENT = {
             "mild_success": "You get there, though you take a few hedges with you.",
             "mild_failure": "You go round a roundabout eleven times before Margaret takes the wheel.",
             "failure": "You drive the coach into a duck pond. The ducks are furious.",
-            "critical_failure": "You take a hairpin bend at fifty miles an hour while explaining the history of the milk float.",
+            "critical_failure": "You take a very sharp bend at fifty miles an hour while explaining the history of the milk float.",
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
@@ -48,7 +45,8 @@ EVENT = {
             "deadly": "Took the wheel of a mystery coach tour with far too much confidence",
         },
         {
-            "label": "Coax Brian out of the toilet",
+            "label": "Talk Brian out of the toilet",
+            "key": "coax_brian_out_of_the_toilet",
             "description": "Kindness. And a custard cream.",
             "critical_success": "Brian comes out, weeps, and gives the best tour of his life. He invites you to his birthday.",
             "success": "Brian comes out after a chat and a biscuit. The tour gets back on track.",

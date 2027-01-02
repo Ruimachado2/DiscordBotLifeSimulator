@@ -69,12 +69,12 @@ EVENT = {
         {
             "label": "Look the other way on a few",
             "description": "They're only small.",
-            "critical_success": "You discover they're ornaments and exempt, and prove it. {dragon} is beaten by the rules and loves it.",
+            "critical_success": "You find that they're only decorations, so there is no tax, and prove it. {dragon} is beaten by the rules and loves it.",
             "success": "The man is grateful and {dragon} doesn't notice a thing.",
             "mild_success": "{dragon} notices, but decides he didn't.",
             "mild_failure": "The man points out the missed ones himself, to be helpful.",
             "failure": "{dragon} counts after you. He always counts after people.",
-            "critical_failure": "The gnomes were numbered. {dragon} fines you for your own fiddle.",
+            "critical_failure": "The gnomes were numbered. {dragon} fines you for your cheating.",
             "checks": {
                 "social": 1,
             },

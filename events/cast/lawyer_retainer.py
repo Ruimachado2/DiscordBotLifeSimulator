@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Argue your own case",
             "description": "You have also seen a diagram before.",
-            "critical_success": "Your reply is so thorough that the man frames it. {lawyer} thumps his tail on the floor in professional admiration.",
+            "critical_success": "Your reply is so careful that the man puts it in a frame. {lawyer} thumps his tail on the floor, very impressed.",
             "success": "You prove the gnome was already chipped. {lawyer} gives a short, approving wag.",
             "mild_success": "You agree to glue the gnome. {lawyer} supervises, not very closely.",
             "mild_failure": "You muddle your dates. {lawyer} puts a paw over his eyes.",
@@ -73,7 +73,7 @@ EVENT = {
         {
             "label": "Offer him a biscuit and send him home",
             "description": "He's a dog. Surely.",
-            "critical_success": "{lawyer} accepts the biscuit as a retainer, trots next door and returns with the man's signed surrender.",
+            "critical_success": "{lawyer} accepts the biscuit as his fee, trots next door and returns with a letter from the man giving up.",
             "success": "{lawyer} takes the biscuit, considers it and settles the gnome matter on his way out.",
             "mild_success": "{lawyer} takes the biscuit and stays on the step all afternoon. The man is too unsettled to knock.",
             "mild_failure": "{lawyer} accepts the biscuit but looks deeply hurt. The letter is still there.",

@@ -76,11 +76,11 @@ EVENT = {
         {
             "label": "Read by the candle",
             "description": "Like the olden days.",
-            "critical_success": "You finish a whole fat book and find a fiver being used as its bookmark.",
+            "critical_success": "You finish a whole fat book and find a five-pound note being used as its bookmark.",
             "success": "A peaceful, golden evening.",
             "mild_success": "You read the same page seven times.",
             "mild_failure": "The candle goes out at the best bit.",
-            "failure": "You singe your fringe leaning in.",
+            "failure": "You burn your fringe a bit, leaning in.",
             "critical_failure": "The book turns out to be about storms that find people.",
             "effects": {
                 "intelligence": "+S",

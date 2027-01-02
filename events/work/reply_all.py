@@ -11,10 +11,7 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "Reply All",
     "description": (
-        "You meant to send a private message to one colleague calling the new CEO "
-        "'a haunted tangerine in a gilet'. You pressed Reply All. The email went to all "
-        "4,000 staff, the board, and somehow the local radio station.\n\n"
-        "The CEO has just replied with a single word: 'Interesting.'"
+        "You meant to send a private message to one colleague calling the new CEO 'a haunted tangerine in a gilet' (a sleeveless jacket). You pressed Reply All. The email went to all 4,000 staff, the board, and somehow the local radio station.\n\nThe CEO has just replied with a single word: 'Interesting.'"
     ),
     "options": [
         {
@@ -45,12 +42,13 @@ EVENT = {
             ],
         },
         {
-            "label": "Double down",
+            "label": "Send even more",
+            "key": "double_down",
             "description": "Reply All again with a picture of a tangerine.",
             "critical_success": "The CEO laughs, changes their profile picture to a tangerine and makes you Head of Morale. The gilet is retired.",
             "success": "The whole company replies with tangerine emojis. It becomes a beloved in-joke. The CEO pretends to find it funny.",
             "mild_success": "Some colleagues find it hilarious. Others report you. It balances out, roughly.",
-            "mild_failure": "Nobody laughs. The silence on email is deafening. Someone replies 'please remove me from this list'.",
+            "mild_failure": "Nobody laughs. Nobody writes anything for ages. Then someone replies 'please remove me from this list'.",
             "failure": "The CEO books a meeting titled 'Fruit'. You're moved to the branch office on a small island.",
             "critical_failure": "You're fired by email, sent to all 4,000 staff. Someone replies 'interesting'.",
             "checks": {"social": 1, "happiness": 1},
@@ -65,7 +63,7 @@ EVENT = {
             "conduct": "honest",
             "description": "Bring flowers. Maybe a tangerine.",
             "critical_success": "The CEO is so moved by your honesty they confess they've always hated the gilet. You become firm friends.",
-            "success": "The CEO accepts your apology and admits the gilet is 'a lot'. You're forgiven, mostly.",
+            "success": "The CEO accepts your apology and admits the gilet is 'a bit much'. You're forgiven, mostly.",
             "mild_success": "The CEO accepts the apology but eats the tangerine in front of you, slowly, without blinking.",
             "mild_failure": "You stammer so much that you accidentally call the CEO 'tangerine' to their face.",
             "failure": "The CEO's assistant won't let you in. You leave the flowers by the door. They're returned with a note saying 'Interesting.'",
@@ -80,11 +78,11 @@ EVENT = {
             "description": "Not really. Just from work. For a week.",
             "critical_success": "By the time you 'come back from the dead', the company has merged and the CEO's gone. Nobody remembers the email.",
             "success": "You hide at home for a week. When you return, everyone is obsessed with a new scandal about the photocopier.",
-            "mild_success": "You lie low for a few days. It mostly blows over, but your colleagues have sent you a sympathy card.",
-            "mild_failure": "Your colleagues hold a small leaving do for you. You attend in sunglasses. They know.",
+            "mild_success": "You keep out of sight for a few days. People mostly forget, but your colleagues have sent you a sympathy card.",
+            "mild_failure": "Your colleagues hold a small leaving party for you. You attend in sunglasses. They know.",
             "failure": "Your manager visits your house with a casserole and finds you playing video games in your pyjamas.",
             "money_lost": {"critical_failure": -200},
-            "critical_failure": "HR processes your death properly. Your salary stops until you're declared alive again, which takes three forms and a notary.",
+            "critical_failure": "HR processes your death properly. Your salary stops until you're declared alive again, which takes three forms and a lawyer's stamp.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"money": "-S"},

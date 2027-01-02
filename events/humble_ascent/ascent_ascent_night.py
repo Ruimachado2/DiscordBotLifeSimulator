@@ -45,7 +45,7 @@ EVENT = {
                 },
                 {
                     "conditions": {"flags": ["ascent_showy"]},
-                    "success": "One clear note, and for once you don't make anything of it. Far off, something bleats. Some say sheep. You're one of the flock.",
+                    "success": "One clear note, and for once you don't show off about it. Far off, something bleats. Some say sheep. You're one of the flock.",
                 },
             ],
             "critical_success": "The note goes on and on. Far off, something bleats. Nobody can agree what, and nobody minds. You're one of the flock, and they give you the sock.",
@@ -91,7 +91,7 @@ EVENT = {
             "critical_success": "You tuck the sock in a little more snugly. It's the humblest thing ever done on that hill, and they take you in with tears.",
             "success": "You lay the bell down, sock and all. Both sides sigh with relief, having each been right. You're one of the flock.",
             "mild_success": "There's some muttering, then a long hum of agreement. You're one of the flock.",
-            "mild_failure": "Half of them say you bottled it. The Ascent is put off for good.",
+            "mild_failure": "Half of them say you were too scared. The Ascent is put off for good.",
             "failure": "The wind takes the sock and the bell clanks. It's all most irregular, and you're not taken in.",
             "critical_failure": "You make a fine speech about leaving it in. A fine speech. They're appalled.",
         },

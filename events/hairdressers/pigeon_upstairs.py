@@ -17,11 +17,11 @@ EVENT = {
         "in_days": 1,
     },
     "title": "The Upstairs Tenant",
-    "description": "You have not had the heart to take the tall hairdo down, and the pigeon that moved into it has not had the heart to leave. It has brought twigs.",
+    "description": "You haven't wanted to take the tall hairdo down, and the pigeon that moved into it hasn't wanted to leave. It has brought twigs.",
     "options": [
         {
             "label": "Coax it out with seed",
-            "description": "A gentle eviction.",
+            "description": "A gentle way to move it out.",
             "critical_success": "It steps out, bows and leaves you a small shiny button as rent.",
             "success": "It follows the seed out and takes its twigs with it.",
             "mild_success": "It comes out for the seed, eats it and goes back in. You take the hair down round it.",

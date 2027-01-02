@@ -116,7 +116,7 @@ EVENT = {
                     "failure": "'Again?' says your dad, and drills a hole of his own. Then another. Fourteen holes.",
                 },
             ],
-            "description": "Every family has someone who owns a stud finder.",
+            "description": "Every family has someone with all the right tools.",
             "critical_success": "Your dad arrives, puts the shelf up in four minutes, fixes your door and leaves you a casserole. You love your dad.",
             "success": "Your dad comes round, sighs once, and puts the shelf up perfectly. He doesn't even make a joke about it.",
             "mild_success": "Your dad puts it up, but tells the story at every family dinner for the next year.",

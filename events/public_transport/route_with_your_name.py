@@ -51,7 +51,7 @@ EVENT = {
             "description": "Past a bakery, at least.",
             "critical_success": "They redraw it to pass two bakeries and a bench with a view. The town calls you a visionary.",
             "success": "They add a stop outside the bakery. The baker sends round a bag of rolls.",
-            "mild_success": "They add a stop near the bakery, on the wrong side of a dual carriageway.",
+            "mild_success": "They add a stop near the bakery, on the wrong side of a very busy road.",
             "mild_failure": "They agree to consider it at the next meeting, which is in nine years.",
             "failure": "They add twelve stops and every passenger blames you by name, which is easy, as it's on the bus.",
             "critical_failure": "The route is cancelled. A small crowd with shopping trolleys would like to discuss it.",

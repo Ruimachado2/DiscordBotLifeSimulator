@@ -55,11 +55,11 @@ EVENT = {
         {
             "label": "Challenge Gary, properly",
             "description": "Settle it with darts.",
-            "critical_success": "Double top, first throw. The committee stands and the pot is yours.",
+            "critical_success": "You hit the winning number with your first throw. The committee stands up and the prize money is yours.",
             "success": "You win fair and square, and Gary shakes your hand.",
             "mild_success": "A close one that you only just take. Gary's delighted anyway, and so is everybody.",
             "mild_failure": "You lose narrowly and Gary mentions your elbows.",
-            "failure": "You lose without troubling the board and buy the round.",
+            "failure": "You lose without even hitting the board, and buy everyone a drink.",
             "critical_failure": "Your dart goes through the committee chairman's cardigan. You're paying for a new one.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},

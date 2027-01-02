@@ -13,7 +13,7 @@ EVENT = {
             "success": "It tastes of being tucked in while it rains. {vendor} is very pleased with your notes.",
             "mild_success": "It tastes of something nice you can't place. {vendor} says that's half the job.",
             "mild_failure": "It tastes of forgetting your PE kit. You tell him, a bit too honestly.",
-            "failure": "It tastes of a long wait at a bus stop, and you're sour with {vendor} all evening.",
+            "failure": "It tastes of a long wait at a bus stop, and you're cross with {vendor} all evening.",
             "critical_failure": "It tastes of your worst haircut. You spit it out on his counter.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},

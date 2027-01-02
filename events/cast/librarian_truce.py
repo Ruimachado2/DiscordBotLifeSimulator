@@ -22,11 +22,11 @@ EVENT = {
         {
             "label": "Take tea with her",
             "description": "Quietly. No slurping.",
-            "critical_success": "You sit in perfect, companionable silence for an hour. {librarian} says it's the best conversation she has had since 1994.",
+            "critical_success": "You sit together in perfect, friendly silence for an hour. {librarian} says it's the best conversation she has had since 1994.",
             "success": "The tea is good and the silence is better. {librarian} writes your name down in pencil, which is an honour.",
             "mild_success": "You only rattle your cup twice. {librarian} lets the second one go.",
             "mild_failure": "You dunk a biscuit and lose half of it. {librarian} watches it sink without comment.",
-            "failure": "You talk the whole way through. {librarian} puts the cosy on the pot and on the afternoon.",
+            "failure": "You talk the whole way through. {librarian} covers the teapot and ends the afternoon.",
             "critical_failure": "You spill your tea on a returned book. {librarian} is silent for so long that you start to apologise to the walls.",
             "text_variants": [
                 {
@@ -59,7 +59,7 @@ EVENT = {
             "label": "Offer to volunteer instead",
             "description": "A truce with shelving in it.",
             "critical_success": "You shelve an entire trolley without a single squeak. {librarian} gives you your own date stamp to hold, briefly.",
-            "success": "You're a natural with the returns. {librarian} nods, which for her is a parade.",
+            "success": "You're a natural with the returned books. {librarian} nods, which for her is huge praise.",
             "mild_success": "You file most things in roughly the right place. She follows behind, silently.",
             "mild_failure": "The trolley has a squeaky wheel. It is somehow your fault.",
             "failure": "You shelve the atlases under gardening. {librarian} closes her eyes.",

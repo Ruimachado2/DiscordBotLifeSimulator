@@ -48,7 +48,7 @@ EVENT = {
             "critical_success": "Your careful talk on tides has the lads taking notes. You're made honorary water warden.",
             "success": "A sensible demonstration. Everyone stays dry.",
             "mild_success": "They listen until the chip van arrives.",
-            "mild_failure": "A gull heckles throughout.",
+            "mild_failure": "A gull shouts at you the whole time.",
             "failure": "You slip off the step mid-warning.",
             "critical_failure": "You go in again, in front of the harbourmaster and a school outing.",
             "effects": {"fitness": "+S", "social": "+S"},

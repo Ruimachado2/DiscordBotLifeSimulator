@@ -50,11 +50,11 @@ EVENT = {
         {
             "label": "Take the hoover along",
             "description": "He was in the cupboard. He'd missed it all.",
-            "critical_success": "He takes off like a spaniel. You're nearly flying. Every appliance on the road turns round and cheers him.",
+            "critical_success": "He races off like an excited dog. You're nearly flying. Every appliance on the road turns round and cheers him.",
             "success": "He's got a nose for it. He strains at the hose the whole way, with his little light on.",
             "mild_success": "You pull him along by the hose. He cheers up when there's gravel.",
             "mild_failure": "He gets as far as his cord will go. You have to go back and unplug him, and then carry him.",
-            "failure": "The hoover's hurt that nobody woke him, and drags his flex the entire way. He'll be telling the others.",
+            "failure": "The hoover's hurt that nobody woke him, and drags his cable the entire way. He'll be telling the others.",
             "critical_failure": "The hoover goes ahead of you, eating the trail. All of it. By the time you find them he's too full to speak, and he tells them it was your idea.",
             "checks": {
                 "social": 1,
@@ -80,7 +80,7 @@ EVENT = {
         },
         {
             "label": "Flag down a lift",
-            "description": "'Follow those white goods.'",
+            "description": "'Follow those fridges.'",
             "critical_success": "You get a lift on a milk float. It says that it was going anyway. You don't think it was the driver who spoke.",
             "success": "A bus driver says that he'd follow a fridge to the end of the line. He does, too.",
             "mild_success": "A lady in a small car takes you most of the way. Her radio keeps sighing.",
@@ -105,7 +105,7 @@ EVENT = {
             "success": "You come over the last rise, and there they are below you, all the way down the road.",
             "mild_success": "You come out through a hedge, with a good part of the hedge.",
             "mild_failure": "It's shorter. It's also mostly uphill, both ways.",
-            "failure": "The mud takes whatever was on your left foot. You leave the other one behind on principle.",
+            "failure": "The mud takes your left shoe. You decide to leave the right one behind too.",
             "critical_failure": "There's a bull. The bull's following something else, though, and it's a tractor, and it's leaving. You all go together.",
             "checks": {
                 "fitness": 1,

@@ -6,10 +6,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "One Star for the Roundabout",
     "description": (
-        "Stuck in traffic, you left a review of the town's big roundabout. One star. 'Too many "
-        "exits, no clear leader, would not circle again.'\n\n"
-        "It has been liked forty thousand times. The roundabout's page has a new owner, a very "
-        "serious man from the council, who has replied: 'We are looking into it.'"
+        "Stuck in traffic, you left a review of the town's big roundabout. One star. 'Too many exits, no clear leader, would not go round again.'\n\nIt has been liked forty thousand times. The roundabout's page has a new owner, a very serious man from the council, who has replied: 'We are looking into it.'"
     ),
     "options": [
         {
@@ -30,7 +27,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "admin_accidental_mayor"}]},
-                    "success": "He finds out you've held office in Little Puddlecombe, population 38. He takes your notes very seriously and adds a sign.",
+                    "success": "He finds out you've been the mayor of Little Puddlecombe, population 38. He takes your notes very seriously and adds a sign.",
                     "failure": "He's heard about your mayoralty. 'Run your own roundabouts,' he says, on film. Puddlecombe hasn't got one.",
                 }
             ],
@@ -52,7 +49,7 @@ EVENT = {
             "success": "It's gone before lunch and by the evening nobody remembers. You do feel a bit guilty about the roundabout.",
             "mild_success": "It's deleted, but screenshots live on. You get a few days of slightly worried glances.",
             "mild_failure": "Deleting it makes people suspicious. 'What are they hiding?' asks a forum of retired drivers.",
-            "failure": "Your deleted review is quoted in the paper and the roundabout's fans accuse you of cowardice.",
+            "failure": "Your deleted review is printed in the paper and the roundabout's fans call you a coward.",
             "critical_failure": "The roundabout page announces 'Review Withdrawn In Shame' and pins it. It has more likes than your review did.",
             "checks": {"stress": -1},
             "difficulty": "easy",
@@ -60,14 +57,15 @@ EVENT = {
             "failure_effects": {"happiness": "-S", "social": "-XS"},
         },
         {
-            "label": "Cash in on the fame",
+            "label": "Make money from the fame",
+            "key": "cash_in_on_the_fame",
             "description": "Forty thousand likes could be worth something.",
             "critical_success": "A sat-nav company pays you to be their voice for 'tricky junctions'. You are very sarcastic and the public loves it.",
             "success": "A local radio show pays you to rate roundabouts live on air each week. It is oddly lucrative.",
             "mild_success": "A garage offers you a little money to mention them in a video. You mention them. It's fine.",
             "mild_failure": "You pitch a roundabout calendar and the printer wants payment up front. You buy twelve photos and one pen.",
             "failure": "A sponsorship deal falls through because you called a sponsor's roundabout 'smug'. It was.",
-            "critical_failure": "You sell the rights to your review to a firm who promptly use it to advertise a rival roundabout. You owe them for the lawyers.",
+            "critical_failure": "You sell the rights to your review to a company that quickly uses it to advertise a rival roundabout. You also owe them money for lawyers.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M"},
             "failure_effects": {"money": "-S"},

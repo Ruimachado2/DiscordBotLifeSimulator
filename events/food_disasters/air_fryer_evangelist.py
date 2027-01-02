@@ -4,7 +4,7 @@ EVENT = {
     "id": "food_air_fryer_evangelist",
     "conditions": {"flags": ["has_job"]},
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The Air Fryer Evangelist",
+    "title": "The Air Fryer Fan",
     "description": (
         "Someone at work has bought an air fryer, and has found a new "
         "purpose in life. Today they've brought you a plate of air-fried "
@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Buy an air fryer to join in",
-            "description": "If you can't beat them, join the cult.",
+            "description": "If you can't beat them, join the air fryer fan club.",
             "critical_success": "Your first air-fried dinner is the best you've had all year. You are, for a moment, a believer.",
             "success": "The fryer is great. Your pizza is crisp, the toast is crisp and you feel oddly smug.",
             "mild_success": "It works fine. It also takes up half the worktop. You wonder where the toaster went.",

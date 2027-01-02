@@ -24,12 +24,12 @@ EVENT = {
         "adult",
     ],
     "title": "Podcast Peace Talks",
-    "description": "Your attempt to **take over your cousin's podcast** ended in a falling out. Now your cousin has sent an invitation, written on a flap of cardboard, to 'Episode Two: The Reckoning'.",
+    "description": "Your attempt to **take over your cousin's podcast** ended in an argument. Now your cousin has sent an invitation, written on a flap of cardboard, to 'Episode Two: The Reckoning'.",
     "options": [
         {
             "label": "Say sorry on air",
-            "description": "Eat some humble pie.",
-            "critical_success": "Your apology is so sweet that you both sniff into the microphone. It is the best episode yet.",
+            "description": "Say you were wrong.",
+            "critical_success": "Your apology is so sweet that you both cry a little into the microphone. It is the best episode yet.",
             "success": "Your cousin accepts, plays a little jingle and all is well.",
             "mild_success": "Your cousin accepts, but edits in a sad trombone.",
             "mild_failure": "Your cousin asks you to say it again, with more feeling, nine times.",
@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Start a rival podcast",
-            "description": "Two can play.",
+            "description": "If they can do it, so can you.",
             "critical_success": "Your show is a hit and your cousin asks to be a guest, very politely.",
             "success": "You find your voice and a handful of loyal listeners.",
             "mild_success": "Your one listener is your cousin, taking notes.",

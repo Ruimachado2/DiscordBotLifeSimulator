@@ -22,13 +22,13 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "Plant Awareness Training",
-    "description": "After **your heroic plant rescue went wrong**, a course has been arranged in your honour. An envelope from Facilities invites you to a Saturday session: 'Leave It: Greenery in an Emergency'.",
+    "description": "After **your heroic plant rescue went wrong**, a course has been arranged in your honour. An envelope from Facilities invites you to a Saturday session: 'Leave It: Plants in an Emergency'.",
     "options": [
         {
             "label": "Go and take notes",
             "description": "Learn to walk away from a fern.",
             "critical_success": "You pass with such distinction that they pay you to speak at the next one.",
-            "success": "You walk past six ferns without a flicker.",
+            "success": "You walk past six ferns without stopping once.",
             "mild_success": "You pass, though you glance back at a spider plant.",
             "mild_failure": "You fail the written part on cacti.",
             "failure": "You rescue the demonstration plant.",

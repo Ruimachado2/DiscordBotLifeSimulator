@@ -17,8 +17,8 @@ EVENT = {
         {
             "label": "Hoover everything, fast",
             "description": "Including yourself.",
-            "critical_success": "The place is spotless and you look sleek and glossy. The insurance man says it's the cleanest home he's seen and knocks money off your premium.",
-            "success": "The place is clean. The hoover has given its life, but the place is clean.",
+            "critical_success": "The place is spotless and you look sleek and glossy. The insurance man says it's the cleanest home he's seen and makes your insurance cheaper.",
+            "success": "The place is clean. The hoover is broken for ever, but the place is clean.",
             "mild_success": "You get most of it. The insurance man sneezes twice but doesn't say anything.",
             "mild_failure": "The hoover clogs and explodes into a cloud of fur just as the doorbell rings.",
             "failure": "You hoover too close and the hoover takes a chunk of your tail. Ouch.",
@@ -31,13 +31,13 @@ EVENT = {
         },
         {
             "label": "Knit the fur into a jumper",
-            "description": "Waste not, want not.",
+            "description": "Don't waste good fur.",
             "critical_success": "The jumper is so soft that you sell the pattern. Your 'Wolf Wool' range becomes very popular with the posh shops.",
             "success": "You make a beautiful, warm jumper. And a scarf. And some mittens.",
             "mild_success": "The jumper is lovely, but it smells a bit like a wet dog when it rains.",
             "mild_failure": "You knit a lopsided thing that might be a hat. You wear it anyway.",
             "failure": "The jumper sheds. Fur, from a jumper made of fur. You're back where you started.",
-            "critical_failure": "The insurance man arrives to find you sitting in a mountain of your own fur, knitting. He cancels your cover on the spot.",
+            "critical_failure": "The insurance man arrives to find you sitting in a mountain of your own fur, knitting. He cancels your insurance on the spot.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_show_rosette"]},
@@ -63,13 +63,13 @@ EVENT = {
         },
         {
             "label": "Hide on the roof until he's gone",
-            "description": "He can inspect the house. You'll inspect the guttering.",
+            "description": "He can inspect the house. You'll inspect the gutters.",
             "critical_success": "From the roof you watch the inspection go fine. You also find twenty quid in the gutter.",
-            "success": "The inspection goes smoothly without you. You come down when the coast is clear.",
+            "success": "The inspection goes smoothly without you. You come down when it is safe.",
             "mild_success": "It goes fine, but he notes 'unusual noises from roof'.",
             "mild_failure": "A strong gust blows a big clump of your fur onto his car. He looks up. You duck.",
             "failure": "You slip off the roof into the wheelie bin. He finds you there.",
-            "critical_failure": "You slip, slide down the roof and land on his car, shedding all over it. He's allergic. He sues.",
+            "critical_failure": "You slip, slide down the roof and land on his car, shedding all over it. He's allergic. He takes you to court.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-L"},

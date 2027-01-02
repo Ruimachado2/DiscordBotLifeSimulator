@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Buy the tallest one",
-            "description": "If you're going to, you're going to.",
+            "description": "If you're going to do it, do it properly.",
             "critical_success": "He picks it out specially. It fits as if it's been waiting for you.",
             "success": "It's magnificent. You have to duck for doorways.",
             "mild_success": "It's a bit big, but it's yours and it's tall.",
@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Try one on and run",
             "description": "He can't run with that lot.",
-            "critical_success": "You're off like a whippet. He shouts that it suits you.",
+            "critical_success": "You're off like a racing dog. He shouts that it suits you.",
             "success": "You make it round the corner with the hat still on.",
             "mild_success": "You get away, hat on, puffing horribly.",
             "mild_failure": "The hat catches on a branch and stays there. He collects it without comment.",
@@ -48,7 +48,7 @@ EVENT = {
             "success": "He tips his hat and moves on.",
             "mild_success": "He asks twice more, then moves on.",
             "mild_failure": "He leaves a leaflet, and another, and a third.",
-            "failure": "He follows you to the shops, explaining brims.",
+            "failure": "He follows you to the shops, talking about hat brims.",
             "critical_failure": "He's so hurt that he stands at your gate sighing until dark.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},

@@ -20,7 +20,7 @@ EVENT = {
             "critical_failure": "Pib turns {hench}'s shoes to jelly, and {hench} blames you.",
             "failure": "Your speech comes out in Pib's voice. {hench} thinks you're mocking them.",
             "mild_failure": "You back them so weakly that they ask for it in writing.",
-            "mild_success": "{hench} takes the point, and most of the mischief.",
+            "mild_success": "{hench} agrees, and does most of the mischief.",
             "success": "{hench} glows with pride. Pib sulks in the airing cupboard.",
             "critical_success": "{hench} is so touched that they promise to take a custard pie for you, any time.",
             "checks": {

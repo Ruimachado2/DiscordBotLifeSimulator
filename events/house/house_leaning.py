@@ -20,8 +20,8 @@ EVENT = {
         {
             "label": "Have it surveyed",
             "description": "Find out the worst.",
-            "critical_success": "Not only is it fine, the lean makes it a listed curiosity.",
-            "success": "Nothing structural: old houses slouch.",
+            "critical_success": "Not only is it fine, the lean makes it a protected local wonder.",
+            "success": "Nothing serious: old houses lean a bit.",
             "mild_success": "It's settling. He charges you to say it will stop.",
             "mild_failure": "He says 'keep an eye on it' and bills you for the eye.",
             "failure": "The report is forty pages and every one says 'oh dear'.",
@@ -42,7 +42,7 @@ EVENT = {
             "success": "A sturdy job. The marble stays put.",
             "mild_success": "It stops leaning. You climb out of a window for a week.",
             "mild_failure": "It holds, but you can't open the front door.",
-            "failure": "The timber bows, creaks and gives up.",
+            "failure": "The timber bends, creaks and gives up.",
             "critical_failure": "You prop up the wrong side. The house takes this as permission, leans all the way over and sits down on you.",
             "effects": {
                 "fitness": "+S",
@@ -64,7 +64,7 @@ EVENT = {
         },
         {
             "label": "Saw the table legs to match",
-            "description": "Adapt.",
+            "description": "Get used to it.",
             "critical_success": "Visitors love it. You start charging for the tour.",
             "success": "Perfectly level. You barely notice any more.",
             "mild_success": "Level enough, if you sit on the uphill side.",

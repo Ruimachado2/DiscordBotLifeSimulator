@@ -23,7 +23,7 @@ EVENT = {
             "label": "Walk at the back",
             "description": "Carry the bucket",
             "critical_success": "You walk so humbly that Bartholomew waits for you. All is forgiven, and you feel marvellous.",
-            "success": "A long, slow, oddly soothing walk. He lets the matter drop.",
+            "success": "A long, slow, oddly relaxing walk. He stops being cross.",
             "mild_success": "He forgives you a little, somewhere near the chemist.",
             "mild_failure": "The bucket is heavier than it looks.",
             "failure": "You step on a robe and thirty people stop.",

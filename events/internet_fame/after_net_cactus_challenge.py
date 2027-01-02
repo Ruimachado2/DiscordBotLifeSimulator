@@ -25,7 +25,7 @@ EVENT = {
     "options": [
         {
             "label": "Help run the queue",
-            "description": "Make amends, one customer at a time",
+            "description": "Put it right, one customer at a time",
             "critical_success": "You talk the whole queue into buying geraniums. The manager is so grateful that he pays you.",
             "success": "You send half of them home with something soft.",
             "mild_success": "You manage the queue, mostly by standing in front of it.",
@@ -42,7 +42,7 @@ EVENT = {
             "label": "Film a new video",
             "description": "Try again, with a better script",
             "critical_success": "It's funny, kind and everywhere. The craze dies overnight and a sponsor pays you.",
-            "success": "This one lands. People put their cacti down.",
+            "success": "This one works. People put their cacti down.",
             "mild_success": "It helps a bit, mainly with people over sixty.",
             "mild_failure": "Nobody gets past the first three seconds.",
             "failure": "Someone adds a cactus to your face again.",
@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Go quiet online",
-            "description": "It will blow over",
+            "description": "It will soon be forgotten",
             "critical_success": "A week away from screens does you wonders. When you look back, it's all about hats.",
             "success": "You sleep well and nobody misses the drama.",
             "mild_success": "Peaceful, though you keep checking.",

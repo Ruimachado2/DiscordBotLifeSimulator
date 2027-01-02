@@ -35,7 +35,8 @@ EVENT = {
             "money_lost": {"failure": "-XS"},
         },
         {
-            "label": "Write a strong letter",
+            "label": "Write an angry letter",
+            "key": "write_a_strong_letter",
             "description": "Somebody should pay for this.",
             "critical_success": "The centre replies with an apology, vouchers and a generous cheque.",
             "success": "They send a modest sum for a new scarf.",

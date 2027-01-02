@@ -12,7 +12,8 @@ EVENT = {
     "description": "The bandstand is free on Sunday. {partner} wonders aloud whether you'd marry them all over again.",
     "options": [
         {
-            "label": "Throw a proper do",
+            "label": "Throw a proper party",
+            "key": "throw_a_proper_do",
             "description": "Vows, cake, a small brass band.",
             "critical_success": "The whole town turns out and the band refuses to stop. It beats the first one.",
             "standing": {
@@ -20,7 +21,7 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
-            "success": "A beautiful day, and {partner} glows.",
+            "success": "A beautiful day, and {partner} looks so happy.",
             "mild_success": "A nice day, mostly dry.",
             "mild_failure": "The band only knows one tune.",
             "failure": "It pours, and half the chairs blow away.",

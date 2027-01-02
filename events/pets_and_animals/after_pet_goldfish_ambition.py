@@ -24,7 +24,7 @@ EVENT = {
             "label": "Take it up a hill",
             "description": "The nearest thing to a mountain",
             "critical_success": "From the top the tortoise sheds a tear. A walker is so moved that he pays for your lunch and your bus home.",
-            "success": "A grand view. One very contented tortoise.",
+            "success": "A great view. One very happy tortoise.",
             "mild_success": "It's foggy, but the tortoise says it can tell.",
             "mild_failure": "The tortoise insists on walking. You're there till dark.",
             "failure": "You climb the wrong hill and it knows.",

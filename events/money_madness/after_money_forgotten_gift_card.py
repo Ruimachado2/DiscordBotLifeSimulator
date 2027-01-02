@@ -25,7 +25,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Regift Returns",
-    "description": "Giving your friend that old gift card went down **very badly indeed**. A few days on, the silence between you is loud enough to hear.",
+    "description": "Giving your friend that old gift card went down **very badly indeed**. A few days have passed, and they still haven't said a word to you.",
     "options": [
         {
             "label": "Say sorry with a proper present",
@@ -63,7 +63,7 @@ EVENT = {
         },
         {
             "label": "Give them space",
-            "description": "It will blow over. Probably.",
+            "description": "It will all be forgotten soon. Probably.",
             "critical_success": "A week of quiet does wonders, and they turn up with chips as if nothing happened.",
             "success": "They text you a picture of a dog. Peace.",
             "mild_success": "They nod at you in the street. Progress.",

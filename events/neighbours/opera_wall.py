@@ -24,13 +24,13 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You give them the key change from karaoke night. The neighbour falls silent, then starts writing you parts.",
-                    "failure": "You give them the karaoke ballad. They give it back, better.",
+                    "success": "You give them the big high ending from karaoke night. The neighbour falls silent, then starts writing songs for you.",
+                    "failure": "You give them your slow karaoke song. They sing it back, better.",
                 }
             ],
-            "description": "A duet through the plaster.",
+            "description": "Sing together through the wall.",
             "critical_success": "Your voices blend perfectly. Someone records it through the window and you both end up on the radio.",
-            "success": "You harmonise. The neighbour is thrilled and starts writing parts for you. Your nights are tuneful now.",
+            "success": "You sing in tune together. The neighbour is thrilled and starts writing songs for you. Your nights are tuneful now.",
             "mild_success": "You sing back. It's not great, but the neighbour is happy to have an audience.",
             "mild_failure": "You hit a note so wrong that the opera stops. There's a long, hurt silence.",
             "failure": "You sing back and the neighbour starts singing about you. It's not flattering.",
@@ -46,7 +46,7 @@ EVENT = {
             "critical_success": "One bang and the singing stops for good. A note under the door says 'Sorry! Free concert tickets inside.'",
             "success": "The singing gets quieter. Much quieter. It's now a soft, gentle lullaby, which helps you sleep.",
             "mild_success": "The neighbour takes your bangs as percussion. It's now a duet with drums.",
-            "mild_failure": "The bang knocks your own shelf down. The opera continues, in triumph.",
+            "mild_failure": "The bang knocks your own shelf down. The opera carries on, sounding very pleased.",
             "failure": "You punch a hole in the wall. You can see the neighbour now. They wave and keep singing.",
             "critical_failure": "The wall comes down. You pay for a new one, and until then you share a room with an opera singer.",
             "checks": {"fitness": 1, "stress": -1},
@@ -58,8 +58,8 @@ EVENT = {
         {
             "label": "Buy earplugs",
             "description": "The sensible option.",
-            "critical_success": "The earplugs are so good you sleep like a log. You also stop hearing your alarm, but that's tomorrow's problem.",
-            "success": "Silence at last. Sweet, padded silence.",
+            "critical_success": "The earplugs are so good you sleep very deeply. You also stop hearing your alarm, but that's tomorrow's problem.",
+            "success": "Silence at last. Sweet, soft silence.",
             "mild_success": "The earplugs block most of it. You now dream about a sausage that lost its way.",
             "mild_failure": "The earplugs block everything except the opera. Somehow.",
             "failure": "The earplugs get stuck. A doctor removes them while humming the sausage song.",

@@ -4,11 +4,12 @@ EVENT = {
     "id": "college_one_radiator",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
-    "title": "The One Working Radiator",
-    "description": "The flat has five radiators and one of them works. It is in the hall. It is freezing. Your flatmates have already begun to form camps around it.",
+    "title": "The Only Working Radiator",
+    "description": "The flat has five radiators and only one works. It is in the hall. It is freezing. Your flatmates have already started to split into teams around it.",
     "options": [
         {
-            "label": "Draw up a rota",
+            "label": "Make a turns list",
+            "key": "draw_up_a_rota",
             "description": "Fair turns for all.",
             "critical_success": "The rota is so fair that it's framed, and the flat stays friends for life.",
             "success": "Everybody keeps to it.",
@@ -23,7 +24,7 @@ EVENT = {
             "label": "Ring the landlord",
             "description": "It's his radiator.",
             "critical_success": "The landlord turns up with a new boiler, a cake and a month off the rent.",
-            "success": "A man comes and bleeds them all. Heat!",
+            "success": "A man comes and lets the trapped air out of them all. Heat!",
             "mild_success": "He says he'll send someone.",
             "mild_failure": "He says to put on a jumper.",
             "failure": "He charges you for the call-out.",
@@ -35,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Move your whole bed there",
-            "description": "Possession is nine tenths.",
+            "description": "If you're on it, it's yours.",
             "critical_success": "You're so snug that people bring you tea just to sit on the end.",
             "success": "You have the warmest week of your life.",
             "mild_success": "You get one warm night.",

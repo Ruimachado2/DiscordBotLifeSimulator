@@ -56,7 +56,7 @@ EVENT = {
             "mild_success": "They mostly want to look.",
             "mild_failure": "They pay in buttons from their own planet. Nice buttons.",
             "failure": "They want refunds on a souvenir that was a pebble.",
-            "critical_failure": "The council asks to see your pedlar's licence.",
+            "critical_failure": "The council asks to see your permit to sell things in the street.",
             "money_gained": {"critical_success": "+L", "success": "+M"},
             "money_lost": {
                 "critical_failure": "-S",

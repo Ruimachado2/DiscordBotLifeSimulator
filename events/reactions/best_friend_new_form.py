@@ -35,8 +35,8 @@ EVENT = {
         {
             "label": "Ask them to calm down",
             "description": "It's been a day.",
-            "critical_failure": "They calm down at the top of their voice.",
-            "failure": "They're crushed, loudly.",
+            "critical_failure": "'I AM CALM,' they shout.",
+            "failure": "They're very hurt, and very loud about it.",
             "mild_failure": "They whisper the questions instead.",
             "mild_success": "They put the banner away.",
             "success": "They make tea and just sit with you.",

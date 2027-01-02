@@ -30,7 +30,7 @@ EVENT = {
             "label": "Draw straws again",
             "description": "The old ways are best.",
             "critical_success": "The winner is so touched by the fairness that they cut the slice in three.",
-            "success": "A clean draw and a gracious loser. You are a legend of justice.",
+            "success": "A fair draw and a good loser. You are a hero of justice.",
             "mild_success": "It works, though the loser wants to inspect the straws.",
             "mild_failure": "You've run out of straws and use spaghetti, which snaps. It's all very unclear.",
             "failure": "Both pull a short one. Nobody can explain it.",
@@ -41,8 +41,8 @@ EVENT = {
         {
             "label": "Judge it on merit",
             "description": "Hear both cases.",
-            "critical_success": "Your ruling is so wise that both of them thank you and buy you a whole cake.",
-            "success": "Both accept your verdict. It's a proud moment.",
+            "critical_success": "Your decision is so wise that both of them thank you and buy you a whole cake.",
+            "success": "Both accept your decision. It's a proud moment.",
             "mild_success": "One accepts it cheerfully and the other accepts it eventually.",
             "mild_failure": "Each case is so moving that you can't choose, and the cake goes stale.",
             "failure": "The loser says you were always biased, and lists dates.",
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Eat the slice yourself",
-            "description": "The judge's fee.",
+            "description": "The judge's payment.",
             "critical_success": "It is the finest slice of your life and they admit they'd have done the same.",
             "success": "You eat it calmly. The argument is over, which was the job.",
             "mild_success": "You get most of it down before they grab the plate.",

@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Race it properly this time",
-            "description": "No dead heats.",
+            "description": "No ties this time.",
             "critical_success": "You win by a length. The goose shakes your hand with its whole wing and never mentions it again.",
             "success": "You win by a clear beak. It accepts it, which is all you ever wanted.",
             "mild_success": "You win by so little that you both look at the lifeguard, who looks at the ceiling.",

@@ -36,7 +36,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "Deny everything.",
             "critical_success": "They're so astonished that they write to a hair journal about you. You get a mention.",
-            "success": "They squint, shrug and accept a miracle.",
+            "success": "They look very closely, shrug and decide it's a miracle.",
             "mild_success": "They don't believe you, but choose to.",
             "mild_failure": "They point out the other salon's sticker on your collar.",
             "failure": "They can name the person who cut it from the angle alone.",
@@ -52,7 +52,7 @@ EVENT = {
                             {"event": "hair_hat_weather", "option": "show_it_off", "outcome": "win"}
                         ]
                     },
-                    "success": "You've talked a stranger haircut than this into being a style. They accept it.",
+                    "success": "You've made people believe an even stranger haircut was a style. They accept it.",
                     "failure": "'That's what you said about the last one,' they reply.",
                 },
             ],

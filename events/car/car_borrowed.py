@@ -28,7 +28,7 @@ EVENT = {
         ],
     },
     "title": "Who's Had the Car?",
-    "description": "The car is parked at an angle nobody sober could invent. The seat is pushed right back. {child} says they have never heard of cars.",
+    "description": "The car is parked at a very strange angle. The seat is pushed right back. {child} says they have never heard of cars.",
     "options": [
         {
             "label": "Have a calm word",
@@ -53,8 +53,8 @@ EVENT = {
         {
             "label": "Hide the keys",
             "description": "In the freezer.",
-            "critical_success": "So foolproof they buy a bus pass and thank you for the independence.",
-            "success": "Foolproof. The car stays exactly where you left it.",
+            "critical_success": "This works so well that they buy a bus pass and thank you for helping them be independent.",
+            "success": "It works perfectly. The car stays exactly where you left it.",
             "mild_success": "The car stays put, and so does the sulking.",
             "mild_failure": "They can't find the keys. Neither can you, until Sunday.",
             "failure": "They find them in under a minute. It's the first place they looked.",

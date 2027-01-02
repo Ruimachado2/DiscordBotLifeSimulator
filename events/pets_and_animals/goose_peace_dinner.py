@@ -9,7 +9,7 @@ EVENT = {
     "id": "pet_goose_peace_dinner",
     "faction": "geese",
     "title": "Dinner With the Enemy",
-    "description": "An invitation arrives, written in mud on a paper plate. The goose from the bread roll business, the one you settled things with over a peace loaf, would like you to dine at the park. Dress code: smart. Bring bread. There will be speeches.",
+    "description": "An invitation arrives, written in mud on a paper plate. The goose from the bread roll business, the one you made peace with over a loaf of bread, would like you to dine at the park. Dress code: smart. Bring bread. There will be speeches.",
     "once": True,
     "after": {
         "event": "pet_goose_vendetta",
@@ -57,7 +57,7 @@ EVENT = {
         },
         {
             "label": "Sit quietly and eat grass",
-            "description": "When in Rome.",
+            "description": "Do what the others do.",
             "critical_success": "Your grass-eating is so dignified that you're offered a seat on the pond committee.",
             "success": "You nibble politely. Your goose looks proud to have brought you.",
             "mild_success": "You manage one blade. It's noted, and appreciated.",
@@ -74,12 +74,12 @@ EVENT = {
         },
         {
             "label": "Send your apologies",
-            "description": "It's a paper plate. How binding can it be?",
+            "description": "It's a paper plate. Do you really have to go?",
             "critical_success": "The geese understand entirely and deliver you a doggy bag, or goose bag, at the door.",
             "success": "They take it well. A single feather comes through the letterbox, which is polite.",
             "mild_success": "They're a little put out, but the peace holds.",
             "mild_failure": "Somebody honks at your window at five the next morning.",
-            "failure": "The geese take it as a snub and leave something on your step.",
+            "failure": "The geese are insulted and leave something on your step.",
             "critical_failure": "They hold the dinner in your front garden instead.",
             "checks": {
                 "intelligence": 1,

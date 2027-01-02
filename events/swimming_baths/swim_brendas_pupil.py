@@ -20,7 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Treat her like anyone else",
-            "description": "No leavers. No favourites.",
+            "description": "Nobody leaves. No favourites.",
             "critical_success": "You correct her Jolly Frog. The pool holds its breath. She does it again, properly, and beams all the way home.",
             "success": "She does as she's told and complains throughout, which you now know is praise.",
             "mild_success": "She does the arms and declines the legs.",
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Ask her to lead one song",
             "description": "For old times.",
-            "critical_success": "Twelve pensioners sing in four parts while treading water. She squeezes your arm and says nothing, at length.",
+            "critical_success": "Twelve pensioners sing in four parts while treading water. She squeezes your arm and says nothing for a long time.",
             "success": "She pretends to think about it for one second and is in front before you finish.",
             "mild_success": "She leads one song, and then five more.",
             "mild_failure": "She says she couldn't possibly, and waits to be asked again.",

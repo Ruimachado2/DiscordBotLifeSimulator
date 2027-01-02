@@ -10,7 +10,7 @@ EVENT = {
     "options": [
         {
             "label": "Lend it",
-            "description": "Be neighbourly.",
+            "description": "Be a good neighbour.",
             "critical_success": "{neighbour} returns it polished, with new bits and a casserole.",
             "success": "The drill comes back in one piece with a nod of thanks.",
             "mild_success": "It comes back eventually, smelling faintly of soup.",
@@ -42,7 +42,7 @@ EVENT = {
             "label": "Pretend you're out",
             "conduct": "shifty",
             "description": "Lie flat behind the sofa.",
-            "critical_success": "Flawless. {neighbour} goes away convinced you're a mysterious and busy person.",
+            "critical_success": "Perfect. {neighbour} goes away convinced you're a mysterious and busy person.",
             "success": "The knocking stops. You win.",
             "mild_success": "{neighbour} leaves a note saying 'I saw your feet'.",
             "mild_failure": "{neighbour} looks through the letterbox and you have to pretend to be asleep.",
@@ -58,8 +58,8 @@ EVENT = {
             "critical_success": "{neighbour} has the time of their life there and tells the whole street you changed everything.",
             "success": "{neighbour} comes home with a drill and a membership card, thrilled.",
             "mild_success": "{neighbour} goes, and comes home with a ladder.",
-            "mild_failure": "The desk asks {neighbour} about your sander record, at length.",
-            "failure": "{neighbour} returns something late and names you as referee.",
+            "mild_failure": "The woman on the desk asks {neighbour} about your record with sanders, for a long time.",
+            "failure": "{neighbour} returns something late and has given your name to speak up for them.",
             "critical_failure": "{neighbour} is now 'being dealt with', and knows who sent them.",
             "conditions": {
                 "happened": [
@@ -80,7 +80,7 @@ EVENT = {
             "description": "He'd love to.",
             "critical_success": "Mr Grout does the job so beautifully that {neighbour} sends you round a thank-you in cash.",
             "success": "A perfect hole, and {neighbour} and Mr Grout are now friends.",
-            "mild_success": "The hole is perfect. The talk about grain is long.",
+            "mild_success": "The hole is perfect. The talk about wood is very long.",
             "mild_failure": "Mr Grout sands the wall first.",
             "failure": "He won't leave until the whole room is smooth, and {neighbour} blames you.",
             "critical_failure": "He sands through into the next room.",

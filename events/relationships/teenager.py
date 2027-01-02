@@ -47,7 +47,7 @@ EVENT = {
             "success": "Against all odds, your skateboard trick goes viral at their school. You are briefly, impossibly cool.",
             "mild_success": "You land one trick, then fall into a hedge. {child} films it. It's popular, and you're not sure in which way.",
             "mild_failure": "You wobble off the skateboard in front of {child}'s friends. They're kind about it, which {child} finds even more embarrassing.",
-            "failure": "You say 'yeet' at the dinner table. {child} leaves the room, the house, possibly the country.",
+            "failure": "You use teenage slang at the dinner table. {child} leaves the room, the house, possibly the country.",
             "critical_failure": "You attempt a trick on the school railings and land in the headteacher's flowerbed. {child} asks to change their surname.",
             "checks": {"social": 1, "health": 1},
             "difficulty": "hard",

@@ -23,8 +23,8 @@ EVENT = {
             "description": "Two is company.",
             "critical_success": "They curl up together and form something very like a very small wig. A doll collector pays handsomely to sketch it.",
             "success": "They settle in side by side. It's the calmest corner of the house.",
-            "mild_success": "They get on, mostly. There's some moulting.",
-            "mild_failure": "They squabble and you find hair in your tea.",
+            "mild_success": "They get on, mostly. They drop some hair.",
+            "mild_failure": "They fight and you find hair in your tea.",
             "failure": "By Sunday there are five, and one is in the butter.",
             "critical_failure": "They combine, and the result follows you to the shops.",
             "effects": {
@@ -61,9 +61,9 @@ EVENT = {
         },
         {
             "label": "Glue them both to a hat",
-            "description": "Waste not.",
+            "description": "Don't waste them.",
             "critical_success": "The hat is a triumph. Strangers ask where you got it.",
-            "success": "A jaunty little trim. You wear it with confidence.",
+            "success": "A cheerful little decoration. You wear it with confidence.",
             "mild_success": "It looks all right from one side.",
             "mild_failure": "One drops off into somebody's soup.",
             "failure": "The glue gets on your own hair instead.",

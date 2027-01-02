@@ -24,7 +24,7 @@ EVENT = {
                 }
             ],
             "description": "Even the one about the bite marks.",
-            "critical_success": "You go through the whole list. By question forty {partner} is laughing, and by the end they say they'd love you if you were a teapot. You might hold them to that.",
+            "critical_success": "You go through the whole list. By question forty {partner} is laughing, and by the end they say they'd love you if you were a teapot. You might remind them of that one day.",
             "success": "It's a long night, but {partner} gets it. They tape a new rota to the fridge with your new needs on it.",
             "mild_success": "{partner} accepts most of it. They're sleeping with the light on, but they're staying.",
             "mild_failure": "Question twelve goes badly. {partner} needs 'some space', which turns out to mean the spare room.",
@@ -40,7 +40,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"partner": "married"},
-                    "success": "'For better or worse,' says {partner}, eyeing your teeth. 'I didn't read the small print.' It's a lovely evening.",
+                    "success": "'For better or worse,' says {partner}, looking at your teeth. 'I didn't check the details.' It's a lovely evening.",
                     "failure": "{partner} says the vows covered sickness and health, not howling into the soup.",
                 }
             ],

@@ -12,7 +12,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Wish You Were Driving",
+    "title": "A Postcard from the Couple",
     "description": "A postcard from the couple you sent off. The honeymoon is lovely, it says, but the way you got them away was lovelier, and could you possibly meet them off the train?",
     "after": [
         {
@@ -63,7 +63,7 @@ EVENT = {
             "success": "They arrive home happy, and think you very thoughtful.",
             "mild_success": "They get home, after a scenic detour you're still paying for.",
             "mild_failure": "The taxi goes to their old address.",
-            "failure": "The meter ran while they kissed goodbye to the sea. The bill is yours.",
+            "failure": "The taxi kept charging while they said goodbye to the sea. The bill is yours.",
             "critical_failure": "The taxi takes them back to the airport.",
             "effects": {
                 "social": "+S",

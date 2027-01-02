@@ -54,7 +54,7 @@ EVENT = {
         },
         {
             "label": "Stage a timetable protest",
-            "description": "Impress them with civic fury.",
+            "description": "Impress them with how angry you are about buses.",
             "critical_success": "The council adds two buses by lunchtime and is furious about it.",
             "success": "The council promises to look into it, in a very cross letter.",
             "mild_success": "The whole queue signs your petition. All three of them.",

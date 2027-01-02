@@ -60,9 +60,9 @@ EVENT = {
         },
         {
             "label": "Sleep with earplugs",
-            "description": "Two can sulk.",
+            "description": "You can sulk too.",
             "critical_success": "You sleep magnificently, and by morning the drain has got bored.",
-            "success": "A sound night. Whatever it said, you missed it.",
+            "success": "A good night's sleep. Whatever it said, you missed it.",
             "mild_success": "The earplugs work until one falls out at a very bad moment.",
             "mild_failure": "You can feel the gurgling through the pillow.",
             "failure": "You oversleep and the sink has flooded with its opinions.",

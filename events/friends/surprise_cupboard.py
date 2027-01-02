@@ -34,7 +34,7 @@ EVENT = {
             "label": "Negotiate with the goat",
             "description": "It's eating your clothes. Something must be done.",
             "critical_success": "The goat agrees to eat only the wrapping paper. It's a great help with the presents and leaves with its own party bag, and then with you.",
-            "success": "You offer the goat a party hat. It accepts, stops eating you and follows you home afterwards. Diplomacy works.",
+            "success": "You offer the goat a party hat. It accepts, stops eating you and follows you home afterwards. Being nice works.",
             "mild_success": "The goat stops eating your sleeve and starts on your other sleeve, and then moves in. It's a kind of progress.",
             "mild_failure": "The goat headbutts the cupboard door open and blows the surprise. Everyone looks at you.",
             "failure": "The goat eats your phone, your keys and one shoe. You walk home with a limp and a grudge.",

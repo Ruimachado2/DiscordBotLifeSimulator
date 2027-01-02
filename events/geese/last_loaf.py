@@ -12,10 +12,10 @@ EVENT = {
     "options": [
         {
             "label": "Let the goose have it",
-            "description": "It was here a second after you. Call it first.",
+            "description": "It was here a second after you. Say it was first.",
             "critical_success": "The goose is so moved that it honks at the back door, and the baker comes out with a fresh, warm loaf just for you.",
             "success": "The goose takes the loaf, pauses and gives you a small, formal bow. You feel oddly honoured.",
-            "mild_success": "The goose takes it without a word, but doesn't hiss. That's something.",
+            "mild_success": "The goose takes it without a word, but doesn't hiss. That's a good sign.",
             "mild_failure": "The goose takes the loaf and then your basket, to carry it in.",
             "failure": "The goose takes the loaf and looks at you as if you should have offered butter.",
             "critical_failure": "The goose decides you're pitying it. It is deeply offended and tells the others.",
@@ -27,7 +27,7 @@ EVENT = {
         },
         {
             "label": "Offer to halve it",
-            "description": "A treaty, with crusts.",
+            "description": "A peace deal, with crusts.",
             "critical_success": "You split it so exactly that the goose has it framed as an example of fair dealing. The shop gives you both a bun.",
             "success": "Two equal halves. The goose checks, nods and pays for its share in exact change.",
             "mild_success": "The goose accepts, but takes the half with the better crust.",
@@ -40,10 +40,11 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS"},
         },
         {
-            "label": "Tug!",
+            "label": "Pull!",
+            "key": "tug",
             "description": "You were here first and you're keeping it.",
             "critical_success": "You win the loaf with one mighty pull. The goose, to your surprise, salutes a worthy opponent.",
-            "success": "You wrench it free and reach the till before the goose can regroup.",
+            "success": "You pull it free and reach the till before the goose can try again.",
             "mild_success": "You get most of the loaf. The goose gets the middle.",
             "mild_failure": "The goose lets go suddenly and you sit down in the biscuits.",
             "failure": "The goose wins, and makes sure the whole queue watches it pay.",

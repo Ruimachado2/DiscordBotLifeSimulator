@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "You last forty seconds and then burst up laughing. That counts as second place.",
             "mild_failure": "A fish-shaped toy floats up your nose and ends your run at ten seconds.",
             "failure": "You inhale a bit of pool and cough for ten minutes. The boy writes down your time anyway.",
-            "critical_failure": "You come up so fast you hit your head on the garden hose and the pool tips over. Everyone is soaked, including the dolphin.",
+            "critical_failure": "You come up so fast that you hit your head on the garden hose and the pool tips over. Everyone gets soaked, including the dolphin.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": -15},
@@ -63,7 +63,7 @@ EVENT = {
         },
         {
             "label": "Sit on the edge with a lemonade",
-            "description": "Cheer from the sidelines.",
+            "description": "Cheer from the side.",
             "critical_success": "Your cheering is so good the boy's mum brings you a second lemonade and an invitation to the next barbecue.",
             "success": "A lovely, cool afternoon. Everyone is happy and nobody drowns.",
             "mild_success": "The lemonade is warm, but the company is good.",

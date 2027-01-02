@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "once": True,
     "title": "The Other One Has Gone",
-    "description": "The person you returned the red glove to is on the phone, in pieces. They have now lost the other one. 'You're the only one who can,' they say.",
+    "description": "The person you returned the red glove to is on the phone, very upset. They have now lost the other one. 'You're the only one who can help,' they say.",
     "followup_only": True,
     "after": {
         "event": "net_lost_glove_saga",
@@ -21,8 +21,8 @@ EVENT = {
     "options": [
         {
             "label": "Post an appeal",
-            "description": "Once more, to the internet.",
-            "critical_success": "The nation turns out its pockets. The glove is found by teatime and a knitting firm pays you to tell the story.",
+            "description": "Ask the internet again.",
+            "critical_success": "The whole country checks its pockets. The glove is found by teatime and a knitting company pays you to tell the story.",
             "success": "Somebody finds it in a hedge within the hour. Your legend grows.",
             "mild_success": "A glove turns up. It's nearly the right red.",
             "mild_failure": "You receive four hundred left gloves.",
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Retrace their steps",
             "description": "Proper detective work.",
-            "critical_success": "It is on their own radiator. You pretend it was a long, dangerous search and are fed accordingly.",
+            "critical_success": "It is on their own radiator. You pretend it was a long, dangerous search, and they give you a big meal for it.",
             "success": "Found, on the number 14 bus, looking pleased with itself.",
             "mild_success": "You find it after a very long walk and in the rain.",
             "mild_failure": "You find your own glove, which you hadn't missed.",
@@ -48,13 +48,13 @@ EVENT = {
         },
         {
             "label": "Buy a matching pair",
-            "description": "Nobody need know.",
+            "description": "Nobody has to know.",
             "critical_success": "They're so pleased with the new pair they give you the old odd one as a keepsake and a cake with it.",
             "success": "A warm, happy owner who suspects nothing.",
             "mild_success": "They accept them, and count the stitches.",
             "mild_failure": "Wrong red.",
-            "failure": "They spot it at once and ask if you think they're daft.",
-            "critical_failure": "The real glove turns up, and now they have three gloves and a grievance.",
+            "failure": "They spot it at once and ask if you think they're stupid.",
+            "critical_failure": "The real glove turns up, and now they have three gloves and a complaint.",
             "effects": {"happiness": "+S", "money": "-XS"},
             "failure_effects": {"happiness": "-S"},
         },

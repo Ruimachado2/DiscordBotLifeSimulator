@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "You're half a beat behind all night.",
             "mild_failure": "You surface facing the wrong way.",
             "failure": "You kick Brenda.",
-            "critical_failure": "You drag the whole formation under like a sinking cake.",
+            "critical_failure": "You drag the whole team under like a cake sinking.",
             "effects": {
                 "fitness": "+M",
                 "social": "+M",
@@ -29,12 +29,13 @@ EVENT = {
             },
         },
         {
-            "label": "Work the music",
+            "label": "Run the music",
+            "key": "work_the_music",
             "description": "By the plug socket, carefully.",
             "critical_success": "Your timing is immaculate and Brenda gives you a share of the prize money.",
             "success": "Every splash lands on the beat.",
             "mild_success": "The music skips once.",
-            "mild_failure": "You play the shipping forecast.",
+            "mild_failure": "You play the weather report for ships.",
             "failure": "You knock the speaker in the pool. It was unplugged, thank goodness, but you pay for it.",
             "critical_failure": "You play your own recorded singing to the full baths.",
             "effects": {
@@ -85,7 +86,7 @@ EVENT = {
         {
             "label": "Say your legs are busy",
             "description": "Sit on the side.",
-            "critical_success": "You judge instead, so wisely that they pay you an expenses envelope.",
+            "critical_success": "You judge instead, so wisely that they give you an envelope of money for your costs.",
             "success": "You watch a lovely rehearsal from a warm bench.",
             "mild_success": "You're given the towels to hold.",
             "mild_failure": "You're splashed from six directions.",

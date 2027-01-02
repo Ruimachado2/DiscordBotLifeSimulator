@@ -9,17 +9,17 @@ EVENT = {
     "id": "camp_frogs_in_wellies",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Frogs in the Wellies",
-    "description": "Each of your wellington boots contains a frog. They've put tiny signs up. One says NO EVICTIONS.",
+    "description": "There is a frog in each of your wellington boots. They've put up tiny signs. One says NO EVICTIONS.",
     "options": [
         {
             "label": "Negotiate terms",
             "description": "Sit down on the grass and talk it out.",
-            "critical_success": "You broker the Treaty of the Left Boot. Frogs everywhere now raise a damp little cheer at your name.",
+            "critical_success": "You agree the Treaty of the Left Boot. Frogs everywhere now give a damp little cheer at your name.",
             "success": "They agree to leave by noon in return for a saucer of rainwater.",
             "mild_success": "One frog leaves. The other wants it in writing.",
             "mild_failure": "They add a second demand, about ponds, that you can't follow.",
             "failure": "Talks collapse. They invite friends into your sleeping bag.",
-            "critical_failure": "You say 'ribbit' to break the ice. It was the worst possible thing to say.",
+            "critical_failure": "You say 'ribbit' to be friendly. It was the worst possible thing to say.",
             "checks": {
                 "social": 1,
             },
@@ -59,7 +59,7 @@ EVENT = {
             "mild_success": "They come out, then hop straight back in while you find your socks.",
             "mild_failure": "You tip too hard and throw a boot into the hedge.",
             "failure": "You put your foot in before checking. There was a third.",
-            "critical_failure": "The frogs organise. By evening there's a picket round your tent and you can't get out.",
+            "critical_failure": "The frogs get organised. By evening they are protesting all round your tent and you can't get out.",
             "difficulty": "easy",
             "effects": {
                 "fitness": "+XS",
@@ -102,10 +102,10 @@ EVENT = {
         {
             "label": "Talk to them as one of their own",
             "description": "It comes back to you.",
-            "critical_success": "They're so moved to hear proper frog from a face that size that they guard your tent all week.",
+            "critical_success": "They're so moved to hear good Frog from such a big face that they guard your tent all week.",
             "success": "Two croaks and a blink. They move out with their signs, wishing you well.",
             "mild_success": "You manage the greeting and forget the rest.",
-            "mild_failure": "Your accent is very garden pond. They're snobbish about it.",
+            "mild_failure": "You sound like a frog from a garden pond. They look down on you for it.",
             "failure": "You've said something about tadpoles that can't be unsaid.",
             "critical_failure": "You catch a fly halfway through, in front of pitch four.",
             "conditions": {

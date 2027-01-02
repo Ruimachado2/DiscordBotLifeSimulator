@@ -24,7 +24,7 @@ EVENT = {
         },
     ],
     "title": "Biscuit Is at the Door",
-    "description": "Scratch, scratch. It's Biscuit from next door, lead in his mouth, having let himself out.\n\nHis owner's knee is better now. Biscuit doesn't care. He has decided that you're his Tuesday.",
+    "description": "Scratch, scratch. It's Biscuit from next door, lead in his mouth, having let himself out.\n\nHis owner's knee is better now. Biscuit doesn't care. He has decided that Tuesdays are for you.",
     "options": [
         {
             "label": "Make it a regular thing",

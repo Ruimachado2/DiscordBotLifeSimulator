@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Umbrella's Family",
-    "description": "The **borrowed umbrella** did not go well for either of you. A kindly man in beige calls to say the hall holds a short evening of remembrance for troubled brollies, and you're expected.",
+    "description": "The **borrowed umbrella** did not go well for either of you. A kindly man in beige calls to say the hall is having a short evening to remember umbrellas that have had a hard time, and you're expected.",
     "options": [
         {
             "label": "Say a few words",
@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "They like it, though you called it 'the stick'.",
             "mild_failure": "You giggle halfway through.",
             "failure": "Your speech is mostly about how wet you got.",
-            "critical_failure": "You open an umbrella indoors to illustrate a point, and take out the tea tray.",
+            "critical_failure": "You open an umbrella indoors to show what you mean, and knock over the tea tray.",
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "conduct": "kind",
@@ -55,11 +55,11 @@ EVENT = {
         },
         {
             "label": "Send your apologies",
-            "description": "A previous engagement",
+            "description": "Say you're already busy",
             "critical_success": "Your note is so gracious that they hold the evening in your honour and send cake round.",
             "success": "They understand. That's the end of umbrellas.",
             "mild_success": "They save you a seat anyway, and a photo of it arrives.",
-            "mild_failure": "They ask which engagement, and wait for details.",
+            "mild_failure": "They ask what else you are doing, and wait for details.",
             "failure": "They see you at the chip shop at the very hour.",
             "critical_failure": "The whole evening comes to your doorstep, with candles and a brolly.",
             "effects": {"stress": "-S", "happiness": "+XS"},

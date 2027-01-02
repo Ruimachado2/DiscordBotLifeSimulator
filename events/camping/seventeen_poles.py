@@ -32,7 +32,8 @@ EVENT = {
             },
         },
         {
-            "label": "Wing it",
+            "label": "Just guess",
+            "key": "wing_it",
             "description": "A tent wants to be a tent.",
             "critical_success": "You throw it in the air and it lands fully pitched. Nobody can explain it, least of all you.",
             "success": "Pure instinct gets it up in ten minutes, with five poles left over that clearly weren't needed.",
@@ -67,8 +68,9 @@ EVENT = {
             },
         },
         {
-            "label": "Rope it up Dez's way",
-            "description": "You've retied worse.",
+            "label": "Tie it up with Dez's knots",
+            "key": "rope_it_up_dez_s_way",
+            "description": "You've tied worse.",
             "critical_success": "You sling the whole tent from a tree on a perfect set of knots. The campsite renames the tree after you.",
             "success": "Seven knots, one branch, no poles. It's taut, dry and frankly better.",
             "mild_success": "It holds, though it swings.",

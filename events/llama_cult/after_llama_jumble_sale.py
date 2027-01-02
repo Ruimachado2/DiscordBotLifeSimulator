@@ -26,7 +26,7 @@ EVENT = {
             "description": "Every chipped saucer gets a proper look.",
             "critical_success": "Your verdict on a bent paperclip is so wise that they copy it into the minutes and hand you a flapjack the size of a plate.",
             "success": "You pick a lidless jar. Nobody argues, which is rare.",
-            "mild_success": "You pick a sock, and only one person sniffs.",
+            "mild_success": "You pick a sock, and only one person sniffs at your choice.",
             "mild_failure": "You take so long that two entries are withdrawn out of modesty.",
             "failure": "You praise the winner too warmly, and it is disqualified for pride.",
             "critical_failure": "You pick an object that turns out to be the trestle table.",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Excuse yourself modestly",
-            "description": "Say you are not worthy, and mean to leave.",
+            "description": "Say you are not good enough, and start to leave.",
             "critical_success": "Your refusal is so modest that they award you the prize anyway, in your absence: a very nice scarf.",
             "success": "They nod with deep respect and let you go.",
             "mild_success": "They let you go once you have taken a leaflet.",

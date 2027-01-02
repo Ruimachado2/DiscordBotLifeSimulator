@@ -5,10 +5,11 @@ EVENT = {
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
     "title": "Your Tutor's Plant",
-    "description": "Your tutor has asked you to mind her office plant for the reading week. It is older than you, she calls it Geoffrey and it has already dropped two leaves on the walk home.",
+    "description": "Your tutor has asked you to look after her office plant for the week off. It is older than you, she calls it Geoffrey and it has already dropped two leaves on the walk home.",
     "options": [
         {
-            "label": "Research its needs",
+            "label": "Find out what he needs",
+            "key": "research_its_needs",
             "description": "Be scientific.",
             "critical_success": "Geoffrey flowers for the first time in thirty years and your tutor writes you into her next book.",
             "success": "He perks right up.",

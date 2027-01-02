@@ -11,10 +11,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Mystery Smell",
     "description": (
-        "There is a smell in the house. Not a bad smell, exactly. More of a "
-        "smell that has opinions. It is strongest in the hallway, fainter in "
-        "the kitchen, and absent from the one room you'd have bet on.\n\n"
-        "You have sniffed every cupboard. The smell has not been moved."
+        "There is a smell in the house. Not a bad smell, exactly. More of a smell with a personality. It is strongest in the hallway, weaker in the kitchen, and missing from the one room where you expected it.\n\nYou have sniffed every cupboard. The smell has not gone anywhere."
     ),
     "options": [
         {
@@ -44,7 +41,7 @@ EVENT = {
                 },
             ],
             "description": "Nose to the skirting boards.",
-            "critical_success": "You find it behind the radiator: a single forgotten satsuma from a better decade. You bin it, open every window and feel like a detective.",
+            "critical_success": "You find it behind the radiator: a single forgotten satsuma, many years old. You bin it, open every window and feel like a detective.",
             "success": "After an hour on your hands and knees you find a bag of old gym kit under the stairs. Case closed, bag in the bin.",
             "mild_success": "You track it to the bottom of a drawer and bin something. The smell is weaker, though you aren't sure that was the culprit.",
             "mild_failure": "You find three other smells while looking for the first one. None of them are the right one.",
@@ -57,8 +54,8 @@ EVENT = {
             "label": "Light a candle",
             "description": "Cover it up with something called 'Fresh Linen'.",
             "critical_success": "The candle blends with the smell to make something rather lovely. Guests ask what it is. You say 'a blend'.",
-            "success": "The candle does the job and the house smells of linen, with only a faint background note of mystery.",
-            "mild_success": "The candle helps for an hour, then the two smells settle into a sort of truce.",
+            "success": "The candle does the job and the house smells of linen, with only a tiny bit of mystery underneath.",
+            "mild_success": "The candle helps for an hour, then the two smells agree to share the house.",
             "mild_failure": "The candle and the smell combine into a third smell, which is somehow worse than both.",
             "failure": "You light four candles. The smell is still there, but now it's wearing a floral hat.",
             "critical_failure": "The smell was gas. The candle finds this out first, and you find out a moment later, along with the windows, the roof and two gardens.",
@@ -70,7 +67,7 @@ EVENT = {
             "label": "Blame someone else",
             "conduct": "shifty",
             "description": "It was already like this when you moved in. Allegedly.",
-            "critical_success": "Everyone agrees it must have been the previous tenants. A weight lifts, and so does the smell, somehow.",
+            "critical_success": "Everyone agrees it must have been the previous tenants. You feel much lighter, and somehow the smell goes too.",
             "success": "You make such a confident case that the others start to apologise for it. You accept graciously.",
             "mild_success": "Nobody believes you, but nobody has a better theory, so the matter is dropped.",
             "mild_failure": "Someone sniffs your coat and goes quiet. It is not the coat. They sniff again anyway.",
@@ -92,10 +89,10 @@ EVENT = {
             "description": "It is a part of the house now. Give it a name.",
             "critical_success": "You name the smell Gordon and grow so fond of it that the house feels empty without him. You sleep very well.",
             "success": "After a few days you stop noticing it. This is either acceptance or a medical issue, and you choose not to ask.",
-            "mild_success": "You adjust, mostly. You still hold your breath in the hallway, but you consider it good cardio.",
-            "mild_failure": "You get used to it, then come home from a weekend away and it hits you like a wall.",
+            "mild_success": "You get used to it, mostly. You still hold your breath in the hallway, but you call it good exercise.",
+            "mild_failure": "You get used to it, then come home from a weekend away and it hits you very hard.",
             "failure": "A visitor says 'is that you?' on the doorstep. You laugh it off and hide for the rest of the evening.",
-            "critical_failure": "The smell is a gas leak in the polite sense of the word. The engineer finds the cause in four minutes and charges for the hour.",
+            "critical_failure": "The smell is a gas leak, a small and polite one. The engineer finds the cause in four minutes and charges for the hour.",
             "checks": {"health": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-S"},

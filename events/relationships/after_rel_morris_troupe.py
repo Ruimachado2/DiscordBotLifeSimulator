@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"partner": ["dating", "married"]},
     "title": "Official Cheerer",
-    "description": "The Bells of Doom haven't forgotten **your cheering from the front row**. A man with singed eyebrows knocks at midnight and offers you a sash: they need an Official Cheerer for the county final.",
+    "description": "The Bells of Doom haven't forgotten **your cheering from the front row**. A man with burnt eyebrows knocks at midnight and offers you a sash: they need an Official Cheerer for the county final.",
     "options": [
         {
             "label": "Accept the sash",
@@ -40,7 +40,7 @@ EVENT = {
             "success": "You get through the whole dance and only hit one person.",
             "mild_success": "You manage the stepping, but not yet the sticks.",
             "mild_failure": "You go left while everybody else goes right.",
-            "failure": "Your hanky goes up like a rocket.",
+            "failure": "Your dancing handkerchief catches fire and shoots up like a rocket.",
             "critical_failure": "You lose an eyebrow. They promote you, which means more dancing.",
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},

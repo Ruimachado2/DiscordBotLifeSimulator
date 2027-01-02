@@ -11,7 +11,7 @@
 EVENT = {
     "id": "battle_dawn_raid",
     "title": "The Dawn Raid",
-    "description": "Five in the morning. The Committee's headquarters is Mr Pemberton's garage, and the door's been left up an inch. Inside are the map, the tea urn and, on a velvet cushion, the Golden Tape Measure: the one he uses on hedges. Without it, they say, he's only a man.",
+    "description": "Five in the morning. The Committee's headquarters is Mr Pemberton's garage, and the door's been left open a little. Inside are the map, the tea urn and, on a velvet cushion, the Golden Tape Measure: the one he uses on hedges. Without it, they say, he's only a man.",
     "faction": "neighbours",
     "stages": [
         "young_adult",
@@ -37,7 +37,7 @@ EVENT = {
             "mild_success": "You've got it. You lose a slipper on the way, but you've got it.",
             "mild_failure": "You get your hand on it, the urn gurgles and you flee with a tea cosy.",
             "failure": "The garage door comes down on your shirt. He finds you at seven with his tea.",
-            "critical_failure": "The tape unreels as you run. He follows it to your door and reels you in.",
+            "critical_failure": "The tape unrolls as you run. He follows it to your door and pulls you back.",
             "checks": {
                 "fitness": 1,
             },
@@ -68,7 +68,7 @@ EVENT = {
             "label": "Swap round all their bin lids",
             "description": "Green on black. Black on blue. Chaos.",
             "critical_success": "The bin men refuse the entire street, except you. The Committee is in ruins until lunch.",
-            "success": "Not one lid matches. The Committee spends the day in an emergency sitting.",
+            "success": "Not one lid matches. The Committee spends the day in an emergency meeting.",
             "mild_success": "Half the street puts glass in with the grass. It'll do nicely.",
             "mild_failure": "You manage four before the urn light comes on.",
             "failure": "A lid slips. Then thirty lids slip. Windows go up all the way down the road.",

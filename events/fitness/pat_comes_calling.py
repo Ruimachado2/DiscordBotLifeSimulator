@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
             "failure_effects": {"health": -15},
-            "critical_failure": "Pat's training involves a weighted hoop from a tractor tyre. You go down like a skittle.",
+            "critical_failure": "Pat's training uses a very heavy hoop made from a tractor tyre. You fall over at once.",
             "failure": "You pull something on the fourth minute. Pat carries on round you.",
             "mild_failure": "You can't hoop and listen to her 1998 story at once, and the story wins.",
             "mild_success": "A sweaty hour. She corrects your knees and shares the flask.",

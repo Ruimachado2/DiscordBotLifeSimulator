@@ -52,7 +52,7 @@ EVENT = {
             "description": "Destiny can wait for the 42.",
             "critical_success": "Three buses go by and neither of you says a word. It's the best lesson yet, and {mentor} says so.",
             "success": "A good, quiet hour. {mentor} seems relieved not to have to be wise.",
-            "mild_success": "The tea is stewed but the company is fine.",
+            "mild_success": "The tea is too strong but the company is fine.",
             "mild_failure": "{mentor} fills the quiet with a ballad about the old ways.",
             "failure": "You miss your bus. {mentor} calls this a sign, and is unhelpful about which.",
             "critical_failure": "The fog takes the chair. {mentor} blames you.",

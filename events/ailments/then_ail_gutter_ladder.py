@@ -17,12 +17,13 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Keeper of the Street Ladder",
-    "description": "Since you **got that slipper down off the porch roof**, the street has been talking. Several neighbours present you with a proper aluminium ladder, tied with a ribbon, and the job that goes with it.",
+    "description": "Since you **got that slipper down off the porch roof**, the street has been talking. Several neighbours give you a proper metal ladder, tied with a ribbon, and the job that goes with it.",
     "options": [
         {
-            "label": "Run a lending rota",
+            "label": "Lend the ladder in turns",
+            "key": "run_a_lending_rota",
             "description": "A notebook, a pencil and firm rules.",
-            "critical_success": "The rota is a marvel. Neighbours who haven't spoken in years swap slots and cake.",
+            "critical_success": "Your list of turns is wonderful. Neighbours who haven't spoken in years swap days and cake.",
             "success": "The ladder goes out and comes back. People are very grateful.",
             "mild_success": "It mostly works, except that nobody writes down Sundays.",
             "mild_failure": "Two people book the same morning and both blame the pencil.",

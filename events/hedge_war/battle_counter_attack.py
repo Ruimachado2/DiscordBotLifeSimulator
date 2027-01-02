@@ -11,7 +11,7 @@
 EVENT = {
     "id": "battle_counter_attack",
     "title": "The Advance of the Bins",
-    "description": "At nine sharp they come: fourteen wheelie bins abreast, lids up, rolling slowly down the middle of the road with a Committee member behind each one. Mr Pemberton walks in front in his ceremonial hat, blowing a whistle.\n\nThey're heading for your gate.",
+    "description": "At nine sharp they come: fourteen wheelie bins side by side, lids up, rolling slowly down the middle of the road with a Committee member behind each one. Mr Pemberton walks in front in his ceremonial hat, blowing a whistle.\n\nThey're heading for your gate.",
     "faction": "neighbours",
     "stages": [
         "young_adult",
@@ -71,7 +71,7 @@ EVENT = {
             "label": "Open fire from the window",
             "description": "Whatever you've got, let them have it.",
             "critical_success": "Every shot goes in an open bin and slams the lid. They retreat, shut.",
-            "success": "The front rank breaks. Mr Pemberton's hat takes a direct hit.",
+            "success": "The front row breaks. Mr Pemberton's hat takes a direct hit.",
             "mild_success": "You drive them back to the pavement, mostly by being surprising.",
             "mild_failure": "You get one lid down. Thirteen to go.",
             "failure": "You miss fourteen bins. That takes doing. They reach the step.",
@@ -155,8 +155,8 @@ EVENT = {
         {
             "label": "Pull the drain covers and fall back",
             "description": "Small wheels hate a gap.",
-            "critical_success": "It's the finest tactical withdrawal in the history of the road. Not one bin gets within a yard.",
-            "success": "Bins topple like skittles. The Committee wades home through yoghurt pots.",
+            "critical_success": "It's the cleverest retreat in the history of the road. Not one bin gets within a yard.",
+            "success": "Bins fall like bowling pins. The Committee wades home through yoghurt pots.",
             "mild_success": "The front wheels catch and the advance stops short of your step.",
             "mild_failure": "Two bins go in. Twelve go round.",
             "failure": "The cover won't lift. Your back does something instead.",

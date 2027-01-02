@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Knock politely",
             "description": "With a teaspoon.",
-            "critical_success": "A very small family invites you to look in, and leaves a minute gold coin on the fish fingers. It turns out to be real.",
+            "critical_success": "A very small family invites you to look in, and leaves a tiny gold coin on the fish fingers. It turns out to be real.",
             "success": "A tiny hand waves. Somehow your whole week feels lighter.",
             "mild_success": "A curtain twitches.",
             "mild_failure": "The light goes out. You've woken someone.",
@@ -48,10 +48,10 @@ EVENT = {
             "label": "Study it with a magnifying glass",
             "description": "For science.",
             "critical_success": "Your notes are so thorough that a journal prints them, and pays.",
-            "success": "You learn that they keep a tidy house and favour marmalade.",
+            "success": "You learn that they keep a tidy house and like marmalade.",
             "mild_success": "You learn something, but your eyebrows freeze.",
             "mild_failure": "Your breath fogs the glass each time.",
-            "failure": "You leave the door open so long that the hailstone moves out in a huff, taking the peas.",
+            "failure": "You leave the door open so long that the hailstone moves out angrily, taking the peas.",
             "critical_failure": "The magnifying glass catches the kitchen light and scorches their roof. They have friends in the clouds.",
             "checks": {
                 "intelligence": 1,

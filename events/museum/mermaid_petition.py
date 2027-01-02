@@ -8,7 +8,7 @@
 EVENT = {
     "id": "mus_mermaid_petition",
     "title": "Save Our Mermaid",
-    "description": "Since you said what you said about the kipper, there's a petition. Three hundred people want the mermaid back the way she was, which is unquestioned. They would like a word at the museum.",
+    "description": "Since you said what you said about the smoked fish, people have started a petition, a list of names asking for something. Three hundred people want the mermaid back as she was, with no questions asked. They would like a word at the museum.",
     "after": {
         "event": "mus_dubious_mermaid",
         "option": "tell_the_truth",
@@ -18,7 +18,8 @@ EVENT = {
     "once": True,
     "options": [
         {
-            "label": "Stand by the kipper",
+            "label": "Stand by what you said",
+            "key": "stand_by_the_kipper",
             "description": "Facts are facts.",
             "critical_success": "Your speech is so fair to both halves that the petitioners sign a second petition, thanking you.",
             "success": "You hold your ground, kindly. Most of them go home to think about kippers.",
@@ -44,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Send a note instead",
+            "key": "send_a_note_instead",
             "description": "Very brave, on paper.",
             "critical_success": "Your note is read out, and it's so tactful that the whole row is settled by teatime.",
             "success": "The note does the job while you have a bath.",

@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Hold your breath and attend",
             "description": "Act natural. Don't breathe.",
-            "critical_success": "You go the whole festival without a breath, win the raffle and the garlic bread contest by forfeit, and the organiser tears up the photograph.",
+            "critical_success": "You go the whole festival without a breath, win the raffle and the garlic bread contest without eating a crumb, and the organiser tears up the photograph.",
             "success": "You make it through the whole festival without breathing once. Being undead has its perks. You even win a raffle.",
             "mild_success": "You hold your breath all day and nobody suspects, but you turn a startling shade of blue and three people try to give you first aid.",
             "mild_failure": "You gasp once near the garlic ice cream. Your face swells like a pumpkin, but you blame an allergy to fun and leave early.",
@@ -35,8 +35,8 @@ EVENT = {
             "label": "Sabotage it with onions",
             "conduct": "shifty",
             "description": "Swap every garlic bulb for a shallot.",
-            "critical_success": "The swap is flawless. The festival flops so hard the organiser moves away, and the town holds an Onion Day instead without ever knowing why.",
-            "success": "Nobody can tell the difference. The festival is a flop and is quietly renamed 'Onion Day'.",
+            "critical_success": "The swap is perfect. The festival is such a failure that the organiser moves away, and the town holds an Onion Day instead without ever knowing why.",
+            "success": "Nobody can tell the difference. The festival goes badly and is quietly renamed 'Onion Day'.",
             "mild_success": "Most bulbs get swapped, but you handle so much garlic doing it that your hands blister for a week. The festival is noticeably less garlicky.",
             "mild_failure": "You swap half the bulbs before your fingers start to smoke. The festival goes ahead, slightly oniony, and you spend the weekend in oven gloves.",
             "failure": "You're caught carrying four sacks of shallots at 3am. The organiser takes your photo. It doesn't come out.",
@@ -44,8 +44,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["elected_councillor"]},
-                    "success": "You use your powers as a councillor to declare it Onion Day. The minutes are very short and nobody can tell the difference.",
-                    "failure": "You're caught with four sacks of shallots. 'COUNCILLOR IN ONION SCANDAL' runs for a fortnight.",
+                    "success": "You use your powers as a councillor to declare it Onion Day. The meeting is very short and nobody can tell the difference.",
+                    "failure": "You're caught with four sacks of shallots. 'COUNCILLOR IN ONION SCANDAL' is in the paper for two weeks.",
                 }
             ],
             "checks": {"intelligence": 1},
@@ -69,10 +69,10 @@ EVENT = {
         {
             "label": "Become the Garlic Queen",
             "description": "Hide in plain sight. Wear the crown.",
-            "critical_success": "You win the crown in a landslide, give a speech so moving the organiser burns the photograph, and have the crown remade in gold.",
-            "success": "In a stunning twist, you win the crown, give a gracious speech and nobody ever suspects a thing.",
+            "critical_success": "You win the crown easily, give a speech so moving the organiser burns the photograph, and have the crown remade in gold.",
+            "success": "Amazingly, you win the crown, give a gracious speech and nobody ever suspects a thing.",
             "mild_success": "You win, but the sash is lined with garlic. You smile through the photos while your neck slowly blisters.",
-            "mild_failure": "You come runner-up, which only involves a small garlic brooch. You wear it for four seconds before your lapel starts smouldering.",
+            "mild_failure": "You come second, which only gets you a small garlic brooch. You wear it for four seconds before your jacket starts to smoke.",
             "failure": "The crown is made of garlic. Of course it is.",
             "critical_failure": "You win, and the crowd celebrates by throwing garlic bread. You survive by hiding under the stage until midnight, smoking gently.",
             "checks": {"social": 1, "happiness": 1},

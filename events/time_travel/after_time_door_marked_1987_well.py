@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "A Beer Mat From 1987",
-    "description": "You told {landlord} about the 1987 door, and he dealt with it as if it happened often. Tonight a **beer mat slides out** from the back, by the loos, with biro on it.\n\n'Need a rhyme for SATELLITE. Band practice Friday. Please help.'",
+    "description": "You told {landlord} about the 1987 door, and he dealt with it as if it happened often. Tonight a **beer mat slides out** from the back, by the toilets, with pen writing on it.\n\n'Need a rhyme for SATELLITE. Band practice Friday. Please help.'",
     "options": [
         {
             "label": "Send back a rhyme",
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Keep it",
             "description": "A genuine antique beer mat.",
-            "critical_success": "A collector at the bar offers a silly amount for it, mint condition, straight from the year.",
+            "critical_success": "A collector at the bar offers a silly amount for it, in perfect condition, straight from that year.",
             "success": "It looks splendid on your shelf.",
             "mild_success": "It's a bit soggy, but yours.",
             "mild_failure": "A new one comes out asking where the first one went.",

@@ -38,7 +38,7 @@ EVENT = {
         },
         {
             "label": "Build a model of the hill",
-            "description": "Science it out.",
+            "description": "Use science to prove it.",
             "critical_success": "Your model, with real crackers, proves everything. The cheese man weeps with gratitude.",
             "success": "The model convinces them that nobody could have stopped it.",
             "mild_success": "The model works on the second go.",
@@ -56,7 +56,7 @@ EVENT = {
             "success": "They are too full to be cross.",
             "mild_success": "They enjoy it, then carry on with the inquiry, slowly.",
             "mild_failure": "You serve a rival's cheese. The cheese man notices.",
-            "failure": "It is called bribery, with a mouthful of bribe.",
+            "failure": "They say it is a bribe, while still chewing it.",
             "critical_failure": "The stilton gets loose and the hall has to be cleared, at your expense.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M"},

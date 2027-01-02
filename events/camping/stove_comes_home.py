@@ -20,9 +20,9 @@ EVENT = {
         {
             "label": "Accept the tea towel",
             "description": "It would be rude not to.",
-            "critical_success": "It's his life savings from a biscuit tin, or the Tuesday tin at least. He will not take it back.",
+            "critical_success": "It's all the savings in his biscuit tin, or at least the Tuesday tin. He will not take it back.",
             "success": "It's a pork pie and an envelope with a bit of thank-you money in it.",
-            "mild_success": "It's half a pork pie. The thought is all there.",
+            "mild_success": "It's half a pork pie. It's the thought that counts.",
             "mild_failure": "It's beans. Cold ones. From that night.",
             "failure": "It's his washing. He seems to think you offered.",
             "critical_failure": "It's something that was a pork pie a long while ago. You're ill all afternoon.",
@@ -39,12 +39,13 @@ EVENT = {
             },
         },
         {
-            "label": "Invite him in for a brew",
+            "label": "Invite him in for tea",
+            "key": "invite_him_in_for_a_brew",
             "description": "The stove is right there.",
             "critical_success": "He turns out to be the finest company in the county, and you now have a standing invitation to everything.",
             "success": "A lovely afternoon of tea and tent talk. You part as friends of the sensible sort.",
             "mild_success": "Nice enough, though he does go on about mallets.",
-            "mild_failure": "He stays for six brews and uses all your milk.",
+            "mild_failure": "He stays for six cups of tea and uses all your milk.",
             "failure": "He stays until dark and then asks which side of the tent is his.",
             "critical_failure": "He demonstrates lighting the stove and takes out your curtains.",
             "checks": {

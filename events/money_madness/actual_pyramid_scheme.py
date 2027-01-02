@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "title": "An Actual Pyramid Scheme",
     "description": (
-        "Your uncle Barry rings with an investment opportunity. It's a pyramid scheme. "
-        "Not the dodgy kind: he's literally building a pyramid in the field behind the "
-        "garden centre, and he wants you in on the ground floor.\n\n"
-        "He promises 'massive returns' and has bought two thousand breeze blocks on credit."
+        "Your uncle Barry rings with an investment opportunity. It's a pyramid scheme. Not the bad kind: he's really building a pyramid in the field behind the garden centre, and he wants you to join right from the start.\n\nHe promises 'massive returns' and has bought two thousand breeze blocks on credit."
     ),
     "options": [
         {
@@ -36,7 +33,7 @@ EVENT = {
             "label": "Politely decline",
             "description": "'Not this time, Barry.'",
             "critical_success": "Barry respects your decision so much he gives you a free pyramid-shaped teapot. It's actually lovely.",
-            "success": "Barry takes it well. You feel a lovely sense of having dodged something.",
+            "success": "Barry takes it well. You feel lovely, as if you have just escaped something.",
             "mild_success": "Barry's a bit hurt, but he gets over it by phoning your cousin.",
             "mild_failure": "Barry takes it personally. He leaves a breeze block on your doorstep every week, as a reminder.",
             "failure": "Barry tells the whole family you 'lack vision'. Christmas will be awkward.",
@@ -59,19 +56,20 @@ EVENT = {
             "effects": {"money": "+S", "social": "+M"},
         },
         {
-            "label": "Help lay the capstone",
+            "label": "Help put on the top stone",
+            "key": "help_lay_the_capstone",
             "description": "Barry needs someone to climb up there.",
-            "critical_success": "You place the golden capstone at sunset. It's magnificent. Barry gives you half the company.",
-            "success": "You climb up and fit the capstone perfectly. The crowd below cheers. Barry pays you handsomely.",
-            "mild_success": "The capstone goes on, wonky. It's fine. Barry calls it 'artistic'.",
-            "mild_failure": "The capstone slips. You both watch it roll into the garden centre's pond.",
+            "critical_success": "You place the golden top stone at sunset. It's magnificent. Barry gives you half the company.",
+            "success": "You climb up and fit the top stone perfectly. The crowd below cheers. Barry pays you handsomely.",
+            "mild_success": "The top stone goes on, wonky. It's fine. Barry calls it 'artistic'.",
+            "mild_failure": "The top stone slips. You both watch it roll into the garden centre's pond.",
             "failure": "The top layer gives way and you slide down the side of the pyramid on your bottom, one block at a time.",
             "critical_failure": "It turns out it was a pyramid scheme after all, and you were right at the top when it collapsed.",
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
             "failure_effects": {"health": -30},
-            "deadly": "Fell off a pyramid scheme, literally",
+            "deadly": "Fell victim to a money scam shaped like a pyramid, literally",
         },
     ],
 }

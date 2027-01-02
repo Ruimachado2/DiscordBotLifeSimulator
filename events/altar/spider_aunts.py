@@ -46,7 +46,7 @@ EVENT = {
             "label": "Take them back to the altar",
             "description": "A family outing.",
             "critical_success": "Grizelda takes one look at the babies and goes completely soft. 'Look at their little necklaces.' You've never been so far up her list.",
-            "success": "You deliver the lot in a picnic basket. She pretends to be annoyed, badly.",
+            "success": "You deliver the lot in a picnic basket. She pretends to be annoyed, but not very well.",
             "mild_success": "Most of them go. Auntie Jean stays behind.",
             "mild_failure": "Half get out on the bus.",
             "failure": "She says they're your responsibility now and you carry them home again.",
@@ -71,12 +71,12 @@ EVENT = {
         {
             "label": "Find them good homes",
             "description": "A card in the newsagent's window.",
-            "critical_success": "Every one is rehomed by teatime. It turns out the street had a serious fly problem and deep pockets.",
+            "critical_success": "Every one has a new home by teatime. It turns out the street had a bad fly problem and lots of money.",
             "success": "They go to good homes for a fair price.",
             "mild_success": "A few find homes. The rest help you with the crossword.",
             "mild_failure": "Nobody replies but a man who only wants the necklaces.",
             "failure": "They all come back with friends.",
-            "critical_failure": "Auntie Jean finds the advert and will not be spoken to.",
+            "critical_failure": "Auntie Jean finds the advert and now refuses to talk to you.",
             "checks": {
                 "social": 1,
             },

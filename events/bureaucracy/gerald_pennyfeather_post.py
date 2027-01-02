@@ -8,7 +8,7 @@
 EVENT = {
     "id": "admin_gerald_pennyfeather_post",
     "title": "Gerald Is Expected",
-    "description": "A heavy cream envelope arrives for Gerald Pennyfeather the Third. That's you now, remember. It's from the Pennyfeather Family Society. Gerald the Second has died at a great age, peacefully and mid-complaint, and the family would like to meet his heir.",
+    "description": "A heavy cream envelope arrives for Gerald Pennyfeather the Third. That's you now, remember. It's from the Pennyfeather Family Society. Gerald the Second has died at a great age, peacefully and in the middle of complaining, and the family would like to meet the new Gerald.",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "once": True,
     "after": {
@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Go, and be magnificently Gerald",
             "description": "Borrow a waistcoat.",
-            "critical_success": "Your Gerald is so convincing that an aunt says you have 'the Pennyfeather chin'. You come home with a legacy and a silver-topped cane.",
+            "critical_success": "Your Gerald is so convincing that an aunt says you have 'the Pennyfeather chin'. You come home with family money and a silver-topped cane.",
             "success": "The family take to you at once. There's a modest inheritance and an enormous trifle.",
             "mild_success": "You get through the afternoon and are left a small sum and a large barometer.",
             "mild_failure": "You're asked about childhood summers at Pennyfeather Hall and invent a moat. There was no moat.",
@@ -48,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Send your regrets",
-            "description": "Gerald is indisposed.",
+            "description": "Gerald cannot come.",
             "critical_success": "Your regrets are so beautifully worded that they post you Gerald the Second's pocket watch for your manners.",
             "success": "They reply with a black-edged card and no further questions.",
             "mild_success": "They send a second invitation, and a third, but they tire before you do.",
@@ -62,7 +62,7 @@ EVENT = {
             "label": "Change your name back, quickly",
             "description": "Before there are more relatives.",
             "critical_success": "The same clerk, mortified, fixes it for free and throws in a voucher. You are gloriously yourself again.",
-            "success": "Three forms and a stamp, and Gerald is no more. You feel oddly wistful and very relieved.",
+            "success": "Three forms and a stamp, and Gerald is no more. You feel oddly sad and very relieved.",
             "mild_success": "You're yourself again everywhere but the dentist, who likes Gerald better.",
             "mild_failure": "The clerk types 'Gerald the Fourth'.",
             "failure": "The form needs Gerald's signature and yours, and they must not look alike.",

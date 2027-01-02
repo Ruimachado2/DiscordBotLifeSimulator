@@ -32,7 +32,7 @@ EVENT = {
             "description": "Set the dial forward instead.",
             "critical_success": "You win the jackpot and the bonus ball. You buy the nicest curry money can buy, and a microwave-safe bowl to honour the occasion.",
             "success": "You jump ahead a day, memorise the numbers, come back and win a modest jackpot. You use some of the money to buy a much nicer curry.",
-            "mild_success": "You remember four of the numbers and win enough for a curry and a pint. Time travel is less lucrative than advertised.",
+            "mild_success": "You remember four of the numbers and win enough for a curry and a pint. Time travel doesn't pay as well as you'd think.",
             "mild_failure": "You remember every number but buy the ticket a minute too late. The shop sells you a scratchcard instead. It wins nothing.",
             "failure": "You jump ahead, memorise the numbers, then get back and realise the microwave also reheated your brain. You can only remember the number 7. You buy forty tickets with 7 on them.",
             "critical_failure": "You turn the dial the wrong way and arrive just in front of a mammoth. It has never seen a lottery slip and isn't interested.",

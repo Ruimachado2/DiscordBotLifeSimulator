@@ -13,19 +13,16 @@ EVENT = {
     "once": True,
     "title": "Trouble in the Alley",
     "description": (
-        "Walking home, your new senses tingle. In a dark alley, two "
-        "men have cornered an elderly woman and are grabbing at her "
-        "handbag. Nobody else has noticed.\n\n"
-        "You could stop this. Nobody would ever know it was you."
+        "As you walk home, your new spider senses tingle. In a dark alley, two men have trapped an old woman and are grabbing at her handbag. Nobody else has noticed.\n\nYou could stop this. Nobody would ever know it was you."
     ),
     "options": [
         {
             "label": "Step in",
             "description": "You have the power to help.",
-            "critical_success": "You web both muggers to a wall in seconds. The woman hugs you, the street cheers, and a pigeon on the rooftop gives what can only be called a salute.",
-            "success": "The muggers run off terrified. The woman calls you her guardian angel.",
-            "mild_success": "The muggers flee, but take the handbag with them. The woman thanks you anyway and presses a slightly fluffy boiled sweet into your hand.",
-            "mild_failure": "You trip over a bin and the muggers get away, but the woman keeps the handbag, having hit them with it the whole time. You get one bruise.",
+            "critical_success": "You stick both robbers to a wall with your web in seconds. The woman hugs you, the street cheers, and a pigeon on the roof seems to salute you.",
+            "success": "The robbers run off, terrified. The woman calls you her guardian angel.",
+            "mild_success": "The robbers run away, but take the handbag with them. The woman thanks you anyway and gives you a slightly furry hard sweet.",
+            "mild_failure": "You trip over a bin and the robbers get away, but the woman keeps the handbag, because she was hitting them with it the whole time. You get one bruise.",
             "failure": "You hold back too much and one of them gets a punch in.",
             "critical_failure": "You leap in heroically, stick to a drainpipe by accident and dangle there while the muggers take your wallet too. The woman calls an ambulance. For you.",
             "checks": {"health": 1},
@@ -53,7 +50,8 @@ EVENT = {
             "effects": {"happiness": "+S", "stress": "-XS"},
         },
         {
-            "label": "Become a masked vigilante",
+            "label": "Fight crime in a mask",
+            "key": "become_a_masked_vigilante",
             "description": "Put on a mask. This is only the beginning.",
             "critical_success": "You swing in masked and stop the muggers before they can blink. A news helicopter films the lot. The city has a new hero, and nobody knows it's you.",
             "success": "The local news can't stop talking about the mysterious masked hero!",

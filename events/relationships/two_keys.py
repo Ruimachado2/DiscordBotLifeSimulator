@@ -9,11 +9,11 @@ EVENT = {
     },
     "weight": 3,
     "title": "One Toothbrush Too Many",
-    "description": "{partner} has left a toothbrush, two jumpers and a small cactus at yours. 'We could get our own place,' they say.",
+    "description": "{partner} has left a toothbrush, two jumpers and a small cactus at your home. 'We could get our own place,' they say.",
     "options": [
         {
             "label": "Find a flat together",
-            "description": "Boxes and all.",
+            "description": "Pack up and move.",
             "critical_success": "The first flat you see is perfect and cheap, and the cactus loves the window.",
             "success": "You get the keys and picnic on the bare floor.",
             "mild_success": "You get a small flat that smells of soup, and it's yours.",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_success": "They say yes among the jumpers. The wedding is small and perfect, cactus included.",
             "success": "They say yes, and you're married within the season.",
             "mild_success": "They say yes, so long as the cactus is at the wedding. It is. You're married.",
-            "mild_failure": "They say one thing at a time.",
+            "mild_failure": "They say, 'One thing at a time.'",
             "failure": "They say they only asked about a flat.",
             "critical_failure": "They take the toothbrush and go home to think.",
             "sets": {
@@ -59,7 +59,7 @@ EVENT = {
             "label": "Clear them a drawer",
             "description": "A careful step.",
             "critical_success": "They're thrilled and fill it with chocolate for you.",
-            "success": "A happy compromise.",
+            "success": "You're both happy with that.",
             "mild_success": "The drawer is too small.",
             "mild_failure": "They take up three.",
             "failure": "The drawer sticks.",

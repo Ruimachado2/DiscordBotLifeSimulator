@@ -17,7 +17,7 @@ EVENT = {
             "critical_success": "You get up such a head of steam that the train goes a mile and a half. There is talk of a statue.",
             "success": "A fine run. Everyone says you've a stoker's shoulders.",
             "mild_success": "The train makes it, slowly, and you ache in new places.",
-            "mild_failure": "You put the fire out with enthusiasm.",
+            "mild_failure": "You're so keen that you put the fire out.",
             "failure": "Soot, blisters, and the train rolls gently backwards.",
             "critical_failure": "You bend down for a dropped toffee just as the coal chute opens.",
             "checks": {
@@ -57,7 +57,7 @@ EVENT = {
             "success": "Crisp, confident and on time. They give you a badge.",
             "mild_success": "A decent peep, a bit early.",
             "mild_failure": "You blow it with the stationmaster's ear in the way.",
-            "failure": "You swallow the pea.",
+            "failure": "You swallow the little ball inside the whistle.",
             "critical_failure": "Your whistle sends the train off without its passengers. The committee holds an inquiry.",
             "difficulty": "easy",
             "checks": {

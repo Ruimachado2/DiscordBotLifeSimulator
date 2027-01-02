@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "A trip to the dentist, and the packet is unharmed.",
             "failure": "You chip a tooth and dent the plastic.",
             "mild_failure": "You get one corner open and cut your lip on it.",
-            "mild_success": "It gives, eventually, with a noise you'll remember.",
+            "mild_success": "It breaks open, in the end, with a noise you'll remember.",
             "success": "One bite, like a pro.",
             "critical_success": "One bite, and a passer-by offers you a job opening crisps.",
             "effects": {

@@ -11,20 +11,18 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Mystery Box Unboxing",
     "description": (
-        "A mysterious box arrived with no return address. It's humming. It's "
-        "warm. Someone's written 'DO NOT UNBOX ON CAMERA' on it in shaky capitals.\n\n"
-        "Unboxing videos are the most popular thing on the internet right now. Your phone is fully charged."
+        "A mysterious box arrived with no return address. It's humming. It's warm. Someone's written 'DO NOT UNBOX ON CAMERA' on it in shaky capital letters.\n\nUnboxing videos are the most popular thing on the internet right now. Your phone is fully charged."
     ),
     "options": [
         {
             "label": "Unbox it live",
             "description": "Whatever's in there, the audience deserves to see it.",
             "critical_success": "Inside is a tiny, polite dragon who waves at the camera. Twenty million views. The dragon gets a sponsorship deal and insists on splitting it with you.",
-            "success": "It's a box of singing teaspoons. Bizarre, delightful, enormously viral.",
+            "success": "It's a box of singing teaspoons. Strange, lovely and hugely viral.",
             "mild_success": "It's a box of very angry glitter. Decent views, and glitter in your life forever.",
             "mild_failure": "It's a smaller box. Inside that is a smaller box. You're on box nine when your viewers leave.",
             "failure": "It's a wasps' nest. A big one. A very, very awake one. The stream ends in screaming.",
-            "critical_failure": "The box contained bees, and the bees had an agenda. They now own your home. The stream is still running. They've learnt to use it.",
+            "critical_failure": "The box contained bees, and the bees had plans. They now own your home. The stream is still running. They've learnt to use it.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "money": "+S", "happiness": "+M"},
@@ -52,7 +50,7 @@ EVENT = {
             "success": "Off it goes. Peace returns to your hallway.",
             "mild_success": "You post it, and it costs you a fortune because it's 'technically alive'.",
             "mild_failure": "The post office won't take it. They've seen this box before.",
-            "failure": "It comes back the next day with your name on it in bigger capitals.",
+            "failure": "It comes back the next day with your name on it in bigger capital letters.",
             "critical_failure": "The post office explodes slightly. Everyone's fine. It was the box.",
             "money_lost": {"mild_success": "-S"},
             "effects": {"stress": "-S"},
@@ -60,15 +58,15 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "admin_postal_redirect_mix_up"}]},
                     "success": "You address it to Dennis Pocock of Hull. He'll know what to do with it. He always does.",
-                    "failure": "It comes back from Hull with a note: 'Not mine, love. D.' Your name is now on it in bigger capitals.",
+                    "failure": "It comes back from Hull with a note: 'Not mine, love. D.' Your name is now on it in bigger capital letters.",
                 },
             ],
         },
         {
             "label": "Make a mystery-box conspiracy video",
-            "description": "Don't open it. Theorise.",
+            "description": "Don't open it. Guess what it is.",
             "critical_success": "Your theory video gets millions of views and a documentary deal. You never open the box. It's better that way.",
-            "success": "Forty minutes of red string and wild guesses. People love it.",
+            "success": "Forty minutes of wild guesses and a board full of red string. People love it.",
             "mild_success": "Decent views, though the top comment is just 'open the box'.",
             "mild_failure": "Your theories are so wild that people think the box made the video.",
             "failure": "A rival opens their own identical box on camera and gets all the views.",

@@ -3,17 +3,17 @@
 EVENT = {
     "id": "wx_borrowed_umbrella",
     "title": "The Umbrella Stand",
-    "description": "It's bucketing down and the stand by the café door holds one huge golf umbrella. Yours is at home, being dry.",
+    "description": "It's pouring with rain and the stand by the café door holds one huge golf umbrella. Yours is at home, being dry.",
     "options": [
         {
             "label": "Borrow it",
             "description": "You'll bring it back.",
             "critical_success": "Its owner sees you return it, is moved by such honesty and buys your lunch for a week.",
-            "success": "You stay bone dry and drop it back after.",
+            "success": "You stay completely dry and take it back after.",
             "mild_success": "You get most of the way before it blows inside out.",
             "mild_failure": "The owner shouts after you down the street.",
             "failure": "It lifts you off your feet and into a flower bed.",
-            "critical_failure": "The owner is a magistrate, and remembers faces.",
+            "critical_failure": "The owner is a judge, and never forgets a face.",
             "effects": {
                 "happiness": "+S",
             },
@@ -59,7 +59,7 @@ EVENT = {
             "label": "Run for it",
             "description": "Between the drops.",
             "critical_success": "You're so quick that you arrive almost dry, and win a bet on it.",
-            "success": "A brisk dash and only damp.",
+            "success": "A quick run, and you're only a bit wet.",
             "mild_success": "Soaked to the knees.",
             "mild_failure": "Soaked to the skin.",
             "failure": "You skid the length of the pavement.",
@@ -80,11 +80,11 @@ EVENT = {
         {
             "label": "Order another tea and wait",
             "description": "It can't last.",
-            "critical_success": "The rain stops as your cup arrives, and the café says it's on the house with a slice of cake.",
+            "critical_success": "The rain stops as your cup arrives, and the café says it's free, with a slice of cake.",
             "success": "A lovely hour watching other people get wet.",
             "mild_success": "It eases off eventually.",
             "mild_failure": "It rains until closing.",
-            "failure": "They close and you're put out in the worst of it.",
+            "failure": "They close and you're sent outside in the worst of it.",
             "critical_failure": "You wait, drink five teas and are charged a shocking price for every one.",
             "effects": {
                 "stress": "-S",

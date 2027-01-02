@@ -57,7 +57,7 @@ EVENT = {
             "critical_success": "You splash about like a child and come home glowing.",
             "success": "A bit of everything, and none of it bothers you.",
             "mild_success": "You enjoy it until your socks give up.",
-            "mild_failure": "You catch a sniffle and a sense of regret.",
+            "mild_failure": "You catch a small cold and feel sorry you went.",
             "failure": "Hail finds the one gap in your collar.",
             "critical_failure": "Your umbrella catches a gust nobody forecast and takes you over the hedge, the pier and the horizon. You never did let go.",
             "effects": {"happiness": "+S", "fitness": "+S"},

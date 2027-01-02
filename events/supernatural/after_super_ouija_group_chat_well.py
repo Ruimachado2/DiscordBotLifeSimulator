@@ -24,10 +24,11 @@ EVENT = {
     "description": "Since you burned the Ouija board and GH0ST_1781 left, **the group chat has gone very quiet**. It turns out the ghost was doing most of the talking.\n\nSomeone suggests making another board out of a pizza box.",
     "options": [
         {
-            "label": "Veto the pizza box",
+            "label": "Say no to the pizza box",
+            "key": "veto_the_pizza_box",
             "description": "Absolutely not.",
             "critical_success": "Everyone agrees, and you plan a real night out instead. It's the best one you've had all year.",
-            "success": "Sense prevails, and someone posts a dog in a hat.",
+            "success": "Common sense wins, and someone posts a dog in a hat.",
             "mild_success": "They drop it, grumbling.",
             "mild_failure": "You're voted the boring one.",
             "failure": "They make it anyway, without you.",
@@ -53,7 +54,7 @@ EVENT = {
             "label": "Leave the ghost a biscuit",
             "description": "A small peace offering.",
             "critical_success": "The biscuit is gone by morning, and under the plate is a very old coin, with no hard feelings.",
-            "success": "It vanishes. You feel things are square between you.",
+            "success": "It vanishes. You feel you are even now.",
             "mild_success": "It's still there, but turned over.",
             "mild_failure": "You stay up watching it and nothing happens.",
             "failure": "Your phone types BOURBON? in capitals, by itself, during a lesson or a meeting.",

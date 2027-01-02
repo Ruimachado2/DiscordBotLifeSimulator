@@ -37,7 +37,8 @@ EVENT = {
             "critical_failure_effects": {"stress": 25},
         },
         {
-            "label": "Find for whoever has brought bread",
+            "label": "Side with whoever brought bread",
+            "key": "find_for_whoever_has_brought_bread",
             "description": "It's how it's usually done.",
             "critical_success": "It turns out this is the actual law. You've applied it flawlessly, and lunch is excellent.",
             "success": "The first goose slides you a roll. The matter is settled. Nobody seems surprised.",

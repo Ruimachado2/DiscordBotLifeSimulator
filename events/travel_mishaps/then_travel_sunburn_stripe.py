@@ -31,7 +31,7 @@ EVENT = {
             "success": "You hoot, you pose, you're adored.",
             "mild_success": "A decent turnout. An owl looks at you critically.",
             "mild_failure": "The paint runs and you're more badger.",
-            "failure": "A real owl takes against the competition.",
+            "failure": "A real owl doesn't like having a rival.",
             "critical_failure": "An owl sits on your head for the whole afternoon and won't be moved.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": 20},

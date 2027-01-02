@@ -4,10 +4,7 @@ EVENT = {
     "id": "freak_rogue_umbrella",
     "title": "Gone With the Wind",
     "description": (
-        "It's blowing a gale and {name} has just opened a very large golf umbrella. The wind "
-        "gets underneath it. Your feet leave the pavement. Then your other foot does. You are "
-        "now about a metre off the ground and rising, gently, towards the bypass.\n\n"
-        "A pigeon flies past at eye level and looks concerned."
+        "It's very windy and {name} has just opened a very large golf umbrella. The wind gets underneath it. Your feet leave the pavement. Then your other foot does. You are now about a metre off the ground and rising, gently, towards the bypass.\n\nA pigeon flies past at eye level and looks worried."
     ),
     "options": [
         {
@@ -45,7 +42,7 @@ EVENT = {
             "description": "Press the button. Logic will prevail.",
             "critical_success": "You close it at exactly the right height and drop neatly into a café chair. Someone brings you a tea.",
             "success": "You fumble for the button and close it. You drop just a little way and stroll off.",
-            "mild_success": "It half-closes and lowers you like a sad elevator. You land, a bit soggy.",
+            "mild_success": "It half-closes and lowers you like a sad, slow lift. You land, a bit soggy.",
             "mild_failure": "The button's stuck. You float round the market twice before landing in the fish stall.",
             "failure": "It inverts and you come down hard on a bench.",
             "critical_failure": "You close it on your own fingers. You're still in the air. Then, briefly and painfully, you aren't.",
@@ -57,7 +54,7 @@ EVENT = {
         {
             "label": "Grab a lamp post as you pass",
             "description": "Anchor yourself and wait for the wind to drop.",
-            "critical_success": "You hug the lamp post and the umbrella pulls you round it like a maypole. Children dance. It's lovely.",
+            "critical_success": "You hug the lamp post and the umbrella swings you round and round it. Children dance. It's lovely.",
             "success": "You grab the lamp post and hang on until the gust dies. Windswept, but grounded.",
             "mild_success": "You catch it with one hand and dangle for a bit. Undignified, but safe.",
             "mild_failure": "You catch it face first. You hold on, though.",

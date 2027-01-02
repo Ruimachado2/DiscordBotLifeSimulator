@@ -9,7 +9,7 @@ EVENT = {
     "id": "diy_birdhouse",
     "stages": ["teen", "young_adult"],
     "title": "The Bird Box",
-    "description": "You've got some offcuts, a saw and a plan for a bird box. The plan is mostly a drawing of a very happy bird.",
+    "description": "You've got some spare bits of wood, a saw and a plan for a bird box. The plan is mostly a drawing of a very happy bird.",
     "options": [
         {
             "label": "Follow the plan",
@@ -54,8 +54,8 @@ EVENT = {
                 },
             ],
             "description": "Turrets.",
-            "critical_success": "It has a balcony. A goose inspects it, approves and tells the others you're sound.",
-            "success": "It's gaudy and several birds are queueing.",
+            "critical_success": "It has a balcony. A goose inspects it, approves and tells the others you can be trusted.",
+            "success": "It's very bright and fancy, and several birds are queueing.",
             "mild_success": "One turret, leaning.",
             "mild_failure": "It's too heavy for the branch.",
             "failure": "You get a splinter the size of a pencil.",
@@ -71,7 +71,7 @@ EVENT = {
         {
             "label": "Leave out a cardboard box",
             "description": "Birds aren't fussy.",
-            "critical_success": "The birds adore it. There's clearly no accounting for taste.",
+            "critical_success": "The birds adore it. Birds clearly have strange taste.",
             "success": "A wren has a look and stays.",
             "mild_success": "A snail moves in.",
             "mild_failure": "It rains.",

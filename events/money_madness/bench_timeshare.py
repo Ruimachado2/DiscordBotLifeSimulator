@@ -4,7 +4,7 @@ EVENT = {
     "id": "money_madness_bench_timeshare",
     "stages": ["young_adult", "adult"],
     "title": "A Share in a Bench",
-    "description": "A very cheerful man is selling timeshares in a bench on the front. For a modest sum you would own it every second Tuesday of the month, for ever. He has brought a brochure with a picture of the bench.",
+    "description": "A very cheerful man is selling shares in a bench on the seafront. For a small price you would own the bench every second Tuesday of the month, for ever. He has brought a leaflet with a picture of the bench.",
     "options": [
         {
             "label": "Buy a share",
@@ -22,12 +22,13 @@ EVENT = {
             "standing": {"critical_success": {"council": "+1"}},
         },
         {
-            "label": "Haggle him down",
-            "description": "Start at a toffee.",
-            "critical_success": "You haggle so well that he ends up paying you to take the bench off his hands.",
+            "label": "Argue for a lower price",
+            "key": "haggle_him_down",
+            "description": "Start by offering one toffee.",
+            "critical_success": "You bargain so well that he ends up paying you to take the bench.",
             "success": "You get your Tuesdays for a toffee and a handshake.",
-            "mild_success": "You settle on a price nobody understands.",
-            "mild_failure": "He haggles you upwards.",
+            "mild_success": "You agree on a price that nobody understands.",
+            "mild_failure": "He argues you into paying more.",
             "failure": "You somehow buy the bin next to it as well.",
             "critical_failure": "You agree to all the Mondays in February at a ruinous price.",
             "checks": {"social": 1, "intelligence": 1},
@@ -53,7 +54,7 @@ EVENT = {
         {
             "label": "Walk on by",
             "description": "You have a chair at home.",
-            "critical_success": "He is so struck by your serenity that he gives you a free Tuesday, which you rent to him at a profit.",
+            "critical_success": "He is so impressed by how calm you are that he gives you a free Tuesday, and you rent it back to him for money.",
             "success": "You stroll past without a care and save your money.",
             "mild_success": "He follows you a little way, then gives up.",
             "mild_failure": "You wonder all day if you've missed a chance.",

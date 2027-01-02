@@ -11,7 +11,7 @@
 EVENT = {
     "id": "song_costume",
     "title": "Something That Catches the Light",
-    "description": "Last year's entry wore a fleece. People still bring it up.\n\nThe stage at the end of the pier has two lights, a smoke machine that belongs to the fire brigade, and a wind machine that is just the wind.\n\nYou need an outfit.",
+    "description": "Last year's singer wore a fleece. People still talk about it.\n\nThe stage at the end of the pier has two lights, a smoke machine that belongs to the fire brigade, and a wind machine that is just the wind.\n\nYou need an outfit.",
     "followup_only": True,
     "faction": None,
     "after": {
@@ -25,8 +25,8 @@ EVENT = {
             "success": "You step into the garden and three planes adjust their course. It's perfect.",
             "mild_success": "You glitter from the front. Nobody needs to see the back.",
             "mild_failure": "It's glorious, but you can't sit, turn or fit through the door sideways.",
-            "failure": "The cape sheds. You leave a trail of sequins all the way home, and a bald cape at the end of it.",
-            "critical_failure": "You've sewn yourself into it. You've also sewn in the sofa. It has to be cut off you both.",
+            "failure": "The cape drops sequins everywhere. You leave a trail of them all the way home, and by the end your cape is bald.",
+            "critical_failure": "You've sewn yourself into it. You've also sewn in the sofa. The cape has to be cut off you and the sofa.",
             "checks": {
                 "happiness": 1,
             },
@@ -48,11 +48,11 @@ EVENT = {
             "label": "A gown of moulted goose feathers",
             "description": "Freely given. You think.",
             "critical_success": "Forty geese inspect it and one honks, once. You understand you may wear it. You understand you may wear it *once*.",
-            "success": "You look like weather. A passing goose stops and bows, which is unheard of.",
+            "success": "You look as grand as a big storm. A passing goose stops and bows, which never happens.",
             "mild_success": "A quiet, dignified gown with a slight smell of pond.",
             "mild_failure": "It's beautiful until you sneeze. After that it's a cardigan.",
             "failure": "One of the geese recognises an aunt. The gown has to be returned, feather by feather, with an apology.",
-            "critical_failure": "Some of them were not finished with. The geese stand across the road all evening, slightly colder than usual, looking.",
+            "critical_failure": "Some geese were still using those feathers. They stand across the road all evening, slightly colder than usual, looking.",
             "checks": {
                 "social": 1,
             },
@@ -113,7 +113,7 @@ EVENT = {
             "conduct": "honest",
             "critical_success": "The committee says it's the bravest thing they've ever seen on that stage. It's a coat. They ask who made it.",
             "success": "You press the coat and polish the buttons. You look like the town, on a good day.",
-            "mild_success": "You sew one sequin on the lapel. It's a statement, if you say it is.",
+            "mild_success": "You sew one sequin on the front. It's very bold, if you say it is.",
             "mild_failure": "It's a good coat, but under stage lights it's see-through in a way you'd rather not discuss.",
             "failure": "It turns out 'as you are' has gravy on it.",
             "critical_failure": "The dress rehearsal photographer asks you to move, as you're blocking the act.",

@@ -10,7 +10,7 @@
 EVENT = {
     "id": "quiet_town_afternoon",
     "title": "Still Nobody",
-    "description": "A whole day, and they're not back. The tea's still warm. You've checked it several times.\n\nThe shop is open, with its lights on and its bell. The town hall clock is going, but it doesn't strike: it takes a breath, and thinks better of it. The geese are walking up and down the high street in twos, looking in at the windows as if they're minding the place.",
+    "description": "A whole day, and they're not back. The tea's still warm. You've checked it several times.\n\nThe shop is open, with its lights on and its bell. The town hall clock is going, but it doesn't strike: it takes a breath, and changes its mind. The geese are walking up and down the high street in twos, looking in at the windows as if they're looking after the place.",
     "followup_only": True,
     "once": True,
     "options": [
@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "You manage the one tune you know, nine times.",
             "mild_failure": "You stop, and the last note doesn't.",
             "failure": "You play a wrong note, and somewhere far off somebody tuts.",
-            "critical_failure": "You play the first half of a tune. From the empty choir comes the second half.",
+            "critical_failure": "You play the first half of a tune. From the empty choir seats comes the second half.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "standing": {"critical_success": {"geese": "+1"}},

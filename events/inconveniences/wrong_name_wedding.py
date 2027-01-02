@@ -20,7 +20,7 @@ EVENT = {
         ],
     },
     "title": "You Again!",
-    "description": "You're at a wedding reception. Guess who's in the next seat. They're thrilled. The name has gone clean out of your head.",
+    "description": "You're at a wedding reception. Guess who's in the next seat. They're thrilled. You have completely forgotten their name.",
     "options": [
         {
             "label": "Peek at the place card",
@@ -53,7 +53,7 @@ EVENT = {
             "description": "Honesty.",
             "critical_failure": "They stand on a chair and tell the whole reception.",
             "failure": "They're very hurt through all three courses.",
-            "mild_failure": "A frosty starter. It thaws by pudding.",
+            "mild_failure": "They're cold to you at first. They're friendly again by pudding.",
             "mild_success": "They admit they'd forgotten yours too.",
             "success": "You both laugh until the speeches.",
             "critical_success": "A real friendship begins, with name badges.",

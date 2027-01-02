@@ -8,7 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Write replies in the margins",
-            "description": "Two can annotate.",
+            "description": "Two can write notes.",
             "critical_success": "The book becomes a running conversation that you pass back and forth for years. It is the finest thing either of you has made.",
             "success": "You reply in pencil and get a laughing reply back. The book is now a joint project.",
             "mild_success": "Your friend likes the reply but not the pen you used.",
@@ -21,10 +21,10 @@ EVENT = {
         {
             "label": "Read it start to end, notes and all",
             "description": "Find out what they really think.",
-            "critical_success": "The notes are brilliant, kind and funny. You finish feeling that you have been truly seen.",
+            "critical_success": "The notes are brilliant, kind and funny. You finish feeling that someone truly understands you.",
             "success": "The notes are a delight. The book is better than it was before.",
             "mild_success": "A few notes sting, but the book is a great read.",
-            "mild_failure": "You get quite emotional about a note beside the dedication. You cry, a little.",
+            "mild_failure": "You get quite emotional about a note on the very first page. You cry, a little.",
             "failure": "A note on page 112 says 'honestly, why'. You think about it all week.",
             "critical_failure": "The last page has a note that says 'you owe me four pounds'. It is dated, and the date has passed.",
             "checks": {"intelligence": 1},

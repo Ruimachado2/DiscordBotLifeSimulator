@@ -13,7 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Say it's lovely",
-            "description": "Nod. Smile. Flee.",
+            "description": "Nod. Smile. Run.",
             "key": "say_lovely",
             "critical_success": "You say it so convincingly that they frame a photo of it. On the second look, it really is lovely.",
             "success": "You nod warmly and leave before they can see your face.",
@@ -45,10 +45,10 @@ EVENT = {
             "description": "Be brave. Use words.",
             "critical_success": "They're thrilled to be challenged and fix it beautifully. You become their favourite.",
             "success": "A few careful snips and it's sorted. That wasn't so bad.",
-            "mild_success": "They fix it, with a wounded expression.",
+            "mild_success": "They fix it, looking very hurt.",
             "mild_failure": "They fix one bit by ruining another.",
             "failure": "Their lip wobbles. You end up comforting them for an hour and keep the haircut.",
-            "critical_failure": "They put down the scissors for good, mid-fix, and go to find themselves.",
+            "critical_failure": "They put down the scissors for good, halfway through, and go away to think about their life.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": 20},

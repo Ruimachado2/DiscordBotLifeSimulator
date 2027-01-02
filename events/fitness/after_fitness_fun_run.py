@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "It goes well, apart from the smell.",
             "mild_failure": "You walk into the doorframe first thing.",
             "failure": "The children want to hear the worst bit again, with actions.",
-            "critical_failure": "The zip breaks and you wear it home, on the bus, for good measure.",
+            "critical_failure": "The zip breaks and you have to wear it home, on the bus.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "kind",

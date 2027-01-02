@@ -14,10 +14,10 @@ EVENT = {
     "options": [
         {
             "label": "Use it to win an argument",
-            "description": "Go back. Think of the perfect comeback. Return.",
-            "critical_success": "You win every argument you'll ever have. Your comebacks become legend. People quote you at parties.",
+            "description": "Go back. Think of the perfect answer. Return.",
+            "critical_success": "You win every argument you'll ever have. Your clever answers become famous. People repeat them at parties.",
             "success": "You go back and say the perfect thing. Your opponent is speechless. Victory tastes sweet.",
-            "mild_success": "You think of a comeback, go back, and it's only slightly better.",
+            "mild_success": "You think of a clever answer, go back, and it's only slightly better.",
             "mild_failure": "You go back and lose the argument again, worse, in exactly the same way.",
             "failure": "You go back too many times. Everyone in the room is now you. You're all arguing.",
             "critical_failure": "You go back so many times you lose track of which you is real. The others vote you out of the kitchen.",
@@ -27,7 +27,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"partner": ["dating", "married"]},
-                    "success": "Third go round, you have the perfect reply ready. {partner} is speechless. You feel wonderful for ten whole minutes.",
+                    "success": "On your third try, you have the perfect reply ready. {partner} is speechless. You feel wonderful for ten whole minutes.",
                     "failure": "{partner} now has four of you to be cross with, and manages it easily.",
                     "mild_failure": "{partner} says 'you've already said that'. They're not even in the machine.",
                 }

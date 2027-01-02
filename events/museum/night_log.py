@@ -15,7 +15,7 @@ EVENT = {
         "senior",
     ],
     "title": "About Your Night Report",
-    "description": "The museum committee has read the notes from your night with the otter. A man in a cardigan would like to know exactly what you heard.",
+    "description": "The people who run the museum have read your notes about your night with the stuffed otter. A man in a cardigan would like to know exactly what you heard.",
     "after": {
         "event": "mus_night_watch",
         "option": "sit_up_all_night",
@@ -26,10 +26,10 @@ EVENT = {
         {
             "label": "Stick to the facts",
             "description": "Times, noises, biscuits.",
-            "critical_success": "Your report is so precise that the committee adopts your format for all future hauntings.",
+            "critical_success": "Your report is so exact that they will use your way of writing it for all future ghosts.",
             "success": "They nod, file it and give you a mug.",
             "mild_success": "They accept it, apart from the bit about the biscuits.",
-            "mild_failure": "They ask you to repeat it for the minutes. Four times.",
+            "mild_failure": "They ask you to say it again so they can write it down. Four times.",
             "failure": "You contradict yourself on the flask. Suspicion falls.",
             "critical_failure": "You're accused of inventing the whole night to get the armchair.",
             "checks": {
@@ -42,15 +42,16 @@ EVENT = {
             "critical_failure_effects": {"social": -35},
         },
         {
-            "label": "Embellish wildly",
+            "label": "Make it much more exciting",
+            "key": "embellish_wildly",
             "conduct": "shifty",
             "description": "Give them a proper story.",
             "critical_success": "The local paper runs it for a week and visitors triple. The otter gets fan mail.",
             "success": "The committee is thrilled and starts a ghost evening with your name on the poster.",
             "mild_success": "They believe about half of it, which is plenty.",
-            "mild_failure": "The man in the cardigan asks follow-up questions you can't survive.",
-            "failure": "A paranormal society moves in and blames you.",
-            "critical_failure": "The otter is taken off display pending an inquiry. The whole town knows why.",
+            "mild_failure": "The man in the cardigan asks more questions than your story can survive.",
+            "failure": "A ghost hunting club moves in and blames you.",
+            "critical_failure": "The otter is taken out of the museum while people investigate. The whole town knows why.",
             "checks": {
                 "social": 1,
             },

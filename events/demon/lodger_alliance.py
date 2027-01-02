@@ -20,8 +20,8 @@ EVENT = {
             "description": "Which of them ate the last biscuit?",
             "critical_failure": "They see straight through it and vote you off the sofa for good.",
             "failure": "They compare notes and present you with a longer list.",
-            "mild_failure": "They squabble all night, loudly, in your room.",
-            "mild_success": "They fall out over the remote. The goose moves out in a huff and Pib keeps the list, and the remote.",
+            "mild_failure": "They argue all night, loudly, in your room.",
+            "mild_success": "They fall out over the remote. The goose moves out angrily and Pib keeps the list, and the remote.",
             "success": "Pib says one thing about geese too many. The goose packs its suitcase and goes.",
             "critical_success": "The row is so magnificent that the goose leaves for ever, and Pib applauds you for it.",
             "checks": {

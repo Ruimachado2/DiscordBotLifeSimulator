@@ -22,7 +22,7 @@ EVENT = {
             "description": "Shared, fair, laminated.",
             "critical_success": "The calendar is a masterpiece. Everyone gets a colour, a fair share and a birthday reminder. The group chat sends you a trophy emoji.",
             "success": "The calendar works. Everyone grumbles, then admits it's fair.",
-            "mild_success": "The calendar mostly works, apart from a turf war over the colour purple.",
+            "mild_success": "The calendar mostly works, apart from a fight over who gets the colour purple.",
             "mild_failure": "The calendar crashes and double-books everyone. {lover} leaves the group chat, and your life.",
             "failure": "Nobody likes their colour. {lover} decides it isn't worth it and ends things.",
             "critical_failure": "You share the wrong calendar: your work one. Everyone sees 'dentist' written seven times. {lover} leaves in disgust. You are mortified.",
@@ -45,7 +45,7 @@ EVENT = {
             "success": "Flowers and handwritten notes for everyone. The group chat calms right down.",
             "mild_success": "The flowers land well, apart from one bunch that went to the wrong address. Mostly calm.",
             "mild_failure": "You mix up the notes. {lover} reads a poem meant for someone else and leaves.",
-            "failure": "The flowers are identical. Everyone notices. {lover} leaves, saying they feel like a bulk order.",
+            "failure": "The flowers are all the same. Everyone notices. {lover} leaves, saying they feel like just one of many.",
             "critical_failure": "The florist sends all the bouquets to one address with all the cards. {lover} leaves and the group chat is renamed 'never again'. You are mortified.",
             "text_variants": [
                 {
@@ -60,7 +60,7 @@ EVENT = {
                     },
                     "success": "Flowers, handwritten notes and a framed photo each from the holiday. The group chat calms right down.",
                     "mild_success": "The notes help, though somebody brings up the sun loungers.",
-                    "failure": "The flowers are identical, and after that holiday everyone's counting. {lover} leaves, saying they feel like a bulk order.",
+                    "failure": "The flowers are all the same, and after that holiday everyone's counting. {lover} leaves, saying they feel like just one of many.",
                 }
             ],
             "checks": {"social": 1},
@@ -88,13 +88,13 @@ EVENT = {
         },
         {
             "label": "Let one of them go",
-            "description": "Fewer plates. Less spinning.",
+            "description": "Fewer people to keep happy.",
             "critical_success": "You and {lover} part as friends, and they even get on with the others. Things are calmer already.",
             "success": "You let {lover} go, kindly. Everyone else gets an extra evening.",
             "mild_success": "You let {lover} go. It stings, but the rota is simpler.",
             "mild_failure": "{lover} goes, but not quietly. The group chat takes sides.",
             "failure": "{lover} goes, after telling the group chat everything you've ever said about them.",
-            "critical_failure": "{lover} goes, and takes your bike, your telly and your dignity.",
+            "critical_failure": "{lover} goes, and takes your bike, your telly and your pride.",
             "difficulty": "easy",
             "money_lost": {"critical_failure": -200},
             "effects": {"stress": "-M"},

@@ -25,7 +25,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Difficult Second Disco",
-    "description": "Your **disco under the blinking lamp post** did not go the way you pictured it. The lamp is still blinking, rather expectantly, as if waiting for another go.",
+    "description": "Your **disco under the blinking lamp post** did not go the way you imagined. The lamp is still blinking, as if hoping for another go.",
     "options": [
         {
             "label": "Try again, properly",
@@ -50,8 +50,8 @@ EVENT = {
             "label": "Dance alone at midnight",
             "description": "For you and the lamp",
             "critical_success": "You've never danced so well. The lamp blinks in perfect time and then politely goes out so you can sleep.",
-            "success": "A lovely private boogie.",
-            "mild_success": "Good, until a curtain twitches.",
+            "success": "A lovely little dance on your own.",
+            "mild_success": "Good, until a neighbour peeks through the curtains.",
             "mild_failure": "You pull something.",
             "failure": "Someone films it from an upstairs window.",
             "critical_failure": "You spin off the kerb and land with a crunch.",
@@ -67,7 +67,7 @@ EVENT = {
             "mild_success": "It's peaceful, if a bit flickery.",
             "mild_failure": "It blinks directly into your eye.",
             "failure": "You nod off on the pavement and wake frozen.",
-            "critical_failure": "It blinks so fast that you come over all peculiar and have to lie down in the gutter.",
+            "critical_failure": "It blinks so fast that you feel very strange and have to lie down in the gutter.",
             "effects": {"stress": "-M"},
             "failure_effects": {"health": "-S", "stress": "+M"},
         },

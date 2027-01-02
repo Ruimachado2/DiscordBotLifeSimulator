@@ -39,12 +39,12 @@ EVENT = {
         },
         {
             "label": "Request a song back",
-            "description": "With a pointed title.",
-            "critical_success": "Your reply is so devastating that the whole town takes your side.",
+            "description": "One with a message in it.",
+            "critical_success": "Your reply is so clever that the whole town takes your side.",
             "success": "A perfect choice. Nothing more is heard.",
             "mild_success": "A decent reply, undermined by the host mispronouncing you.",
             "mild_failure": "They play the wrong version, which sounds like an apology.",
-            "failure": "You've started a feud conducted entirely in ballads.",
+            "failure": "You've started a long argument with someone, using only sad love songs.",
             "critical_failure": "The host plays both songs at once, forever, every Sunday.",
             "checks": {
                 "intelligence": 1,

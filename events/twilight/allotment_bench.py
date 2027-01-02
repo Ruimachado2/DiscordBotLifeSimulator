@@ -13,7 +13,7 @@ EVENT = {
             "description": "Very close.",
             "critical_success": "He shares the sandwich, which is excellent, and you gain a bench friend for life.",
             "success": "He shuffles up and you pass a happy hour disagreeing about runner beans.",
-            "mild_success": "He shuffles up, a bit, and you get one cheek on the bench.",
+            "mild_success": "He shuffles up, a bit, and you get half your bottom on the bench.",
             "mild_failure": "He sighs so loudly that you both leave.",
             "failure": "He stays put and tells you about his knees until dusk.",
             "critical_failure": "You sit on the sandwich. There is egg everywhere and no forgiveness.",
@@ -32,7 +32,7 @@ EVENT = {
             "success": "He takes the hint and moves along, sandwich and all.",
             "mild_success": "He moves to one end. It's a truce.",
             "mild_failure": "He offers you a throat sweet and stays where he is.",
-            "failure": "You cough for so long that you actually set yourself off.",
+            "failure": "You cough for so long that you start coughing for real.",
             "critical_failure": "You cough until a passer-by calls for help and you have to explain everything.",
             "effects": {
                 "happiness": "+M",
@@ -52,7 +52,7 @@ EVENT = {
             "success": "He reads it, salutes and gives up the bench with honour.",
             "mild_success": "He reads it and agrees you may have Tuesdays and Fridays.",
             "mild_failure": "He points out that you've spelt 'reserved' wrongly.",
-            "failure": "A council warden confiscates the plaque and fines you for unauthorised brass.",
+            "failure": "A council warden takes the plaque away and fines you for putting up brass without permission.",
             "critical_failure": "The plaque turns out to be for somebody's actual memorial. You pay to have it put back, and the whole street hears about it.",
             "effects": {
                 "money": "-S",

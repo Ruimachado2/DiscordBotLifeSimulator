@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Negotiate for the keys",
-            "description": "Manners for manners.",
+            "description": "Be as polite as it is.",
             "critical_success": "After an exchange of great courtesy it returns your keys and a coin you lost years ago.",
             "success": "You say 'no, please, after you' and out they come.",
             "mild_success": "You get the house key back. The shed key stays.",
@@ -75,7 +75,7 @@ EVENT = {
             "success": "You get used to it. It's nice to be offered things.",
             "mild_success": "It's quiet except on buses.",
             "mild_failure": "It offers 'after you' during a silence at the chemist's.",
-            "failure": "The lining goes, and it rolls about inside your coat.",
+            "failure": "It makes a hole in your pocket and now rolls about inside your coat.",
             "critical_failure": "You wash the coat. The washing machine now won't go first.",
             "difficulty": "easy",
             "effects": {

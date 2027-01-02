@@ -45,7 +45,7 @@ EVENT = {
             "critical_success": "You win by one goose, and they respect the procedure so much they applaud.",
             "success": "The motion passes: you keep the shelter and they keep their dignity.",
             "mild_success": "A tie. You share it, stiffly.",
-            "mild_failure": "You are outnumbered, which you might have seen coming.",
+            "mild_failure": "There are more geese than you, as you might have guessed.",
             "failure": "They dispute your right to call a vote, at length, in the rain.",
             "critical_failure": "They vote you out of the shelter and off the pavement.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Spread out",
-            "description": "Become goose-proof.",
+            "description": "Leave no room for geese.",
             "critical_success": "You fill it so completely that they give up and admire your tactics, and the sun comes out for you.",
             "success": "You stay perfectly dry and they march off.",
             "mild_success": "You stay mostly dry, under a heavy stare.",

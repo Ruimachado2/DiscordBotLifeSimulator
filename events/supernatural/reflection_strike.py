@@ -60,7 +60,7 @@ EVENT = {
             "success": "You stand side by side holding signs. It's oddly bonding. You understand yourself better.",
             "mild_success": "You strike too, but from what? It's a bit confusing for everyone.",
             "mild_failure": "You go on strike from everything else too. That goes about as well as you'd expect.",
-            "failure": "Your reflection says you're a scab for joining late. Even it doesn't like you now.",
+            "failure": "Your reflection says joining this late makes you a traitor. Even it doesn't like you now.",
             "critical_failure": "The strike spreads to your shadow. You spend a week with no reflection and no shadow, and people start calling a priest.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

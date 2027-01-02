@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Leave it to the police",
             "description": "Let it go. The case will never be solved.",
-            "critical_success": "The inspector shakes your hand and says he's learned a lot. He files the case under 'weather', and you sleep like a stone.",
+            "critical_success": "The inspector shakes your hand and says he's learned a lot. He files the case under 'weather', and you sleep very deeply.",
             "success": "The inspector closes the file and puts his cup on it. You feel lighter already.",
             "mild_success": "People grumble, but they do like getting home early.",
             "mild_failure": "The inspector thanks you, bravely. You can hear him being puzzled all the way down the road.",

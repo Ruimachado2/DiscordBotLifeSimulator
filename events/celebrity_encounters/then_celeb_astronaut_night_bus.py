@@ -21,15 +21,15 @@ EVENT = {
         "adult",
     ],
     "title": "Same Bus, Same Commander",
-    "description": "That **autograph under your pillow** has done you the world of good. On the last bus home, who should sit down beside you, with chips, but Commander Penelope Starling.",
+    "description": "Sleeping on that **autograph under your pillow** has done you a lot of good. On the last bus home, who should sit down beside you, with chips, but Commander Penelope Starling.",
     "options": [
         {
             "label": "Tell her what it meant",
-            "description": "No playing it cool.",
+            "description": "Don't try to act cool.",
             "critical_success": "She goes quiet, then says she needed that. She presses her own mission badge into your hand.",
             "success": "She beams and shares the chips.",
             "mild_success": "She's touched, and gets off at the next stop.",
-            "mild_failure": "You gush so much that she pretends to sleep.",
+            "mild_failure": "You praise her so much that she pretends to sleep.",
             "failure": "You mention the pillow. It sounds worse aloud.",
             "critical_failure": "You burst into tears on her chips.",
             "effects": {"happiness": "+L"},
@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Ask about rockets",
             "description": "You've been reading up.",
-            "critical_success": "You solve a fuel problem over two stops. She insists on paying you as a consultant.",
+            "critical_success": "You solve a rocket fuel problem in two bus stops. She insists on paying you for your expert advice.",
             "success": "A marvellous chat. You learn why biscuit tins matter.",
             "mild_success": "You follow most of it.",
             "mild_failure": "Your theory involves a very large spring.",

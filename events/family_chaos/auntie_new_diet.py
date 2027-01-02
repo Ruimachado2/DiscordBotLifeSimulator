@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "Auntie's New Diet",
     "description": (
-        "Auntie Brenda has joined a diet that allows only foods that are "
-        "'white or beige, but not both on the same day'. It is Tuesday.\n\n"
-        "She has come to dinner and brought her own plate, her own scales "
-        "and a small notebook. She is looking at your plate with a "
-        "narrowed eye."
+        "Auntie Brenda has joined a diet that allows only foods that are 'white or beige, but not both on the same day'. It is Tuesday.\n\nShe has come to dinner and brought her own plate, her own scales and a small notebook. She is looking at your plate suspiciously."
     ),
     "options": [
         {
@@ -26,12 +22,12 @@ EVENT = {
         },
         {
             "label": "Cook her a diet-friendly feast",
-            "description": "Weaponised creativity.",
+            "description": "Use all your imagination.",
             "critical_success": "Your beige banquet of potato, parsnip and cream sauce wins Brenda's heart. She asks for the recipes and puts them in her notebook with stars.",
             "success": "The feast is surprisingly good, and Brenda eats the lot. Her diet allows it, just.",
             "mild_success": "The food is edible and beige. Brenda says it is not bad, which is high praise.",
             "mild_failure": "There is a stray pea in the mash. Brenda finds it and holds it up in silence.",
-            "failure": "You accidentally use yellow butter and Brenda lectures you about the spectrum for an hour.",
+            "failure": "You accidentally use yellow butter and Brenda lectures you about colours for an hour.",
             "critical_failure": "Brenda declares the food 'too exciting' and leaves, taking the notebook. Your gravy is left to cool.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
@@ -43,7 +39,7 @@ EVENT = {
             "success": "Brenda never finds the cake and you enjoy it after she leaves. A small and quiet victory.",
             "mild_success": "The cake is hidden but Brenda sniffs it out. She gives a small, sad look and moves on.",
             "mild_failure": "You hide the cake in the oven and nearly bake it. It's slightly warm but edible.",
-            "failure": "Brenda finds the cake in the bread bin and says nothing, with a face like a closed door.",
+            "failure": "Brenda finds the cake in the bread bin and says nothing, with a very cold face.",
             "critical_failure": "Brenda opens the cupboard, finds the cake and falls off her diet in one big, dramatic mouthful. She blames you.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
@@ -52,7 +48,7 @@ EVENT = {
             "label": "Take her for a walk instead",
             "description": "Nothing in a walk is beige.",
             "critical_success": "Brenda finds the walk so pleasant that she forgets all about food and tells you stories about her youth. You are both glowing by the end.",
-            "success": "A good stomp round the park clears her head. She goes home with a spring in her step and a bag of conkers.",
+            "success": "A good long walk round the park clears her head. She goes home feeling happy, with a bag of conkers.",
             "mild_success": "The walk is fine, though Brenda spends it describing every sandwich she misses.",
             "mild_failure": "It starts to rain and Brenda has no coat. The walk ends at a cafe with beige cakes.",
             "failure": "Brenda tires after five minutes and you push her home in a shopping trolley.",

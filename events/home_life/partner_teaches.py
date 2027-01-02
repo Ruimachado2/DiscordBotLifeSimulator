@@ -9,7 +9,7 @@ EVENT = {
     },
     "weight": 5,
     "title": "L Plates and Love",
-    "description": "{partner} has stuck L plates on a borrowed car. 'We'll be fine,' they say. 'We're very solid.'",
+    "description": "{partner} has stuck L plates on a borrowed car. 'We'll be fine,' they say. 'We're a very strong couple.'",
     "options": [
         {
             "label": "Trust them completely",
@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Set ground rules",
             "description": "No gasping.",
-            "critical_success": "Not one gasp. You pass with flying colours.",
+            "critical_success": "Not one gasp. You pass very easily.",
             "success": "The rules hold and you pass.",
             "mild_success": "You pass. There were three gasps.",
             "mild_failure": "They gasp at once, and the lesson ends.",
@@ -64,7 +64,7 @@ EVENT = {
             "description": "Protect the relationship.",
             "critical_success": "The stranger is brilliant, and you surprise {partner} by driving them to tea.",
             "success": "You pass, and the relationship is unharmed.",
-            "mild_success": "You pass, though {partner} is a bit sniffy about it.",
+            "mild_success": "You pass, though {partner} is a bit upset about it.",
             "mild_failure": "You fail and {partner} says 'I'd have taught you that'.",
             "failure": "The instructor cancels three times.",
             "critical_failure": "You fail right outside the window where {partner} is waving.",
@@ -82,8 +82,8 @@ EVENT = {
         },
         {
             "label": "Let them drive you for ever",
-            "description": "Chauffeur by marriage, or nearly.",
-            "critical_success": "They say they love it, and get a peaked cap.",
+            "description": "A free driver, all for love.",
+            "critical_success": "They say they love it, and get a driver's cap.",
             "success": "They don't mind a bit.",
             "mild_success": "They mind slightly.",
             "mild_failure": "They mention petrol.",

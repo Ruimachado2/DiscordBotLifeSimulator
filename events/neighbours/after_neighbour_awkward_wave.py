@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Join the team",
             "description": "You know at least one capital city.",
-            "critical_success": "You answer the final question, the team wins the pot and you are carried home.",
+            "critical_success": "You answer the last question, your team wins the money and they carry you home.",
             "success": "A good night, a respectable score and new friends.",
             "mild_success": "You come fourth and get one vital answer about cheese.",
             "mild_failure": "You are only sure of answers after they've been read out.",

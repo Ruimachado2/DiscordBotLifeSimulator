@@ -15,11 +15,11 @@ EVENT = {
         "in_days": [3, 10],
     },
     "once": True,
-    "description": "Hooves on the path. Marmalade, the donkey you had a heart to heart with, has come a very long way on her day off, and it looks as though something is on her mind.",
+    "description": "Hooves on the path. Marmalade, the donkey you had that long, quiet talk with, has come a very long way on her day off, and it looks as though something is on her mind.",
     "options": [
         {
             "label": "Listen to her",
-            "description": "Ear to ear, again.",
+            "description": "Into her ear, again.",
             "critical_success": "An hour of perfect understanding. You both feel better than you have all year.",
             "success": "She leans on you until the trouble passes.",
             "mild_success": "You gather it is about another donkey.",

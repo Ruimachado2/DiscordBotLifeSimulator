@@ -28,7 +28,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The woman with the tartan trolley is three places back and tells them all you're a good sort. It's a happy little village by lunchtime.",
+                    "success": "The woman with the tartan trolley is three places back and tells them all you're a nice person. It's a happy little village by lunchtime.",
                     "failure": "The woman with the tartan trolley is three places back. She talks of nothing but bins.",
                 },
             ],
@@ -74,7 +74,7 @@ EVENT = {
         },
         {
             "label": "Juggle for the queue",
-            "description": "Nine hours is a long time, and you can do the thing.",
+            "description": "Nine hours is a long time, and you know how to juggle.",
             "critical_success": "The queue throws you coins, a sausage roll and a job offer. The lady returns to find herself at the front of an audience.",
             "success": "The queue is delighted and passes a hat along. The hours fly by.",
             "mild_success": "A few people watch. One asks you to stop near the flask.",

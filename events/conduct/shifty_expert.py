@@ -11,7 +11,7 @@ EVENT = {
     "once": True,
     "conditions": {"flags": ["known_shifty"]},
     "title": "They Say You're the One to Ask",
-    "description": "There's a queue at your back door. It's quiet, it has its collar up, and it starts with the lollipop lady. She needs **an excuse**. A really good one, by Thursday. They all do, and word is that nobody makes them like you.",
+    "description": "There's a queue at your back door. The people are quiet and hiding their faces, and first is the lollipop lady. She needs **an excuse**. A really good one, by Thursday. They all do, and people say that nobody makes them like you.",
     "options": [
         {
             "label": "Open for business",
@@ -21,7 +21,7 @@ EVENT = {
             "success": "You do a dozen, all different, with a flood, a goat and a funeral. Not one comes back.",
             "mild_success": "You run out of aunts by three o'clock, but the money's decent.",
             "mild_failure": "You give two people the same excuse, and they work in the same office. You refund them both.",
-            "failure": "The lollipop lady uses hers on the wrong Thursday. She'd like a word, and so would her lollipop.",
+            "failure": "The lollipop lady uses hers on the wrong Thursday. She wants to talk to you, and so does her lollipop.",
             "critical_failure": "You sold the vicar's excuse to the bishop. They compare notes. They're both at the back door now, and they aren't queuing.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "happiness": "+S"},

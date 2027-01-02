@@ -10,10 +10,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Science Fair",
     "description": (
-        "The school science fair is on Friday. The prize is a trophy shaped "
-        "like a beaker and a voucher for the garden centre.\n\n"
-        "Last year's winner grew a potato that could whistle. The bar is "
-        "high."
+        "The school science fair is on Friday. The prize is a trophy shaped like a beaker and a voucher for the garden centre.\n\nLast year's winner grew a potato that could whistle. That will be hard to beat."
     ),
     "options": [
         {
@@ -23,8 +20,8 @@ EVENT = {
             "success": "A glorious eruption. First prize and a garden centre voucher.",
             "mild_success": "It erupts, a bit. Mostly it fizzes politely. Third place.",
             "mild_failure": "It erupts all over the judges. You get a certificate for 'enthusiasm' and a dry-cleaning bill.",
-            "failure": "The volcano becomes dormant, then very suddenly active. The sports hall is evacuated.",
-            "critical_failure": "You added too much of everything. The volcano achieves a geological event. The school now has a crater.",
+            "failure": "The volcano goes quiet, then very suddenly wakes up. The sports hall is evacuated.",
+            "critical_failure": "You added too much of everything. The volcano really, truly erupts. The school now has a crater.",
             "checks": {"intelligence": 1},
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"intelligence": "+M", "academics": "+M", "happiness": "+M"},
@@ -51,7 +48,7 @@ EVENT = {
         {
             "label": "Study whether plants like music",
             "description": "Play heavy metal to a cactus.",
-            "critical_success": "The cactus starts headbanging. It's on the local news. The cactus gets an agent.",
+            "critical_success": "The cactus starts nodding along like a rock fan. It's on the local news. The cactus gets an agent.",
             "success": "Clear results: the cactus loves heavy metal. Second prize.",
             "mild_success": "The cactus seems mildly interested. A respectable sixth.",
             "mild_failure": "The cactus wilts. You can't tell if it's the music or your singing.",

@@ -19,14 +19,14 @@ EVENT = {
             "description": "Very, very still.",
             "critical_success": "A stately home buys you for £200 and installs you by the fountain. You escape at dawn with the money and a lovely new bow tie.",
             "success": "A customer buys you for the price of a large ornamental wolf. You escape from their patio at dawn with £90 in your fur.",
-            "mild_success": "Someone buys you, but at a heavy discount for 'a slight smell'. You escape from their patio with £20 and a bruised ego.",
+            "mild_success": "Someone buys you, but very cheaply because of 'a slight smell'. You escape from their patio with £20 and hurt pride.",
             "mild_failure": "A member of staff sticks a 'REDUCED' label on you. You hold still until closing time, then slink out deeply insulted.",
             "failure": "A child tries to climb you. You sneeze. The garden centre is evacuated.",
             "critical_failure": "A child climbs you, a dog barks and you leap onto the café roof. The police arrive. The news describes you as 'a large and hairy gnome'.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "wolf_dog_show"}]},
-                    "success": "You hold a flawless show stance. A customer who saw you at the county show buys you on the spot, and you slip off their patio at dawn with £90 in your fur.",
+                    "success": "You hold a perfect show pose. A customer who saw you at the county show buys you on the spot, and you slip off their patio at dawn with £90 in your fur.",
                     "failure": "A child recognises you from the county dog show and tries to give you a rosette. You sneeze. Evacuation.",
                 }
             ],
@@ -43,7 +43,7 @@ EVENT = {
             "mild_failure": "You dig up three rose bushes and replant them upside down. The bill is small, but it's addressed to 'the hairy one'.",
             "failure": "You dig up every tulip bulb in the place. The bill arrives the next day, addressed to 'the dog'.",
             "deadly": "Dug through the garden centre's main cable while standing in the koi pond",
-            "critical_failure": "You dig straight through the water main, then the power cable underneath, while standing in the koi pond. There's a big flash. The koi are unharmed and unmoved.",
+            "critical_failure": "You dig straight through the water pipe, then the power cable underneath, while standing in the fish pond. There's a big flash. The fish are not hurt and don't care.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-M"},

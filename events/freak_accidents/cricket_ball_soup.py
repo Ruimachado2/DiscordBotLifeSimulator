@@ -10,11 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Cricket Ball Soup",
     "description": (
-        "You are sitting in the garden with a bowl of tomato soup, "
-        "enjoying a rare bit of sun. Beyond the fence, the village cricket "
-        "match is in full swing.\n\n"
-        "There is a crack, a distant cry of 'Six!' and a small red shape "
-        "appears in the sky, getting larger."
+        "You are sitting in the garden with a bowl of tomato soup, enjoying a rare bit of sun. Beyond the fence, the village cricket match is in full swing.\n\nThere is the crack of a bat, a far-off cry of 'Six!' and a small red ball appears in the sky, getting larger."
     ),
     "options": [
         {
@@ -22,7 +18,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["juggling"]},
-                    "success": "Juggler's hands: you catch the ball in the bowl, the soup goes up, and you catch that too.",
+                    "success": "You're good at juggling: you catch the ball in the bowl, the soup goes up, and you catch that too.",
                     "failure": "You try to juggle the ball, the bowl and the spoon. You get a full lukewarm tomato shower.",
                 }
             ],

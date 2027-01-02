@@ -13,7 +13,7 @@ EVENT = {
     "place": "endless_cruise",
     "weight": 8,
     "conditions": {"days_away": {"min": 2}},
-    "description": "There's a smudge on the horizon. It gets bigger, and grows a harbour wall and a bus stop. The band starts up at once, very loudly, on the other side of the ship.\n\n'It's only cloud,' says Florian, drawing a curtain across the sea. Behind you, somebody's bringing out a fresh trifle.",
+    "description": "There's a small dark shape on the horizon. It gets bigger, and grows a harbour wall and a bus stop. The band starts up at once, very loudly, on the other side of the ship.\n\n'It's only cloud,' says Florian, drawing a curtain across the sea. Behind you, somebody's bringing out a fresh trifle.",
     "options": [
         {
             "label": "Walk down the gangplank",
@@ -21,7 +21,7 @@ EVENT = {
             "critical_success": "You walk off with your bag, your coat and your own watch. Behind you, one by one, six others get up from their deckchairs and follow. You're home by dark.",
             "success": "The ground doesn't move. It's wonderful. You're on the bus home before the band has stopped.",
             "mild_success": "You get off with a bread roll in each pocket, but you get off. Home.",
-            "mild_failure": "'You'll want your coat,' says Florian. It's on deck nine. By the time you've got it, the smudge is behind you.",
+            "mild_failure": "'You'll want your coat,' says Florian. It's on deck nine. By the time you've got it, the land is behind you.",
             "failure": "You look at the trifle.",
             "critical_failure": "You walk down the wrong gangplank. It's the one to Buffet Four.",
             "checks": {"stress": -1},
@@ -66,7 +66,7 @@ EVENT = {
             "label": "One more week",
             "description": "It's paid for. Most of it.",
             "critical_success": "It's the finest week of your life. You think. You'd have to look at the photographs.",
-            "success": "The sun comes out, the smudge goes away and someone puts a small umbrella in something.",
+            "success": "The sun comes out, the land goes away and someone puts a small umbrella in something.",
             "mild_success": "It's lovely. It's quite like last week.",
             "mild_failure": "It was cloud, says Florian. You hadn't asked.",
             "failure": "You think about the bus stop all night. It had a little bench.",

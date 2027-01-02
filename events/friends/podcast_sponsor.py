@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "win",
         "in_days": [8, 20],
     },
-    "description": "Since your episode, the sourdough podcast has gone from two listeners to nine hundred. A flour company wants to sponsor it, your friend has gone pale, and the listeners keep writing in to ask when 'the guest' is coming back.",
+    "description": "Since your episode, the sourdough podcast has gone from two listeners to nine hundred. A flour company wants to pay to be on it, your friend has gone pale, and the listeners keep writing in to ask when 'the guest' is coming back.",
     "options": [
         {
             "label": "Come back as co-host",
@@ -33,8 +33,8 @@ EVENT = {
         {
             "label": "Help them with the contract",
             "conduct": "kind",
-            "description": "Read the small print.",
-            "critical_success": "You spot a clause giving the company the starter's firstborn. Your friend weeps with gratitude and pays you properly.",
+            "description": "Check the small writing.",
+            "critical_success": "You spot a line saying the company gets the starter's first child. Your friend weeps with thanks and pays you properly.",
             "success": "A much better deal, and a thank-you loaf.",
             "mild_success": "You tidy up the dates. Every little helps.",
             "mild_failure": "You read it twice and are none the wiser.",
@@ -51,7 +51,7 @@ EVENT = {
             "mild_success": "You listen to most of them.",
             "mild_failure": "The listeners decide you fell out with the starter.",
             "failure": "Your friend thinks you don't care any more.",
-            "critical_failure": "A replacement guest does your exact jokes.",
+            "critical_failure": "A new guest does your exact jokes.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
         },

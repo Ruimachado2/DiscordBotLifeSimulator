@@ -17,7 +17,7 @@ EVENT = {
     },
     "conditions": {"flags": ["new_landlord"]},
     "title": "Grand Reopening",
-    "description": "The Dog and Duck is now **The Artisan Duck**. Landlord Fernsby offers you the first small expensive sausage, in front of the regulars, who remember Pugh.",
+    "description": "The Dog and Duck is now **The Artisan Duck**. Landlord Fernsby offers you the first small expensive sausage, in front of the regular customers, who still remember Pugh.",
     "options": [
         {
             "label": "Declare it delicious",
@@ -40,9 +40,9 @@ EVENT = {
             "critical_success": "Fernsby gives in, the regulars carry you round the bar and the sausages are never seen again.",
             "success": "Scratchings return on Fridays.",
             "mild_success": "One jar of pickled eggs returns.",
-            "mild_failure": "Fernsby says scratchings are over.",
-            "failure": "You're barred until Easter.",
-            "critical_failure": "You're barred, and the regulars have switched to sausages.",
+            "mild_failure": "Fernsby says there will be no more scratchings.",
+            "failure": "You're banned from the pub until Easter.",
+            "critical_failure": "You're banned, and the regulars now prefer sausages.",
             "checks": {"social": 1},
             "effects": {"social": "+L"},
             "failure_effects": {"happiness": "-M"},

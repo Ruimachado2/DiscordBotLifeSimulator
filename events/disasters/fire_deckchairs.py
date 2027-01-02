@@ -24,7 +24,7 @@ EVENT = {
             "mild_failure": "They give you marks out of ten.",
             "mild_success": "One sighs and fetches a hose.",
             "success": "They give in. The fire is out, and they're only a bit smug.",
-            "critical_success": "Years of grudges go up in steam. You put it out together.",
+            "critical_success": "Years of quarrels are forgotten. You put it out together.",
             "difficulty": "hard",
             "checks": {
                 "social": 1,
@@ -51,7 +51,7 @@ EVENT = {
             "description": "If they want a show.",
             "critical_failure": "They demand a refund and the fire takes the shed.",
             "failure": "Nobody pays. The fire spreads.",
-            "mild_failure": "You make pennies and lose a fence.",
+            "mild_failure": "You make a few pennies and lose a fence.",
             "mild_success": "You make enough for an extinguisher and use it.",
             "success": "A full house. The takings buy a very good extinguisher.",
             "critical_success": "They pay, cheer and then help, because a show needs a finale.",

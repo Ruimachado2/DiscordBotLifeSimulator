@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "conditions": {"flags": ["mut_gills"]},
-    "title": "A Qualification in Fish",
+    "title": "A Certificate in Fish",
     "description": "Your 'breathe like a fish' class ended badly. The leisure centre says you may try again, but only with a **proper qualification**. There's an exam, set by a very old man and a haddock poster.",
     "options": [
         {
@@ -25,7 +25,7 @@ EVENT = {
             "description": "Gills are not enough",
             "critical_success": "Top marks. The centre hands you a certificate, a regular slot and a signing-on fee.",
             "success": "A solid pass. You know your fins at last.",
-            "mild_success": "A scrape of a pass, in pencil.",
+            "mild_success": "You only just pass, and they write it in pencil.",
             "mild_failure": "You know how to breathe, but not why.",
             "failure": "You revise the wrong fish all week.",
             "critical_failure": "You answer every question 'glub' and are asked to leave.",
@@ -36,12 +36,12 @@ EVENT = {
         },
         {
             "label": "Take the practical instead",
-            "description": "Show, don't tell",
+            "description": "Show them, don't tell them",
             "critical_success": "You stay under so long that the examiner does his crossword twice, then gives you a distinction.",
             "success": "A fine display. He's satisfied.",
             "mild_success": "You pass, but lose a sock down the drain.",
             "mild_failure": "He wanted to see you on dry land.",
-            "failure": "Your gills get stage fright.",
+            "failure": "Your gills are too nervous to work in front of people.",
             "critical_failure": "You surface under his clipboard and take him in with you, watch and all.",
             "effects": {"fitness": "+M", "health": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},

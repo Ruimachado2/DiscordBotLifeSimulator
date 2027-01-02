@@ -18,7 +18,7 @@ EVENT = {
             "description": "It looks a bit like a brain. Close enough.",
             "critical_success": "You eat broccoli until the craving is gone for good. Your skin goes almost pink and the host asks for your diet plan.",
             "success": "Three heads of broccoli later, the craving passes. You feel healthier than you have since you died.",
-            "mild_success": "The broccoli takes the edge off. You still lick your lips whenever the neighbour speaks, but nobody notices. Probably.",
+            "mild_success": "The broccoli helps a bit. You still lick your lips whenever the neighbour speaks, but nobody notices. Probably.",
             "mild_failure": "Broccoli isn't quite enough. You nibble the neighbour's napkin during a speech about blockchain. They notice, but are too polite to say.",
             "failure": "Broccoli is not brains. You eat the neighbour's toupee instead. He doesn't notice for an hour.",
             "critical_failure": "You eat the broccoli, the centrepiece and then attempt a gentle nibble on the neighbour's ear. You're asked to leave by the back door.",
@@ -60,8 +60,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Half the party are from the Sunday ramble. Someone waves a clipboard at you fondly and you swap ear tips all night.",
-                    "failure": "Everyone screams. The man from the Sunday ramble with the clipboard pretends he's never met you.",
+                    "success": "Half the party are from the Sunday walk. Someone waves a clipboard at you happily and you swap ear tips all night.",
+                    "failure": "Everyone screams. The man from the Sunday walk with the clipboard pretends he's never met you.",
                 }
             ],
             "checks": {"social": 1},

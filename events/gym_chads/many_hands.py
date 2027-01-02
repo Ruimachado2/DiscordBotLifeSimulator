@@ -21,7 +21,7 @@ EVENT = {
             "label": "Let them carry everything",
             "description": "Wardrobes, sofas, the lot.",
             "critical_success": "They carry your whole house in four minutes, then put it all back better than you had it. A chad hangs your pictures at exactly the right height and says a short prayer over the shelf.",
-            "success": "The chads carry the sofa on their shoulders like a king's litter. Everything is moved by lunch, and nothing has a scratch.",
+            "success": "The chads carry the sofa on their shoulders as if a king were sitting on it. Everything is moved by lunch, and nothing has a scratch.",
             "mild_success": "The sofa is moved. It's in the wrong room, but they carry it to the right one without complaint.",
             "mild_failure": "There's some confusion about which sofa. Two are carried away. One of them was a neighbour's.",
             "failure": "A doorway turns out to be narrower than eleven bodybuilders. They gently, thoroughly widen it.",

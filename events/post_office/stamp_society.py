@@ -25,7 +25,7 @@ EVENT = {
             "critical_success": "The chairman has to sit down. You're elected on the spot and a member buys a spare for a startling sum.",
             "success": "Polite murmurs and one gasp. You're in.",
             "mild_success": "They admire the pages, if not what's on them.",
-            "mild_failure": "Someone points out your hinges are the wrong sort.",
+            "mild_failure": "Someone points out that you've stuck your stamps in with the wrong kind of paper.",
             "failure": "A member breathes out and your album goes everywhere.",
             "critical_failure": "Your best stamp is declared a sticker, and you pay the examination fee.",
             "checks": {

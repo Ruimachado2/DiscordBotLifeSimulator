@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Do something truly reckless",
             "description": "It'll all reset anyway. Probably.",
-            "critical_success": "You skydive, eat a whole cake and hug a stranger. It resets, but you keep the joy. You feel ten feet tall.",
+            "critical_success": "You skydive, eat a whole cake and hug a stranger. It resets, but you keep the joy. You feel amazing.",
             "success": "You do a wild, brilliant day. It resets, but you remember every bit of it.",
             "mild_success": "You do a reckless thing and it mostly resets. Except the bruise. The bruise stays.",
             "mild_failure": "You do a reckless thing and it doesn't reset. You have to pay for the fountain.",
@@ -27,7 +27,7 @@ EVENT = {
             "money_lost": {"mild_failure": "-S"},
             "effects": {"happiness": "+XL", "stress": "-L"},
             "failure_effects": {"health": -30},
-            "deadly": "Assumed the time loop would reset. It did not.",
+            "deadly": "Thought the repeating day would start again. It did not.",
         },
         {
             "label": "Learn a skill",

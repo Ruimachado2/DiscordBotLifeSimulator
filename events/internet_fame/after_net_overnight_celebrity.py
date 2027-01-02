@@ -25,7 +25,7 @@ EVENT = {
             "label": "Take up birdwatching",
             "description": "Look at things that don't look back.",
             "critical_success": "You spot a bird nobody has recorded here in years, and feel pure joy.",
-            "success": "A blissful hobby. Your shoulders drop an inch.",
+            "success": "A lovely hobby. You feel much more relaxed.",
             "mild_success": "You see several pigeons and enjoy them all.",
             "mild_failure": "You watch a carrier bag for an hour.",
             "failure": "You lose a flask in a hedge.",
@@ -49,7 +49,7 @@ EVENT = {
         {
             "label": "Write it all down",
             "description": "Your side of the story.",
-            "critical_success": "Your memoir of a very short fame is snapped up by a small publisher.",
+            "critical_success": "A small publisher quickly buys your book about your very short fame.",
             "success": "You write a few good chapters and feel you understand it at last.",
             "mild_success": "You manage a page and a good title.",
             "mild_failure": "You spend all evening sharpening pencils.",

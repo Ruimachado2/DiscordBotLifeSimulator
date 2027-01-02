@@ -38,7 +38,7 @@ def test_ignoring_an_eviction_notice_and_failing_makes_the_bailiffs_hunt(
 
 
 def test_running_from_the_librarians_works_but_they_keep_looking(character: Character) -> None:
-    run = option("college_library_fine", "Go on the run")
+    run = option("college_library_fine", "Run away and hide")
 
     escaped = engine.resolve_option(run, character, roll=20)
 
@@ -46,7 +46,7 @@ def test_running_from_the_librarians_works_but_they_keep_looking(character: Char
 
 
 def test_a_perfect_run_at_the_boulder_keeps_the_idol(character: Character) -> None:
-    talk = option("chase_idol_boulder_2", "Talk to the boulder")
+    talk = option("chase_idol_boulder_2", "Talk to the giant rock")
 
     perfect = engine.resolve_option(talk, character, roll=20)
     good = engine.resolve_option(talk, character, roll=17)

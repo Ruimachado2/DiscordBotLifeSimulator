@@ -6,12 +6,12 @@ EVENT = {
     "place": "goose_court",
     "weight": 2,
     "faction": "geese",
-    "description": "The table is as long as a street and laid with nine breads on nine silver dishes. There's no butter. Nobody mentions the butter.\n\nThe chamberlain, a thin goose with a ladle, watches your hands. There is, plainly, an order to these things.",
+    "description": "The table is as long as a street and laid with nine breads on nine silver dishes. There's no butter. Nobody mentions the butter.\n\nThe chamberlain, a thin goose with a ladle, watches your hands. There is clearly a correct order for eating these.",
     "options": [
         {
             "label": "Work from the outside in",
             "description": "It's how forks work.",
-            "critical_success": "You go rye, seeded, cob, and end on the plain white. The chamberlain puts down his ladle. He's trained princes who couldn't do that.",
+            "critical_success": "You eat the rye, the seeded and the round loaf in turn, and end on the plain white. The chamberlain puts down his ladle. He's taught princes who couldn't do that.",
             "success": "You get seven out of nine, and a second helping of the sourdough.",
             "mild_success": "You start on the wrong loaf, but recover with style.",
             "mild_failure": "You eat the centrepiece. It's bread, but it was also a model of the lake.",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_success": "The hall goes silent as the loaf goes hand to wing, all the way down. Then the king himself passes the next one.",
             "success": "The goslings eat, and the back of the hall honks your name, more or less.",
             "mild_success": "It gets about halfway, and that's further than bread usually goes.",
-            "mild_failure": "A duke intercepts it.",
+            "mild_failure": "A duke grabs it on the way.",
             "failure": "It's thought to be a protest, and three other tables join in.",
             "critical_failure": "You throw it. It's traditional in parks. Here it's a declaration of war, and you are the whole of the other army. It is over before pudding.",
             "conduct": "kind",

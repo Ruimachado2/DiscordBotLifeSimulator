@@ -24,7 +24,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The key cutter remembers the last one. He cuts you a plain one very slowly, and checks it on nothing.",
+                    "success": "The key cutter remembers the last one. He cuts you a plain one very slowly, and doesn't test it on anything.",
                     "failure": "'Not you again,' he says, and says you must have done something to it.",
                 },
                 {
@@ -46,7 +46,7 @@ EVENT = {
             "mild_success": "He files a bit off. Now it only opens sheds.",
             "mild_failure": "He insists he only cuts keys and doesn't do miracles.",
             "failure": "He says you must have done something to it.",
-            "critical_failure": "He calls you a key tamperer in front of the whole shop.",
+            "critical_failure": "In front of the whole shop, he says you've been messing with the key.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
             "money_gained": {"critical_success": "+S"},
@@ -59,7 +59,7 @@ EVENT = {
             "success": "You let a locked-out stranger back in and they're thrilled.",
             "mild_success": "You open one shed. There's nothing but a smell.",
             "mild_failure": "You get stuck in a phone box.",
-            "failure": "Someone sees you trying their gate and has words.",
+            "failure": "Someone sees you trying their gate and tells you off.",
             "critical_failure": "You open the council's pigeon loft. Forty pigeons move in with you.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+XS", "stress": "+S"},

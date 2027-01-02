@@ -11,9 +11,9 @@ EVENT = {
         {
             "label": "Take the lesson seriously",
             "description": "Mirror, signal, hyperspace.",
-            "critical_success": "You're a natural. You pass the test without a single minor and get a licence valid in nine galaxies.",
+            "critical_success": "You're very good at it. You pass the test without a single mistake and get a licence valid in nine galaxies.",
             "success": "You pass the saucer test. On Earth, the parallel parking is still a mystery.",
-            "mild_success": "You pass, with three minors for parking on an asteroid.",
+            "mild_success": "You pass, with three small mistakes for parking on an asteroid.",
             "mild_failure": "You fail for reversing into a comet. The instructor says it happens to everyone.",
             "failure": "You crash into the Moon at walking speed. It leaves a dent you can see from Earth.",
             "critical_failure": "You go the wrong way round the Moon roundabout into oncoming traffic. Everybody beeps. You fail.",

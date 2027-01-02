@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "You hear the first half, up to the bus.",
             "mild_failure": "You nod off at the good bit.",
             "failure": "You check the clock once too often and she stops.",
-            "critical_failure": "You ask whether it's much longer. She puts the photos away.",
+            "critical_failure": "You ask if it will take much longer. She puts the photos away.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-M", "intelligence": "+S"},
             "failure_effects": {"happiness": "-S"},

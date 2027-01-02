@@ -22,7 +22,8 @@ EVENT = {
     "description": "Eating your cereal with the Order's little spoon **went badly**. This morning a small card has appeared in the cereal box: 'We would like a word about the spoon.'",
     "options": [
         {
-            "label": "Write a grovelling apology",
+            "label": "Write a very humble apology",
+            "key": "write_a_grovelling_apology",
             "description": "In your best handwriting.",
             "critical_success": "A reply arrives: 'Beautifully put.' It comes with a voucher for better cereal.",
             "success": "No reply, and breakfast goes back to normal.",
@@ -38,7 +39,7 @@ EVENT = {
         {
             "label": "Wash it and put it on the step",
             "description": "Sparkling, on a folded napkin.",
-            "critical_success": "By noon it has gone, and in its place is a basket of very superior breakfast things.",
+            "critical_success": "By noon it has gone, and in its place is a basket of very fine breakfast things.",
             "success": "It is collected. Nothing more is said.",
             "mild_success": "It is collected, and the napkin returned.",
             "mild_failure": "It is there for three days, looking at you.",

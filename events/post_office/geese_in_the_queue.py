@@ -64,10 +64,10 @@ EVENT = {
             "label": "Tut loudly",
             "description": "It's the British way.",
             "critical_success": "Your tut is so perfectly judged that the geese apologise, and the queue lifts you shoulder high.",
-            "success": "They hurry up, a little abashed.",
+            "success": "They hurry up, a little embarrassed.",
             "mild_success": "They hear, and go slightly slower.",
             "mild_failure": "They tut back, in unison.",
-            "failure": "One goose turns and writes something down about you.",
+            "failure": "One goose turns and writes something about you in a notebook.",
             "critical_failure": "The geese take your own parcel as a fine for tutting and won't give it back.",
             "effects": {
                 "happiness": "+S",
@@ -83,8 +83,8 @@ EVENT = {
                     "conditions": {
                         "flags": ["item_goose_crown"],
                     },
-                    "success": "They see who's tutting, remember the fight and hurry up, very abashed.",
-                    "failure": "A goose who wasn't impressed by your crown turns and writes something down about you.",
+                    "success": "They see who's tutting, remember the fight and hurry up, very embarrassed.",
+                    "failure": "A goose who wasn't impressed by your crown turns and writes something about you in a notebook.",
                 },
             ],
         },
@@ -96,7 +96,7 @@ EVENT = {
             "mild_success": "You come back later. They're still there.",
             "mild_failure": "You come back to find it closed for goose lunch.",
             "failure": "You miss the last post and the birthday it was for.",
-            "critical_failure": "You trip over their parcel on the way out and the wardrobe of a box lands on your foot.",
+            "critical_failure": "You trip over their parcel on the way out and the box, as big as a wardrobe, lands on your foot.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-S",
@@ -110,12 +110,12 @@ EVENT = {
         },
         {
             "label": "Read them the shipping forecast",
-            "description": "Zog's, naturally.",
-            "critical_success": "They're so soothed that they settle their insurance, let you go first and tip you for the recital.",
+            "description": "Zog's forecast, of course.",
+            "critical_success": "It calms them so much that they sort out their insurance, let you go first and tip you for the reading.",
             "success": "Four geese close their eyes. By 'moderate or good' the parcel is sorted.",
             "mild_success": "They move along, mildly seasick.",
             "mild_failure": "They know nothing of Zog and want it explained.",
-            "failure": "You say 'gales'. They brace, wings out, across the whole shop.",
+            "failure": "You say 'gales'. They get ready for the storm, wings out, across the whole shop.",
             "critical_failure": "One of them has a cousin in Zog with a complaint about your forecasts.",
             "conditions": {
                 "happened": [

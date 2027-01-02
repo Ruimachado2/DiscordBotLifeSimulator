@@ -7,17 +7,17 @@
 
 EVENT = {
     "id": "geese_drill_practice",
-    "title": "Drill on the Rec",
-    "description": "You'd planned a quiet hour on the recreation ground. Sixty geese are using it for drill: left wheel, right wheel, synchronised hiss.\n\nThe one in charge has noticed you standing there with nothing to do.",
+    "title": "Marching on the Playing Field",
+    "description": "You'd planned a quiet hour on the playing field. Sixty geese are using it to practise marching: turn left, turn right, all hiss together.\n\nThe one in charge has noticed you standing there with nothing to do.",
     "options": [
         {
             "label": "Join the back rank",
             "description": "Chin up, elbows out.",
-            "critical_success": "You're a natural. By the end you're leading the left wheel, and sixty geese follow you without a murmur.",
+            "critical_success": "You're a natural. By the end you're leading all the left turns, and sixty geese follow you without complaining.",
             "success": "You keep up for the whole session and feel marvellous.",
             "mild_success": "You manage the marching, though not the hissing.",
-            "mild_failure": "You wheel left while everyone else wheels right. There's a pile-up.",
-            "failure": "You're made to do the synchronised hiss alone until it's right. It's never right.",
+            "mild_failure": "You turn left while everyone else turns right. There's a pile-up.",
+            "failure": "You're made to do the group hiss all by yourself until it's right. It's never right.",
             "critical_failure_effects": {"health": -28},
             "critical_failure": "You collapse on the third lap. They march over you, round you and back over you.",
             "checks": {"fitness": 1},
@@ -43,11 +43,11 @@ EVENT = {
         {
             "label": "Set up your game in the middle anyway",
             "description": "It's a public field.",
-            "critical_success": "You and a ball and sheer nerve. The geese adjourn to study your tactics.",
+            "critical_success": "You, a ball and a lot of courage. The geese stop marching to watch how you play.",
             "success": "They march round you, muttering. You get your hour.",
             "mild_success": "You get half an hour and a few pecked shoelaces.",
             "mild_failure": "They practise a new formation: the one where you're in the middle.",
-            "failure": "You're escorted off the field by an honour guard that isn't honouring you.",
+            "failure": "A group of marching geese takes you off the field, and they are not doing it to honour you.",
             "deadly": "Charged by an entire goose column over a game of draughts",
             "critical_failure": "The drill becomes a charge. You have never run so fast or so far, and it isn't fast or far enough. They march back over you to tidy up the line.",
             "checks": {"fitness": 1, "social": 1},

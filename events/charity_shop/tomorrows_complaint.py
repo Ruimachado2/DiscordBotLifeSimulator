@@ -16,7 +16,7 @@ EVENT = {
     },
     "once": True,
     "title": "Today's Complaint",
-    "description": "The warm record played you complaining, from tomorrow. It's tomorrow. You can feel the complaint coming on, and you know every word.",
+    "description": "The warm record played you complaining, from tomorrow. Now it is tomorrow. You can feel the complaint coming, and you know every word.",
     "options": [
         {
             "label": "Refuse to say it",
@@ -33,13 +33,13 @@ EVENT = {
         },
         {
             "label": "Say it, but better",
-            "description": "Rehearsed, with gestures.",
+            "description": "Practised, with hand movements.",
             "critical_success": "It's so well delivered that someone nearby pays you to complain about their parking.",
-            "success": "A magnificent moan. You feel lighter.",
+            "success": "A wonderful complaint. You feel lighter.",
             "mild_success": "Much the same as the recording, only louder.",
             "mild_failure": "You get the order wrong and have to start again.",
             "failure": "Somebody records it, so now there are two.",
-            "critical_failure": "You complain for so long that the record melts in sympathy.",
+            "critical_failure": "You complain for so long that the record melts, as if it feels sorry.",
             "effects": {"stress": "-M"},
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+S"},

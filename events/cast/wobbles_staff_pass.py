@@ -32,7 +32,7 @@ EVENT = {
         ],
     },
     "once": True,
-    "description": "{wobbles} is waiting at your place of work with a packed lunch. 'They hired that answer,' he says, 'and it was my answer. So which desk is mine?'",
+    "description": "{wobbles} is waiting at your work with a packed lunch. 'They hired you for that answer,' he says, 'and it was my answer. So which desk is mine?'",
     "options": [
         {
             "label": "Give him a drawer",
@@ -64,7 +64,7 @@ EVENT = {
         },
         {
             "label": "Explain that he's freelance",
-            "description": "Invoices only. Imaginary ones.",
+            "description": "He can send bills. Imaginary ones.",
             "critical_success": "He's never felt so professional. He buys an imaginary briefcase and only visits on Fridays.",
             "success": "He accepts the terms and shakes your hand in the corridor.",
             "mild_success": "He agrees, but wants a mileage allowance.",
@@ -97,7 +97,7 @@ EVENT = {
         },
         {
             "label": "Send him home",
-            "description": "Gently. There are people about.",
+            "description": "Gently. There are people nearby.",
             "critical_success": "He goes home proud that you can manage alone now, and leaves a good luck drawing only you can see.",
             "success": "He understands, and waves all the way down the path.",
             "mild_success": "He goes, taking the long way round your desk.",

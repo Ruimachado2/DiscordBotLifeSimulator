@@ -4,7 +4,7 @@ EVENT = {
     "id": "radio_song_for_partner",
     "stages": ["young_adult", "adult", "senior"],
     "title": "A Song for {partner}",
-    "description": "Puddle FM's Lovers' Hour is short of lovers. The host is begging for anyone at all to dedicate a song, and you have a {partner} going spare.",
+    "description": "Puddle FM's Lovers' Hour is short of lovers. The host is begging for anyone at all to dedicate a song, and you have a {partner} who isn't busy.",
     "conditions": {
         "partner": ["dating", "married"],
     },
@@ -15,7 +15,7 @@ EVENT = {
             "critical_success": "Half the town cries into its cocoa. {partner} can't speak for a full minute.",
             "success": "{partner} is thrilled and tells everyone at the shop.",
             "mild_success": "Sweet, though you forget the date you met.",
-            "mild_failure": "You get soppy and {partner} hides under a cushion.",
+            "mild_failure": "You get very romantic and {partner} is so embarrassed they hide under a cushion.",
             "failure": "You tell the story {partner} asked you never to tell.",
             "critical_failure": "You get {partner}'s name wrong, live, and there's no explaining it.",
             "checks": {
@@ -59,7 +59,7 @@ EVENT = {
             "success": "Much better than the radio.",
             "mild_success": "Nice, though you tread on toes.",
             "mild_failure": "Neither of you can think of a tune.",
-            "failure": "A lamp is lost in a turn.",
+            "failure": "You spin around and knock over a lamp.",
             "critical_failure": "You both put your backs out and lie on the floor listening to Lovers' Hour after all.",
             "difficulty": "easy",
             "effects": {

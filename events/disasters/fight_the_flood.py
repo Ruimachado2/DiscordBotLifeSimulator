@@ -48,7 +48,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You've let weather win before, and the washing never forgave you. You bail all night. The flood is over.",
+                    "success": "The weather beat you once before and ruined your washing. Not this time. You bail all night. The flood is over.",
                 },
                 {
                     "conditions": {
@@ -70,7 +70,7 @@ EVENT = {
             "mild_success": "You bail until you drop. The water's mostly gone. Good enough: the flood is over.",
             "mild_failure": "You bail it out of the window. It comes back in through the door.",
             "failure": "You bail for hours. The water rises faster. It's spreading.",
-            "critical_failure": "You slip, the bucket lands on your head and down you go into the hallway, which is deeper than it ought to be. The duck has the house to itself.",
+            "critical_failure": "You slip, the bucket lands on your head and down you go into the hallway, which is deeper than it should be. The duck has the house to itself.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "stress": "-M"},
             "failure_effects": {"health": "-M"},
@@ -80,7 +80,8 @@ EVENT = {
             "deadly": "Bailed their own hallway and went down with the slippers",
         },
         {
-            "label": "Embrace the lake life",
+            "label": "Enjoy living on a lake",
+            "key": "embrace_the_lake_life",
             "description": "Buy a dinghy. Name the duck.",
             "critical_success": "You buy a dinghy, name the duck Captain, and row to the kettle. It's honestly lovely, and the water drains away on its own.",
             "success": "Life on the water is fun for a day, then the water drains away by itself. The flood is over.",
@@ -100,7 +101,7 @@ EVENT = {
             "description": "They know water.",
             "critical_failure": "The frogs declare your house an independent wetland. The water rises to meet the paperwork.",
             "failure": "The frogs love it so much that they invite their relatives and open another tap.",
-            "mild_failure": "A committee of frogs debates drainage until your sofa floats.",
+            "mild_failure": "A committee of frogs argues about drains until your sofa floats.",
             "mild_success": "They form a chain with acorn cups. Slow, but the flood is over.",
             "success": "Two hundred frogs drink, splash and carry it off. The flood is over.",
             "critical_success": "The frogs drain the lot and hand you a coin purse that was lost in your pipes in 1974. Dry at last.",
@@ -136,11 +137,11 @@ EVENT = {
         {
             "label": "Swim down and save the good stuff",
             "description": "Everyone else needs to breathe. You don't.",
-            "critical_failure": "You get your gills caught in the banister and watch your photo albums drift past. The water rises.",
+            "critical_failure": "You get your gills caught on the stair rail and watch your photo albums drift past. The water rises.",
             "failure": "You find the stairs, the sofa and no sign of the plug. The water keeps rising.",
             "mild_failure": "You save one wellington. Not a pair. The water keeps rising.",
             "mild_success": "You bring up the photo albums and find the leak on the way. The flood is over.",
-            "success": "You swim from room to room, rescue everything you love and turn off the stopcock underwater. The flood is over.",
+            "success": "You swim from room to room, rescue everything you love and turn off the main water tap underwater. The flood is over.",
             "critical_success": "You rescue the lot, fix the pipe and find an earring you lost years ago. All that swimming leaves you fitter and healthier than you've felt in years. The flood is over.",
             "conditions": {
                 "flags": ["mut_gills"],

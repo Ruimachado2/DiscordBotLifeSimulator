@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Unclaimable Item",
-    "description": "You **made a real dent in the leisure centre's lost property**. The woman on the desk has found something at the bottom that she won't touch: a swimming cap, still wet, labelled 1974.",
+    "description": "You **sorted through a lot of the leisure centre's lost property**. The woman on the desk has found something at the bottom that she won't touch: a swimming cap, still wet, labelled 1974.",
     "options": [
         {
             "label": "Find the owner",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Try it on",
             "description": "For science",
-            "critical_success": "You swim like you've never swum, smoothly and for ages, and feel fifty years of good form.",
+            "critical_success": "You swim like you've never swum, smoothly and for ages, as if you've been practising for fifty years.",
             "success": "A lovely swim with a faint smell of the seventies.",
             "mild_success": "A nice swim, a very tight head.",
             "mild_failure": "It squeaks on every stroke.",
@@ -55,12 +55,12 @@ EVENT = {
         {
             "label": "Put it back gently",
             "description": "Some things aren't ours",
-            "critical_success": "The desk woman is so relieved to have a ruling that she gives you a book of free swims.",
+            "critical_success": "The desk woman is so relieved to have a decision that she gives you a book of free swims.",
             "success": "It stays where it is. All feels right.",
             "mild_success": "It stays, though you both keep looking at it.",
             "mild_failure": "It's on top of the basket again next time.",
             "failure": "It leaves a damp patch on your bag.",
-            "critical_failure": "It follows the drip of you all the way home and you can't explain the puddle.",
+            "critical_failure": "It follows you home, dripping all the way, and you can't explain the puddle.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },

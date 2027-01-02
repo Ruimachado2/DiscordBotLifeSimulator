@@ -13,7 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Give it your best 'BOO'",
-            "description": "Classic. Loud. From the diaphragm.",
+            "description": "Classic. Loud. From deep in your chest.",
             "critical_success": "Your 'BOO' is so magnificent the whole carriage screams and then applauds. Stan gives you a raise and a better sheet.",
             "success": "Screams echo through the tunnel. Riders come out shaking and buy tickets to go again. Stan is impressed.",
             "mild_success": "You get a good scream from one rider. The rest are eating candyfloss and don't look up.",
@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Team up with the real ghost",
             "description": "He seems lonely. And very good at this.",
-            "critical_success": "You and the ghost become the funfair's best act. He haunts, you narrate. You tour the country together.",
+            "critical_success": "You and the ghost become the funfair's best act. He does the haunting and you do the talking. You tour the country together.",
             "success": "The ghost does the floating and you do the howling. Riders say it's the scariest thing they've ever seen.",
             "mild_success": "The ghost helps out, but keeps stopping to tell riders about his life in 1840. They find it scary, sort of.",
             "mild_failure": "The ghost is shy and won't come out. You spend your shift trying to coax him out of a wall.",
@@ -44,7 +44,7 @@ EVENT = {
                         ],
                     },
                     "success": "Your own ghost comes to work with you, and the two ghosts turn it into a competition. The riders have never screamed so much.",
-                    "mild_success": "The two ghosts argue about the patch, loudly, which is fairly frightening.",
+                    "mild_success": "The two ghosts argue loudly about whose area it is, which is fairly frightening.",
                     "failure": "Your ghost and the funfair ghost fight over the tunnel. The ride is shut for a week.",
                 },
             ],
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Hide in the cupboard and play on your phone",
             "description": "They'll scare themselves, surely.",
-            "critical_success": "The riders scare themselves silly in the dark, and you're paid for doing nothing. Best job ever.",
+            "critical_success": "The riders scare each other badly in the dark, and you're paid for doing nothing. Best job ever.",
             "success": "You play games all shift. The ghost train's reviews somehow improve. Stan thinks you're a natural.",
             "mild_success": "A quiet shift, apart from the ghost reading over your shoulder and tutting.",
             "mild_failure": "Your phone screen lights up your face from below. Riders think you're terrifying, but Stan spots you slacking.",

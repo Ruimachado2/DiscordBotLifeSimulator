@@ -25,7 +25,8 @@ EVENT = {
     "description": "You tried to **stop the standing desk** and it only went higher. A card has now reached you at home, typed: 'Hello. I have risen. I am lonely up here.'",
     "options": [
         {
-            "label": "Go and coax it down",
+            "label": "Go and talk it down",
+            "key": "go_and_coax_it_down",
             "description": "Speak softly to the furniture.",
             "critical_success": "It sinks gently at the sound of your voice, and the grateful staff press a reward on you.",
             "success": "A few kind words and it comes down.",
@@ -42,7 +43,7 @@ EVENT = {
         {
             "label": "Send a manual",
             "description": "It should read about itself.",
-            "critical_success": "The desk follows page nine exactly, and the maker pays you for spotting a fault.",
+            "critical_success": "The desk follows page nine exactly, and the company that made it pays you for finding a fault.",
             "success": "It reads it and settles at a sensible height.",
             "mild_success": "It only reads the French.",
             "mild_failure": "It returns the manual, unopened.",

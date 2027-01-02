@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Bring a dish anyway",
             "description": "Cook something so good it wipes the record.",
-            "critical_success": "Your pie is so magnificent that people ask for the recipe and the gravy is forgiven for ever.",
+            "critical_success": "Your pie is so wonderful that people ask for the recipe and the gravy is forgiven for ever.",
             "success": "It goes down well. Someone even has seconds.",
             "mild_success": "It's eaten, cautiously, from the edges.",
             "mild_failure": "It sits untouched next to a shop-bought quiche.",

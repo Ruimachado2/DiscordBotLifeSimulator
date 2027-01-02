@@ -25,7 +25,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Cause Lives On",
-    "description": "Your **campaign for Gritty McGritface** came unstuck. But a few loyal supporters have gathered at your door with leftover posters, asking what happens now.",
+    "description": "Your **campaign for Gritty McGritface** failed. But a few loyal supporters have gathered at your door with leftover posters, asking what happens now.",
     "options": [
         {
             "label": "Paint it on a wheelbarrow",

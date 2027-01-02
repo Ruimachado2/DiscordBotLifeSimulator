@@ -13,19 +13,14 @@ EVENT = {
     "id": "war_battle",
     "title": "The Battle of Cherry Close",
     "description": (
-        "It's half past three on a Sunday afternoon, which is when the very worst things "
-        "always happen. The street has lined up behind a barricade of bunting, bin lids "
-        "and a single wheelie bin that nobody has dared to move. The saucer hovers above "
-        "number 9, humming a low, passive-aggressive note.\n\n"
-        "Mr Pemberton raises his hat. Znarf raises his clipboard. Somewhere, a vicar "
-        "starts to cry. And somebody, very quietly, says: 'Go.'"
+        "It's half past three on a Sunday afternoon, which is when the very worst things always happen. The street has lined up behind a barricade of bunting, bin lids and a single wheelie bin that nobody has dared to move. The saucer hovers above number 9, humming a low, rude note.\n\nMr Pemberton raises his hat. Znarf raises his clipboard. Somewhere, a vicar starts to cry. And somebody, very quietly, says: 'Go.'"
     ),
     "followup_only": True,
     "options": [
         {
             "label": "Charge in with a bin lid",
             "description": "It's a shield, a helmet and, if you hold it right, a tray.",
-            "critical_success": "You charge across the close with a bin lid and a roar. Both sides stop to watch, and then, in awe, put down their weapons. You've become a legend, in one afternoon.",
+            "critical_success": "You charge across the close with a bin lid and a roar. Both sides stop to watch, and then, amazed, put down their weapons. You've become a legend, in one afternoon.",
             "success": "You charge into the middle with the bin lid. A gnome bounces off it, a beam deflects. The fight pauses, somewhat, in admiration.",
             "mild_success": "You charge in, and hold the middle for a minute. It's a good minute. Then you run away.",
             "mild_failure": "You charge in and trip over a gnome. A cheer goes up from both sides. It's the only thing they agree on.",
@@ -65,7 +60,7 @@ EVENT = {
                     "success": "Anyone who can share a bench can share a street, you say. Both sides lower their weapons.",
                 },
             ],
-            "description": "Arms out, voice calm. It's the bravest thing you can do, and the daftest.",
+            "description": "Arms out, voice calm. It's the bravest thing you can do, and the silliest.",
             "difficulty": "hard",
             "critical_success": "You stand in the middle with your arms out. The whole battle slows, then stops. Nobody has ever been so brave and so ridiculous. You get a standing ovation from both sides.",
             "success": "You stand between the lines, and, one by one, both sides lower their weapons. It's the quietest battle in history.",
@@ -101,7 +96,7 @@ EVENT = {
             "label": "Fire the Mild Inconvenience Ray",
             "description": "On its highest setting: 'Quite Annoying'.",
             "conditions": {"flags": ["war_side_aliens"]},
-            "critical_success": "The ray hits the whole street. Every kettle, every bus, every microwave takes an extra five minutes. The street is brought to its knees, politely.",
+            "critical_success": "The ray hits the whole street. Every kettle, every bus, every microwave takes an extra five minutes. The whole street politely gives up.",
             "success": "The ray hits the barricade. The bunting takes a very long time to fall. When it does, it falls with great dignity.",
             "mild_success": "The ray hits a few net curtains, which take ages to twitch. It's something.",
             "mild_failure": "The ray hits a bus. It's late. It was going to be late anyway.",

@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Hire a pest controller",
-            "description": "A grim man with a van that says SNAIL SOLUTIONS.",
+            "description": "A serious man with a van that says SNAIL SOLUTIONS.",
             "critical_success": "He gets every last snail, rehomes them in a nature reserve, and gives you a discount for the story. They're gone.",
             "success": "He sucks them all up with a special hoover and takes them to the countryside. They're gone.",
             "mild_success": "He gets most of them. The few left behind leave in shame. They're gone.",
@@ -68,12 +68,12 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["hedgehog_friends"]},
-                    "success": "The hedgehog night shift has a quiet word. By morning the snails have simply left.",
-                    "failure": "The hedgehogs say snails in the house are outside their contract. More keep coming.",
+                    "success": "The hedgehogs who work nights talk to them quietly. By morning the snails have simply left.",
+                    "failure": "The hedgehogs say snails in the house are not their job. More keep coming.",
                 }
             ],
             "description": "They're quiet. Mostly.",
-            "critical_success": "The snails turn out to be excellent housemates. They clean the windows by crawling on them. You make your peace, and they slowly move on.",
+            "critical_success": "The snails turn out to be excellent housemates. They clean the windows by crawling on them. You learn to like them, and they slowly move on.",
             "success": "You learn to share. One morning, they've simply left. Snails are like that.",
             "mild_success": "You stop noticing them. Then they're gone.",
             "mild_failure": "They do not leave. There are more of them. They're in your cereal.",

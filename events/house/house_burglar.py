@@ -62,7 +62,7 @@ EVENT = {
             "description": "They'll be back.",
             "critical_success": "You catch them, and they're so sorry they do your decorating.",
             "success": "You catch them in the act. They hand it all back, sheepishly.",
-            "mild_success": "A shadow sees the saucepan and thinks better of it.",
+            "mild_success": "A shadow sees the saucepan and decides to leave.",
             "mild_failure": "You wait all night and catch a cold.",
             "failure": "You fall asleep. They borrow the saucepan.",
             "critical_failure": "You hit the milk float.",

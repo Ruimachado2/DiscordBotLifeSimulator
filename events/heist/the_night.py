@@ -15,18 +15,14 @@ EVENT = {
     "id": "heist_the_night",
     "title": "Saturday Night",
     "description": (
-        "Midnight on the village green. The marquee flaps gently in the breeze. Somewhere "
-        "inside, the Golden Marrow glints on its cushion. Mr Throgmorton snores in his "
-        "deckchair, whistle on a string round his neck.\n\n"
-        "Gary, in a balaclava with a bobble on top, gives you a thumbs up. 'It's go time,' "
-        "he whispers, much too loudly."
+        "Midnight on the village green. The marquee flaps gently in the wind. Somewhere inside, the Golden Marrow shines on its cushion. Mr Throgmorton snores in his deckchair, whistle on a string round his neck.\n\nGary, in a balaclava with a bobble on top, gives you a thumbs up. 'Time to go,' he whispers, much too loudly."
     ),
     "followup_only": True,
     "options": [
         {
             "label": "Drop in through the marquee roof",
             "description": "On a rope. Like in the films. How hard can it be?",
-            "critical_success": "You descend like a silk spider, pluck the marrow from its cushion and float back up. Gary weeps at the beauty of it.",
+            "critical_success": "You come down like a spider on its thread, lift the marrow from its cushion and float back up. Gary cries at how beautiful it was.",
             "success": "You lower yourself in, grab the marrow and climb out. Mr Throgmorton doesn't even stir.",
             "mild_success": "The rope burns your hands and you land in the chutneys, but you've got the marrow.",
             "mild_failure": "You get stuck halfway, dangling over the cabinet. Your phone falls out and sets off the alarm.",
@@ -41,7 +37,8 @@ EVENT = {
             "followup": {"event": "heist_the_getaway", "in_days": 1},
         },
         {
-            "label": "Walk in the front door, bold as brass",
+            "label": "Walk boldly in the front door",
+            "key": "walk_in_the_front_door_bold_as_brass",
             "description": "Nobody stops someone who looks like they're meant to be there.",
             "critical_success": "You wake Mr Throgmorton, tell him you're 'here for the marrow', and he helps you carry it out. He even holds the door.",
             "success": "You stroll in, pick up the marrow and stroll out. Confidence is everything.",
@@ -67,7 +64,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You walk on as if it's opening night, pick up the marrow and exit stage left.",
+                    "success": "You walk in like an actor on stage, pick up the marrow and walk off again.",
                 }
             ],
         },
@@ -77,7 +74,7 @@ EVENT = {
             "critical_success": "You lie on the display table so convincingly that a judge awards you a ribbon. Then you swap places with the real marrow and roll out.",
             "success": "Nobody notices one extra marrow. When the coast is clear, you grab the real one and waddle off.",
             "mild_success": "Mr Throgmorton pokes you and says 'firm'. You hold your breath. Later, you leave with the marrow.",
-            "mild_failure": "You sneeze. Marrows don't sneeze. The whistle goes. No marrow.",
+            "mild_failure": "You sneeze. Marrows don't sneeze. Mr Throgmorton blows his whistle. No marrow.",
             "failure": "The costume gets stuck in the doorway. The alarm goes off while you wriggle. No marrow.",
             "critical_failure": "A badger tries to eat you. You scream. Everyone wakes up. No marrow, one badger bite.",
             "checks": {"intelligence": 1},
@@ -98,8 +95,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After the back half of a horse, a whole marrow is luxury. You grab the real one and waddle off.",
-                    "failure": "The costume gets stuck in the doorway. A horse, you recall, at least bends in the middle. The alarm goes off. No marrow.",
+                    "success": "After being the back half of a horse, being a whole marrow is easy. You grab the real one and waddle off.",
+                    "failure": "The costume gets stuck in the doorway. At least a horse bends in the middle, you remember. The alarm goes off. No marrow.",
                 }
             ],
         },
@@ -129,7 +126,7 @@ EVENT = {
             "mild_success": "It takes Mavis twenty minutes and a short nap, but the cabinet opens. You have the marrow.",
             "mild_failure": "Mavis opens the cabinet, then the fire alarm, by mistake. No marrow.",
             "failure": "Mavis's hearing aid whistles at the exact pitch of the alarm, setting it off. No marrow.",
-            "critical_failure": "Mavis picks the lock, then picks your pocket, then sets off every alarm on the green. No marrow.",
+            "critical_failure": "Mavis picks the lock, then steals from your pocket, then sets off every alarm on the green. No marrow.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "conditions": {"flags": ["heist_safecracker"]},
@@ -140,14 +137,15 @@ EVENT = {
             "failure_followup": {"event": "heist_the_alarm", "in_days": 1},
         },
         {
-            "label": "Follow the blueprints to the blind spot",
+            "label": "Use the plans to sneak in unseen",
+            "key": "follow_the_blueprints_to_the_blind_spot",
             "description": "There's a gap between the tent pegs nobody watches.",
-            "critical_success": "The blueprints are perfect. You slip through the blind spot, lift the marrow and leave a single white glove. Classy.",
+            "critical_success": "The plans are perfect. You slip in where nobody is looking, lift the marrow and leave a single white glove. Classy.",
             "success": "You follow the map peg by peg and slip in unseen. The marrow is yours.",
             "mild_success": "The map is a bit off, so you crawl under the jam table. You come out sticky, but with the marrow.",
-            "mild_failure": "You read the blueprints upside down and crawl into the tombola. The alarm goes off. No marrow.",
-            "failure": "The blind spot has a goose in it. The goose is not a fan. The alarm goes off. No marrow.",
-            "critical_failure": "The blind spot turns out to be the judges' tent, mid-meeting. No marrow.",
+            "mild_failure": "You read the plans upside down and crawl into the tombola. The alarm goes off. No marrow.",
+            "failure": "The place where nobody looks has a goose in it. The goose does not like you. The alarm goes off. No marrow.",
+            "critical_failure": "The place where nobody looks turns out to be the judges' tent, mid-meeting. No marrow.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "conditions": {"flags": ["heist_blueprints"]},
@@ -160,13 +158,13 @@ EVENT = {
         },
         {
             "label": "Fold yourself through the gap under the canvas",
-            "description": "A letterbox would be roomy.",
-            "critical_failure": "You ping back out, straight into Mr Throgmorton's lap. No marrow.",
+            "description": "To you, even a letterbox would feel roomy.",
+            "critical_failure": "You spring back out, straight into Mr Throgmorton's lap. No marrow.",
             "failure": "You get through and can't unfold. The alarm goes off while you try. No marrow.",
             "mild_failure": "Your head is in and the rest won't follow. You bounce, the bell rings. No marrow.",
-            "mild_success": "You squeeze in, a bit creased, and out again with the marrow.",
+            "mild_success": "You squeeze in, a bit crumpled, and out again with the marrow.",
             "success": "You slide under like a letter, take the marrow and slide out. Nothing was disturbed.",
-            "critical_success": "You pour yourself in, pour yourself out and leave the cushion plumped. It's the perfect crime.",
+            "critical_success": "You flow in like water, flow out again and even fluff up the cushion. It's the perfect crime.",
             "conditions": {
                 "flags": ["mut_rubber_bones"],
             },

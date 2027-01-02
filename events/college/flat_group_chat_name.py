@@ -6,11 +6,7 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Flat Group Chat Name",
     "description": (
-        "Your halls flat's group chat is called 'Flat 4B' and everyone agrees that "
-        "is boring. Someone changed it to 'Flat 4B (Rats)' at 2am. Someone else "
-        "changed it back.\n\n"
-        "There are now seventy-one messages, mostly full stops. The name war "
-        "has begun."
+        "Your student flat's group chat is called 'Flat 4B' and everyone agrees that is boring. Someone changed it to 'Flat 4B (Rats)' at 2am. Someone else changed it back.\n\nThere are now seventy-one messages, mostly just dots. The fight over the name has begun."
     ),
     "options": [
         {
@@ -27,13 +23,13 @@ EVENT = {
         },
         {
             "label": "Name it something chaotic",
-            "description": "Embrace the chaos.",
+            "description": "Have fun with the mess.",
             "critical_success": "You rename it 'Damp Cathedral' and the flat adopts it with joy. Visitors say it is a good name.",
-            "success": "Your name gets laughs and likes. It is a minor triumph.",
+            "success": "Your name gets laughs and likes. A small win.",
             "mild_success": "A couple of flatmates roll their eyes but leave it.",
             "mild_failure": "Someone changes it back within a minute. A war starts up again.",
             "failure": "You name it after a flatmate's ex by mistake. The chat goes quiet.",
-            "critical_failure": "The new name is seen by the warden, who is also in the chat. You get a very long email.",
+            "critical_failure": "The person in charge of the building, who is also in the chat, sees the new name. You get a very long email.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
             "text_variants": [
@@ -56,7 +52,7 @@ EVENT = {
             "success": "A full week of peace. Your phone battery lasts longer than ever.",
             "mild_success": "You miss a few messages but nothing important.",
             "mild_failure": "You miss the invite to the pizza night, which was posted at the bottom of the chat.",
-            "failure": "You discover that an important message about the boiler was buried among the full stops.",
+            "failure": "You find that an important message about the boiler was hidden among all the dots.",
             "critical_failure": "You miss that you were meant to be home for a delivery. The parcel is gone and so is your patience.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "social": "-XS"},

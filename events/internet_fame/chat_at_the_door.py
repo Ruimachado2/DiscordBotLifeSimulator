@@ -15,7 +15,7 @@ EVENT = {
     },
     "min_age": 18,
     "title": "Chat's at the Door",
-    "description": "You open the curtains, and there are about sixty of them on the pavement. You don't know their faces, but one's wearing a sign that says 'toastlord_88'. It's **chat**. They watched every hour of the stream you did. It's stopped now, and they don't know what to do with their evenings.",
+    "description": "You open the curtains, and there are about sixty of them on the pavement. You don't know their faces, but one's wearing a sign that says 'toastlord_88'. It's **your chat**. They watched every hour of the stream you did. It's stopped now, and they don't know what to do with their evenings.",
     "options": [
         {
             "label": "Invite them in",
@@ -39,7 +39,7 @@ EVENT = {
             "mild_success": "You do ten minutes with the lamp. They cheer the lamp.",
             "mild_failure": "The signal's awful. They can hear you perfectly well, but they'd rather wait for it to load.",
             "failure": "You're live, and you've forgotten that you're in your pants.",
-            "critical_failure": "You lean out too far and go all the way. Sixty people film it and not one of them catches you. toastlord_88 types 'F'.",
+            "critical_failure": "You lean out too far and go all the way. Sixty people film it and not one of them catches you. toastlord_88 types 'F', to say goodbye.",
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "They go as far as the bus shelter. It's a start.",
             "mild_failure": "They ask what the rules are for outside. You're there an hour.",
             "failure": "'You've changed,' says toastlord_88. They unfollow you, on foot, in silence, one after another.",
-            "critical_failure": "They go outside so hard that three of them need fetching down from the crane.",
+            "critical_failure": "They enjoy outside so much that three of them need fetching down from the crane.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-M"},

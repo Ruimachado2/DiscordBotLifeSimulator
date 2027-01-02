@@ -78,17 +78,14 @@ EVENT = {
                 "The patent is approved, but only for 'decorative spinning object'. Half the glory."
             ),
             "mild_failure": (
-                "The patent office asks for the form in triplicate, then in "
-                "quadruplicate. You lose the fee and an afternoon."
+                "The patent office asks for three copies of the form, then four. You lose the fee and an afternoon."
             ),
             "failure": (
                 "The patent is rejected because 'that is impossible'. You "
                 "send a video. They reject the video."
             ),
             "critical_failure": (
-                "You're trapped in an endless loop of patent forms, each "
-                "one requiring the previous one. It is, ironically, "
-                "perpetual. Your stress hits the ceiling and stays there."
+                "You're trapped in an endless loop of patent forms, each one needing the one before it. It never ends, just like your machine should. Your stress goes as high as it can and stays there."
             ),
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "intelligence": "+S", "social": "+S"},

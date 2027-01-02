@@ -16,13 +16,14 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Surf it",
+            "label": "Surf on it",
+            "key": "surf_it",
             "description": "On a polystyrene box. Like a legend.",
-            "critical_success": "You catch the wave on a polystyrene box and ride it all the way to the street, to a standing ovation from the fishmongers. You smell of the sea for days, and it suits you.",
-            "success": "You surf the mackerel wave out the door and land on your feet. People film it. You smell like a harbour, proudly.",
+            "critical_success": "You ride the wave on a plastic foam box all the way to the street, and the fishmongers stand up and clap. You smell of the sea for days, and it suits you.",
+            "success": "You surf the fish wave out of the door and land on your feet. People film it. You proudly smell like a fishing boat.",
             "mild_success": "You surf about two metres before the box sinks. Still, people saw. You smell strongly of mackerel.",
             "mild_failure": "The box shoots out from under you and you ride the wave on your back. You come to rest in a crate of haddock.",
-            "failure": "You wipe out spectacularly and are carried out of the market under a pile of fish. A seagull lands on your head.",
+            "failure": "You fall off badly and are carried out of the market under a pile of fish. A seagull lands on your head.",
             "critical_failure": "You ride the wave magnificently past the whole crowd and straight into the harbour wall. The fish carry on without you.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
@@ -41,9 +42,9 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "Your synchronised swimming training takes over. You ride the mackerel wave out in perfect time, one leg raised.",
-                    "mild_success": "You add a little twirl from the display. It costs you the landing, but not much.",
-                    "failure": "You go for the finale pose and are carried out under a pile of fish.",
+                    "success": "Your water dancing practice takes over. You ride the fish wave out in perfect time, one leg in the air.",
+                    "mild_success": "You add a little spin from your dance show. It spoils your landing a bit.",
+                    "failure": "You try the big final pose and are carried out under a pile of fish.",
                 }
             ],
             "deadly": "Surfed a fish market flood into the harbour wall",
@@ -64,7 +65,7 @@ EVENT = {
         {
             "label": "Help save the fish",
             "description": "They didn't ask for this either.",
-            "critical_success": "You organise the shoppers into a bucket chain and every fish is saved. The market makes you an honorary fishmonger, with a hat.",
+            "critical_success": "You get the shoppers to pass buckets in a line and every fish is saved. The market makes you an honorary fishmonger, with a hat.",
             "success": "You scoop fish into buckets for an hour. The fishmongers shake your hand. You will smell of mackerel for a while.",
             "mild_success": "You save quite a lot of fish and a few of them even seem grateful. Your hands smell of mackerel, possibly forever.",
             "mild_failure": "You chase one slippery fish all over the market and never catch it. You do catch the smell.",

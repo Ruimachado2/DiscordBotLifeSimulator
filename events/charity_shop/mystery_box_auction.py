@@ -3,17 +3,17 @@
 EVENT = {
     "id": "thrift_mystery_box",
     "title": "The Lucky Box",
-    "description": "By the till is a sealed box marked 'Mystery, £5'. It's heavy, it doesn't rattle and the volunteer refuses to make eye contact.",
+    "description": "By the till is a closed box marked 'Mystery, £5'. It's heavy, nothing moves inside it and the volunteer won't look at you.",
     "options": [
         {
             "label": "Buy it",
-            "description": "Nothing ventured.",
-            "critical_success": "Inside is a solid silver teapot, which the dealer across the road snaps up.",
+            "description": "Take a chance.",
+            "critical_success": "Inside is a solid silver teapot, which the antique seller across the road buys at once.",
             "success": "A decent set of coins and a very nice scarf.",
             "mild_success": "Some useful tea towels.",
             "mild_failure": "Forty-one lids and no pots.",
             "failure": "Damp old catalogues and a smell that moves in.",
-            "critical_failure": "Inside is a wasp nest, resting. It stops resting. There are far more of them than one box should hold, and you had already sealed the door to keep your bargain private.",
+            "critical_failure": "Inside is a sleeping wasp nest. It wakes up. There are far more wasps than one box should hold, and you had already closed your door to keep your cheap find secret.",
             "effects": {
                 "happiness": "+M",
                 "money": "-XS",
@@ -31,7 +31,7 @@ EVENT = {
         },
         {
             "label": "Shake it and listen",
-            "description": "Use your science.",
+            "description": "Use science.",
             "critical_success": "You work out exactly what's inside, and the volunteer is so impressed that she pays you to sort the rest.",
             "success": "You deduce it's books and feel very sharp.",
             "mild_success": "You narrow it down to 'something'.",
@@ -59,8 +59,8 @@ EVENT = {
             "label": "Persuade the volunteer to tell",
             "description": "Charm.",
             "critical_success": "She cracks, whispers that it's the good stuff and lets you have it free.",
-            "success": "A wink tells you to leave it, and she points you to a bargain.",
-            "mild_success": "She says she's sworn to secrecy.",
+            "success": "A wink tells you not to buy it, and she shows you a good deal instead.",
+            "mild_success": "She says she has promised to keep it secret.",
             "mild_failure": "She calls the manager.",
             "failure": "You're banned from the till end of the shop.",
             "critical_failure": "She bursts into tears and the whole queue turns on you.",

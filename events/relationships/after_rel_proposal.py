@@ -23,7 +23,7 @@ EVENT = {
     ],
     "conditions": {"partner": "dating"},
     "title": "The Jeweller Has Noticed",
-    "description": "Since you decided it was **not time to pop the question**, you've walked past the jeweller's without stopping. Today the jeweller runs out into the street in his slippers, holding a velvet cushion, to ask if it was something he said.",
+    "description": "Since you decided it was **not time to propose**, you've walked past the jeweller's without stopping. Today the jeweller runs out into the street in his slippers, holding a velvet cushion, to ask if it was something he said.",
     "options": [
         {
             "label": "Reassure him",
@@ -66,7 +66,7 @@ EVENT = {
             "mild_success": "He isn't fooled, but he's too polite to say.",
             "mild_failure": "He follows you to the bus stop, still holding the cushion.",
             "failure": "He calls your name, and you answer.",
-            "critical_failure": "You walk into his sandwich board and have to be revived with a catalogue.",
+            "critical_failure": "You walk into the sign outside his shop and have to be woken up with a fan made from a catalogue.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "health": "-XS"},
             "conduct": "shifty",

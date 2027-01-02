@@ -23,14 +23,14 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "The Printer's Grievance",
+    "title": "The Printer Is Upset",
     "description": "You wrote your page out by hand and managed without the printer. It has not taken this well. It is now **printing its feelings**, one sheet at a time.",
     "options": [
         {
             "label": "Apologise to it",
             "description": "It only has so much paper.",
             "critical_success": "It forgives you and prints in full colour from then on, cyan or no cyan.",
-            "success": "It accepts and settles down with a contented whirr.",
+            "success": "It accepts and settles down with a happy hum.",
             "mild_success": "It stops, after one last page about trust.",
             "mild_failure": "It wants the apology in writing, and typed.",
             "failure": "It prints your apology back with corrections.",
@@ -41,8 +41,8 @@ EVENT = {
         },
         {
             "label": "Show off your handwriting",
-            "description": "Start a little sideline in place cards.",
-            "critical_success": "Your place cards are admired so much that orders pour in.",
+            "description": "Start a small side job writing name cards for tables.",
+            "critical_success": "Your name cards are admired so much that orders pour in.",
             "success": "You sell a batch to a wedding party and feel artistic.",
             "mild_success": "You earn a few coins and an inky thumb.",
             "mild_failure": "You misspell the bride's aunt.",

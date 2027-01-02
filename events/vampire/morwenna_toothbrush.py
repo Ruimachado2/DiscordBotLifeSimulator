@@ -25,14 +25,14 @@ EVENT = {
         },
     ],
     "title": "Morwenna Leaves a Toothbrush",
-    "description": "Since that last evening, Morwenna has been round rather a lot. Tonight you find a toothbrush by your sink and, beside it, a travel-sized stake. The Vampire Hunters' Guild dinner is on Saturday and, member or not by now, she has two tickets marked 'a guest, not a specimen'.",
+    "description": "Since that last evening, Morwenna has been round rather a lot. Tonight you find a toothbrush by your sink and, beside it, a travel-sized stake. The Vampire Hunters' Guild dinner is on Saturday. Member or not, she has two tickets marked 'a guest, not a specimen'.",
     "options": [
         {
             "label": "Go to the Guild dinner as her guest",
             "description": "Smile with your mouth closed.",
-            "critical_success": "You are charming all evening. The Guild votes to reclassify you as 'mostly lodger'. Morwenna squeezes your hand under the table.",
-            "success": "Nobody stakes anyone. Morwenna says that's the best family do she's had.",
-            "mild_success": "You survive by claiming the garlic soup disagrees with you, which it does.",
+            "critical_success": "You are charming all evening. The Guild votes to call you 'mostly just a lodger'. Morwenna squeezes your hand under the table.",
+            "success": "Nobody stakes anyone. Morwenna says that's the best family party she's had.",
+            "mild_success": "You get through it by saying the garlic soup makes you ill, which it does.",
             "mild_failure": "The man beside you keeps holding up a little mirror, to 'check his teeth'.",
             "failure": "The toast is to 'absent fangs'. You drink to it, too enthusiastically.",
             "critical_failure": "You're asked to say grace and burst gently into smoke. You leave under a tablecloth.",
@@ -69,7 +69,7 @@ EVENT = {
         {
             "label": "Hide in the coffin until Saturday's over",
             "description": "Commitment is frightening.",
-            "critical_success": "She comes home early with a doggy bag and climbs in beside you to tell you who argued with whom. Bliss.",
+            "critical_success": "She comes home early with a bag of leftovers and climbs in beside you to tell you who argued with whom. Bliss.",
             "success": "She goes alone and tells them you have a cold. Which you always do.",
             "mild_success": "She goes alone and takes a cardboard cut-out. It does well.",
             "mild_failure": "She knocks on the lid for an hour.",

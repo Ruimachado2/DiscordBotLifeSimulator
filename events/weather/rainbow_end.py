@@ -98,8 +98,8 @@ EVENT = {
         {
             "label": "Tell the council",
             "description": "It's probably theirs.",
-            "critical_success": "They make you Honorary Officer for Spectral Matters, with a small allowance.",
-            "success": "They cone it off and thank you properly.",
+            "critical_success": "They make you Honorary Rainbow Officer, with a small allowance.",
+            "success": "They put cones round it and thank you properly.",
             "mild_success": "They say to fill in a form when it next appears.",
             "mild_failure": "You queue until it fades.",
             "failure": "They accuse you of putting it there.",

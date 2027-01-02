@@ -39,7 +39,7 @@ EVENT = {
             "success": "Better terms. The clipboard is signed.",
             "mild_success": "You gain one minor clause.",
             "mild_failure": "They walk out for tea.",
-            "failure": "A work to rule. They buzz very slowly at you.",
+            "failure": "They follow every rule very exactly, and buzz very slowly at you.",
             "critical_failure": "An all-out strike, on your head.",
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
@@ -48,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Thank them and close the window",
-            "description": "Quit while ahead.",
+            "description": "Stop while you are winning.",
             "critical_success": "They leave a tiny jar of something golden on the sill, and it is superb.",
             "success": "They salute and go.",
             "mild_success": "They go, after reading you the minutes.",

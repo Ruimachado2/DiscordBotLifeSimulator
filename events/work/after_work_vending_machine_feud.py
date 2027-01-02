@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "The Machine Follows Up",
-    "description": "**Your failed boycott** was not forgotten by at least one party. The vending machine at the bus station lights up as you pass and its little screen says: 'YOU.'",
+    "description": "**Your failed boycott** has not been forgotten. The vending machine at the bus station lights up as you pass and its little screen says: 'YOU.'",
     "options": [
         {
             "label": "Make your peace",

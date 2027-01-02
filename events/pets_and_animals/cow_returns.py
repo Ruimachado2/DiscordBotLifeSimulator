@@ -23,7 +23,7 @@ EVENT = {
             "description": "Pick up where you left off.",
             "critical_success": "She tells you everything, and you miss your stop by nine miles without minding. It's the best conversation you've had all year.",
             "success": "A lovely catch-up: her knees, the price of hay, a niece who's doing well. You get off feeling lighter.",
-            "mild_success": "Pleasant enough, though she goes on about silage.",
+            "mild_success": "Pleasant enough, though she goes on about cow food.",
             "mild_failure": "You've forgotten half of what she said last time. She notices.",
             "failure": "You ask after her husband. There's been a falling-out. The whole journey.",
             "critical_failure": "You call her by the wrong cow's name. She gets off two stops early.",
@@ -75,7 +75,7 @@ EVENT = {
             "critical_success": "She tucks your coat round you and wakes you gently at your stop. What a cow.",
             "success": "She lets you be and reads over your shoulder.",
             "mild_success": "She knows you're not asleep, and chews loudly in your ear.",
-            "mild_failure": "You really do drop off and end up at the depot.",
+            "mild_failure": "You really do fall asleep and end up where the buses sleep for the night.",
             "failure": "She leans on you to get comfortable. All of her.",
             "critical_failure": "You wake up at the farm, being introduced to her mother.",
             "checks": {

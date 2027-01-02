@@ -3,17 +3,17 @@
 EVENT = {
     "id": "wx_pea_souper",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "Fog You Could Spread on Toast",
-    "description": "A fog has come down so thick that the other end of your own arm is a rumour. Somewhere nearby, somebody is politely calling 'Hello?'",
+    "title": "Very Thick Fog",
+    "description": "The fog is so thick that you can't see the end of your own arm. Somewhere nearby, somebody is politely calling 'Hello?'",
     "options": [
         {
             "label": "Go and help",
             "description": "Follow the voice.",
-            "critical_success": "You rescue a lost brass band, one trombone at a time. They play under your window in gratitude, and leave the hat behind.",
+            "critical_success": "You rescue a lost brass band, one trombone at a time. To say thank you, they play under your window and leave you the hat of coins.",
             "success": "You find a bewildered postman and lead him to safety and a biscuit.",
-            "mild_success": "You find them, but then you're both lost, companionably.",
+            "mild_success": "You find them, but then you're both lost. At least you have company.",
             "mild_failure": "You spend an hour chasing your own echo.",
-            "failure": "You walk into a bollard and apologise to it at length.",
+            "failure": "You walk into a post and spend a long time saying sorry to it.",
             "critical_failure": "You walk straight into the canal. The fog closes over, politely, and that's the last anybody sees of you.",
             "deadly": "Walked into the canal in the fog",
             "checks": {
@@ -42,7 +42,7 @@ EVENT = {
                         ]
                     },
                     "success": "You once guided a whole bus home. A lost postman is nothing, and there's a biscuit in it.",
-                    "failure": "You once guided a whole bus home. Today you walk into a bollard and apologise to it at length.",
+                    "failure": "You once guided a whole bus home. Today you walk into a post and spend a long time saying sorry to it.",
                 },
             ],
         },
@@ -51,8 +51,8 @@ EVENT = {
             "description": "It looks cold.",
             "critical_success": "A well-dressed gentleman steps out of it, thanks you, and leaves a silver card for the next time you need a favour.",
             "success": "The fog curls up on the rug. Later, pale neighbours nod to you with real respect.",
-            "mild_success": "It comes in halfway and will not commit.",
-            "mild_failure": "Everything smells of churchyard.",
+            "mild_success": "It comes in halfway and won't come any further.",
+            "mild_failure": "Everything smells like a graveyard.",
             "failure": "It fills every room and you can't find the kettle for a day.",
             "critical_failure": "Someone came in with it. They're very polite and they've had the good towels.",
             "checks": {

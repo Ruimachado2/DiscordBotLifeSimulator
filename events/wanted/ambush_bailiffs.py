@@ -4,10 +4,7 @@ EVENT = {
     "id": "ambush_bailiffs",
     "title": "A Knock at Dawn",
     "description": (
-        "AMBUSH. 6:02 in the morning. Three bailiffs in hi-vis jackets are on your "
-        "doorstep with clipboards. One of them is holding a photo of the mural. "
-        "Another is measuring your sofa.\n\n"
-        "'We're here about Mayor {mayor}'s nose,' says the tallest one."
+        "AMBUSH. 6:02 in the morning. Three bailiffs in bright yellow jackets are at your door with clipboards. One of them is holding a photo of the mural. Another is measuring your sofa.\n\n'We're here about Mayor {mayor}'s nose,' says the tallest one."
     ),
     "ambush": "bailiffs",
     "no_tokens": True,
@@ -23,13 +20,13 @@ EVENT = {
     "options": [
         {
             "label": "Pay the fine",
-            "description": "It's a big fine. It has its own appendix.",
-            "critical_success": "You pay, and the bailiffs admit, off the record, that they loved the mural. The case is closed.",
+            "description": "It's a big fine. It's so long it has an extra section at the back.",
+            "critical_success": "You pay, and the bailiffs secretly admit that they loved the mural. The case is closed.",
             "success": "You pay the fine and sign eleven forms. The case is closed.",
             "mild_success": "You pay. They still take a biscuit each on the way out. The case is closed.",
             "mild_failure": "You pay, but they also fine you for the state of your front garden. At least the case is closed.",
             "failure": "You pay the fine, plus a 'dawn visit fee' you've never heard of. The case is closed.",
-            "critical_failure": "You pay, and they take the sofa anyway 'for the paperwork'. The case is closed. So is your living room.",
+            "critical_failure": "You pay, and they take the sofa anyway 'for the paperwork'. The case is closed. Your living room is finished too.",
             "difficulty": "easy",
             "checks": {"intelligence": 1},
             "effects": {"money": "-L", "stress": "-M"},
@@ -40,7 +37,7 @@ EVENT = {
         {
             "label": "Hide behind the sofa",
             "description": "They can't fine what they can't see.",
-            "critical_success": "They search the whole house and never think to look behind the sofa. They leave, baffled. They'll be back.",
+            "critical_success": "They search the whole house and never think to look behind the sofa. They leave, confused. They'll be back.",
             "success": "You hold your breath for twenty minutes. They give up and go. They'll be back.",
             "mild_success": "One of them sees your foot, but it's nearly lunch. They go. They'll be back.",
             "mild_failure": "They take the sofa. You're left crouching in the middle of the room.",
@@ -52,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Argue it was art",
-            "description": "Freedom of expression! Artistic licence! The nose was symbolic!",
+            "description": "Free speech! Artists can draw what they like! The nose had a deep meaning!",
             "critical_success": "Your speech is so moving that the bailiffs cry, tear up the fine and ask for your autograph. The case is closed for good.",
             "success": "You quote three art critics and a philosopher. They give up and close the case.",
             "mild_success": "They don't agree it's art, but they agree it's not worth the paperwork. The case is closed.",
@@ -82,13 +79,13 @@ EVENT = {
         },
         {
             "label": "Show them your death certificate",
-            "description": "Officially, you were never here.",
-            "critical_success": "They check the date, apologise to your next of kin, who is you, and tear up the file.",
+            "description": "On paper, you don't exist.",
+            "critical_success": "They check the date, say sorry to your closest relative, who is you, and tear up the file.",
             "success": "The tallest one removes his cap. 'Sorry for your loss,' he says, and closes the case.",
             "mild_success": "They agree the dead can't owe much, mark it closed and leave, puzzled.",
-            "mild_failure": "They point out you were un-declared. They'll be back, with that form.",
-            "failure": "They fine you for the mural and for posthumous cheek. They'll be back.",
-            "critical_failure": "The certificate is taken at face value. Your sofa is removed as part of your estate.",
+            "mild_failure": "They point out that you're not officially dead any more. They'll be back, with that form.",
+            "failure": "They fine you for the mural, and for being cheeky after death. They'll be back.",
+            "critical_failure": "They believe the certificate completely. Your sofa is taken away with the rest of the dead person's things.",
             "conditions": {"experiences": ["declared_dead"]},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
@@ -97,13 +94,13 @@ EVENT = {
         },
         {
             "label": "Let Pib get the door",
-            "description": "He's been longing for visitors.",
+            "description": "He's been really wanting visitors.",
             "critical_failure": "Pib tells the tallest bailiff where you keep everything, then offers to hold the clipboard while they look.",
             "failure": "Pib invites the tallest bailiff in for tea and shows them your bedroom. They'll be back, and they know the way.",
             "mild_failure": "Pib puts the kettle on. The tallest bailiff stays for three hours and leaves a note of what's still owing.",
             "mild_success": "Pib talks so long about his mum that the tallest bailiff gives up, just to get away. You're no longer wanted.",
             "success": "Pib serves tea so dreadful that the tallest bailiff signs anything to be excused from a second cup. You're no longer wanted.",
-            "critical_success": "Pib and the tallest bailiff get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "critical_success": "Pib and the tallest bailiff get on very well and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
             "conditions": {
                 "flags": ["demon_haunting"],
             },
@@ -123,12 +120,12 @@ EVENT = {
         },
         {
             "label": "Make a getaway in the car",
-            "description": "Keys, coat, go. It only buys time.",
+            "description": "Keys, coat, go. It won't stop them for long.",
             "critical_failure": "You reverse into the bailiffs and then into your own gatepost.",
             "failure": "It won't start. The bailiffs helpfully wait, then surround you.",
             "mild_failure": "You get to the end of the road and meet the bailiffs coming the other way.",
             "mild_success": "You get away, the long way round, with the handbrake on.",
-            "success": "You sweep off round the corner while the bailiffs are still finding their glasses.",
+            "success": "You drive off round the corner while the bailiffs are still looking for their glasses.",
             "critical_success": "A getaway so smooth that you stop for chips on the way. You've never felt so alive.",
             "conditions": {
                 "flags": ["item_car"],

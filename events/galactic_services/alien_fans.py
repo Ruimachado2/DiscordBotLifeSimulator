@@ -12,7 +12,7 @@ EVENT = {
     "options": [
         {
             "label": "Play it for them",
-            "description": "By the pick and mix.",
+            "description": "By the pick and mix sweets.",
             "critical_failure": "They add a second volume of notes, mostly underlined.",
             "failure": "They leave at the chorus, politely.",
             "mild_failure": "They sing a different version over you.",

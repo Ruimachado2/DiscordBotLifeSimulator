@@ -31,7 +31,7 @@ EVENT = {
             "success": "They serve real chips, with salt, and the diners cheer.",
             "mild_success": "They agree to chips, though only seven of them, arranged by height.",
             "mild_failure": "The chef serves your chips as a foam.",
-            "failure": "The chef takes offence and serves you a single bean as a warning.",
+            "failure": "The chef is upset and serves you a single bean as a warning.",
             "critical_failure": "You demonstrate with a fryer and set off every alarm in the street.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Open a chip van outside",
-            "description": "Catch them on the way out.",
+            "description": "Feed them on the way out.",
             "critical_success": "Your queue is longer than theirs. By midnight the waiters are in it.",
             "success": "You sell out, and several diners call you a lifesaver.",
             "mild_success": "You make a small profit and smell of vinegar.",

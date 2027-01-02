@@ -6,16 +6,13 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Three A.M. Radio Slot",
     "description": (
-        "The student radio station has given you the only slot nobody wanted: "
-        "3 a.m. on a Wednesday. The audience is, they think, two insomniacs "
-        "and a night porter called Dennis.\n\n"
-        "You have a microphone, a stack of records and no idea what to say."
+        "The student radio station has given you the only time nobody wanted: 3 a.m. on a Wednesday. They think the listeners are two people who can't sleep and a night porter called Dennis.\n\nYou have a microphone, a pile of records and no idea what to say."
     ),
     "options": [
         {
             "label": "Play requests",
-            "description": "Ask Dennis what he wants.",
-            "critical_success": "Dennis rings in with a song for his late wife, and you play it. By dawn the switchboard is lit up with listeners.",
+            "description": "Ask Dennis which song he wants.",
+            "critical_success": "Dennis rings in with a song for his wife, who has died, and you play it. By dawn the phones are full of listeners.",
             "success": "Dennis asks for a polka. You play it. Three more people ring in.",
             "mild_success": "Dennis asks for 'something calming'. You play whale noises, and he approves.",
             "mild_failure": "Nobody rings. Dennis has gone to bed.",
@@ -31,7 +28,7 @@ EVENT = {
                             {"event": "rebel_garage_band", "option": "cancel_the_gig"}
                         ],
                     },
-                    "success": "Dennis asks for Grievous Toast. You still have the tape. Three more people ring in to ask what on earth it is.",
+                    "success": "Dennis asks for your band, Grievous Toast. You still have the tape. Three more people ring in to ask what on earth it is.",
                     "mild_success": "Somebody requests your old band. You play thirty seconds, which is the good bit.",
                     "failure": "The only request is for you never to play Grievous Toast again. It is from your own flat.",
                 }

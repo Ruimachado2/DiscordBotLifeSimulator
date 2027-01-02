@@ -8,17 +8,13 @@ EVENT = {
     "weight": 1.5,
     "title": "Stuck to the Ceiling",
     "description": (
-        "Forty minutes into your maths resit, you stretch, yawn and somehow end "
-        "up stuck to the ceiling of the sports hall. Your pencil is still "
-        "in your hand.\n\n"
-        "The invigilator has not looked up yet. He is very absorbed in a "
-        "crossword."
+        "Forty minutes into your second try at the maths exam, you stretch, yawn and somehow end up stuck to the ceiling of the sports hall. Your pencil is still in your hand.\n\nThe person watching over the exam has not looked up yet. He is very busy with a crossword."
     ),
     "options": [
         {
             "label": "Finish the exam upside down",
             "description": "The paper is on the desk. You have excellent eyesight now.",
-            "critical_success": "You read the paper from the ceiling, work it all out in your head and float down to write perfect answers. Top marks and a new personal best for dangling.",
+            "critical_success": "You read the paper from the ceiling, work it all out in your head and float down to write perfect answers. Top marks, and the longest you have ever hung upside down.",
             "success": "You squint down at the paper, memorise the questions and drop back in time to scribble the lot. Not bad at all.",
             "mild_success": "You finish, but all your sevens are upside down. The examiner gives you the benefit of the doubt on most of them.",
             "mild_failure": "The blood rushes to your head and you answer the questions for the wrong paper. Your essay on volcanoes is, apparently, very good.",
@@ -30,9 +26,9 @@ EVENT = {
         },
         {
             "label": "Crawl quietly to the door",
-            "description": "Across the ceiling, like a very nervous chandelier.",
-            "critical_success": "You glide across the ceiling, out the door and back in through a window, looking as if you'd just been to the loo. Nobody suspects a thing.",
-            "success": "You make it out unseen and sit the exam later, claiming a nosebleed. Clean getaway.",
+            "description": "Across the ceiling, like a very nervous hanging light.",
+            "critical_success": "You move smoothly across the ceiling, out of the door and back in through a window, looking as if you have just been to the toilet. Nobody notices a thing.",
+            "success": "You get out without being seen and take the exam later, saying you had a nosebleed. You got away with it.",
             "mild_success": "You get out, but a bit of web stays on the light fitting. The caretaker spends a week trying to work out what it is.",
             "mild_failure": "A latecomer spots you and points. You leave very fast. The rumour is that a ghost sat your exam.",
             "failure": "You get stuck to the fire alarm. The whole building ends up outside in the rain.",
@@ -53,8 +49,8 @@ EVENT = {
             "label": "Cough loudly to get help",
             "description": "Somebody will have a ladder.",
             "critical_success": "The caretaker arrives with a ladder, a biscuit and total discretion. He says he's seen stranger things in this job.",
-            "success": "A kind examiner gets you down and says nothing. Your exam gets a fresh start in the library.",
-            "mild_success": "You get down eventually. The invigilator writes 'ceiling' on the incident form and leaves it at that.",
+            "success": "A kind examiner gets you down and says nothing. You start your exam again in the library.",
+            "mild_success": "You get down in the end. The person watching the exam writes 'ceiling' on the accident form and says no more.",
             "mild_failure": "Everyone looks up at once. You claim it's a dare. You get a written warning for 'climbing'.",
             "failure": "Your cough wakes the invigilator, who screams, which makes everyone else scream. You come down with the fire brigade.",
             "critical_failure": "The fire brigade has to cut you off the ceiling, along with a large square of ceiling. You take it home on your back.",

@@ -41,7 +41,8 @@ EVENT = {
             "conduct": "shifty",
         },
         {
-            "label": "Say some things are best left",
+            "label": "Say to leave it alone",
+            "key": "say_some_things_are_best_left",
             "description": "And leave.",
             "critical_success": "They're so struck by the wisdom of it that they leave it alone, and so does it: it goes, and leaves a tip.",
             "success": "Wise words. Everyone goes home.",

@@ -59,7 +59,7 @@ EVENT = {
             "success": "They thank you for telling them. You've left the flock.",
             "mild_success": "They ask if you're sure four times. You are, and you're out.",
             "mild_failure": "They give you a leaflet on your way out, from habit. But out you are.",
-            "failure": "There are tears on the flapjacks. You've left, and feel a heel.",
+            "failure": "There are tears on the flapjacks. You've left, and feel like a horrible person.",
             "critical_failure": "Your phone says 'llama traitor' for a week. You're still free.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},

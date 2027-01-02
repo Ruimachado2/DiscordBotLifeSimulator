@@ -10,9 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Protein Shake Is Talking",
     "description": (
-        "You bought an off-brand protein powder called MEGAGAINZ from a "
-        "market stall. You shake it up and it shakes back.\n\n"
-        "'Drink me,' says the shake, in a deep, motivational voice, 'and we shall become ENORMOUS together.'"
+        "You bought a cheap protein powder called MEGAGAINZ from a market stall. You shake it up and it shakes back.\n\n'Drink me,' says the shake, in a deep, cheering voice, 'and we shall become ENORMOUS together.'"
     ),
     "options": [
         {
@@ -49,7 +47,7 @@ EVENT = {
             "critical_success": "It goes down the drain shouting 'I'LL BE BACK, AND I'LL BE HUGE'. Peace returns. You treat yourself to normal milk.",
             "success": "Down it goes, with a dramatic gurgle. Problem solved.",
             "mild_success": "It's gone, though the sink now flexes occasionally.",
-            "mild_failure": "The drain starts making motivational sounds at night.",
+            "mild_failure": "The drain starts shouting encouragement at night.",
             "failure": "The shake climbs back up the plughole. It's angry. It's had a workout.",
             "critical_failure": "The whole street's drains start shouting 'LIFT!'. The water board traces it back to you.",
             "effects": {"stress": "-S", "happiness": "+S"},

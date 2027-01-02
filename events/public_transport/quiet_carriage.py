@@ -78,9 +78,9 @@ EVENT = {
         {
             "label": "Stare out of the window and seethe",
             "description": "The traditional way.",
-            "critical_success": "You seethe so calmly that you reach a new plane of peace and spot a fox doing tai chi.",
+            "critical_success": "You seethe so calmly that you find a new kind of peace and spot a fox doing slow exercises in a field.",
             "success": "The hedges soothe you. You barely hear the last three crisps.",
-            "mild_success": "You seethe at a medium heat all the way home.",
+            "mild_success": "You're quietly annoyed all the way home.",
             "mild_failure": "You catch his reflection, chewing.",
             "failure": "You compose a speech and deliver none of it. It's still going round at bedtime.",
             "critical_failure": "You miss your stop through sheer fury and end up somewhere with one bench.",

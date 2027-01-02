@@ -25,7 +25,7 @@ EVENT = {
             "description": "Bring the clipboard.",
             "critical_success": "Your ruling is so wise that both sides buy you lunch for a week, and one slips you a voucher.",
             "success": "A fair result and two calm people.",
-            "mild_success": "They agree, grudgingly, to a timetable.",
+            "mild_success": "They agree to a timetable, though they don't like it.",
             "mild_failure": "The hearing needs a second hearing.",
             "failure": "Both sides decide you're biased.",
             "critical_failure": "The window gets broken in the debate, and you're asked to chip in.",

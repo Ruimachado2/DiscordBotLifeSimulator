@@ -20,7 +20,7 @@ EVENT = {
             "description": "Type like the wind.",
             "critical_success": "It sends, the battery stays at one per cent for three more days and you begin to suspect you're chosen.",
             "success": "Sent, with a whole second to spare.",
-            "mild_success": "Half of it sends. The gist survives.",
+            "mild_success": "Half of it sends. The main idea gets through.",
             "mild_failure": "It dies on the last word.",
             "failure": "Only the word 'urgent' gets through. There's considerable panic.",
             "critical_failure": "It sends a photo of the inside of your nostril instead.",

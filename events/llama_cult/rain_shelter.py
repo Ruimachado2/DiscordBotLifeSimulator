@@ -8,7 +8,7 @@
 
 EVENT = {
     "id": "llama_rain_shelter",
-    "title": "Any Port in a Downpour",
+    "title": "Shelter From the Rain",
     "description": "The sky opens just as you pass a small hall with a llama painted on the door, not very well. The door swings open. 'You look wet,' says a kindly man in beige. 'We have towels. Some of us have towels to spare for life.'",
     "faction": "cult",
     "options": [
@@ -20,7 +20,7 @@ EVENT = {
             "success": "A towel, a mug of soup and a warm welcome. You've joined the flock.",
             "mild_success": "The towel is thin but the welcome isn't. You're in.",
             "mild_failure": "The towels for life have run out. They lend you a tea towel and no membership.",
-            "failure": "You drip on the roll book until the ink runs. Your name doesn't go in.",
+            "failure": "You drip on the list of members until the ink runs. Your name doesn't go in.",
             "critical_failure": "You wring your coat out over the sacred cushion. The door closes behind you, with you outside it.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
@@ -51,10 +51,10 @@ EVENT = {
             "label": "Run home through it",
             "description": "It's only water.",
             "critical_success": "You run like the wind and arrive glowing, barely damp.",
-            "success": "Soaked but invigorated. A decent bit of exercise.",
+            "success": "Soaked but full of energy. A decent bit of exercise.",
             "mild_success": "You get home squelching.",
             "mild_failure": "You slip in a puddle in full view of the hall window.",
-            "failure": "You catch a sniffle that means to stay a while.",
+            "failure": "You catch a cold that will not go away soon.",
             "critical_failure": "You run into Bartholomew, who is also wet and blames you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},

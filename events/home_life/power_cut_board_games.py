@@ -10,17 +10,12 @@ EVENT = {
     "id": "home_power_cut_board_games",
     "title": "The Power Cut",
     "description": (
-        "The power has gone off across the whole street. No telly, no "
-        "internet, no light, just candles and the board games cupboard.\n\n"
-        "Two neighbours come round to borrow a candle, and bring everyone "
-        "they know. Within an hour, the house has gone feral. Someone is building a "
-        "fort out of sofa cushions. Someone has found a 1970s game called "
-        "'Mortgage!' and is taking it very seriously."
+        "The power has gone off across the whole street. No telly, no internet, no light, just candles and the board games cupboard.\n\nTwo neighbours come round to borrow a candle, and bring everyone they know. Within an hour, the house has gone wild. Someone is building a fort out of sofa cushions. Someone has found a 1970s game called 'Mortgage!' and is taking it very seriously."
     ),
     "options": [
         {
             "label": "Play 'Mortgage!' to win",
-            "description": "Get on the property ladder. Ruthlessly.",
+            "description": "Buy up every house. Show no mercy.",
             "critical_success": "You win 'Mortgage!' with a property empire that covers the whole board. Everyone bows to you as the power comes back on.",
             "success": "You win, narrowly, after a tense three-hour game. You feel smug for days.",
             "mild_success": "You come second. You're happy with that, outwardly.",
@@ -47,7 +42,7 @@ EVENT = {
             "mild_success": "The fort is solid until someone sneezes. Then it isn't.",
             "mild_failure": "The fort collapses the moment you get inside. You're trapped under the cushions until the morning.",
             "failure": "You use a candle for lighting inside the fort. It goes about as well as you'd think.",
-            "critical_failure": "The fort becomes self-aware and won't let you out. It's quite cosy, but it demands tribute.",
+            "critical_failure": "The fort comes alive and won't let you out. It's quite cosy, but it demands gifts.",
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-M"},
@@ -85,7 +80,7 @@ EVENT = {
             "description": "Torch under your chin. Spooky voice.",
             "critical_success": "Your ghost story is so good that a real ghost turns up to listen and stays to tell its own. It's the best night of the year.",
             "success": "Your story is scary and brilliant. Everyone screams at the right bit. You're the storyteller now.",
-            "mild_success": "Your story is good, but the ending falls flat. Someone suggests you do the next one better.",
+            "mild_success": "Your story is good, but the ending is weak. Someone suggests you do the next one better.",
             "mild_failure": "You scare yourself so much you can't sleep without a torch for a week.",
             "failure": "Your story is so terrifying that everyone sleeps in the same bed and nobody gets any sleep.",
             "critical_failure": "The lights come back on at the scariest moment and you scream so loudly the neighbours call the police.",

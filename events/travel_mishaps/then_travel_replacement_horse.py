@@ -21,12 +21,13 @@ EVENT = {
         "adult",
     ],
     "title": "Bring Back the Queue",
-    "description": "**Handing the horse queue to the man in the suit went badly.** A deputation of commuters has tracked you down, with a petition written on the backs of their tickets. The horse has signed with a hoof.",
+    "description": "**Handing the horse queue to the man in the suit went badly.** A group of commuters has tracked you down, with a petition written on the backs of their tickets. The horse has signed with a hoof.",
     "options": [
         {
-            "label": "Take back the reins",
+            "label": "Take charge again",
+            "key": "take_back_the_reins",
             "description": "One last shift",
-            "critical_success": "Order is restored by nine. The commuters have a whip-round so large that you're quite embarrassed.",
+            "critical_success": "Order is back by nine. The commuters collect so much money for you that you're quite embarrassed.",
             "success": "The queue forms, the horse nods, all is well.",
             "mild_success": "You restore order to the front half.",
             "mild_failure": "The man in the suit disputes your authority.",

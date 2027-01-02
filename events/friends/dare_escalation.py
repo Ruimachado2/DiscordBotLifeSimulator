@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "Truth or Dare Got Out of Hand",
     "description": (
-        "It started with eating a spoonful of mustard. Then licking a "
-        "lamppost. Now, four hours later, the dares have reached a level "
-        "of ambition usually reserved for space programmes.\n\n"
-        "Your mates are chanting your name. The next dare is on a napkin, "
-        "folded very small."
+        "It started with eating a spoonful of mustard. Then licking a lamp post. Now, four hours later, the dares are as big and difficult as a trip to space.\n\nYour friends are shouting your name. The next dare is on a napkin, folded very small."
     ),
     "options": [
         {
@@ -40,7 +36,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"partner": ["dating", "married"]},
-                    "success": "Your truth is that you're daft about {partner}. Everyone says 'aww', then pretends they didn't. The dares calm down.",
+                    "success": "Your truth is that you're madly in love with {partner}. Everyone says 'aww', then pretends they didn't. The dares calm down.",
                     "failure": "Your truth is about {partner}'s snoring, and it gets back to {partner} before you do.",
                 }
             ],
@@ -57,10 +53,10 @@ EVENT = {
         },
         {
             "label": "Dare them back, bigger",
-            "description": "Escalate. Always escalate.",
+            "description": "Make it bigger. Always make it bigger.",
             "critical_success": "Your counter-dare is so outrageous that everyone refuses, and you're crowned Dare Champion for life.",
             "success": "They do your dare, and it's hilarious. You're the one doing the laughing now.",
-            "mild_success": "They do a watered-down version. It's still quite funny.",
+            "mild_success": "They do an easier version. It's still quite funny.",
             "mild_failure": "They do it brilliantly, then dare you something worse. You're back where you started.",
             "failure": "Your dare goes too far. They all leave, and you're left to tidy up alone.",
             "critical_failure": "Someone does your dare and gets the whole group banned from the town centre. They know whose idea it was.",
@@ -89,7 +85,7 @@ EVENT = {
             "critical_success": "You get home, have toast and sleep like a baby. Next day, everyone else is in trouble and you're not.",
             "success": "A calm night at home. Your mates text you photos of their disasters. You feel very wise.",
             "mild_success": "You go home, but miss the funniest moment of the year. You hear about it for months.",
-            "mild_failure": "You leave, and they rename the group chat 'one fewer chicken'.",
+            "mild_failure": "You leave, and they rename the group chat 'one fewer chicken', meaning you're a coward.",
             "failure": "On the walk home, you get dared by a fox. You lose.",
             "critical_failure": "You sneak in so badly you wake the whole house. Everyone is crosser than any dare could have made them.",
             "checks": {"stress": -1},
@@ -98,13 +94,13 @@ EVENT = {
         },
         {
             "label": "Do the dare on a unicycle, juggling",
-            "description": "Raise it before they can.",
+            "description": "Make it even harder before they can.",
             "conditions": {"experiences": ["juggling"]},
             "critical_success": "You juggle three traffic cones round the car park and nobody ever dares you again. There is no higher dare.",
             "success": "You wobble round in triumph. The napkin is put away, unread.",
             "mild_success": "You drop one club and keep the dignity. Mostly.",
             "mild_failure": "The unicycle has other ideas and takes you into a hedge.",
-            "failure": "You drop a cone on the dare-master's foot. He invents a harsher napkin.",
+            "failure": "You drop a cone on the foot of the friend who sets the dares. They write a harder one.",
             "critical_failure": "You pedal straight into the canal, still juggling. The pike applauds.",
             "checks": {"fitness": 1},
             "effects": {"social": "+L", "happiness": "+M"},

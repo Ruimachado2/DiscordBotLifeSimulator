@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Attend the lesson",
             "description": "Sit on the low stool",
-            "critical_success": "You are so splendidly ordinary that she is overcome. You go home serene, with a bag of flapjacks.",
+            "critical_success": "You are so splendidly ordinary that it is all too much for her. You go home calm, with a bag of flapjacks.",
             "success": "A peaceful hour of sweeping, which does you good.",
             "mild_success": "You learn to nod more quietly.",
             "mild_failure": "You are too good at it, which is bad.",
@@ -36,7 +36,7 @@ EVENT = {
             "label": "Send them a sorry teapot",
             "description": "Chipped, naturally",
             "critical_success": "It is the humblest thing they have ever seen. They put it on their best shelf and speak your name fondly.",
-            "success": "They accept it with grave delight.",
+            "success": "They accept it with very serious joy.",
             "mild_success": "They accept it, though the chip is judged a bit showy.",
             "mild_failure": "It arrives in pieces, which they think is overdoing it.",
             "failure": "They send back two teapots, outdoing you.",

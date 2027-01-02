@@ -17,9 +17,9 @@ EVENT = {
         {
             "label": "Race her down the cereal aisle",
             "description": "Here. Now. No warm-up.",
-            "critical_success": "You win so cleanly that the manager announces it over the tannoy. Priya hands you the engraved spoon for keeps.",
-            "success": "You pip her at the porridge. She laughs like she did not know she could, and you swap numbers.",
-            "mild_success": "A dead heat by the crackers. You agree it needs a third race, some day.",
+            "critical_success": "You win so easily that the manager announces it over the shop speakers. Priya hands you the engraved spoon for keeps.",
+            "success": "You only just beat her, by the porridge. She laughs like she did not know she could, and you swap numbers.",
+            "mild_success": "A draw, by the crackers. You agree it needs a third race, some day.",
             "mild_failure": "Your egg rolls under the freezers. Priya waits politely while you look for it.",
             "failure": "You take out a whole pyramid of cereal boxes and she finishes without looking back.",
             "critical_failure": "Your egg lands on the manager. You are both barred, and Priya says it was worth it.",

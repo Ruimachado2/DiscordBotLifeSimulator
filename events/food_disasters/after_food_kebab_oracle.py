@@ -40,7 +40,7 @@ EVENT = {
             "label": "Ask what his problem is",
             "description": "Talk it through.",
             "critical_success": "He admits nobody ever asks how he is. You talk till dawn and he gives you his lucky fork.",
-            "success": "He softens. It is mostly about rent on fog.",
+            "success": "He calms down. His problem is mostly about rent on fog.",
             "mild_success": "He accepts that some people are just plain people.",
             "mild_failure": "He only answers in sauces.",
             "failure": "He shuts the hatch on your sentence.",

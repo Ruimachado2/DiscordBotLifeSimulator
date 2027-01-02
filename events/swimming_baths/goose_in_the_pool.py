@@ -15,9 +15,9 @@ EVENT = {
         {
             "label": "Race it",
             "description": "Lane three, on your marks.",
-            "critical_success": "You win by a neck, which is saying something. The goose bows and lends you its cap for luck.",
+            "critical_success": "You only just win, by the length of a neck, and a goose's neck is long. The goose bows and lends you its cap for luck.",
             "success": "You win. It accepts the result like a gentleman and honks twice.",
-            "mild_success": "A dead heat. It demands a rematch and you pretend not to understand.",
+            "mild_success": "You finish at exactly the same time. It demands another race and you pretend not to understand.",
             "mild_failure": "It beats you easily and does an extra length to make a point.",
             "failure": "It beats you, then tells the other geese.",
             "critical_failure": "You splash it by accident. Forty geese arrive at the changing rooms.",
@@ -45,7 +45,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The rematch is settled history, and it races you purely for fun. You win, and it honks twice.",
+                    "success": "The old rematch is long over, and now it races you just for fun. You win, and it honks twice.",
                     "failure": "It has been training since the rematch. It beats you, then tells the other geese.",
                 },
                 {

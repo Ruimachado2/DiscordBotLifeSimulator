@@ -30,7 +30,7 @@ EVENT = {
             "description": "Do it properly.",
             "critical_success": "You rebuild it flawlessly, and there's now no spare part. The shop hears and offers you money to write better instructions.",
             "success": "The part goes in. The bookcase stops leaning.",
-            "mild_success": "It goes in somewhere. Probably the right somewhere.",
+            "mild_success": "It goes in somewhere. Probably the right place.",
             "mild_failure": "You now have two spare parts.",
             "failure": "A panel splits down the middle and you have to buy another.",
             "critical_failure": "You end up with a shed's worth of spare parts and no bookcase.",

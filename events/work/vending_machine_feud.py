@@ -18,7 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Write a formal complaint",
-            "description": "In triplicate. With a diagram.",
+            "description": "Three copies. With a diagram.",
             "critical_success": "The vending company sends you a lifetime supply of crisps and a handwritten apology from the machine itself.",
             "success": "The company refunds you 40p by post, in a padded envelope, with a free biscuit. Justice.",
             "mild_success": "You get a refund voucher for 40p, which can only be spent in that machine.",
@@ -36,7 +36,7 @@ EVENT = {
             "success": "The machine drops your crisps, a chocolate bar and your 40p back. You have reached an understanding.",
             "mild_success": "The crisps drop, finally. They are salt and vinegar. You wanted cheese and onion. Still, progress.",
             "mild_failure": "The machine takes the new coin too. A small light blinks, smugly.",
-            "failure": "The machine accepts your offering, then demands more. You're now paying it a weekly tribute.",
+            "failure": "The machine accepts your offering, then demands more. You now have to pay it every week.",
             "critical_failure": "The machine adopts you as its servant. You're made to restock it every Friday and polish its buttons.",
             "checks": {"social": 1, "happiness": 1},
             "money_lost": {"failure": "-XS", "mild_failure": "-XS"},
@@ -51,8 +51,8 @@ EVENT = {
                             },
                         },
                     },
-                    "success": "It has heard things about you from other appliances. Still, you grovel well, and the crisps drop.",
-                    "mild_success": "It gives you half your 40p, on the grounds of your reputation.",
+                    "success": "It has heard things about you from other appliances. Still, you beg nicely, and the crisps drop.",
+                    "mild_success": "It gives you half your 40p, because of your good name.",
                     "failure": "Word has got round the appliances. The machine takes your offering and displays the word 'NO'.",
                 },
                 {
@@ -66,7 +66,7 @@ EVENT = {
                         ]
                     },
                     "success": "You ask how it is. Nobody ever has. It drops your crisps, a chocolate bar and your 40p back.",
-                    "failure": "You ask how it is. It tells you, then puts you on a weekly tribute for listening.",
+                    "failure": "You ask how it is. It tells you, then makes you pay it every week for listening.",
                 },
             ],
         },
@@ -77,7 +77,7 @@ EVENT = {
             "success": "The whole floor joins in. After a week the machine gives everyone's money back with a sad, defeated clunk.",
             "mild_success": "Half the floor joins. The machine is slightly politer, but it still keeps Brenda's 20p.",
             "mild_failure": "Nobody joins. They all like the machine. One colleague calls you 'anti-snack'.",
-            "failure": "The machine retaliates by only selling raisins. Everyone blames you.",
+            "failure": "The machine fights back by only selling raisins. Everyone blames you.",
             "critical_failure": "The machine starts a counter-campaign with posters. It wins the office vote. You're banned from the third floor.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

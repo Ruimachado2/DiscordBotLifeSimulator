@@ -50,11 +50,11 @@ EVENT = {
         },
         {
             "label": "Walk the long way round",
-            "description": "Not your cup of tea",
+            "description": "Keep away from the cup",
             "critical_success": "You find a quiet corridor with a sunny window seat and get all your homework done in peace.",
             "success": "You avoid it neatly all week.",
             "mild_success": "You only pass it twice.",
-            "mild_failure": "The long way goes past double PE.",
+            "mild_failure": "The long way goes past two PE lessons in a row.",
             "failure": "The glow can be seen round corners.",
             "critical_failure": "You're caught in a corridor you shouldn't be in, and the cup is named as your reason.",
             "effects": {"stress": "-S", "intelligence": "+XS"},

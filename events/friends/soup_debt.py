@@ -9,7 +9,7 @@ EVENT = {
     "options": [
         {
             "label": "Make soup from scratch",
-            "description": "Chop, simmer, pray.",
+            "description": "Chop, cook, hope.",
             "critical_success": "It's the finest soup ever made and {friend} is up and dancing by evening.",
             "success": "A good soup, gratefully received.",
             "mild_success": "A thin soup, politely received.",
@@ -24,7 +24,7 @@ EVENT = {
         {
             "label": "Put tinned soup in a pan",
             "description": "Who'd know?",
-            "critical_success": "{friend} declares it just like granny's and you take the secret to your grave.",
+            "critical_success": "{friend} says it's just like granny's and you never, ever tell.",
             "success": "It passes.",
             "mild_success": "It passes, narrowly.",
             "mild_failure": "A bit of label is floating in it.",

@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Pay the fine now",
             "description": "Get ahead of it. Literally.",
-            "critical_success": "The fine turns out to be 2p, adjusted for inflation backwards. They send you a refund and a gold star.",
+            "critical_success": "The fine turns out to be 2p, once they work out prices going back in time. They send you a refund and a gold star.",
             "success": "You pay what looks like a reasonable sum. The book stops ticking and smiles. Books shouldn't smile.",
             "mild_success": "You pay, and the receipt says you're in credit until 2190. Small wins.",
             "mild_failure": "You pay, and the fine goes up. Time keeps passing, after all.",

@@ -39,16 +39,16 @@ EVENT = {
     "max_age": 50,
     "weight": 4,
     "title": "The Grown-Ups' Sprint",
-    "description": "It's sports day. {child} looks at you, then at the parents limbering up in running spikes, then back at you.",
+    "description": "It's sports day. {child} looks at you, then at the parents stretching in running shoes with spikes, then back at you.",
     "options": [
         {
             "label": "Run to win",
             "description": "For the family name.",
-            "critical_success": "You break the school record and {child} is insufferably proud.",
-            "success": "You win by a nose. {child} wears your rosette.",
+            "critical_success": "You break the school record and {child} is so proud that it's annoying.",
+            "success": "You only just win. {child} wears your rosette.",
             "mild_success": "You come third and {child} says it's basically first.",
             "mild_failure": "Your shoe comes off.",
-            "failure": "You pull something audible.",
+            "failure": "You pull a muscle, and everyone hears it.",
             "critical_failure": "You take down the whole field and the egg-and-spoon table, and leave on a door carried by two dads.",
             "critical_failure_effects": {"health": -30, "social": -20},
             "effects": {

@@ -11,22 +11,18 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Party on the Roof",
     "description": (
-        "Somebody's parents are away, and the party has spread from the "
-        "house to the garden and from the garden to the roof of the "
-        "bungalow. There's a dance circle up there. Someone is calling for "
-        "the worm.\n\n"
-        "They're looking at you. Your reputation for the worm precedes you."
+        "Somebody's parents are away, and the party has spread from the house to the garden and from the garden to the roof of the house, which has only one floor. People are dancing up there. Someone is calling for the worm.\n\nThey're looking at you. Everyone knows you can do the worm."
     ),
     "options": [
         {
             "label": "Do the worm on the roof",
-            "description": "Your public demands it.",
-            "critical_success": "The most perfect worm the town has ever seen. People cheer from the street. A neighbour sends up a trophy (a garden gnome).",
-            "success": "A beautiful worm along the ridge tiles. You're carried shoulder-high (carefully).",
-            "mild_success": "Half a worm. Then you get stuck on the chimney, but you style it out.",
+            "description": "Everyone wants to see it.",
+            "critical_success": "The most perfect worm the town has ever seen. People cheer from the street. A neighbour sends up a prize (a garden gnome).",
+            "success": "A beautiful worm along the top of the roof. People carry you on their shoulders (carefully).",
+            "mild_success": "Half a worm. Then you get stuck on the chimney, but you act as if you meant to.",
             "mild_failure": "You worm straight into the gutter and spend ten minutes being untangled.",
             "failure": "You worm right off the edge into the hedge. The crowd is not sure whether to clap.",
-            "critical_failure": "The worm keeps going, past the gutter, past the hedge, past caring.",
+            "critical_failure": "The worm keeps going, past the edge of the roof, past the hedge, past caring.",
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L"},
@@ -45,7 +41,7 @@ EVENT = {
                     },
                     "success": "Your punctuality dance, now with added worm, on roof tiles. The crowd knows art when it sees it.",
                     "mild_success": "Somebody shouts 'do the assembly one!' halfway along, and you nearly oblige.",
-                    "failure": "You add a flourish from the assembly dance, which was not designed for a slope. Into the hedge.",
+                    "failure": "You add a move from the school assembly dance, which was never meant for a sloping roof. Into the hedge.",
                 }
             ],
         },
@@ -68,7 +64,7 @@ EVENT = {
             "critical_success": "You calmly guide everyone down, then the roof caves in where they were all dancing. You're a hero.",
             "success": "Everyone comes down grumbling, then thanks you once they see the cracked tiles.",
             "mild_success": "Most come down. One boy stays up there all night, singing.",
-            "mild_failure": "Everyone calls you a buzzkill and goes back up.",
+            "mild_failure": "Everyone calls you a party spoiler and goes back up.",
             "failure": "You climb up to make the speech and can't get back down. The fire brigade are lovely about it.",
             "critical_failure": "The owner's parents come home just as you're shouting 'everyone off my roof'. They think it's your party.",
             "checks": {"social": 1},
@@ -77,7 +73,7 @@ EVENT = {
         },
         {
             "label": "Sneak home early",
-            "description": "Your bed is calling, and it's less likely to collapse.",
+            "description": "Your bed is calling, and it's less likely to fall down.",
             "critical_success": "You leave just before the police arrive and hear the whole story the next day, with none of the trouble.",
             "success": "A quiet walk home under the stars. Very peaceful.",
             "mild_success": "You get home fine, but miss the bit everyone talks about for months.",

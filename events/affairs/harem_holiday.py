@@ -7,10 +7,7 @@ EVENT = {
     "weight": 0.5,
     "title": "The Harem Holiday",
     "description": (
-        "Every one of your lovers wants a summer holiday with you. All in "
-        "August. Your travel agent has stopped returning your calls and "
-        "has started calling you 'the sultan'.\n\n"
-        "You count the weeks. There are not enough weeks."
+        "Every one of your lovers wants a summer holiday with you. All in August. Your travel agent has stopped returning your calls and has started calling you 'the king with many partners'.\n\nYou count the weeks. There are not enough weeks."
     ),
     "options": [
         {
@@ -18,10 +15,10 @@ EVENT = {
             "description": "One pool. Many sun loungers. Hopefully enough.",
             "critical_success": "The villa holiday is legendary. Everyone gets on, there's a talent show, and the photos go straight into a framed collage on your wall.",
             "success": "A week in a villa with all of them. Tense on day one, wonderful by day three.",
-            "mild_success": "The villa is fun, apart from the daily war over sun loungers. Everyone survives.",
-            "mild_failure": "There are only three sun loungers. {lover} flies home early and doesn't come back to you.",
-            "failure": "A fight over the last pain au chocolat splits the group. {lover} leaves the holiday, and you.",
-            "critical_failure": "The villa floods, the rota collapses and {lover} leaves you for the pool cleaner.",
+            "mild_success": "The villa is fun, apart from the daily fight over sun beds. Everyone survives.",
+            "mild_failure": "There are only three sun beds. {lover} flies home early and doesn't come back to you.",
+            "failure": "A fight over the last chocolate pastry splits the group. {lover} leaves the holiday, and you.",
+            "critical_failure": "The villa floods, your plans fall apart and {lover} leaves you for the pool cleaner.",
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": "-L"},
@@ -49,7 +46,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "critical_success": "The colour-coded calendar gets its finest hour. Every week runs like clockwork and you come home rested, somehow.",
+                    "critical_success": "Your colour-coded calendar has its best moment. Every week runs perfectly and you come home rested, somehow.",
                     "success": "You simply open the colour-coded calendar and book August by colour. Everyone gets their holiday; you get a strange tan.",
                     "mild_success": "The calendar holds, apart from the week two colours share a ferry.",
                     "failure": "The calendar says one thing and your booking says another. You fall asleep at dinner and {lover} ends it on the spot.",
@@ -77,7 +74,7 @@ EVENT = {
             ],
             "critical_success": "Everyone believes you, and they all send you care packages. You have a lovely, quiet August.",
             "success": "They grumble, but they believe you. A peaceful summer at home.",
-            "mild_success": "They believe you, but {lover} keeps sending pictures from the beach. Pointedly.",
+            "mild_success": "They believe you, but {lover} keeps sending pictures from the beach, to make a point.",
             "mild_failure": "{lover} rings your boss to check. Awkward.",
             "failure": "{lover} turns up at your work to 'surprise' you and finds it closed for the summer.",
             "critical_failure": "All of them turn up at your work to 'surprise' you. At the same time. Your boss asks for an explanation. You are mortified.",
@@ -98,7 +95,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "The pool bursts and floods the neighbour's garden, and the neighbour is the sort who keeps receipts.",
+                    "critical_failure": "The pool bursts and floods the neighbour's garden, and the neighbour is the sort who keeps every bill.",
                 }
             ],
             "difficulty": "easy",

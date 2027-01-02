@@ -21,7 +21,7 @@ EVENT = {
             "description": "Cats see everything.",
             "critical_success": "Lord Whiskerton tells you where the town's lost treasure is buried. It's real. You dig it up behind the bowls club.",
             "success": "You learn every secret on the street, including who's been stealing the milk. You feel very powerful.",
-            "mild_success": "Most of the gossip is about birds, but a little bit is about your neighbour's new hairdo.",
+            "mild_success": "Most of the gossip is about birds, but a little bit is about your neighbour's new haircut.",
             "mild_failure": "He only wants to talk about how much he hates you. He has a list.",
             "failure": "He tells everyone on the street what you do when you think nobody's watching. Cats are always watching.",
             "critical_failure": "He reveals the street's secrets so loudly that the neighbours all fall out. They blame you. They're right.",

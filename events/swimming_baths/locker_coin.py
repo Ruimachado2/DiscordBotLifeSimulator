@@ -7,7 +7,8 @@ EVENT = {
     "description": "Your locker has swallowed your coin and will not open. Your clothes are inside, and the centre closes in a quarter of an hour.",
     "options": [
         {
-            "label": "Jiggle the key just so",
+            "label": "Wiggle the key just right",
+            "key": "jiggle_the_key_just_so",
             "description": "Gently, lovingly.",
             "critical_success": "The locker opens and every other locker's coins come pouring out too. Nobody wants them back.",
             "success": "A click, a swing, and there are your trousers. Triumph.",
@@ -70,7 +71,7 @@ EVENT = {
             "description": "It deserves it.",
             "critical_success": "One blow. The door flies open and the locker never misbehaves again.",
             "success": "It opens. You feel briefly like a film star.",
-            "mild_success": "It opens, and your hand will mention it for days.",
+            "mild_success": "It opens, and your hand will hurt for days.",
             "mild_failure": "Dented locker, sore hand, closed door.",
             "failure": "You're asked to pay for the dent before you're allowed your own trousers.",
             "critical_failure": "You break the hinge and the door falls on your foot.",

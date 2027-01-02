@@ -19,12 +19,13 @@ EVENT = {
     "conditions": {"cast": {"cook": "met"}},
     "options": [
         {
-            "label": "Put on a spare tabard",
+            "label": "Put on a spare apron",
+            "key": "put_on_a_spare_tabard",
             "description": "Serve it her way.",
-            "critical_success": "Not a crumb is left and not a single complaint. She says you may keep the tabard.",
-            "success": "You serve forty bowls without one short measure.",
+            "critical_success": "Not a crumb is left and nobody complains. She says you may keep the apron.",
+            "success": "You serve forty bowls and every one is full.",
             "mild_success": "Your portions get smaller towards the end.",
-            "mild_failure": "You give seconds before everyone has had firsts.",
+            "mild_failure": "You give people a second bowl before everyone has had a first.",
             "failure": "The custard goes down your front.",
             "critical_failure": "You drop the whole tray and she makes you mop in silence.",
             "checks": {"social": 1},

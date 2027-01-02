@@ -3,7 +3,7 @@
 EVENT = {
     "id": "wait_self_check_in",
     "title": "The Check-In Screen",
-    "description": "A screen has replaced the receptionist. It wants your date of birth, and the list of years stops before you were born.",
+    "description": "A screen has replaced the receptionist. It wants your date of birth, and the list of years ends before the year you were born.",
     "options": [
         {
             "label": "Tap it firmly",
@@ -33,8 +33,8 @@ EVENT = {
         {
             "label": "Help the person behind first",
             "description": "They look lost.",
-            "critical_success": "It's a delighted stranger who insists on sharing a windfall from the raffle with you.",
-            "success": "You both get checked in and part as pals.",
+            "critical_success": "It's a delighted stranger who insists on sharing the money they've just won in a raffle.",
+            "success": "You both get checked in and leave as friends.",
             "mild_success": "You manage theirs, not yours.",
             "mild_failure": "You check them in as yourself.",
             "failure": "You check them in for your appointment, and they take it.",
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Say you're a hundred and three",
-            "description": "It's the only year on offer.",
+            "description": "It's the only year you can choose.",
             "critical_success": "You're rushed through, given tea and sent home with a birthday voucher.",
             "success": "Seen at once, with great respect.",
             "mild_success": "Seen quickly, with some doubts.",

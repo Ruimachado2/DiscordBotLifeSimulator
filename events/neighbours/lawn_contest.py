@@ -19,7 +19,8 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Out-garden him",
+            "label": "Garden better than him",
+            "key": "out_garden_him",
             "text_variants": [
                 {
                     "conditions": {
@@ -27,7 +28,7 @@ EVENT = {
                             "disaster_snails",
                         ],
                     },
-                    "mild_success": "Your lawn has its own snail problem from the house side. A draw, on a technicality.",
+                    "mild_success": "The snails from your kitchen are a problem too. It ends in a draw, because of a rule.",
                     "failure": "Your kitchen snails come out to welcome Norris's. The judges flee.",
                 },
                 {
@@ -40,7 +41,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The bench your neighbour's extension grew for you wins the judges over. Norris shakes your hand and goes home to cry.",
+                    "success": "The bench that grew from your neighbour's building work wins the judges over. Norris shakes your hand and goes home to cry.",
                 },
                 {
                     "conditions": {
@@ -52,15 +53,15 @@ EVENT = {
                             }
                         ]
                     },
-                    "failure": "One of the judges is a marrow grower with a long memory and a split marrow. You never stood a chance.",
+                    "failure": "One of the judges grows giant vegetables and still remembers what happened to theirs. You never stood a chance.",
                 },
             ],
             "description": "Three days. One lawn. No sleep.",
             "critical_success": "Your lawn is so perfect the judges lie down on it. You win, and Norris quietly hands over his trophy.",
-            "success": "You win by a blade of grass. Norris shakes your hand, then goes home and cries into his petunias.",
+            "success": "You win by a blade of grass. Norris shakes your hand, then goes home and cries into his flowers.",
             "mild_success": "You come second. Norris wins again, but this time he looks worried.",
-            "mild_failure": "You water the lawn so much it becomes a bog. A duck moves in.",
-            "failure": "You use the wrong fertiliser. The grass turns bright blue and the judges are frightened.",
+            "mild_failure": "You water the lawn so much it becomes a muddy swamp. A duck moves in.",
+            "failure": "You use the wrong plant food. The grass turns bright blue and the judges are frightened.",
             "critical_failure": "Your lawnmower runs away down the hill, mows Norris's lawn into the shape of a rude word and finishes in his greenhouse, which you pay for. He wins on sympathy.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
@@ -73,7 +74,7 @@ EVENT = {
             "critical_success": "The snails switch sides and eat Norris's prize roses overnight. You win, and keep the snails as an elite squad.",
             "success": "You feed the snails lettuce and they go home to Norris's garden. His lawn is a disaster. Revenge is slow but sweet.",
             "mild_success": "Half the snails switch sides. It's a snail civil war. Both lawns look a bit sad.",
-            "mild_failure": "The snails take your lettuce and stay put. They're eating your hostas now too.",
+            "mild_failure": "The snails take your lettuce and stay put. They're eating your flowers now too.",
             "failure": "Norris sends more snails. Bigger ones. One of them is the size of a cat.",
             "critical_failure": "The snails form a union and demand better lettuce. They picket your front door in tiny hats.",
             "checks": {"intelligence": 1, "happiness": 1},
@@ -84,7 +85,7 @@ EVENT = {
             "label": "Report Norris to the judges",
             "key": "report_gerald_to_the_judges",
             "description": "Sabotage is cheating.",
-            "critical_success": "The judges search Norris's shed and find eleven years of snail invoices. He's banned for life and you win by default.",
+            "critical_success": "The judges search Norris's shed and find eleven years of bills for snails. He's banned for life and you win.",
             "success": "Norris is disqualified and the snails are rehomed. You come a very respectable third.",
             "mild_success": "Norris gets a warning and a small fine. You feel better, mostly.",
             "mild_failure": "The judges are Norris's cousins. They're 'looking into it' over tea at Norris's.",
@@ -95,25 +96,27 @@ EVENT = {
             "failure_effects": {"social": "-S"},
         },
         {
-            "label": "Pave the whole lawn",
+            "label": "Cover the whole lawn in stone",
+            "key": "pave_the_whole_lawn",
             "description": "No lawn, no problem.",
-            "critical_success": "The patio is gorgeous. The judges create a new 'Best Patio' prize on the spot, just for you.",
+            "critical_success": "Your stone yard is gorgeous. The judges create a new 'Best Patio' prize on the spot, just for you.",
             "success": "You'll never mow again. You sit on your patio and watch Norris sweat over his lawn. Bliss.",
-            "mild_success": "The patio is nice but it gets very hot. You fry an egg on it once.",
-            "mild_failure": "The paving is wonky. Your chairs slide gently into the hedge.",
-            "failure": "The snails love the patio. They're everywhere now, sunbathing.",
-            "critical_failure": "The builders pave over your bike by mistake. It's part of the patio now.",
+            "mild_success": "The stone yard is nice but it gets very hot. You fry an egg on it once.",
+            "mild_failure": "The paving is uneven. Your chairs slide gently into the hedge.",
+            "failure": "The snails love the stone yard. They're everywhere now, sunbathing.",
+            "critical_failure": "The builders cover your bike with stone by mistake. It's part of the ground now.",
             "checks": {"stress": -1},
             "effects": {"money": "-M", "stress": "-L"},
             "money_lost": {"critical_failure": "-L"},
         },
         {
-            "label": "Invoke the snail treaty",
+            "label": "Use the snail peace deal",
+            "key": "invoke_the_snail_treaty",
             "description": "You know a king.",
-            "critical_failure": "The king takes your side so hard that no lawn on the street survives, yours first.",
-            "failure": "The king says the treaty covered gardens, not contests, and keeps yours.",
+            "critical_failure": "The king takes your side so fiercely that no lawn on the street survives, starting with yours.",
+            "failure": "The king says your peace deal was about gardens, not contests, and keeps your garden.",
             "mild_failure": "The king sends three knights. They arrive on Sunday.",
-            "mild_success": "Norris's snails are recalled by royal order. A respectable second.",
+            "mild_success": "The king orders Norris's snails to go home. You come a good second.",
             "success": "The royal court polishes every blade of your grass overnight. You win.",
             "critical_success": "The judges have never seen such a silvery shine. You win the cup, the cash and a crown of chives.",
             "checks": {
@@ -138,10 +141,10 @@ EVENT = {
         },
         {
             "label": "Put the street on snail patrol",
-            "description": "A Chief doesn't pick up snails in person.",
+            "description": "A Chief doesn't pick up snails personally.",
             "critical_success": "The whole street weeds, trims and marches the snails home. The judges have never seen a lawn like it.",
             "success": "Norris is met at your gate by six neighbours with torches. Your lawn wins.",
-            "mild_success": "Your lawn's guarded all night and comes a decent second.",
+            "mild_success": "Your lawn's guarded all night and comes a good second.",
             "mild_failure": "They get most of the snails. The snails keep the backpacks.",
             "failure": "Half the patrol turns out to be loyal to Norris. They bring more snails.",
             "critical_failure": "The patrol tramples the lawn flat. Norris wins for the twelfth year.",

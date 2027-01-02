@@ -19,9 +19,9 @@ EVENT = {
     "options": [
         {
             "label": "Accept the bake-off",
-            "description": "Whisks at dawn.",
+            "description": "A baking battle.",
             "critical_success": "You beat her so soundly she bows, gives you her mother's cake tin and calls you chef.",
-            "success": "Another win. She shakes your hand with great dignity and a floury glare.",
+            "success": "Another win. She shakes your hand very politely and glares at you, covered in flour.",
             "mild_success": "A draw. She accepts this as a temporary arrangement.",
             "mild_failure": "She wins narrowly and is unbearable about it.",
             "failure": "Your sponge collapses on live display on your own doorstep. She photographs it.",
@@ -33,7 +33,7 @@ EVENT = {
         },
         {
             "label": "Invite her in for tea",
-            "description": "Grudges hate biscuits.",
+            "description": "It's hard to stay angry over biscuits.",
             "critical_success": "She turns out to be lovely and lonely. You've made an ally for life and she bakes for you weekly.",
             "success": "Over tea she puts the whisk down. A fragile peace.",
             "mild_success": "She accepts the tea but leaves the whisk on the table where you can see it.",
@@ -51,7 +51,7 @@ EVENT = {
             "success": "After an hour she gives up. Victory by lying down.",
             "mild_success": "She goes, but posts a card through the door that says 'coward' in icing.",
             "mild_failure": "She spots your feet.",
-            "failure": "She waits longer than you can. You emerge stiff and are challenged anyway.",
+            "failure": "She waits longer than you can. You get up, stiff, and she challenges you anyway.",
             "critical_failure": "She tells the whole street you hid on the floor from a cardigan.",
             "effects": {"stress": "-S"},
             "checks": {"stress": -1},

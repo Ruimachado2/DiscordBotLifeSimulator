@@ -41,7 +41,7 @@ EVENT = {
             "mild_failure": "You leave damp footprints all day.",
             "mild_success": "It's dry by teatime, and stiff.",
             "success": "You forget all about it.",
-            "critical_success": "You start a trend. One wet sock is very now.",
+            "critical_success": "You start a fashion. Everyone wants one wet sock.",
             "effects": {
                 "happiness": "+XS",
             },

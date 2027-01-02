@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Cross the footbridge with cups",
             "description": "Slowly. Arms out. Cups showing.",
-            "critical_success": "You meet their envoy at the top. She's your age, and she's been practising the same speech. There's dancing on both platforms.",
+            "critical_success": "You meet their messenger at the top. She's your age, and she has been practising the same speech. There's dancing on both platforms.",
             "success": "Cake and cups change hands. It's lemon drizzle. Someone cries.",
             "mild_success": "You trade, and it's a dry sort of cake, but it's peace.",
             "mild_failure": "Half the cups have handles, and they're hurt by the other half.",

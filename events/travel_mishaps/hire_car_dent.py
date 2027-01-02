@@ -11,8 +11,7 @@ EVENT = {
     "conditions": {"experiences": ["driving"]},
     "title": "A Dent You Didn't Make",
     "description": (
-        "You are returning the hire car. The man with the tablet walks around it slowly, like a vet. He stops at the back left wing and makes a small sound.\n\n"
-        "There is a dent there. You are fairly sure there was a dent there before. Fairly."
+        "You are returning the hire car. The man with the tablet walks around it slowly, like a vet. He stops by the back left wheel and makes a small sound.\n\nThere is a dent there. You are fairly sure there was a dent there before. Fairly."
     ),
     "options": [
         {
@@ -31,7 +30,7 @@ EVENT = {
         },
         {
             "label": "Offer to fix it yourself",
-            "description": "With a little elbow grease.",
+            "description": "With a bit of hard work.",
             "critical_success": "You push the dent out with a firm thump and a rubber glove. The man is so impressed he hires you a better car next time.",
             "success": "A little poking and a good deal of confidence and the dent is almost gone. He lets it pass.",
             "mild_success": "You make the dent a bit smaller and a bit wonkier. He calls it 'artistic'.",
@@ -50,9 +49,10 @@ EVENT = {
             ],
         },
         {
-            "label": "Pay the fee and have done with it",
+            "label": "Pay the fee and be done",
+            "key": "pay_the_fee_and_have_done_with_it",
             "description": "Some mornings you just pay.",
-            "critical_success": "You hand over the card, and he finds the fee has been waived on a technicality. You have never felt so lucky.",
+            "critical_success": "You hand over the card, and he finds that a tiny rule means you don't have to pay. You have never felt so lucky.",
             "success": "You pay a small sum, he gives you a lollipop and everyone is happy.",
             "mild_success": "You pay, he gives you a receipt, and you leave a bit lighter in the pocket.",
             "mild_failure": "The fee is a bit more than you expected. You smile bravely.",
@@ -65,7 +65,7 @@ EVENT = {
         {
             "label": "Walk away briskly",
             "description": "Keys on the desk, and out.",
-            "critical_success": "Nobody stops you. You catch your bus with a minute to spare and a whistle in your heart.",
+            "critical_success": "Nobody stops you. You catch your bus with a minute to spare, feeling wonderful.",
             "success": "You leave the keys at the desk and slip out the door. Nobody calls after you, which is a bit worrying.",
             "mild_success": "You are not chased, but you get a rude message on your phone two days later.",
             "mild_failure": "You walk away, remember your suitcase, and have to walk back past the man.",

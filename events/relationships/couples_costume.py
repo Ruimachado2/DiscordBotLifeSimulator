@@ -63,7 +63,7 @@ EVENT = {
             "description": "Separate costumes, separate lives. For tonight.",
             "critical_success": "You both have a brilliant night separately and meet in the middle of the dance floor at midnight, like a film.",
             "success": "You each have a great time and swap stories on the way home.",
-            "mild_success": "A fun night, though {partner} spends a lot of it talking to a charming wheelie bin.",
+            "mild_success": "A fun night, though {partner} spends a lot of it talking to someone charming dressed as a wheelie bin.",
             "mild_failure": "Everyone asks where your other half is. All night. You lose count after sixty.",
             "failure": "{partner} wins best costume with someone else dressed as a broom. They look perfect together.",
             "critical_failure": "{partner} and the broom start a band. You're asked to be the roadie.",

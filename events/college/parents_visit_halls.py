@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
     "title": "Your Parents Are Coming",
-    "description": "Mum and Dad are twenty minutes away. Your room contains a tower of mugs, a traffic cone and a sock on the lampshade that nobody can account for.",
+    "description": "Mum and Dad are twenty minutes away. Your room has a tower of mugs, a traffic cone and a sock on the lampshade that nobody can explain.",
     "options": [
         {
             "label": "Tidy frantically",
@@ -26,7 +26,7 @@ EVENT = {
             "critical_success": "You take them on such a charming tour of town that they forget they have a child with a room.",
             "success": "You steer them to a café and it goes well.",
             "mild_success": "They ask to see it, later.",
-            "mild_failure": "Mum needs the loo.",
+            "mild_failure": "Mum needs the toilet.",
             "failure": "Your flatmate waves them in.",
             "critical_failure": "They go up alone and are greeted by the sock.",
             "checks": {"social": 1, "intelligence": 1},

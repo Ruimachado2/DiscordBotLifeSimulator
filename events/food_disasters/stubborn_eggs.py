@@ -10,11 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Eggs That Will Not Peel",
     "description": (
-        "You boiled six eggs for a picnic. They are cooked. They look fine. "
-        "They also cling to their shells like limpets, and every one you "
-        "peel comes away in little white chunks.\n\n"
-        "You now have six pitted moons on a plate, and the picnic is in an "
-        "hour."
+        "You boiled six eggs for a picnic. They are cooked. They look fine. Their shells are also stuck fast to them, and every one you peel comes away in little white chunks.\n\nYou now have six lumpy eggs on a plate, and the picnic is in an hour."
     ),
     "options": [
         {
@@ -34,7 +30,7 @@ EVENT = {
             "description": "A trick you saw once.",
             "critical_success": "The shell slides off in a single satisfying piece. You do it five more times, like a magician.",
             "success": "The spoon trick works, mostly. You get a good set of eggs and a faint sense of smugness.",
-            "mild_success": "Half the eggs come out clean. The other half are 'rustic'.",
+            "mild_success": "Half the eggs come out clean. The other half look 'home-made'.",
             "mild_failure": "The spoon cracks one egg in two. You eat that one yourself, standing up.",
             "failure": "You hit one too hard and break the spoon. The egg is fine. The spoon is a loss.",
             "critical_failure": "The spoon goes through the egg and the bowl, and your thumb takes a small knock. You use a lot of plasters.",

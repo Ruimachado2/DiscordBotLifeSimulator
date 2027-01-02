@@ -66,7 +66,7 @@ EVENT = {
         },
         {
             "label": "Take the list down",
-            "description": "It's a home appliance.",
+            "description": "It's just a home appliance.",
             "critical_success": "Everyone understands, and one sends a cake for your peace.",
             "success": "The fuss dies down by Friday.",
             "mild_success": "A few still knock.",

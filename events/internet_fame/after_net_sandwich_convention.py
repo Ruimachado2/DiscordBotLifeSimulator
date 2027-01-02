@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "conditions": {"flags": ["cult_following"]},
-    "title": "Sandwitch Knock-Offs",
+    "title": "Sandwitch Copies",
     "description": "Your SandwichCon merch sold wonderfully, and someone has noticed. A stall by the bus station is selling **suspiciously wobbly copies** of 'The Sandwich Knows' bags, at half the price.",
     "options": [
         {
@@ -37,7 +37,7 @@ EVENT = {
         },
         {
             "label": "Make a better range",
-            "description": "Quality will out",
+            "description": "The best will win",
             "critical_success": "Your new aprons sell out before lunch. The copies sit unloved in the rain.",
             "success": "A smart new range and a tidy profit.",
             "mild_success": "They sell, slowly, to people who like a thick strap.",
@@ -57,7 +57,7 @@ EVENT = {
             "mild_success": "You sign for tips and get a few.",
             "mild_failure": "Your pen goes through the bag.",
             "failure": "The seller starts signing them as you, more neatly.",
-            "critical_failure": "Devotees declare the signature a holy mark and take your pen, your hat and your sleeve.",
+            "critical_failure": "Your fans decide the signature is holy and take your pen, your hat and your sleeve.",
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "kind",

@@ -13,7 +13,7 @@ EVENT = {
             "description": "Bow low.",
             "critical_success": "A medal made of crust, pinned by the king.",
             "success": "A dignified nod.",
-            "mild_success": "You are noted.",
+            "mild_success": "They notice you.",
             "mild_failure": "You bow to a footman.",
             "failure": "Your hat falls off onto royalty.",
             "critical_failure": "You say 'butter' out loud.",

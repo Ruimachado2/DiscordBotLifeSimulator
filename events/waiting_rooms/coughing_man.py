@@ -8,8 +8,8 @@
 EVENT = {
     "id": "wait_coughing_man",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "The Seat by the Cougher",
-    "description": "There's one empty chair in the GP's surgery, next to a man whose cough has a second verse.",
+    "title": "The Man with the Cough",
+    "description": "There's one empty chair at the doctor's, next to a man whose cough is so long that it has a second verse, like a song.",
     "options": [
         {
             "label": "Sit down anyway",
@@ -18,7 +18,7 @@ EVENT = {
             "success": "You hold your breath politely and get away with it.",
             "mild_success": "You only get a mild sniffle.",
             "mild_failure": "He shows you the handkerchief.",
-            "failure": "You catch the cough, verse and chorus.",
+            "failure": "You catch the whole cough, from start to finish.",
             "critical_failure": "You catch it, and a second thing he'd been saving.",
             "checks": {"health": 1},
             "effects": {"stress": "-S"},
@@ -35,8 +35,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've had the worst this town can sneeze at you, and nothing gets through.",
-                    "failure": "You soldiered through one bug already. This one has a second verse.",
+                    "success": "You've already had the worst colds this town has, and nothing gets through.",
+                    "failure": "You carried on through one illness already. This one has a second verse.",
                 },
                 {
                     "conditions": {
@@ -79,13 +79,13 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "It's your friend with the dented tin. He takes yours out of politeness, hushes, and the room is grateful.",
+                    "success": "It's your friend with the dented tin. He takes yours to be polite, goes quiet, and the room is grateful.",
                     "failure": "It's your friend with the dented tin, and he is hurt that yours isn't from a tin at all.",
                 },
             ],
             "description": "Fight it at the source.",
-            "critical_success": "The cough stops for the first time since spring. The room rises to its feet.",
-            "success": "He takes it, hushes and everyone gives you grateful looks.",
+            "critical_success": "The cough stops for the first time since spring. Everyone stands up to cheer.",
+            "success": "He takes it, goes quiet and everyone gives you grateful looks.",
             "mild_success": "It works for two minutes.",
             "mild_failure": "He chokes on it, briefly, and blames you.",
             "failure": "It was a mint from the bottom of your pocket, with a button on it.",

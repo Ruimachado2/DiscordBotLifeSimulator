@@ -16,13 +16,13 @@ EVENT = {
         "outcome": "loss",
     },
     "title": "Still Humming",
-    "description": "The tub at the back of your freezer is **still humming**, and it has learnt a second tune. The frost on it has made an arrow, pointing at you.",
+    "description": "The tub at the back of your freezer is **still humming**, and it has learnt a second song. The frost on it has made an arrow, pointing at you.",
     "options": [
         {
             "label": "Thaw it properly this time",
             "description": "Face it.",
             "critical_success": "It was a music box somebody froze by mistake, stuffed with old notes. The good sort of notes.",
-            "success": "It was a toy, humming. Sorted.",
+            "success": "It was a toy, humming. Problem solved.",
             "mild_success": "It stops, mostly.",
             "mild_failure": "It hums louder, warm.",
             "failure": "It leaks tunefully everywhere.",

@@ -11,7 +11,7 @@ EVENT = {
             "label": "Say something",
             "description": "The queue is for the living, thank you.",
             "critical_success": "The queue erupts in applause. The figure, humiliated, drifts to the back and apologises to everyone individually.",
-            "success": "The ghost sighs, drifts to the back and stands behind you, tutting. The queue respects you.",
+            "success": "The ghost sighs, drifts to the back and stands behind you, making annoyed noises. The queue respects you.",
             "mild_success": "The ghost moves aside, but it takes a long time and gives you a look.",
             "mild_failure": "Nobody can see the ghost, so they only hear you shouting at nothing. A child takes a video.",
             "failure": "The ghost slowly turns and says 'I've been waiting since 1962'. You feel quite bad.",
@@ -21,8 +21,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["manor_ghost_friend"]},
-                    "success": "You mention your friends at the manor. The ghost goes pink, so to speak, and goes to the back.",
-                    "failure": "The ghost knows the one at your manor and says it'll be telling on you.",
+                    "success": "You mention your friends at the manor. The ghost turns pink, as much as a ghost can, and goes to the back.",
+                    "failure": "The ghost knows the one at your manor and says it'll report you to it.",
                 }
             ],
         },
@@ -74,7 +74,7 @@ EVENT = {
         {
             "label": "Say you're a friend of Death",
             "description": "He did have tea at yours.",
-            "critical_success": "The ghost blanches, which takes doing. It gives you its place, its change and a promise never to push in again.",
+            "critical_success": "The ghost turns even paler, which is hard for a ghost. It gives you its place, its coins and a promise never to push in again.",
             "success": "'Two sugars,' you say. The ghost knows you really have met him, and goes to the back.",
             "mild_success": "It moves back one place. It's something.",
             "mild_failure": "It says everybody's met him.",
@@ -99,7 +99,7 @@ EVENT = {
             "critical_success": "The ghost blinks, salutes and escorts you to the front itself.",
             "success": "A long silence. It drifts to the back without a word.",
             "mild_success": "A draw. You both reach the counter together.",
-            "mild_failure": "It's been dead for decades. It can out-stare you all day.",
+            "mild_failure": "It's been dead for decades. It can keep staring for longer than you, all day.",
             "failure": "You stare straight through it and into the clerk, who takes it badly.",
             "critical_failure": "It stares back. You're still seeing it when you shut your eyes.",
             "conditions": {
@@ -117,7 +117,7 @@ EVENT = {
             "success": "It joins the second queue, at the back, and seems glad to belong.",
             "mild_success": "It joins, but asks to be treasurer.",
             "mild_failure": "The second queue can't see it and let it stand at the front.",
-            "failure": "Your own queue says founders don't send riff-raff.",
+            "failure": "Your own queue says the person who started it shouldn't send them troublemakers.",
             "critical_failure": "The whole second queue follows the ghost to the first one.",
             "conditions": {"happened": [{"event": "post_queue_that_stayed"}]},
             "checks": {"social": 1},

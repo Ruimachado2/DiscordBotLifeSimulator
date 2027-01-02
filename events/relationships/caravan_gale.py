@@ -25,7 +25,7 @@ EVENT = {
             "mild_success": "You save half the awning. The other half is in Wales. {partner} thinks it's the thought that counts.",
             "mild_failure": "The awning lifts you three feet off the ground and drops you in a puddle. You let go after that.",
             "failure": "The awning carries you into a gorse bush. You spend the rest of the holiday picking out thorns.",
-            "critical_failure": "You kite off the cliff on a caravan awning and are never seen in this county again.",
+            "critical_failure": "The awning lifts you off the cliff like a kite, and you are never seen in this county again.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "family_runaway_caravan"}]},
@@ -38,7 +38,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": -25},
-            "deadly": "Kited off a cliff on a caravan awning",
+            "deadly": "Pulled off a cliff like a kite by the cover of a caravan",
         },
         {
             "label": "Cuddle up and play board games",
@@ -82,7 +82,7 @@ EVENT = {
             "mild_success": "You get very wet and see one wave. It's a good wave, though.",
             "mild_failure": "{partner}'s umbrella turns inside out and flies away. It was their nan's. They go quiet.",
             "failure": "A wave soaks you both to the bone. You're both ill for the rest of the week.",
-            "critical_failure": "The wind takes your trousers and {partner}'s dignity. You return to the caravan together, in silence, in your pants.",
+            "critical_failure": "The wind takes your trousers, and {partner} is very embarrassed. You return to the caravan together, in silence, in your underwear.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": -20},
@@ -93,7 +93,7 @@ EVENT = {
             "label": "Sleep in Ron's caravan instead",
             "description": "It's survived a hill. And France, maybe.",
             "conditions": {"flags": ["item_uncle_rons_caravan"]},
-            "critical_success": "Uncle Ron's old caravan is parked behind the hedge, rock steady. You sleep like two dormice and wake to a sunrise the brochure would have lied about.",
+            "critical_success": "Uncle Ron's old caravan is parked behind the hedge, and it doesn't move at all. You sleep like two little mice and wake to a sunrise even better than the brochure promised.",
             "success": "Ron's caravan doesn't so much as wobble. There's even a tin of soup in the cupboard.",
             "mild_success": "It's steady, though it smells strongly of Uncle Ron.",
             "mild_failure": "Ron's handbrake isn't what it was. You spend the night holding it.",

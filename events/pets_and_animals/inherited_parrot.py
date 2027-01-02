@@ -4,11 +4,7 @@ EVENT = {
     "id": "pet_inherited_parrot",
     "title": "The Parrot Knows Everything",
     "description": (
-        "An old friend has left you their parrot in their will. Captain "
-        "Nibbles is eighty years old, has outlived four owners and "
-        "remembers every secret ever said in front of him.\n\n"
-        "At the family Sunday lunch he clears his throat and says, in "
-        "your voice, 'Don't tell anyone, but...'"
+        "An old friend has died and left you their parrot. Captain Nibbles is eighty years old, has outlived four owners and remembers every secret ever said in front of him.\n\nAt the family Sunday lunch he clears his throat and says, in your voice, 'Don't tell anyone, but...'"
     ),
     "stages": ["senior"],
     "once": True,
@@ -17,9 +13,9 @@ EVENT = {
         {
             "label": "Cover the cage",
             "description": "Quick, a tea towel!",
-            "critical_success": "Under the tea towel, Captain Nibbles falls asleep and sings a lovely old sea shanty instead. Everyone joins in. Lunch is a triumph.",
+            "critical_success": "Under the tea towel, Captain Nibbles falls asleep and sings a lovely old sailors' song instead. Everyone joins in. Lunch is a great success.",
             "success": "Silence. The secret is safe. Captain Nibbles gives you a look but settles down.",
-            "mild_success": "He goes quiet, but mutters the word 'casserole' darkly. The woman next to you glances over.",
+            "mild_success": "He goes quiet, but mutters the word 'casserole' in a worrying way. The woman next to you looks at you.",
             "mild_failure": "The tea towel muffles him, but everyone still hears 'the will' and 'the money'.",
             "failure": "He shouts the whole secret through the tea towel. In perfect detail. With your exact laugh.",
             "critical_failure_effects": {"social": -30},
@@ -67,7 +63,7 @@ EVENT = {
             "mild_failure": "He learns one phrase: your rude word from when you stubbed your toe.",
             "failure": "He learns to do your voice perfectly and orders things from the shopping channel.",
             "critical_failure_effects": {"stress": 30},
-            "critical_failure": "He learns to do your voice and calls your bank. You now own a timeshare in a bog.",
+            "critical_failure": "He learns to do your voice and calls your bank. You now own a week's holiday a year in a muddy swamp.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "money_lost": {"critical_failure": -220, "failure": "-S"},

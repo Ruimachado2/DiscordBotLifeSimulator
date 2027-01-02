@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Hold a stopping lesson",
             "description": "On the grass. Far from anything.",
-            "critical_success": "By noon they halt as one. It's so elegant that the town asks for a display and passes a bucket round.",
+            "critical_success": "By noon they all stop at the same time. It's so elegant that the town asks for a show and collects money in a bucket.",
             "success": "Everyone learns to stop. What a relief.",
             "mild_success": "Most can stop, given a long run-up.",
             "mild_failure": "They stop by grabbing you.",

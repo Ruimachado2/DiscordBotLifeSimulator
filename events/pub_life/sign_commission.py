@@ -33,7 +33,7 @@ EVENT = {
             "success": "A handsome badger and a handsome fee.",
             "mild_success": "It's a fair badger. He pays a fair amount.",
             "mild_failure": "It's a skunk, if anything.",
-            "failure": "He says it has no heroism and won't pay for the paint.",
+            "failure": "He says the badger doesn't look like a hero and won't even pay for the paint.",
             "critical_failure": "It looks exactly like him, and not in a good way. You pay to have it covered.",
             "critical_success_effects": {"money": 600},
             "effects": {
@@ -88,7 +88,7 @@ EVENT = {
             "mild_success": "He pays half now and half never.",
             "mild_failure": "He laughs until he has to sit down.",
             "failure": "He tells both pubs what you asked for.",
-            "critical_failure": "He calls it daylight robbery, loudly, outside the police house.",
+            "critical_failure": "He says you're robbing him, loudly, outside the police station.",
             "effects": {
                 "money": "+L",
             },

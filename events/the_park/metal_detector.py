@@ -10,7 +10,7 @@ EVENT = {
     "id": "park_metal_detector",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Beeping Under the Flowerbed",
-    "description": "A man has lent you his metal detector while he goes for a wee. It is beeping wildly over the park's prize flowerbed.",
+    "description": "A man has lent you his metal detector while he goes to the toilet. It is beeping wildly over the park's prize flowerbed.",
     "options": [
         {
             "label": "Dig",
@@ -42,14 +42,14 @@ EVENT = {
                             {"event": "park_keeper_hat", "option": "wade", "outcome": "loss"}
                         ]
                     },
-                    "mild_failure": "The keeper remembers you and the hat, assumes the worst and confiscates the detector. Its owner is livid.",
+                    "mild_failure": "The keeper remembers you and the hat, thinks the worst and takes the detector. Its owner is furious.",
                 },
             ],
             "description": "Do it properly.",
             "critical_success": "It's the lost mayoral chain! There's a reward, a ceremony and a small sausage roll.",
             "success": "The keeper digs, finds his long-lost trowel and is overjoyed.",
             "mild_success": "The keeper says he'll dig on Thursday. Which Thursday isn't stated.",
-            "mild_failure": "The keeper assumes the detector is yours and confiscates it. Its owner is livid.",
+            "mild_failure": "The keeper assumes the detector is yours and takes it away. Its owner is furious.",
             "failure": "You wait an hour while he finds the correct spade.",
             "critical_failure": "It's his secret biscuit hoard. He'll never trust you again.",
             "checks": {"social": 1},
@@ -60,7 +60,7 @@ EVENT = {
         {
             "label": "Switch it off",
             "description": "Some things stay buried.",
-            "critical_success": "As the beeping stops, a voice from the soil says 'thank you', and you find a note of money under your shoe.",
+            "critical_success": "As the beeping stops, a voice from the soil says 'thank you', and you find a banknote under your shoe.",
             "success": "You switch it off and enjoy the quiet.",
             "mild_success": "You switch it off. It beeps once more, sulkily.",
             "mild_failure": "You can't find the switch and it beeps at you all the way round the park.",

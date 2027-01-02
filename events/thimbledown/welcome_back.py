@@ -29,7 +29,7 @@ EVENT = {
             "success": "A happy audience.",
             "mild_success": "A few nod off.",
             "mild_failure": "They've heard it.",
-            "failure": "A cricket heckles.",
+            "failure": "A cricket shouts rude things.",
             "critical_failure": "The cricket does it better.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},

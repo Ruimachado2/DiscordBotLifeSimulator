@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Make floats from the trousers",
             "description": "Knot the legs.",
-            "critical_success": "Textbook. The instructor asks you to demonstrate for money at every gala.",
+            "critical_success": "Perfect. The instructor asks you to demonstrate for money at every gala.",
             "success": "Two splendid balloons, and you bob like a duchess.",
             "mild_success": "One leg holds air.",
             "mild_failure": "The knots come undone.",
@@ -79,7 +79,7 @@ EVENT = {
         {
             "label": "Hold everyone's towels",
             "description": "A vital service.",
-            "critical_success": "You're so reliable that there's a whip-round for you afterwards.",
+            "critical_success": "You're so reliable that people collect some money for you afterwards.",
             "success": "Warm arms full of towels, and many thank-yous.",
             "mild_success": "You only mix up two.",
             "mild_failure": "A child cries over the wrong towel.",

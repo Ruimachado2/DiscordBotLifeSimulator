@@ -11,10 +11,7 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "The Replacement Bus",
     "description": (
-        "The trains to work have been cancelled because of 'a leaf of unusual size'. "
-        "A replacement bus has been laid on. It's already full, it smells of wet coats "
-        "and the driver is eating a pasty with great calm.\n\n"
-        "You have a nine o'clock meeting and the clock is on your side. For now."
+        "The trains to work have been cancelled because of 'a leaf of unusual size'. There is a replacement bus. It's already full, it smells of wet coats and the driver is eating a pasty with great calm.\n\nYou have a nine o'clock meeting and you have plenty of time. For now."
     ),
     "options": [
         {
@@ -64,8 +61,8 @@ EVENT = {
                             {"event": "bus_bus_strike_day", "option": "walk_it", "outcome": "win"}
                         ]
                     },
-                    "success": "Your strike-day legs remember the drill. You arrive on time and feel annoyingly smug.",
-                    "failure": "The strike day made you cocky. You take a wrong turn and end up in a field of confused sheep.",
+                    "success": "Your legs remember all that walking on the strike day. You arrive on time and feel annoyingly smug.",
+                    "failure": "The strike day made you too sure of yourself. You take a wrong turn and end up in a field of confused sheep.",
                 },
             ],
         },
@@ -99,7 +96,7 @@ EVENT = {
             "label": "Drive yourself in",
             "description": "You did learn, after all.",
             "critical_success": "Clear roads, a parking space by the door and three grateful colleagues picked up on the way. They chip in for petrol.",
-            "success": "You sail past the replacement bus and arrive with time for a coffee.",
+            "success": "You drive easily past the replacement bus and arrive with time for a coffee.",
             "mild_success": "You get there on time, after a long search for somewhere to park.",
             "mild_failure": "A leaf of unusual size is also across the road. You're a bit late.",
             "failure": "You follow the replacement bus by mistake and tour every village on the route.",
@@ -119,7 +116,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After a whole bus, your own car feels like a slipper. You sail past the replacement and arrive with time for a coffee.",
+                    "success": "After a whole bus, your own car feels lovely and comfy. You drive past the replacement bus and arrive with time for a coffee.",
                     "critical_failure": "You've driven a bus, you tell yourself, just before parking on the leaf.",
                 },
             ],

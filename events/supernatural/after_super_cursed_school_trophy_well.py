@@ -43,7 +43,7 @@ EVENT = {
             "mild_success": "It gets three more notes.",
             "mild_failure": "It disagrees with your version.",
             "failure": "You now can't get the tune out of your head.",
-            "critical_failure": "It teaches you, and you whistle half a tune involuntarily in every lesson.",
+            "critical_failure": "It teaches you, and you whistle half a tune in every lesson without meaning to.",
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
@@ -51,7 +51,7 @@ EVENT = {
         {
             "label": "Start a service",
             "description": "Odd objects dealt with, small fee.",
-            "critical_success": "Business booms. You solve a haunted ruler and a sulking globe, and your pockets jingle.",
+            "critical_success": "Business booms. You solve a haunted ruler and a sulking globe, and your pockets are full of coins.",
             "success": "A few satisfied customers and some loose change.",
             "mild_success": "Your first client pays in crisps and one coin.",
             "mild_failure": "Nothing odd turns up all week except you, waiting.",

@@ -30,7 +30,7 @@ EVENT = {
             "success": "It's a lovely day. People bring their best spoons and go home happy.",
             "mild_success": "Nine people come, but they're very keen.",
             "mild_failure": "It rains. You stand in a field holding a ladle.",
-            "failure": "A fork turns up. There are scenes.",
+            "failure": "A fork turns up. There is a big argument.",
             "critical_failure": "The spoon people and the fork people meet at last, on your lawn. Nobody will speak of it, but everybody blames you.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},

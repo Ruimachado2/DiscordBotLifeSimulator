@@ -11,7 +11,7 @@ EVENT = {
     "once": True,
     "conditions": {"flags": ["known_kind"]},
     "title": "Someone's Left You Something",
-    "description": "There's **a shed** on your doorstep. A whole one. The note says, 'For being good to our Trevor.' You don't remember a Trevor. Behind it there's a pie, a pair of knitted elbows and a smaller shed.",
+    "description": "There's **a shed** on your doorstep. A whole one. The note says, 'For being kind to Trevor.' You don't remember a Trevor. Behind it there's a pie, a pair of knitted elbows and a smaller shed.",
     "options": [
         {
             "label": "Find Trevor and thank him",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_success": "You sell both by noon, to a man who collects them. The pie's magnificent. You find a coin in it and decide not to ask.",
             "success": "The big one goes for a good price, and nobody saw. You think nobody saw.",
             "mild_success": "You get a fair bit for the small shed. The big one follows you home.",
-            "mild_failure": "The buyer's called Trevor. You knock something off.",
+            "mild_failure": "The buyer's called Trevor. You lower the price a bit.",
             "failure": "The buyer reads the note. He puts his money away, folds it back up and tucks it into your top pocket.",
             "critical_failure": "It's in the local paper by Friday: 'SOLD: OUR TREVOR'S SHED'. There's a photograph of Trevor. He's looking at the ground.",
             "checks": {"social": 1},

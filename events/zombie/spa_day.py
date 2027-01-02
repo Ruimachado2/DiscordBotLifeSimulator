@@ -6,11 +6,7 @@ EVENT = {
     "forms": ["zombie"],
     "title": "The Embalming Spa",
     "description": (
-        "A leaflet comes through your door: 'FEELING A BIT DEAD? Pamper "
-        "your remains at the Restful Rest Spa. Embalming, re-stuffing, "
-        "full-body stitch check.'\n\n"
-        "There's a picture of a smiling skeleton in a dressing gown. It "
-        "looks very relaxed."
+        "A leaflet comes through your door: 'FEELING A BIT DEAD? Treat what's left of you at the Restful Rest Spa. Embalming, re-stuffing, full-body stitch check.'\n\nThere's a picture of a smiling skeleton in a dressing gown. It looks very relaxed."
     ),
     "options": [
         {
@@ -18,7 +14,7 @@ EVENT = {
             "description": "Embalming, polishing, the lot.",
             "critical_success": "You come out pickled to perfection. You won't fall apart for months, and you smell faintly of lavender.",
             "success": "A lovely day of being embalmed. You feel firmer, tighter and almost alive.",
-            "mild_success": "You feel better, but they used too much formaldehyde. You smell like a science lab.",
+            "mild_success": "You feel better, but they used too much embalming fluid. You smell like a science lab.",
             "mild_failure": "The spa is understaffed and you're left in the steam room all day. You're a bit soggy now.",
             "failure": "They mix you up with the client next door. You leave with someone else's knee.",
             "critical_failure": "The embalming fluid is past its sell-by date. You go green, then purple, then a colour with no name.",
@@ -28,7 +24,7 @@ EVENT = {
         },
         {
             "label": "Just have the stitch check",
-            "description": "The budget option. A quick once-over.",
+            "description": "The cheaper option. A quick check.",
             "critical_success": "The stitcher finds a loose bit you didn't know about and fixes it with a lovely blanket stitch. Free of charge.",
             "success": "Everything is tightened up. You feel neat and tidy.",
             "mild_success": "Most of you is stitched, but they ran out of thread before your left foot.",
@@ -46,7 +42,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "They check your stitches and ask whether anything else is still on loan from the Sunday ramble. Nothing is. A relief to all.",
+                    "success": "They check your stitches and ask whether you're still borrowing anything from the Sunday walk. You aren't. A relief to all.",
                     "failure": "They find one stitch from a borrowed arm, pull it, and you unravel a bit on the table.",
                 }
             ],
@@ -63,14 +59,15 @@ EVENT = {
             "mild_success": "It works, sort of. You smell of chip shops wherever you go.",
             "mild_failure": "You fall asleep in the bath and wake up a bit too pickled. Your fingers are like gherkins.",
             "failure": "The vinegar makes your skin peel. All of it. You're mostly bone for a while.",
-            "critical_failure": "You fall asleep in a hot bath and dissolve entirely. Someone pulls the plug before anyone thinks of the sieve.",
+            "critical_failure": "You fall asleep in a hot bath and dissolve entirely. Someone pulls the plug before anyone thinks to use a sieve.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+M", "stress": "-S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Dissolved in the bath",
         },
         {
-            "label": "Embrace the rot",
+            "label": "Accept the rot",
+            "key": "embrace_the_rot",
             "description": "Bits fall off. That's life. Well, death.",
             "critical_success": "You make peace with your rotting body. People find your calm inspiring and you start a meditation group.",
             "success": "You accept yourself as you are. It's freeing. You lose a toe and don't even mind.",

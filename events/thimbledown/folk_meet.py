@@ -8,7 +8,7 @@ EVENT = {
     "place": "thimbledown",
     "forms": ["miniature"],
     "title": "The Bottle-Top Waltz",
-    "description": "Clover Stitch, finest needle in Thimbledown, asks if you dance.",
+    "description": "Clover Stitch, who sews better than anyone in Thimbledown, asks if you dance.",
     "options": [
         {
             "label": "Ask Clover Stitch out",
@@ -16,7 +16,7 @@ EVENT = {
             "critical_success": "You waltz on a bottle top until sunrise and the whole village approves.",
             "success": "Clover says yes and pins a petal to you.",
             "mild_success": "Clover says yes, if you can thread a needle.",
-            "mild_failure": "Clover has a wasp to see to.",
+            "mild_failure": "Clover is busy dealing with a wasp.",
             "failure": "You tread on their house a little.",
             "critical_failure": "You sneeze and blow Clover into next door's button stall.",
             "checks": {"social": 1},
@@ -30,10 +30,11 @@ EVENT = {
             },
         },
         {
-            "label": "Start something on the quiet",
+            "label": "Start something in secret",
+            "key": "start_something_on_the_quiet",
             "description": "What they don't know...",
             "critical_success": "Secret meetings under a dock leaf.",
-            "success": "A quiet thimbleful of something.",
+            "success": "A tiny secret romance.",
             "mild_success": "Discreet, mostly.",
             "mild_failure": "An ant sees.",
             "failure": "The ants all know.",

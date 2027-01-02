@@ -16,8 +16,8 @@ EVENT = {
     "options": [
         {
             "label": "Bite straight in",
-            "description": "Commit.",
-            "critical_success": "The shell shatters like a film window. She rings a hand bell and you eat free for the rest of the fair.",
+            "description": "Just go for it.",
+            "critical_success": "The shell smashes like glass. She rings a hand bell and you eat free for the rest of the fair.",
             "success": "A tremendous crack and a lovely apple inside. Victory.",
             "mild_success": "You get a corner off and call that a win.",
             "mild_failure": "Your jaw is stuck shut for most of an afternoon.",
@@ -45,9 +45,9 @@ EVENT = {
             "critical_success": "It breaks into perfect bite-sized gems that people queue to admire.",
             "success": "A crisp break. You eat it like a civilised person.",
             "mild_success": "Most of it survives, with only a bit of grit.",
-            "mild_failure": "The apple rolls under the generator.",
+            "mild_failure": "The apple rolls under the noisy engine.",
             "failure": "The wall chips. The apple doesn't.",
-            "critical_failure": "The wall belongs to a man who was leaning on the other side of it, and he has views.",
+            "critical_failure": "The wall belongs to a man who was leaning on the other side of it, and he is very angry.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS"},
             "text_variants": [
@@ -73,7 +73,7 @@ EVENT = {
             "success": "It's a lovely thing to hold, and nothing bad happens to your teeth.",
             "mild_success": "It's fine until the toffee starts to lean.",
             "mild_failure": "It sticks to your coat and stays there.",
-            "failure": "A wasp takes it on as a project, with you attached.",
+            "failure": "A wasp decides it wants it, and follows you about.",
             "critical_failure": "It drops off the stick onto a small dog, and the owner will not be calmed.",
             "money_gained": {"critical_success": "+S"},
             "difficulty": "easy",

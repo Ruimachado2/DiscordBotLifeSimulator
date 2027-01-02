@@ -42,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Go to Hull and get it yourself",
-            "description": "A day trip, with a grievance.",
+            "description": "A day trip, because you're annoyed.",
             "critical_success": "You find Dennis, collect your post and a free sandwich, and see the Humber on a sunny day.",
             "success": "A pleasant day out, a stack of post collected, and a nice pasty from a bakery.",
             "mild_success": "Dennis is out, so you leave with a neighbour's parcel and a mild sense of purpose.",
@@ -55,10 +55,10 @@ EVENT = {
         {
             "label": "Let Dennis have it",
             "description": "Post is mostly bills anyway.",
-            "critical_success": "It turns out your post was nearly all bills. Dennis, helpfully, pays two of them in a rush of confusion.",
+            "critical_success": "It turns out your post was nearly all bills. Dennis, very confused, helpfully pays two of them.",
             "success": "The quiet is lovely. No junk mail, no leaflets, and not one reminder.",
             "mild_success": "The post stops. So do the final reminders, for now.",
-            "mild_failure": "A final demand does not stop, because it was hand-delivered by a very stern man.",
+            "mild_failure": "A last warning to pay does not stop, because it was brought to your door by a very stern man.",
             "failure": "A fine arrives anyway, in a different envelope, from a different office.",
             "critical_failure": "Dennis forwards a bill and an invoice to you in one envelope, marked 'owing', in your own handwriting.",
             "checks": {"stress": 1, "money": 1},
@@ -71,9 +71,9 @@ EVENT = {
             "description": "Somebody at work must have a Dennis on file.",
             "critical_success": "You find the typing error that made Dennis, fix it, and Dennis sends a hamper for freeing him from your catalogues.",
             "success": "Two clicks and the redirect's gone. Your post comes home.",
-            "mild_success": "You cancel it, though one gas bill has already emigrated.",
+            "mild_success": "You cancel it, though one gas bill has already gone to Hull.",
             "mild_failure": "There are forty Dennis Pococks. You write to the wrong one.",
-            "failure": "Looking up members of the public for yourself is frowned upon. You're frowned upon.",
+            "failure": "You're not supposed to look up members of the public. Someone frowns at you.",
             "critical_failure": "You redirect the whole council's post to Dennis. He is reading it now.",
             "conditions": {
                 "flags": ["member_council"],

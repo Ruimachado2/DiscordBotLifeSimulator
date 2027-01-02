@@ -21,14 +21,14 @@ EVENT = {
             "success": "She's impressed. You don't get the job, it won't exist for 900 years, but you get a very nice reference and generous expenses.",
             "mild_success": "She seems half-convinced. She gives you a pen from the future that writes in every colour, plus expenses.",
             "mild_failure": "She asks a follow-up question. You panic and describe a normal lawnmower. She takes notes, worried.",
-            "failure": "She sees right through you and puts a note on your permanent record, which is very permanent.",
+            "failure": "She knows you're making it all up and puts a note on your permanent record, which is very permanent.",
             "critical_failure": "Your bluff is so bad it creates a small paradox. You're now technically unemployable in four centuries.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"money": "+M", "happiness": "+S"},
             "text_variants": [
                 {
                     "conditions": {"experiences": ["degree"]},
-                    "success": "You mention your degree. 'A real one? From the olden days?' She doesn't give you the job, which won't exist for 900 years, but the reference glows.",
+                    "success": "You mention your degree. 'A real one? From the olden days?' She doesn't give you the job, which won't exist for 900 years, but writes you a wonderful reference.",
                     "failure": "She looks up your degree in the archive of the year 3000 and finds your coursework.",
                 }
             ],

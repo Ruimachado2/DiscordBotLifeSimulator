@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "A gentle life",
             "description": "Aunt Marjorie tells it, with a blanket and biscuits.",
-            "critical_success": "Marjorie beams and puts the good biscuits out.",
+            "critical_success": "Marjorie smiles widely and puts the good biscuits out.",
             "success": "Marjorie settles into the armchair and begins.",
             "mild_success": "Marjorie begins, after finding her glasses.",
             "mild_failure": "Marjorie begins at the wrong chapter, then goes back.",

@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Agree a fitness plan",
             "description": "Meet it halfway.",
-            "critical_success": "The plan suits you so well that you feel ten years bouncier, and the watch is moved to tears.",
+            "critical_success": "The plan suits you so well that you feel ten years younger, and the watch is moved to tears.",
             "success": "A sensible plan. You both stick to it.",
             "mild_success": "You agree to a short walk and a long argument.",
             "mild_failure": "The plan starts at dawn. You did not read that bit.",
@@ -47,7 +47,7 @@ EVENT = {
             "mild_success": "It accepts, with a note about your posture.",
             "mild_failure": "It marks your spelling and returns it.",
             "failure": "It replies with charts.",
-            "critical_failure": "It copies in your phone and the bathroom scales, and you are outnumbered.",
+            "critical_failure": "It sends a copy to your phone and the bathroom scales, and it is three against one.",
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},

@@ -4,12 +4,12 @@ EVENT = {
     "id": "neighbour_spare_key",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Keeper of the Keys",
-    "description": "Three different households have, separately, asked you to hold their spare key. You now own a ring of keys like a jailer and none of them is labelled.",
+    "description": "Three different homes have each asked you to keep their spare key. You now have a big ring of keys, like a prison guard, and none of them has a name on it.",
     "options": [
         {
             "label": "Label them all",
             "description": "Little tags.",
-            "critical_success": "Your system is so fine that the whole street starts using you, with a tin of thank-you fudge.",
+            "critical_success": "Your system is so good that the whole street starts using you, with a tin of thank-you fudge.",
             "success": "All tagged, all correct.",
             "mild_success": "Tagged, with one question mark.",
             "mild_failure": "You label two the same.",
@@ -27,7 +27,7 @@ EVENT = {
         },
         {
             "label": "Just remember",
-            "description": "You've a head for keys.",
+            "description": "You're good at remembering keys.",
             "critical_success": "You never forget which is which, and it becomes a party trick.",
             "success": "You get it right every time somebody calls.",
             "mild_success": "You get it right on the second go.",
@@ -44,7 +44,7 @@ EVENT = {
             "critical_success": "They're so moved by your honesty that they bring round a cake apiece.",
             "success": "They understand.",
             "mild_success": "Two understand.",
-            "mild_failure": "One takes it personally.",
+            "mild_failure": "One of them is upset.",
             "failure": "You give back the wrong keys.",
             "critical_failure": "You drop the whole ring down a drain in front of all three.",
             "effects": {"stress": "-M"},

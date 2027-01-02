@@ -5,20 +5,18 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "Parkour on the Multi-Storey",
     "description": (
-        "A group of teenagers in very baggy trousers has been doing parkour "
-        "on the multi-storey car park every evening. Today they wave you over.\n\n"
-        "'We call this one the Leap of Doubt,' says their leader, pointing at a gap between level six and the roof of the bingo hall."
+        "A group of teenagers in very baggy trousers has been doing parkour (running and jumping over buildings) at the multi-storey car park every evening. Today they wave you over.\n\n'We call this one the Leap of Doubt,' says their leader, pointing at a gap between level six and the roof of the bingo hall."
     ),
     "options": [
         {
             "label": "Take the Leap of Doubt",
             "description": "Run, jump, believe.",
-            "critical_success": "You clear the gap with a forward roll and land on the bingo hall to a cheer from inside. Someone shouts 'HOUSE!'. You're inducted into the crew forever.",
+            "critical_success": "You clear the gap with a forward roll and land on the bingo hall to a cheer from inside. Someone shouts 'HOUSE!', the bingo winner's word. You're a member of the group for ever.",
             "success": "You fly the gap and land like a cat. The crew gives you a nickname: 'Doubtless'.",
             "mild_success": "You make it, just, landing on your front with your legs dangling. The crew drags you up. It counts.",
-            "mild_failure": "You jump, panic mid-air and land in the bingo hall's gutter. You're rescued by a man with a ladder and a dabber.",
+            "mild_failure": "You jump, panic in the air and land in the bingo hall's gutter. You're rescued by a man with a ladder and a bingo pen.",
             "failure": "You come up short and drop onto the bingo hall's awning, then the bins, then the pavement.",
-            "critical_failure": "You land on the bingo hall's skylight, which gives way, and you crash onto the caller's table. Eyes down. Very down.",
+            "critical_failure": "You land on the bingo hall's roof window, which breaks, and you crash onto the bingo caller's table. The game stops.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"fitness": "+M", "social": "+L", "happiness": "+M"},

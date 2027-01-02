@@ -7,7 +7,7 @@
 
 EVENT = {
     "id": "spider_matters_of_state",
-    "title": "Matters of State",
+    "title": "Royal Business",
     "description": "Your Majesty. The spiders are waiting on the bathroom tiles with a very small red box. There is a dispute about the plughole, and only the Monarch can settle it.",
     "after": {
         "event": "spider_parliament",
@@ -28,10 +28,10 @@ EVENT = {
             "description": "Hear both sides.",
             "critical_success": "Your judgement is so fair that it's woven into the ceiling for future generations.",
             "success": "Both sides bow. The plughole is at peace.",
-            "mild_success": "Both sides are equally annoyed, which is something.",
+            "mild_success": "Both sides are just as annoyed as each other, which is something.",
             "mild_failure": "You rule for a side that turns out to be a bit of fluff.",
             "failure": "The losers move into your slippers.",
-            "critical_failure": "Civil war on the flannel.",
+            "critical_failure": "The two sides start a war on the face cloth.",
             "checks": {
                 "intelligence": 1,
             },
@@ -64,12 +64,13 @@ EVENT = {
             },
         },
         {
-            "label": "Abdicate",
+            "label": "Give up the crown",
+            "key": "abdicate",
             "description": "The box is very small and very full.",
             "critical_success": "Your farewell speech has eight hundred spiders in tears, and they vote you a pension of free fly catching.",
             "success": "You hand over the thimble with dignity.",
             "mild_success": "They accept, but keep sending you letters.",
-            "mild_failure": "They refuse. Monarchy is for life.",
+            "mild_failure": "They refuse. A king or queen is for life.",
             "failure": "They think it's a joke and laugh, silently, all night.",
             "critical_failure": "Nobody else will take it, and now you're deputy as well.",
             "checks": {

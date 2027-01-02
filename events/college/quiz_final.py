@@ -6,18 +6,14 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Pub Quiz Final",
     "description": (
-        "Your team, The Quizzly Bears, has reached the final of the student "
-        "union pub quiz. Your opponents are the Professors, an actual team of "
-        "professors who have won every year since 1981.\n\n"
-        "The prize is a hundred pounds and a trophy that's just a bit of a "
-        "lamp. The music round is next. Nobody on your team knows any music."
+        "Your team, The Quizzly Bears, has reached the final of the student pub quiz. You're playing against the Professors, a team of real professors who have won every year since 1981.\n\nThe prize is a hundred pounds and a trophy that's just part of a lamp. The music round is next. Nobody on your team knows any music."
     ),
     "options": [
         {
             "label": "Play it straight",
             "conduct": "honest",
             "description": "Your best guesses. Honest answers.",
-            "critical_success": "You beat the Professors by one point on a tie-breaker about otters. The union explodes with joy. The lamp is yours.",
+            "critical_success": "You beat the Professors by one point on an extra question about otters. The whole room goes wild. The lamp is yours.",
             "success": "You win! The Professors shake your hands, stunned, and ask you to join them next year.",
             "mild_success": "A close second. The Professors buy you a round, which is a kind of victory.",
             "mild_failure": "You come third out of two teams. Nobody knows how.",
@@ -54,13 +50,14 @@ EVENT = {
             ],
         },
         {
-            "label": "Cheat with your phone in the loo",
+            "label": "Cheat with your phone in the toilet",
+            "key": "cheat_with_your_phone_in_the_loo",
             "conduct": "shifty",
             "description": "Look up the answers in the toilets.",
-            "critical_success": "You get every answer right, nobody notices, and you win the whole rollover prize pot. You'll never be able to tell anyone how.",
+            "critical_success": "You get every answer right, nobody notices, and you win the whole prize pot, which has been growing for weeks. You'll never be able to tell anyone how.",
             "success": "You win, and feel slightly dirty about it.",
-            "mild_success": "You get some answers, but you were in the loo so long you missed the next round.",
-            "mild_failure": "Your phone drops in the loo. Your answers are all slightly soggy.",
+            "mild_success": "You get some answers, but you were in the toilet so long you missed the next round.",
+            "mild_failure": "Your phone falls in the toilet. Your answers are all slightly wet.",
             "failure": "The quizmaster catches you. The Quizzly Bears are banned for life.",
             "critical_failure": "The Professors catch you and make you stand on a chair and say 'I am a cheat' into the microphone.",
             "checks": {"stress": -1},
@@ -85,13 +82,13 @@ EVENT = {
         },
         {
             "label": "Challenge the Professors to an arm wrestle instead",
-            "description": "Change the game to one they can't win.",
+            "description": "Change to a game they can't win.",
             "critical_success": "You beat all four Professors. The union agrees this counts. The lamp is yours.",
             "success": "You win two out of three. The quiz is declared a draw.",
             "mild_success": "You beat the oldest one, who is ninety-two. Nobody is impressed.",
             "mild_failure": "The geology professor is incredibly strong. Rocks, you see.",
             "failure": "You lose to all four, and then to the quizmaster.",
-            "critical_failure": "The physics professor uses leverage. Your arm goes a direction arms don't go.",
+            "critical_failure": "The physics professor knows exactly how to push. Your arm bends a way arms don't bend.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-M"},

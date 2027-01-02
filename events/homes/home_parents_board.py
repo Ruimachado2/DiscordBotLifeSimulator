@@ -8,8 +8,9 @@ EVENT = {
     "description": "Your parents have bought a little red rent book and written your name on the front.",
     "options": [
         {
-            "label": "Pay up with good grace",
-            "description": "Fair's fair.",
+            "label": "Pay without complaining",
+            "key": "pay_up_with_good_grace",
+            "description": "It's only fair.",
             "critical_success": "They are so pleased that they start leaving a chocolate on your pillow.",
             "success": "It's all very civil.",
             "mild_success": "You hand it over with a small sigh.",

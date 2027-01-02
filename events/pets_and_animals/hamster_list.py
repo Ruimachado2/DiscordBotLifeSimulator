@@ -24,7 +24,7 @@ EVENT = {
             "critical_success": "Gerald listens gravely, then crosses your name out so hard he goes through the paper. You're square.",
             "success": "He considers your apology for a long time and draws a line through your name.",
             "mild_success": "He crosses out your first name only. It's a start.",
-            "mild_failure": "He turns his back and eats a seed at you.",
+            "mild_failure": "He turns his back on you and eats a seed, loudly.",
             "failure": "He underlines your name.",
             "critical_failure": "He adds your whole family, including the goldfish you haven't got yet.",
             "checks": {
@@ -37,10 +37,10 @@ EVENT = {
         },
         {
             "label": "Bring a sunflower seed",
-            "description": "The oldest bribe there is.",
+            "description": "The oldest way to win someone over.",
             "critical_success": "You bring the finest seed in the packet. Gerald weeps, tears up the list and lets you hold him.",
             "success": "The seed goes into his cheek and the list goes into his bedding. Matter closed.",
-            "mild_success": "He takes the seed and keeps the list, for insurance.",
+            "mild_success": "He takes the seed and keeps the list, just in case.",
             "mild_failure": "Wrong sort of seed. He knows.",
             "failure": "He takes the seed and hides your house key in the sawdust.",
             "critical_failure": "He bites the hand that feeds him, literally, then updates the list.",
@@ -54,9 +54,9 @@ EVENT = {
         {
             "label": "Start your own list",
             "description": "Two can play.",
-            "critical_success": "Gerald reads your list, recognises a fellow professional and offers a truce in writing.",
+            "critical_success": "Gerald reads your list, sees that you're as good at this as he is and offers peace in writing.",
             "success": "He sees his name at the top and backs down.",
-            "mild_success": "You're now in a stand-off. It's oddly enjoyable.",
+            "mild_success": "Now neither of you will back down. It's oddly fun.",
             "mild_failure": "Your brother finds your list and asks why his hamster is on it.",
             "failure": "Gerald steals your list and shows it to your mum.",
             "critical_failure": "Gerald's list is longer, neater and has diagrams. You've lost.",
@@ -71,7 +71,7 @@ EVENT = {
         {
             "label": "Sleep with one eye open",
             "description": "He's three inches tall. Probably fine.",
-            "critical_success": "Nothing happens for a week and you catch up on all your homework in the small hours.",
+            "critical_success": "Nothing happens for a week and you catch up on all your homework late at night.",
             "success": "Nothing happens. Gerald seems satisfied that you're worried.",
             "mild_success": "You hear tiny footsteps once. Only once.",
             "mild_failure": "You barely sleep. Gerald sleeps wonderfully.",

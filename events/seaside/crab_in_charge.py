@@ -14,7 +14,7 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Swear loyalty",
+            "label": "Promise to be loyal",
             "description": "Kneel on the barnacles.",
             "key": "swear",
             "critical_success": "The crab knights you with a razor shell, and the whole pool clicks in celebration.",
@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "Some good sketches, one of them recognisably a crab.",
             "mild_failure": "Spray soaks the notebook.",
             "failure": "The tide comes in while you are labelling the limpet.",
-            "critical_failure": "The crab confiscates your pencil and, somehow, your trousers' dignity.",
+            "critical_failure": "The crab takes your pencil and, somehow, leaves your trousers looking very silly.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "money_gained": {"critical_success": "+S"},

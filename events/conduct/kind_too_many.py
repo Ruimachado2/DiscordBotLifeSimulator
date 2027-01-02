@@ -19,7 +19,7 @@ EVENT = {
             "conduct": "kind",
             "critical_success": "You taste the soup on the piano while it's being moved by the tortoise's family, as an uncle. Four people say it was the best Saturday of their lives, and one of them's a tortoise.",
             "success": "You're late for everything, but you get to everything. The soup needed salt, and they were so glad that you said.",
-            "mild_success": "You do three of the four. The tortoise lets you off.",
+            "mild_success": "You do three of the four. The tortoise forgives you.",
             "mild_failure": "You move the soup and taste the piano. Everyone's too polite to say.",
             "failure": "You drop your corner of the piano. You're a good uncle about it, but it was a good piano.",
             "critical_failure": "The tortoise gets away. It's not even fast. You're found face down in the soup by the nephew, who says that you're the worst uncle he's had this month.",

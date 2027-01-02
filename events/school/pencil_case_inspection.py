@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Present it proudly",
-            "description": "Own the conker.",
+            "description": "Be proud of the conker.",
             "critical_success": "Mrs Pettigrew admires the conker, awards you a gold star and pins your case up as an example of 'resourcefulness'.",
             "success": "She raises an eyebrow at the sandwich, then nods. Pass, with a note about the sandwich.",
             "mild_success": "She takes the sandwich, leaves the conker and gives you a slightly pitying look.",
@@ -44,7 +44,7 @@ EVENT = {
         {
             "label": "Borrow a pen from a neighbour",
             "description": "Quickly and quietly.",
-            "critical_success": "Your neighbour hands over a full set of beautiful gel pens and a ruler. You pass with flying colours.",
+            "critical_success": "Your neighbour hands over a full set of beautiful gel pens and a ruler. You pass very easily.",
             "success": "You borrow two pens and a rubber. Mrs Pettigrew is satisfied.",
             "mild_success": "You borrow one pen. It leaks, but it does count.",
             "mild_failure": "The neighbour wants it back at once and stares at you the whole time.",
@@ -68,13 +68,13 @@ EVENT = {
         },
         {
             "label": "Claim it is an art project",
-            "description": "Conkers are a medium.",
+            "description": "Conkers can be art.",
             "critical_success": "Mrs Pettigrew is overcome and enters it into the school art show. It wins third prize in 'Mixed Media'.",
             "success": "She buys it, and the art teacher gives you a smile and a sticker.",
             "mild_success": "She says 'interesting' in a tone that could mean anything. You take it as a win.",
             "mild_failure": "She asks what the artist's message is. You say 'conkers'. She writes something down.",
             "failure": "She calls the art teacher, who says it is not hers. The truth comes out.",
-            "critical_failure": "The art teacher calls it 'derivative' in front of everyone. You never recover.",
+            "critical_failure": "The art teacher calls it 'a copy of other people's work' in front of everyone. You never recover.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "money_gained": {"success": "+XS"},

@@ -28,11 +28,11 @@ EVENT = {
         {
             "label": "Ask around about who owns it",
             "key": "ask_the_household_who_owns_it",
-            "description": "Detective work. Frozen peas as evidence.",
+            "description": "Play detective. Frozen peas are your clues.",
             "critical_failure": "Everyone who has ever stood in your kitchen denies owning the tub, then, as one, they all back away from it. The mood gets very tense.",
             "failure": "Nobody claims the tub, but everybody has views on how you keep a freezer. It takes all night.",
             "mild_failure": "One person claims it, then changes their mind, then changes it back. You decide to eat toast.",
-            "mild_success": "A friend admits it's theirs and gives it to you as a gift. A bit of a hot potato, or a cold one.",
+            "mild_success": "A friend admits it's theirs and gives it to you as a gift. You're not sure you want it.",
             "success": "The owner is found: your auntie, who left it years ago, and is delighted you've asked. A pleasant call follows.",
             "critical_success": "The owner turns out to be a friend who left it as a surprise gift for you. It's a lasagne, and it's superb.",
             "checks": {"social": 1},

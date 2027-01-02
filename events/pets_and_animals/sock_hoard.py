@@ -4,7 +4,7 @@ EVENT = {
     "id": "pet_sock_hoard",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Sock Hoard",
-    "description": "You have been missing socks for months. Today you find out why. Behind the sofa, {pet} has built a nest of seventy-one socks, none of them matching and one of them very much yours.\n\n{pet} sits on top of the pile, looking like a tiny, furry dragon.",
+    "description": "You have been missing socks for months. Today you find out why. Behind the sofa, {pet} has built a nest of seventy-one socks, none of them matching and one of them very much yours.\n\n{pet} sits on top of the pile, looking like a tiny, furry dragon guarding treasure.",
     "conditions": {"pets": {"min": 1}},
     "options": [
         {
@@ -12,7 +12,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You wear sandals to the shops.",
+                    "critical_failure": "{pet} sees this as the start of a war and hides every sock you own. You wear sandals to the shops.",
                 },
                 {
                     "conditions": {
@@ -34,13 +34,13 @@ EVENT = {
             "mild_success": "You get most of them back, though {pet} keeps the one with a hole as a trophy.",
             "mild_failure": "{pet} guards the pile with a low rumble. You take four socks and a small scratch.",
             "failure": "{pet} moves the whole hoard while you look away. You find only a single sock, in the bread bin.",
-            "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You go to work in sandals.",
+            "critical_failure": "{pet} sees this as the start of a war and hides every sock you own. You go to work in sandals.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {
             "label": "Add to the hoard",
-            "description": "Support the architecture.",
+            "description": "Help the building work.",
             "critical_success": "{pet} is so touched by the gift that they follow you from room to room for the rest of the day.",
             "success": "You donate three odd socks and {pet} purrs, or does the nearest thing.",
             "mild_success": "{pet} accepts the donation but moves it to a worse part of the pile.",
@@ -51,12 +51,13 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+XS"},
         },
         {
-            "label": "Sell the idea online",
-            "description": "A pet-curated sock collection.",
-            "critical_success": "Your 'pet-curated vintage sock bundle' goes viral and sells out. A magazine asks for an interview.",
+            "label": "Sell the idea on the internet",
+            "key": "sell_the_idea_online",
+            "description": "A sock collection chosen by a pet.",
+            "critical_success": "You sell bundles of old socks 'chosen by a pet'. Everyone shares it online and you sell out. A magazine asks for an interview.",
             "success": "A few people want a mystery sock bundle at a fair price. You are briefly a retailer.",
             "mild_success": "You sell a couple of bundles for pocket money and a very odd review.",
-            "mild_failure": "A buyer asks for the socks to be washed. You say that is not the brand.",
+            "mild_failure": "A buyer asks for the socks to be washed. You say that would spoil them.",
             "failure": "Nobody buys a single sock, but five people ask if they are your socks.",
             "critical_failure": "A buyer sends back a very angry review about the fur. It has your name on.",
             "checks": {"intelligence": 1, "social": 1},
@@ -65,7 +66,7 @@ EVENT = {
         {
             "label": "Buy a lot more socks",
             "description": "Peace through supply.",
-            "critical_success": "You buy a multipack so large that {pet} loses interest. It is the most peaceful month on record.",
+            "critical_success": "You buy a pack so huge that {pet} loses interest. It is the most peaceful month ever.",
             "success": "A fresh pack of socks sorts the problem. {pet} has a new project and you have warm feet.",
             "mild_success": "The new socks go into the hoard in a day. Still, a quiet day.",
             "mild_failure": "The new socks are the wrong colour and {pet} has opinions.",

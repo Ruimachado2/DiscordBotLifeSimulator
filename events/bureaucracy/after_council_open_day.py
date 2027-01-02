@@ -25,7 +25,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Lucky Streak",
-    "description": "Since you **won a prize on the town hall tombola**, people say you have the touch. You're invited to draw the tickets at the next raffle, where the star prize is causing bad blood already.",
+    "description": "Since you **won a prize on the town hall tombola**, people say you're lucky. You're invited to pick the tickets at the next raffle, where people are already arguing about the top prize.",
     "options": [
         {
             "label": "Draw it fair and square",
@@ -34,7 +34,7 @@ EVENT = {
             "success": "A clean draw and warm applause.",
             "mild_success": "Fair enough, though two people want to check the drum.",
             "mild_failure": "You draw your own ticket and have to put it back.",
-            "failure": "The drum comes off its spindle and tickets go everywhere.",
+            "failure": "The drum falls off its stand and tickets go everywhere.",
             "critical_failure": "You draw the organiser's cousin and the room turns on you.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -47,7 +47,7 @@ EVENT = {
         },
         {
             "label": "Buy a ticket yourself",
-            "description": "Ride the streak",
+            "description": "You're on a lucky run.",
             "critical_success": "You win again, a fat envelope this time, and somehow everyone is thrilled for you.",
             "success": "You win a small voucher.",
             "mild_success": "You win a tin of peaches.",
@@ -67,10 +67,10 @@ EVENT = {
         },
         {
             "label": "Slip it to someone who needs it",
-            "description": "A little sleight of hand",
+            "description": "A little secret trick",
             "critical_success": "The hamper goes to the right person, nobody suspects and you glow for days.",
             "success": "A deserving winner and no fuss.",
-            "mild_success": "It works, though someone narrows their eyes.",
+            "mild_success": "It works, though someone looks at you a bit suspiciously.",
             "mild_failure": "Your fingers fumble and you get a stranger's ticket.",
             "failure": "The tickets fall out of your sleeve.",
             "critical_failure": "You're caught by a councillor and made to apologise to the whole hall.",

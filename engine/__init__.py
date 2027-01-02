@@ -59,7 +59,7 @@ Where things are:
     marks.py       lasting marks: choices move where stats settle
     ambitions.py   the life's goal: its steps, its crossroads and fulfilling it
     consequences.py  which earlier choice brought today's event about, what
-                   will be remembered, and the turning points of a life
+                   tipped the roll, and the turning points of a life
     chains.py      cards that say what they follow on from ("after"),
                    booked for a later day when it happens
     past.py        conditions that look back at what happened earlier in

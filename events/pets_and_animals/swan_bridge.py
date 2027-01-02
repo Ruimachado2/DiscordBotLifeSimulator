@@ -17,14 +17,14 @@ EVENT = {
         "outcome": "failure",
         "in_days": [5, 12],
     },
-    "description": "The grant has come through. The swan's booth on the footbridge now has two storeys, a window box and a gift shop. A sign says the toll has risen to ONE CRUST, BUTTERED.",
+    "description": "The money for it has arrived. The swan's toll booth on the footbridge now has two floors, a window box and a gift shop. A sign says the price to cross has gone up to ONE CRUST, BUTTERED.",
     "options": [
         {
             "label": "Pay the buttered crust",
-            "description": "Choose your battles.",
-            "critical_success": "The swan is so touched by the quality of the butter that you're given a lifetime pass and a commission on the gift shop.",
+            "description": "Some fights aren't worth it.",
+            "critical_success": "The swan is so touched by how good the butter is that you're given a free pass for life and a share of the gift shop money.",
             "success": "The barrier lifts. The swan nods, as to a valued customer.",
-            "mild_success": "Margarine. You're let through with a look.",
+            "mild_success": "It's only margarine. You're let through with a hard look.",
             "mild_failure": "You butter the wrong side.",
             "failure": "It's now two crusts.",
             "critical_failure": "The swan inspects your butter and confiscates your whole loaf.",

@@ -5,10 +5,7 @@ EVENT = {
     "weight": 0.15,
     "title": "The Canal Dare",
     "description": (
-        "Your friends dare you to swim across the old canal, the one with the "
-        "shopping trolleys, the three-eyed fish and the warning signs that have "
-        "rusted into abstract art.\n\n"
-        "Someone has already started filming."
+        "Your friends dare you to swim across the old canal, the one with the shopping trolleys, the three-eyed fish and warning signs so rusty that nobody can read them.\n\nSomeone has already started filming."
     ),
     "options": [
         {
@@ -20,7 +17,7 @@ EVENT = {
             "success": "You make it across, and on the far side you notice you never once came up for air. You have gills now. Your friends are speechless.",
             "mild_success": "You swim across slowly. By the evening, your neck itches. By morning, there are gills.",
             "mild_failure": "You make it halfway before a trolley snags your trousers. Your friends drag you out, smelling of history.",
-            "failure": "A three-eyed fish bites you. Just a nibble. You spend the night in A&E explaining the fish.",
+            "failure": "A three-eyed fish bites you. Just a little. You spend the night in hospital explaining about the fish.",
             "critical_failure": "You swallow a mouthful of the canal and are ill for a week. The video gets a lot of views.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
@@ -31,10 +28,10 @@ EVENT = {
         {
             "label": "Dare them back",
             "description": "Two can play this game.",
-            "critical_success": "Your counter-dare is so good your friend does it, live, while you film. You go viral and stay perfectly dry.",
+            "critical_success": "Your dare back is so good that your friend does it, live, while you film. The video is a huge hit online and you stay completely dry.",
             "success": "Your friend takes the dare and comes out of the canal grinning, damp and strange. You win.",
             "mild_success": "Nobody swims, but your counter-dare makes everyone laugh. The canal goes unbothered.",
-            "mild_failure": "Your friend calls your bluff. You both stand there until it gets dark and cold.",
+            "mild_failure": "Your friend says you don't mean it. You both stand there until it gets dark and cold.",
             "failure": "Your friends push you in anyway. You crawl out at once, covered in weed but mercifully unchanged.",
             "critical_failure": "Your friends push you in and the trolley comes out with you. You're now in a photo with it on the news.",
             "checks": {"social": 1},
@@ -54,7 +51,7 @@ EVENT = {
             "critical_success": "You go home, run the perfect bath and lie there feeling smug while your friends post photos of rashes.",
             "success": "A long bubble bath and an early night. Your friends call you boring. You're dry and you're right.",
             "mild_success": "You go home, but you keep checking the video to see if anyone else did it. Nobody did.",
-            "mild_failure": "Your friends call you a chicken for a month. You start to wonder if they're right.",
+            "mild_failure": "Your friends call you a coward for a month. You start to wonder if they're right.",
             "failure": "They make a song about you not swimming. It's catchy. It's everywhere.",
             "critical_failure": "On the way home you slip into a different, smaller canal. The worst of both worlds.",
             "checks": {"stress": -1},

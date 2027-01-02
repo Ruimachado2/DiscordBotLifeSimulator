@@ -11,15 +11,14 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Wrong Exam Hall",
     "description": (
-        "You sit down for your exam, open the paper and discover it is about Spanish verbs. You are doing Geography.\n\n"
-        "Fifty other students are scribbling. The invigilator is eating a very quiet apple."
+        "You sit down for your exam, open the paper and discover it is about Spanish verbs. You are doing Geography.\n\nFifty other students are writing fast. The teacher watching the exam is eating a very quiet apple."
     ),
     "options": [
         {
             "label": "Put up your hand and own up",
             "conduct": "honest",
             "description": "Honesty. Awkward honesty.",
-            "critical_success": "The invigilator rushes you to the right hall with a police-style escort and you finish with time to spare. You write the best coastal erosion essay of your life.",
+            "critical_success": "The teacher in charge rushes you to the right hall like a police escort, and you finish with time to spare. You write the best coastal erosion essay of your life.",
             "success": "You are led to the right room with ten minutes to spare. You write fast and feel very alive.",
             "mild_success": "You get to the right hall, a little late, and scribble what you can. It is a decent attempt.",
             "mild_failure": "You are moved but the paper is missing. They find it in a bag of sandwiches.",
@@ -31,8 +30,8 @@ EVENT = {
         {
             "label": "Do the Spanish paper anyway",
             "description": "How hard can it be?",
-            "critical_success": "You somehow answer everything in Spanish-sounding English and the marker gives you a pity pass for creativity. You can now order a coffee in Madrid.",
-            "success": "You recognise a few words from songs and holidays. The paper is scribbled in confidence.",
+            "critical_success": "You somehow answer everything in Spanish-sounding English and the marker lets you pass because you were so creative. You can now order a coffee in Madrid.",
+            "success": "You recognise a few words from songs and holidays. You fill the paper with great confidence.",
             "mild_success": "You get three questions right. All three were about food.",
             "mild_failure": "You write 'gracias' in every answer. It is a polite paper.",
             "failure": "You fill four pages with confident nonsense. A marker writes 'interesting' next to it.",
@@ -44,7 +43,7 @@ EVENT = {
             "label": "Draw a map and call it Geography",
             "conduct": "shifty",
             "description": "Fake it. Colour it.",
-            "critical_success": "Your hand-drawn map of the Iberian Peninsula is so lovely the invigilator takes a photo. It earns a certificate and a hello.",
+            "critical_success": "Your hand-drawn map of Spain and Portugal is so lovely that the teacher in charge takes a photo. It earns a certificate and a hello.",
             "success": "You draw Spain in beautiful detail and label it all. A teacher says 'That is a bold approach'.",
             "mild_success": "Your map is a bit lopsided but there are some nice mountains. You keep drawing.",
             "mild_failure": "Spain looks a bit like a boot. You add a sock.",
@@ -72,7 +71,7 @@ EVENT = {
             "success": "You find the right room on the back of it, where someone drew a map. You arrive in good time.",
             "mild_success": "The key is for maths, but holding it calms you down.",
             "mild_failure": "It's last year's. So, it turns out, are your answers.",
-            "failure": "The invigilator stops eating her apple and confiscates it.",
+            "failure": "The teacher in charge stops eating her apple and takes the key off you.",
             "critical_failure": "She recognises the handwriting as the teacher's. There is a very long meeting.",
             "checks": {"intelligence": 1},
             "effects": {"academics": "+S", "stress": "-S"},

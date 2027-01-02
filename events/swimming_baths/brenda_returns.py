@@ -11,7 +11,7 @@ EVENT = {
     "id": "swim_brenda_returns",
     "stages": ["adult", "senior"],
     "title": "Brenda Is Back",
-    "description": "Brenda's hip has been seen to. She has also seen to it that she heard exactly how you ran her class. She's waiting poolside, holding out one hand for the noodle.",
+    "description": "Brenda's hip has been fixed. She has also made sure to find out exactly how you ran her class. She's waiting by the pool, holding out one hand for the noodle.",
     "after": {
         "event": "swim_brendas_noodle",
         "option": "teach_it_exactly_her_way",

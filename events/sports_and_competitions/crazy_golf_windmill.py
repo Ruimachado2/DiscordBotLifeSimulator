@@ -10,15 +10,14 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Windmill on Hole Eighteen",
     "description": (
-        "The seafront crazy golf is at the last hole. You are one stroke behind a ten-year-old who has been looking smug since hole four.\n\n"
-        "The windmill on the eighteenth has been broken for years and goes round whenever it likes. A small crowd has gathered."
+        "The seafront crazy golf is at the last hole. You are one shot behind a ten-year-old who has been looking very pleased with themselves since hole four.\n\nThe windmill on the eighteenth has been broken for years and goes round whenever it likes. A small crowd has gathered."
     ),
     "options": [
         {
             "label": "Time the windmill perfectly",
-            "description": "Watch the sails. Wait. Strike.",
+            "description": "Watch the sails. Wait. Hit.",
             "critical_success": "The ball slips between the sails, rolls through the windmill and drops into the cup. You win, and the ten-year-old shakes your hand.",
-            "success": "A perfect shot. You draw level and then win in the play-off.",
+            "success": "A perfect shot. You catch up and then win the extra round.",
             "mild_success": "The ball clips a sail but still gets there. A narrow win, or a respectable draw.",
             "mild_failure": "The sail hits the ball back to your feet. You try again, a bit shaken.",
             "failure": "The ball rolls through, comes out the other side and into the pond.",
@@ -29,9 +28,9 @@ EVENT = {
         },
         {
             "label": "Hit it as hard as you can",
-            "description": "Windmills can be bullied.",
+            "description": "Windmills can be pushed around.",
             "critical_success": "The ball goes through the windmill, hits the back and bounces in. You are the Crazy Golf King of the seafront.",
-            "success": "A mighty shot that works against all the odds. The crowd cheers.",
+            "success": "A mighty shot that works, although it really should not. The crowd cheers.",
             "mild_success": "It goes in off the wall, with a wobble. A lucky draw.",
             "mild_failure": "The ball hits the windmill and flies back at your knee.",
             "failure": "The ball bounces off the windmill, over the fence and into the beach hut owner's flowerbed.",
@@ -64,7 +63,8 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "+S", "money": "-XS"},
         },
         {
-            "label": "Concede gracefully",
+            "label": "Give up politely",
+            "key": "concede_gracefully",
             "description": "Some wins are not worth the effort.",
             "critical_success": "The crowd gives you a standing ovation. The child cries and gives you a sticker.",
             "success": "You shake hands. The sea air tastes lovely.",
@@ -90,12 +90,12 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"happiness": "-S"},
-            "critical_failure": "Wilf condemns the windmill as unfit for habitation and climbs on it. You are both asked to leave.",
-            "failure": "Wilf measures the wind with a wet finger for so long that you lose on time.",
+            "critical_failure": "Wilf says nobody could live in the windmill, and climbs on it. You are both asked to leave.",
+            "failure": "Wilf measures the wind with a wet finger for so long that you run out of time.",
             "mild_failure": "Wilf's advice is 'dig a moat'. It does not help.",
             "mild_success": "Wilf counts the sails aloud and you sneak through on 'now-ish'.",
             "success": "'Now,' says your old commanding officer, who knows about structures. It goes straight through.",
-            "critical_success": "Wilf calls the shot to the second. Hole in one. The smug ten-year-old salutes him.",
+            "critical_success": "Wilf tells you exactly when to hit, to the second. Hole in one. The smug ten-year-old salutes him.",
         },
     ],
 }

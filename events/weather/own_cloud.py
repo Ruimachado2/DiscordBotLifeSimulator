@@ -15,10 +15,10 @@ EVENT = {
             "label": "Make friends with it",
             "description": "Introduce yourself.",
             "critical_success": "The cloud is overjoyed. It stops raining on you and offers gentle shade whenever required.",
-            "success": "You chat. It eases to a light mist and follows you home like a good sort.",
+            "success": "You chat. The rain turns to a light mist and it follows you home like a good friend.",
             "mild_success": "It likes you, and shows this by raining more warmly.",
             "mild_failure": "It can't tell friendliness from an invitation to thunder.",
-            "failure": "It takes offence at your tone and drenches you to the vest.",
+            "failure": "It doesn't like your tone and soaks you right through.",
             "critical_failure": "It weeps with loneliness for a whole day, directly into your shoes.",
             "key": "befriend",
             "checks": {
@@ -47,19 +47,17 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "It has heard about your parties. You chat, it eases to a light mist and "
-                    "follows you home like a good sort.",
-                    "failure": "It has heard about your parties and was not asked. It takes offence and "
-                    "drenches you to the vest.",
+                    "success": "It has heard about your parties. You chat, the rain turns to a light mist and it follows you home like a good friend.",
+                    "failure": "It has heard about your parties and was not asked. It takes offence and soaks you right through.",
                 }
             ],
         },
         {
             "label": "Outrun it",
             "description": "It can't be that quick.",
-            "critical_success": "You lose it in a multi-storey car park and set three personal bests doing so.",
+            "critical_success": "You lose it in a multi-storey car park, running faster than you ever have.",
             "success": "A splendid sprint. The cloud gives up, puffing.",
-            "mild_success": "You shake it off eventually, damp on both counts.",
+            "mild_success": "You shake it off in the end, but you're still wet.",
             "mild_failure": "It takes the short cut.",
             "failure": "You slip in your own private puddle.",
             "critical_failure": "You run into a lamp post, and the cloud rains on you while you lie there.",
@@ -82,7 +80,7 @@ EVENT = {
             "success": "You stay dry and unbothered until it wanders off.",
             "mild_success": "Your top half stays dry.",
             "mild_failure": "It rains sideways.",
-            "failure": "Your umbrella gives out, noisily.",
+            "failure": "Your umbrella breaks, noisily.",
             "critical_failure": "It summons a gust that takes the umbrella into a stranger's conservatory, through the glass.",
             "difficulty": "easy",
             "checks": {

@@ -29,9 +29,9 @@ EVENT = {
         {
             "label": "Give them your wisdom",
             "description": "Tea, curtains, patience.",
-            "critical_success": "They follow your advice to the letter, and bring you a hamper once it's over.",
+            "critical_success": "They do exactly what you said, and bring you a hamper once it's over.",
             "success": "They go home much calmer. You feel wise.",
-            "mild_success": "They take some of it on board.",
+            "mild_success": "They listen to some of it.",
             "mild_failure": "They only take away the bit about biscuits.",
             "failure": "They film your advice and you're both trending.",
             "critical_failure": "They tell everyone where you live, and the old picture comes back with it.",

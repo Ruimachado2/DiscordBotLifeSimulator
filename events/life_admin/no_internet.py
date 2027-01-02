@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Phone the company",
             "description": "On what's left of your signal.",
-            "critical_success": "Fixed, with a month free by way of apology.",
+            "critical_success": "Fixed, with a month free as an apology.",
             "success": "Fixed from their end while you watch.",
             "mild_success": "An engineer comes, eventually.",
             "mild_failure": "An engineer is booked 'between Monday and summer'.",

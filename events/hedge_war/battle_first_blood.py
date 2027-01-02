@@ -10,7 +10,7 @@
 EVENT = {
     "id": "battle_first_blood",
     "title": "The Bin in Your Gateway",
-    "description": "There's a wheelie bin across your gateway. It isn't yours. It's full, it's warm from the sun and somebody has turned it so the handle faces you.\n\nAcross the road, Mr Pemberton is writing in his notebook. Three curtains are twitching. It's fair to say the street hasn't been fond of you lately, and it looks as if it's decided to do something about it.",
+    "description": "There's a wheelie bin across your gateway. It isn't yours. It's full, it's warm from the sun and somebody has turned it so the handle faces you.\n\nAcross the road, Mr Pemberton is writing in his notebook. People are peeping from behind three curtains. It's fair to say the street hasn't liked you much lately, and it looks as if it's decided to do something about it.",
     "faction": "neighbours",
     "stages": [
         "young_adult",
@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Wheel it into his drive",
             "description": "Handle first. See how he likes it.",
-            "critical_success": "You reverse it into his drive in one smooth move. Two curtains forget themselves and applaud.",
+            "critical_success": "You reverse it into his drive in one smooth move. Two neighbours forget they're hiding and clap.",
             "success": "You park it square across his front door. You've never seen him write so fast.",
             "mild_success": "You leave it just inside his gate. It's only just inside, but it's inside.",
             "mild_failure": "You get it halfway before the lid flies up and your sleeve goes in. It counts as delivered.",

@@ -5,8 +5,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The New Seating Plan",
     "description": (
-        "A new seating plan has appeared on the board, drawn up by a teacher with a ruler and no mercy. You have been moved to the front, next to a boy who hums and a girl who has colour-coded her own elbows.\n\n"
-        "Your friends are all at the back. They are waving at you like a ship on the horizon."
+        "A new seating plan has appeared on the board, drawn up by a teacher with a ruler and no mercy. You have been moved to the front, next to a boy who hums and a girl who has colour-coded her own elbows.\n\nYour friends are all at the back. They are waving at you as if you are sailing away."
     ),
     "options": [
         {
@@ -57,8 +56,8 @@ EVENT = {
             "label": "Quietly swap seats",
             "description": "Nobody will notice.",
             "critical_success": "You swap so smoothly the teacher thinks the plan always was like that. You are rewarded with a lovely spot by the window.",
-            "success": "You slide into the back corner with a friend and nobody says a word. A triumph of stealth.",
-            "mild_success": "You swap for half the lesson before the teacher says 'back'. A decent run.",
+            "success": "You slide into the back corner with a friend and nobody says a word. Very sneaky.",
+            "mild_success": "You swap for half the lesson before the teacher says 'back'. Not bad.",
             "mild_failure": "You get caught halfway across the room. You pretend to be looking for a pencil.",
             "failure": "The teacher spots you and moves you to a desk right beside the teacher's. It has a lamp.",
             "critical_failure": "You swap into a seat that was a trap. It has a sign, and the sign says 'Troublemakers'.",

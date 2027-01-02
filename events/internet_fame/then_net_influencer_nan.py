@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Try again properly",
             "description": "Listen this time",
-            "critical_success": "You nail it in one take. Nan weeps into the flask and her followers adore you.",
+            "critical_success": "You get it right first time. Nan cries into the flask and her followers adore you.",
             "success": "A good clean video, and she's proud.",
             "mild_success": "You improve, a bit, around the middle.",
             "mild_failure": "You talk to the wrong end of the camera.",
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Say you're better in person",
-            "description": "Make tea, not content",
+            "description": "Make tea, not videos",
             "critical_success": "You have the best afternoon together in ages, with no cameras and far too much cake.",
             "success": "A lovely chat. The flask is excellent.",
             "mild_success": "A nice visit, partly filmed.",

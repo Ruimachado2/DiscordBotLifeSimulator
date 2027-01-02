@@ -14,16 +14,13 @@ EVENT = {
     "conditions": {"flags": ["on_borrowed_time"]},
     "title": "That Was Meant for You",
     "description": (
-        "You nearly weren't here. You keep going over it, and it keeps missing you by the same "
-        "small amount. People say you were lucky.\n\n"
-        "It didn't feel like luck. It felt like something **clearing its throat**. Whatever it was, "
-        "it'll have another go one night, unless you see to it first."
+        "You nearly died. You keep thinking about it, and it keeps missing you by the same small amount. People say you were lucky.\n\nIt didn't feel like luck. It felt like something **clearing its throat**. Whatever it was, it will try again one night, unless you deal with it first."
     ),
     "options": [
         {
             "label": "Take no chances for a week",
             "description": "Helmet indoors. Soup only. Success and it's over.",
-            "critical_success": "You spend a week wrapped in a duvet, looking both ways. On Sunday you feel something give up and go away. You're rather proud of the helmet.",
+            "critical_success": "You spend a week wrapped in a blanket, looking both ways. On Sunday you feel something give up and go away. You're rather proud of the helmet.",
             "success": "A very dull week goes by without incident. By the end of it the feeling's gone, and you've finished a jigsaw.",
             "mild_success": "You look up before every doorway. It's tiring, but whatever it was seems to have lost interest.",
             "mild_failure": "You're so busy looking up that you walk into three people. The feeling's still there on Sunday.",
@@ -42,7 +39,7 @@ EVENT = {
             "description": "A small grudge, perhaps. A large biscuit, to be safe.",
             "critical_success": "The biscuit's gone by morning. In its place is a note: 'Wasn't me. Had a word, though.' You feel lighter all day.",
             "success": "The plate's been licked clean, and the feeling's gone with the crumbs.",
-            "mild_success": "Half the biscuit's gone. Half the feeling goes too, and the other half gets bored and follows it.",
+            "mild_success": "Half the biscuit's gone. Half the bad feeling goes too, and the other half gets bored and follows it.",
             "mild_failure": "The biscuit's been moved an inch to the left. You don't know what that means, and it doesn't feel finished.",
             "failure": "It rains on the biscuit. Nobody comes. It's a long night.",
             "critical_failure": "A note on the plate: 'Not my department.' It's underlined twice. She's kept the plate.",
@@ -55,7 +52,7 @@ EVENT = {
         },
         {
             "label": "Go back and stare it down",
-            "description": "Same place, same time, arms folded.",
+            "description": "Same place, same time, arms crossed.",
             "critical_success": "You stand exactly where it happened and say, quite loudly, 'Well?' Nothing dares. You walk home about a foot taller.",
             "success": "You stand there for an hour. Something looks at you, thinks it over and blinks first.",
             "mild_success": "You stand there until your knees shake, and then a bit longer. It's enough. Just.",
@@ -70,13 +67,14 @@ EVENT = {
             "failure_followup": {"event": "shave_still_there", "in_days": 7},
         },
         {
-            "label": "Put it out of your mind",
+            "label": "Forget about it",
+            "key": "put_it_out_of_your_mind",
             "description": "It's probably nothing. It'll still be there, though.",
             "critical_success": "You forget it so thoroughly that you have a lovely day. It hasn't forgotten you.",
             "success": "You get on with things. It's a nice enough day, if you don't look up.",
-            "mild_success": "You hum loudly whenever you think of it. You hum a great deal.",
+            "mild_success": "You hum loudly whenever you think of it. You hum a lot.",
             "mild_failure": "You put it out of your mind, and it lets itself back in.",
-            "failure": "You don't sleep. Every creak is a piano.",
+            "failure": "You don't sleep. Every small noise sounds like a piano about to fall on you.",
             "critical_failure": "You tell everyone that it was nothing. Your voice goes up at the end every time, and nobody'll stand next to you.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

@@ -54,9 +54,9 @@ EVENT = {
         },
         {
             "label": "Offer a second lesson",
-            "description": "Start again from the brine.",
+            "description": "Start again from the salty water.",
             "critical_success": "Something clicks. His next jar is superb and he splits the proceeds with you.",
-            "success": "A calmer lesson. He gets the brine right.",
+            "success": "A calmer lesson. He gets the salty water right.",
             "mild_success": "He gets half of it right and argues only about dill.",
             "mild_failure": "He knows better, having made one jar.",
             "failure": "Vinegar in the eye, yours.",

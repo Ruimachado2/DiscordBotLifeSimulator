@@ -18,9 +18,9 @@ EVENT = {
     "options": [
         {
             "label": "Walk very, very slowly",
-            "description": "Steady wins.",
+            "description": "Slow and careful wins.",
             "critical_success": "Priya's egg wobbles and falls. You walk over the line slowly, with the crowd chanting your name.",
-            "success": "You win by a whisker, mostly by not falling over.",
+            "success": "You only just win, mostly by not falling over.",
             "mild_success": "You come second, with your egg intact. People call it 'a moral victory'.",
             "mild_failure": "You are so slow that the next race begins while you are still on the track.",
             "failure": "The egg rolls off at the halfway mark. You watch it go.",
@@ -30,10 +30,10 @@ EVENT = {
         },
         {
             "label": "Run for it",
-            "description": "Gravity is a rumour.",
+            "description": "Forget about falling over.",
             "critical_success": "The egg stays glued to the spoon and you cross the line first. A world record, locally.",
             "success": "You sprint, the egg bounces and somehow stays. You win to wild cheers.",
-            "mild_success": "You lose the egg twice but pick it up each time, finishing mid-table.",
+            "mild_success": "You lose the egg twice but pick it up each time, and finish somewhere in the middle.",
             "mild_failure": "The egg goes flying. It lands on a teacher's lap.",
             "failure": "You trip over your own feet, the egg and the finish tape.",
             "critical_failure": "The egg hits the head teacher's hat. You are disqualified and handed a sticker.",
@@ -47,7 +47,7 @@ EVENT = {
             "success": "You chat, and Priya laughs so hard she nearly drops her egg. You both finish happy.",
             "mild_success": "You become friendly rivals, which is more than most.",
             "mild_failure": "Priya says she doesn't talk during a race. It's quite scary.",
-            "failure": "Priya gives you a look that could stop a clock. You trip first.",
+            "failure": "Priya gives you a very scary look. You trip first.",
             "critical_failure": "You offer her a sweet. She says it's a bribe and reports you.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},

@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "They agree you're worse than either had thought, and start a joint list.",
             "failure": "Your shoelaces knot and your milk turns, at once.",
             "mild_failure": "Neither lets you finish a sentence.",
-            "mild_success": "They concede a point or two.",
+            "mild_success": "They agree you're right about a point or two.",
             "success": "You win on the milk. Both are impressed.",
             "critical_success": "They're so charmed that each agrees to leave your socks alone for good.",
             "checks": {
@@ -57,7 +57,7 @@ EVENT = {
             "mild_failure": "It goes on all night.",
             "mild_success": "They're still at it when you slip away.",
             "success": "They're so busy that you get a whole peaceful day.",
-            "critical_success": "Each tries to out-do the other in being nice. It's a wonderful, baffling week.",
+            "critical_success": "Each tries to out-do the other in being nice. It's a wonderful, strange week.",
             "difficulty": "hard",
             "checks": {
                 "social": 1,

@@ -23,7 +23,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Your Regular",
+    "title": "Your Best Customer",
     "description": "Since your **pickle stall**, one customer has been thinking about nothing else. A small man with an empty jar is waiting. 'More,' he says. 'And I want to know your secret.'",
     "options": [
         {
@@ -34,7 +34,7 @@ EVENT = {
             "mild_success": "He buys it, but says the first was tangier.",
             "mild_failure": "The new batch will not fizz. He waits, sadly.",
             "failure": "You use the wrong vinegar and he can tell from across the road.",
-            "critical_failure": "The whole batch goes off like fireworks and you pay to clean his coat.",
+            "critical_failure": "The whole batch explodes like fireworks and you pay to clean his coat.",
             "effects": {"money": "+M", "stress": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-S"},

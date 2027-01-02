@@ -45,8 +45,8 @@ EVENT = {
             "critical_success": "It's a triumph. Whatever went wrong before, it wasn't the recipe.",
             "success": "Rich, strange and worth it.",
             "mild_success": "Edible, with a feeling of being watched.",
-            "mild_failure": "It refuses to set.",
-            "failure": "You're ill in a very particular way.",
+            "mild_failure": "It won't set and stays runny.",
+            "failure": "It makes you ill in a very unusual way.",
             "critical_failure": "The dish rises out of the tin and keeps rising.",
             "effects": {
                 "happiness": "+L",
@@ -67,7 +67,7 @@ EVENT = {
             "success": "A week later there's a tick beside your note.",
             "mild_success": "You add one small exclamation mark.",
             "mild_failure": "Your pencil breaks.",
-            "failure": "The volunteer catches you and you have to buy it.",
+            "failure": "The volunteer catches you writing and you have to buy the book.",
             "critical_failure": "Your note is answered with 'NO', twice, in ink.",
             "effects": {
                 "social": "+S",

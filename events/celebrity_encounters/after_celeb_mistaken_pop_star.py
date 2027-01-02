@@ -19,7 +19,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Still Not Kaz",
-    "description": "Your attempt to **tell the truth about not being Kaz Moonbeam** did not go smoothly. Today there's a small knot of fans at your gate, sure that denying it is just what Kaz would do.",
+    "description": "Your attempt to **tell the truth about not being Kaz Moonbeam** did not go well. Today there's a small group of fans at your gate, sure that Kaz would say exactly that.",
     "options": [
         {
             "label": "Prove it by singing badly",
@@ -27,7 +27,7 @@ EVENT = {
             "critical_success": "It is so dreadful that they apologise, leave and send a fruit basket.",
             "success": "They wince and drift away.",
             "mild_success": "Most leave. One stays, out of pity.",
-            "mild_failure": "They call it your new raw sound.",
+            "mild_failure": "They call it your rough new style.",
             "failure": "A recording reaches the local radio.",
             "critical_failure": "You strain your throat, and they love it more than ever.",
             "effects": {"happiness": "+S", "stress": "-M"},
@@ -40,8 +40,8 @@ EVENT = {
             "success": "A brisk little trade.",
             "mild_success": "A few sales, each signed 'Not Kaz'.",
             "mild_failure": "They want free ones.",
-            "failure": "A bottle turns and the refunds begin.",
-            "critical_failure": "A man with a headset confiscates your takings and charges you for the privilege.",
+            "failure": "A bottle of milk goes sour and people want their money back.",
+            "critical_failure": "A man with a headset takes your money and makes you pay for the trouble too.",
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+M"},
             "conduct": "shifty",

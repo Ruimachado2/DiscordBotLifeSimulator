@@ -13,7 +13,7 @@
 EVENT = {
     "id": "letters_pemberton_asks",
     "title": "He'd Like You to Reply",
-    "description": "{neighbour} is on your step with an evidence bag. In it is a letter.\n\n'Anonymous,' he says. 'Second-class stamp. Flour in the fold.' He's had it under the lamp all night. 'A woman of feeling. I've narrowed it down to the whole county.'\n\nHe clears his throat for some time.\n\n'I'm told that you write.'",
+    "description": "{neighbour} is on your step with an evidence bag. In it is a letter.\n\n'Anonymous,' he says. 'Second-class stamp. Flour in the fold.' He's had it under the lamp all night. 'A woman with deep feelings. I've narrowed it down to the whole county.'\n\nHe clears his throat for some time.\n\n'I'm told that you write.'",
     "followup_only": True,
     "faction": "neighbours",
     "conditions": {
@@ -47,8 +47,8 @@ EVENT = {
             "success": "He tells you what he sees from that window every day, and it isn't really hedges. You just write it down.",
             "mild_success": "'I've noticed you're kind,' he writes. He's noticed when, as well.",
             "mild_failure": "It's sincere, but it does ask for her shoe size, for the file.",
-            "failure": "He'd like it in three colours, with an index. It goes off like that.",
-            "critical_failure": "His own words are 'noted', 'regarding' and 'hedge'. It reads like a summons. He's delighted with it, and it's gone.",
+            "failure": "He'd like it in three colours, with an index. It is posted like that.",
+            "critical_failure": "His own words are 'noted', 'regarding' and 'hedge'. It reads like a letter from a court. He's delighted with it, and it's gone.",
             "checks": {
                 "social": 1,
             },
@@ -97,11 +97,12 @@ EVENT = {
             },
         },
         {
-            "label": "Write it in bin days",
+            "label": "Write about the bin days",
+            "key": "write_it_in_bin_days",
             "description": "'My heart is a brown week.'",
             "critical_success": "{baker} reads it to you over the washing-up, not knowing, and has to stop. 'He *knows* the calendar,' she says.",
             "success": "'Alternate Tuesdays,' it ends, 'I look for you.' He takes off his glasses and cleans them.",
-            "mild_success": "It's odd, but there's a sort of beat to it. He's learnt it by heart.",
+            "mild_success": "It's odd, but there's a sort of rhythm to it. He's learnt it by heart.",
             "mild_failure": "It works until the bank holiday, and then everything's a day out.",
             "failure": "Nobody could follow it but the council, and the council has written back.",
             "critical_failure": "You get the weeks mixed up. By the calendar, you've called her garden waste.",
@@ -129,10 +130,10 @@ EVENT = {
             "conduct": "honest",
             "critical_success": "'I'd rather hoped,' he says. He's got a page on her that goes back eleven years, and there isn't a word in it about the trellis. He's asked her to the bandstand.",
             "success": "'I see,' he says, and he does, all at once. He asks her to the bandstand, in person, with his hat in his hands.",
-            "mild_success": "You tell him. He nods for a long time. He's asked her to the bandstand, on a compliments slip.",
+            "mild_success": "You tell him. He nods for a long time. He's asked her to the bandstand, on a little printed office slip.",
             "mild_failure": "You tell him, and he asks for proof. He's asked her for a sample of flour, and to meet him at the bandstand.",
             "failure": "You tell him, and he says 'the *trellis* woman?', and his voice cracks. He's told her four o'clock at the bandstand. It came out as a warning.",
-            "critical_failure": "You tell him. He writes it down, underlines it and faints into the porch. When he comes round he's asked her to the bandstand, by loudhailer.",
+            "critical_failure": "You tell him. He writes it down, underlines it and faints into the porch. When he comes round he's asked her to the bandstand, through a megaphone.",
             "checks": {
                 "social": 1,
                 "stress": -1,

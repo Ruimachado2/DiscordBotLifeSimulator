@@ -18,7 +18,7 @@ EVENT = {
         "outcome": "win",
     },
     "title": "About My Tub",
-    "description": "**Mrs Bellweather** from over the road is at the door. The tub you defrosted was hers, lent 'for safe keeping', and she'd like it back. With its contents.",
+    "description": "**Mrs Bellweather** from over the road is at the door. The tub you defrosted was hers. She left it with you to keep it safe, and now she'd like it back. With the food in it.",
     "options": [
         {
             "label": "Cook a replacement",

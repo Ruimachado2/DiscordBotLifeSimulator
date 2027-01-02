@@ -9,23 +9,21 @@ EVENT = {
     "id": "pet_dog_union",
     "title": "Industrial Action at Home",
     "description": (
-        "You come home to find {pet} sitting by the front door holding a "
-        "small cardboard sign: 'FAIR TREATS FOR FAIR WORK'. The other "
-        "animals in the street are gathered on the lawn behind them.\n\n"
-        "{pet} has stopped doing anything you ask until talks begin."
+        "You come home to find {pet} sitting by the front door holding a small cardboard sign: 'FAIR TREATS FOR FAIR WORK'. The other animals in the street are gathered on the lawn behind them.\n\n{pet} won't do anything you ask until you talk about it."
     ),
     "conditions": {"pets": {"min": 1}},
     "options": [
         {
-            "label": "Sit down and negotiate",
+            "label": "Sit down and make a deal",
+            "key": "sit_down_and_negotiate",
             "description": "A fair deal for everyone.",
-            "critical_success": "You and {pet} agree a deal: two extra walks a week and a biscuit on Fridays. The whole street's pets follow your example. You are a hero of labour.",
+            "critical_success": "You and {pet} agree a deal: two extra walks a week and a biscuit on Fridays. All the pets in the street copy you. You are a hero to workers.",
             "success": "A fair deal is reached. {pet} goes back to work happily and fetches your slippers with real pride.",
-            "mild_success": "You agree a deal, but {pet} insists on reading the small print. Twice.",
-            "mild_failure": "Talks break down over the biscuit question. {pet} sulks under the table.",
-            "failure": "{pet} walks out of talks and calls a general strike. Nobody in the street gets their slippers fetched.",
+            "mild_success": "You agree a deal, but {pet} insists on reading all the tiny writing. Twice.",
+            "mild_failure": "The talks fail over the biscuit question. {pet} sulks under the table.",
+            "failure": "{pet} walks out of the talks and calls a big strike. Nobody in the street gets their slippers fetched.",
             "critical_failure_effects": {"happiness": -25},
-            "critical_failure": "{pet} hires a cat as their negotiator. You lose everything, including the sofa.",
+            "critical_failure": "{pet} hires a cat to do the bargaining. You lose everything, including the sofa.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },
@@ -38,13 +36,14 @@ EVENT = {
             "mild_success": "{pet} is pleased, though they now expect a cheese course with dinner.",
             "mild_failure": "{pet} gets everything and immediately writes a longer list.",
             "failure": "The whole street's pets hear about it and come round for treats too.",
-            "critical_failure": "You're bankrupted by treats. {pet} takes over the household budget.",
+            "critical_failure": "You spend all your money on treats. {pet} is now in charge of the money at home.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M", "money": "-S"},
             "money_lost": {"critical_failure": -180},
         },
         {
-            "label": "Cross the picket line",
+            "label": "Ignore the strike",
+            "key": "cross_the_picket_line",
             "description": "Fetch your own slippers. Show them.",
             "critical_success": "You fetch your own slippers so well that {pet} is impressed and gives up the strike. Respect, earned.",
             "success": "You manage fine on your own. {pet} calls off the strike, bored.",

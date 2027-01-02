@@ -27,7 +27,7 @@ EVENT = {
             "label": "Another duck",
             "description": "Stick with what works",
             "critical_success": "The second duck is even better. A pond charity makes you its official photographer, with a fee.",
-            "success": "A fine follow-up duck. People say you've really found your voice.",
+            "success": "A fine second duck photo. People say you've really found your style.",
             "mild_success": "It's a good duck, though they all agree the first had something.",
             "mild_failure": "The duck faces away in every shot.",
             "failure": "You chase ducks for an afternoon and end up in the pond.",
@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Branch out to geese",
             "description": "Aim higher, more dangerous",
-            "critical_success": "A goose strikes a noble pose and approves the result. You are granted safe passage and many admirers.",
+            "critical_success": "A goose strikes a noble pose and likes the result. It lets you walk past safely, and you get many admirers.",
             "success": "You get a splendid portrait and escape with all your fingers.",
             "mild_success": "The goose allows one blurred photo and keeps a crisp packet as payment.",
             "mild_failure": "The goose demands to see it first and deletes it.",
@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Retire while ahead",
-            "description": "Leave them wanting",
+            "description": "Stop while they want more",
             "critical_success": "Your silence is called 'the boldest move of the year'. You enjoy all the fame and none of the work.",
             "success": "You put the phone down and have a lovely, unrecorded day.",
             "mild_success": "You last until teatime, then take a duck photo just for you.",

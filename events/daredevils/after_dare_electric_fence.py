@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Set the record straight",
             "description": "Tell people what you really said.",
-            "critical_success": "You tell it so well that the horse version dies on the spot, and people admire your nerve.",
+            "critical_success": "You tell it so well that nobody tells the horse version ever again, and people admire how brave you are.",
             "success": "Most people accept the horseless version.",
             "mild_success": "You get rid of the horse, but it's now a donkey.",
             "mild_failure": "Correcting it just spreads it further.",
@@ -52,7 +52,7 @@ EVENT = {
         },
         {
             "label": "Make the story bigger",
-            "description": "If you can't beat it, ride it.",
+            "description": "If you can't stop it, enjoy it.",
             "critical_success": "Your version has a horse, a balloon and a marching band, and you're booked to tell it for money.",
             "success": "You're now a legend with a horse. There are worse things.",
             "mild_success": "People enjoy it and believe about a third.",

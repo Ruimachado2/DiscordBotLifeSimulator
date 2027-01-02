@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Build it a pen",
-            "description": "Fence in the beast.",
+            "description": "Fence the beast in.",
             "critical_success": "A splendid pen. It circles contentedly inside and he pays you for your trouble.",
             "success": "The pen holds. Ankles everywhere are safe.",
             "mild_success": "It holds, apart from one corner you should watch.",
@@ -48,10 +48,10 @@ EVENT = {
         },
         {
             "label": "Hide its charging lead",
-            "description": "A short, dark plan.",
+            "description": "A short, sneaky plan.",
             "critical_success": "It dozes off on the spot, and the owner, much relieved, takes you out for lunch.",
-            "success": "By noon it's out of puff. Lovely quiet.",
-            "mild_success": "It has enough charge for one last lunge.",
+            "success": "By noon its battery is flat. Lovely quiet.",
+            "mild_success": "It has enough charge for one last attack.",
             "mild_failure": "It has a spare. Nobody knew.",
             "failure": "It finds you, and the lead, in the shed.",
             "critical_failure": "The owner catches you with the lead and tells the street you're a thief.",

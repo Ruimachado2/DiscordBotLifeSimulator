@@ -15,10 +15,10 @@ EVENT = {
             "label": "Test it on a real argument",
             "description": "Press the button mid-row. Brave or foolish.",
             "critical_success": "The voice is so sincere that everyone present apologises to each other, and then to the box. It's the nicest row you've ever had.",
-            "success": "The row stops dead. Someone says 'well, that was a bit much' and the matter is dropped. You're a genius.",
+            "success": "The row stops dead. Someone says 'well, that was a bit much' and nobody mentions it again. You're a genius.",
             "mild_success": "The row calms down, but people say the apology sounded a bit like a satnav. It counts, sort of.",
             "mild_failure": "The box apologises to the wrong person and you spend an hour clearing that up.",
-            "failure": "It says 'I am terribly sorry' in the middle of the other person's sentence. They are not soothed.",
+            "failure": "It says 'I am terribly sorry' in the middle of the other person's sentence. It does not calm them down.",
             "critical_failure": "The 'Mum' setting activates by itself. Everyone is silent, and then everyone goes home.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "stress": "-S"},
@@ -26,7 +26,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"partner": ["dating", "married"]},
-                    "success": "{partner} hears 'I am terribly sorry' in a plummy voice, snorts, and the row is over. You're a genius.",
+                    "success": "{partner} hears 'I am terribly sorry' in a posh voice, snorts, and the row is over. You're a genius.",
                     "failure": "It apologises over the top of {partner}. {partner} now wants one from you, personally, at length.",
                     "critical_failure": "{partner} takes the box, presses 'Mum' and holds it to your ear until you give in.",
                 }
@@ -97,9 +97,9 @@ EVENT = {
         {
             "label": "Try it on Grizelda",
             "description": "Grovelling setting, pointed at the woods.",
-            "critical_success": "The box grovels in seven accents. A stone voice says 'oh, stop it' and you can hear her smiling. Your laces tie themselves in bows.",
-            "success": "'I am terribly sorry.' A long pause in the woods, then a grudging 'Fine.'",
-            "mild_success": "She accepts, pending a real one.",
+            "critical_success": "The box says sorry in seven accents, nearly crying. A stone voice says 'oh, stop it' and you can hear her smiling. Your laces tie themselves in bows.",
+            "success": "'I am terribly sorry.' A long pause in the woods, then an unwilling 'Fine.'",
+            "mild_success": "She accepts, but still wants a real one.",
             "mild_failure": "'Is that a MACHINE?' says the sky.",
             "failure": "She presses 'Mum' from a distance. You feel awful for the rest of the day.",
             "critical_failure": "She keeps the box, and now it only says 'you started it', outside your window.",

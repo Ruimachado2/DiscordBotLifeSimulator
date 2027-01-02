@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Show them the shoe",
             "description": "Give the people what they want",
-            "critical_success": "The shoe is so ordinary that the mystery collapses at once. The stranger buys you lunch for closure.",
+            "critical_success": "The shoe is so ordinary that the mystery ends at once. The stranger buys you lunch to mark the end of it.",
             "success": "They take a good look, thank you and seem at peace. Word gets round that there's nothing to see.",
             "mild_success": "They're satisfied, but ask after the right one.",
             "mild_failure": "They photograph it from nine angles while you stand on one leg.",
@@ -55,8 +55,8 @@ EVENT = {
         {
             "label": "Ask them to stop",
             "description": "Just say how it feels",
-            "critical_success": "They are mortified, and start a campaign to leave you be. It works beautifully.",
-            "success": "They apologise sincerely and tell their friends to ease off.",
+            "critical_success": "They are very embarrassed, and start a campaign to leave you alone. It works beautifully.",
+            "success": "They apologise sincerely and tell their friends to leave you alone.",
             "mild_success": "They agree, then ask one last tiny question.",
             "mild_failure": "They nod and post about how touchy you are.",
             "failure": "'Exactly what a person who isn't real would say,' they whisper.",

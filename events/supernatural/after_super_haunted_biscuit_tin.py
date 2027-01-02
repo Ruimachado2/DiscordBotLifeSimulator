@@ -28,8 +28,8 @@ EVENT = {
     "options": [
         {
             "label": "Look under the stairs",
-            "description": "It hasn't steered you wrong yet.",
-            "critical_success": "You find a box of old photographs with a fold of notes tucked behind them. The tin hums.",
+            "description": "It hasn't given you bad advice yet.",
+            "critical_success": "You find a box of old photographs with some banknotes tucked behind them. The tin hums.",
             "success": "You find exactly the thing you were about to go and buy.",
             "mild_success": "You find one good glove and feel oddly pleased.",
             "mild_failure": "You find the fuse box, and then you find the dark.",
@@ -58,7 +58,7 @@ EVENT = {
             "success": "It settles with a contented little clink. So do you.",
             "mild_success": "It rests, though it mutters 'the stairs' in its sleep.",
             "mild_failure": "You keep wondering what was under there and can't sit still.",
-            "failure": "It takes a rest as a sacking and won't speak.",
+            "failure": "It thinks you've sacked it and won't speak.",
             "critical_failure": "It waits until three in the morning to remind you.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},

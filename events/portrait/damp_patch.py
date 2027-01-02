@@ -4,7 +4,7 @@ EVENT = {
     "id": "portrait_damp_patch",
     "title": "A Drip in Room Two",
     "forms": ["portrait"],
-    "description": "Drip. It's coming from the ceiling. Drip. It has landed on your frame. Drip. You're done in oils, which ought to be all right with water, but you've never liked the word 'ought'.",
+    "description": "Drip. It's coming from the ceiling. Drip. It has landed on your frame. Drip. You're painted in oil paint, which ought to be all right with water, but you've never liked the word 'ought'.",
     "options": [
         {
             "label": "Tilt out of the way",
@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "You shift an inch. The drip lands on the skirting board.",
             "mild_failure": "You tilt so far that people have to look at you sideways. They think it's deliberate.",
             "failure": "You tilt the wrong way, and it goes straight down your neck.",
-            "critical_failure": "The nail gives out. You land face down in the attendant's mop bucket, and by the time he notices, you're an abstract.",
+            "critical_failure": "The nail gives out. You land face down in the attendant's mop bucket, and by the time he notices, your paint is just a mess of shapes.",
             "deadly": "Fell off the gallery wall and straight into the mop bucket",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
@@ -25,7 +25,7 @@ EVENT = {
             "description": "There's a painted roof. It might count.",
             "critical_success": "Half the gallery comes to shelter with you. The duchess brings a cheese from a still life.",
             "success": "You light the fire and listen to the rain on the roof. It's the cosiest night you've had here.",
-            "mild_success": "It's snug enough, if you keep your feet up.",
+            "mild_success": "It's warm enough, if you keep your feet up.",
             "mild_failure": "You're dry, but the paint on the door has run, and you can't get out until noon.",
             "failure": "Your garden floods. There were painted ducks in it, and now they're smug.",
             "critical_failure": "It doesn't count. It's a painted roof.",

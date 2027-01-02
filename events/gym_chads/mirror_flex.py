@@ -17,7 +17,7 @@ EVENT = {
             "failure": "He assumes you've skipped arm day completely, and is very sad.",
             "mild_failure": "He keeps flexing at the space beside you.",
             "mild_success": "He watches the real you and says it's nice.",
-            "success": "'You're so shredded you've disappeared,' he whispers, and hugs you.",
+            "success": "'You're so fit you've disappeared,' he whispers, and hugs you.",
             "critical_success": "The whole gym weeps at the invisible physique. It's the greatest ever not seen.",
             "checks": {
                 "fitness": 1,

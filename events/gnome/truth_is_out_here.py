@@ -27,7 +27,7 @@ EVENT = {
             "description": "Be the best gnome you can be.",
             "critical_success": "He decides you're the only honest gnome in the county, and says he'll leave your lawn alone.",
             "success": "Not a flicker. He apologises, and shakes your hand, just in case.",
-            "mild_success": "He says you're 'a tough nut' and moves on to the heron.",
+            "mild_success": "He says you don't give anything away, and moves on to the heron.",
             "mild_failure": "He stays until he runs out of flapjacks. He's brought a lot of flapjacks.",
             "failure": "He taps you with a small hammer, to be thorough.",
             "critical_failure": "'Exactly what a gnome WOULD do,' he says, and puts a tent up.",
@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Ask him for help",
             "description": "Out of the corner of your mouth.",
-            "critical_success": "He reads to you about famous escapes until midnight. It's all nonsense, and it does you no end of good.",
+            "critical_success": "He reads to you about famous escapes until midnight. It's all nonsense, and it makes you feel so much better.",
             "success": "He stands you up straight, mends your rod with wire and salutes.",
             "mild_success": "He gives you a wipe and a flapjack. You can't eat it, but the ants are grateful.",
             "mild_failure": "He thinks it's a recording, and digs a hole to find the speaker.",

@@ -12,7 +12,7 @@ EVENT = {
     "after": {"event": "path_committee_2", "in_days": [5, 12]},
     "conditions": {"flags": ["path_committee"]},
     "title": "The Chain Of Office",
-    "description": "There's a **chain** going spare, very heavy, with a small enamel duck. It's yours if you can get through the dinner.",
+    "description": "There's a **chain** going spare, the big necklace that a person in charge wears. It is very heavy, with a small painted duck. It's yours if you can get through the dinner.",
     "options": [
         {
             "label": "Make the speech",
@@ -48,7 +48,7 @@ EVENT = {
             "success": "A clean break, and a good night's sleep.",
             "mild_success": "They let you go, sulkily.",
             "mild_failure": "You leave, but forget your coat and have to go back.",
-            "failure": "Leaving takes four meetings.",
+            "failure": "It takes four meetings before you're allowed to leave.",
             "critical_failure": "They take it badly and follow you about for a week.",
             "choice_sets": {"flags": ["-path_committee"]},
             "effects": {"stress": "-M"},

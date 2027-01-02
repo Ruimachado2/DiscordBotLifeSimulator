@@ -9,14 +9,15 @@ EVENT = {
     "id": "rel_dishwasher_doctrine",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"partner": ["dating", "married"]},
-    "title": "The Dishwasher Doctrine",
+    "title": "The Dishwasher Rules",
     "description": (
         "You loaded the dishwasher this morning. When you open it tonight, every plate has been taken out and put back in, in a completely different order. Mugs now face downwards. The cutlery has been sorted by size.\n\n"
         "{partner} is standing behind you, holding a tea towel, looking calm in a way that means they have been waiting for this."
     ),
     "options": [
         {
-            "label": "Demand to see the doctrine",
+            "label": "Demand to see the rules",
+            "key": "demand_to_see_the_doctrine",
             "description": "There must be rules. Write them down.",
             "critical_success": "{partner} produces a laminated diagram. You both laugh until you cry, and the diagram goes on the fridge with a heart drawn on it.",
             "success": "The rules turn out to be oddly sensible. You agree a treaty, and the plates have never been cleaner.",
@@ -31,9 +32,9 @@ EVENT = {
                             {"event": "rel_thermostat_war", "outcome": "win", "within_days": 20}
                         ]
                     },
-                    "success": "The doctrine turns out to be an appendix to the peace terms from the Great Thermostat War. You honour them, and the plates have never been cleaner.",
-                    "failure": "There are rules about the rules, and clause four reopens the thermostat question. You leave the kitchen very cold.",
-                    "mild_failure": "You agree a treaty. It's shorter than the thermostat one, but only just.",
+                    "success": "The rules turn out to be part of the peace agreement from the Great Thermostat War. You follow them, and the plates have never been cleaner.",
+                    "failure": "There are rules about the rules, and rule four restarts the fight about the thermostat. You leave the kitchen very cold.",
+                    "mild_failure": "You agree a peace deal. It's shorter than the thermostat one, but only just.",
                 }
             ],
             "checks": {"intelligence": 1, "social": 1},

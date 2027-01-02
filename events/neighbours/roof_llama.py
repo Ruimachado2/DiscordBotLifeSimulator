@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Llama on the Roof",
     "description": (
-        "Your neighbour's llama, Professor Fluff, is on your roof. Nobody "
-        "knows how it got there. It's eating your satellite dish and "
-        "looking down at the street with great disdain.\n\n"
-        "The neighbour is in the garden with a bucket of carrots, shouting "
-        "'Professor! PROFESSOR!' Nobody else seems surprised."
+        "Your neighbour's llama, Professor Fluff, is on your roof. Nobody knows how it got there. It's eating your satellite dish and looking down at the street as if everyone is silly.\n\nThe neighbour is in the garden with a bucket of carrots, shouting 'Professor! PROFESSOR!' Nobody else seems surprised."
     ),
     "options": [
         {
@@ -49,7 +45,7 @@ EVENT = {
             "success": "The fire brigade gets the llama down. The street claps. It's in the local paper and you're in the photo.",
             "mild_success": "They get it down, but tell you off for 'wasting their time with llamas'. Again.",
             "mild_failure": "The fire engine's ladder gets the llama down, then it climbs straight back up. Twice.",
-            "failure": "The llama spits on every firefighter. They leave in a huff, and the llama stays.",
+            "failure": "The llama spits on every firefighter. They leave, very offended, and the llama stays.",
             "critical_failure": "The llama steals the fire engine. It's later seen on the motorway. You're asked to fill in a form.",
             "checks": {"social": 1},
             "difficulty": "easy",
@@ -61,7 +57,7 @@ EVENT = {
             "critical_success": "Professor Fluff becomes a local landmark. Tourists come to photograph your house, and some of them tip.",
             "success": "The llama is weirdly peaceful company. Your roof gets a little bit famous.",
             "mild_success": "The llama comes down by itself after three days. It's left you a present in the guttering.",
-            "mild_failure": "Your television stops working. The llama ate the aerial and now gets better reception than you.",
+            "mild_failure": "Your television stops working. The llama ate the aerial and now gets a better signal than you.",
             "failure": "The llama brings a friend. There are now two llamas on your roof and they've started a family.",
             "critical_failure": "Your roof caves in from the weight. The llama lands on your sofa and refuses to leave.",
             "checks": {"happiness": 1},
@@ -71,7 +67,7 @@ EVENT = {
         },
         {
             "label": "Charge the neighbour rent for the llama",
-            "description": "It's your roof. Rates apply.",
+            "description": "It's your roof. It can pay.",
             "critical_success": "The neighbour pays a year upfront and throws in llama wool jumpers. You've never been warmer, or richer.",
             "success": "The neighbour pays a fair price, grumbling. The llama seems pleased to be a tenant.",
             "mild_success": "The neighbour pays you in carrots. Lots of carrots.",
@@ -95,7 +91,7 @@ EVENT = {
             "mild_success": "He comes down as far as the porch roof and you lift him the rest.",
             "mild_failure": "He hums back, and stays put to do it.",
             "failure": "Wrong note. He turns round and shows you his back end.",
-            "critical_failure": "He takes such offence at your hum that he eats the chimney cowl.",
+            "critical_failure": "He is so offended by your hum that he eats the top of your chimney.",
         },
     ],
 }

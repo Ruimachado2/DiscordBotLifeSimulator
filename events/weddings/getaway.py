@@ -14,8 +14,8 @@ EVENT = {
         {
             "label": "Drive them yourself",
             "description": "Tin cans and all.",
-            "critical_success": "You sweep them away in style, horn playing. They press a fat envelope on you.",
-            "success": "A smooth, stately exit with cans clattering behind.",
+            "critical_success": "You drive them away in style, horn playing. They give you a thick envelope of money.",
+            "success": "A smooth, grand exit with cans clattering behind.",
             "mild_success": "You stall twice, but they get there.",
             "mild_failure": "You take them to the wrong hotel first.",
             "failure": "A tin can gets caught in the wheel and you all walk the rest.",
@@ -36,8 +36,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You're known for a good welcome, so they expect a good send-off. A smooth, "
-                    "stately exit with cans clattering behind.",
+                    "success": "You're known for a good welcome, so they expect a good send-off. A smooth, grand exit with cans clattering behind.",
                 }
             ],
         },
@@ -73,7 +72,7 @@ EVENT = {
         },
         {
             "label": "Organise a human tunnel",
-            "description": "Make walking look deliberate.",
+            "description": "Make walking look like the plan.",
             "critical_success": "The tunnel stretches all the way to their door. People come out of houses to join it.",
             "success": "They run through it beaming. Problem solved.",
             "mild_success": "The tunnel is short, but heartfelt.",

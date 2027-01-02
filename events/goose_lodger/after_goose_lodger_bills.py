@@ -19,13 +19,13 @@ EVENT = {
         "outcome": "loss",
         "in_days": [2, 8],
     },
-    "title": "Surplus Goose Luxuries",
-    "description": "Sending the goose's shopping back did not go to plan, and you're still tripping over **goose luxuries** you never wanted. The hall is mostly seed. There's a car boot sale on Sunday.",
+    "title": "Too Many Goose Things",
+    "description": "Sending the goose's shopping back did not go to plan, and you're still tripping over **fancy goose things** you never wanted. The hall is mostly seed. There's a car boot sale on Sunday.",
     "options": [
         {
             "label": "Sell the lot",
-            "description": "One person's goose tat...",
-            "critical_success": "A pigeon fancier buys everything and pays extra to have it gone today.",
+            "description": "One person's goose rubbish...",
+            "critical_success": "A man who loves pigeons buys everything and pays extra to have it gone today.",
             "success": "Most of it sells. You can see your floor.",
             "mild_success": "You sell half and carry half home.",
             "mild_failure": "You swap it for someone else's junk, which is now yours.",

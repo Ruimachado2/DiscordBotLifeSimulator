@@ -11,7 +11,7 @@ EVENT = {
             "description": "Every penny.",
             "critical_success": "Nobby turns out to be real, very old and overjoyed, and he insists you have half.",
             "success": "The landlord is impressed by your honesty and stands you a drink.",
-            "mild_success": "The landlord says ta.",
+            "mild_success": "The landlord says 'ta' and nothing more.",
             "mild_failure": "The landlord thinks you took some.",
             "failure": "You're handed Nobby's tab to pay.",
             "critical_failure": "The boot has a mouse in it, which you release behind the bar.",
@@ -24,7 +24,7 @@ EVENT = {
         },
         {
             "label": "Pocket the note",
-            "description": "Finders.",
+            "description": "Finders keepers.",
             "critical_success": "Nobody ever asks, and it multiplies at the raffle.",
             "success": "A nice little windfall.",
             "mild_success": "A small windfall.",

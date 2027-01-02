@@ -5,9 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Loyalty Card",
     "description": (
-        "Your coffee shop loyalty card has nine stamps out of ten. The tenth gets you a free drink. "
-        "You have been carrying that card for two years, and it has become, in a quiet way, your whole personality.\n\n"
-        "Today the barista says the scheme ends tomorrow. The card is slightly damp and very precious."
+        "Your coffee shop loyalty card has nine stamps out of ten. The tenth gets you a free drink. You have carried that card for two years, and without meaning to, you have made it your whole personality.\n\nToday the coffee maker behind the counter says the offer ends tomorrow. The card is a bit damp and very precious."
     ),
     "options": [
         {
@@ -43,9 +41,9 @@ EVENT = {
             "critical_success": "The barista is so impressed that they stamp the card twice and give you a mug.",
             "success": "You spend a lot and drink a lot, and the hum of caffeine makes it feel like a good idea.",
             "mild_success": "You are very awake, a little poor and strangely proud.",
-            "mild_failure": "You get nine cups in two hours and all of them go cold.",
+            "mild_failure": "You buy nine cups in two hours and all of them go cold.",
             "failure": "Your hands shake for the rest of the day and your bank balance is still sore.",
-            "critical_failure": "You are so wired that you rearrange the entire shop's furniture before you notice.",
+            "critical_failure": "You have had so much coffee that you move all the furniture in the shop around before you notice.",
             "checks": {"health": 1, "money": 1},
             "effects": {"money": "-M", "stress": "+S"},
         },
@@ -62,13 +60,14 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "-S"},
         },
         {
-            "label": "Argue for a grace period",
+            "label": "Ask for more time",
+            "key": "argue_for_a_grace_period",
             "description": "Two years of loyalty must count for something.",
             "critical_success": "The manager is moved, hands you the free drink and a lifetime stamp, and shakes your hand.",
             "success": "The manager agrees to honour it, with a slight tut and a free flapjack.",
-            "mild_success": "They give you half a free drink, which is oddly fair.",
+            "mild_success": "They give you half a free drink, which seems strangely fair.",
             "mild_failure": "The manager says rules are rules, but says it gently.",
-            "failure": "A queue forms behind you and the sighing is loud.",
+            "failure": "A queue forms behind you and people sigh loudly.",
             "critical_failure": "You are asked to leave, and the loyalty card is kept 'for review'.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+S"},

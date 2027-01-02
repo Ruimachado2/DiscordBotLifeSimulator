@@ -21,13 +21,13 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "The Borrowing Diplomat",
-    "description": "You got the woman's strimmer back just by asking nicely. She now thinks you can get anything back, and has made **a list of lent items** going back years.",
+    "title": "The Borrowing Expert",
+    "description": "You got the woman's grass trimmer back just by asking nicely. She now thinks you can get anything back, and has made **a list of things she has lent out** going back years.",
     "options": [
         {
             "label": "Work through the list",
             "description": "Door by door",
-            "critical_success": "Every casserole dish comes home, and she presses a generous reward on you from a teapot.",
+            "critical_success": "Every casserole dish comes home, and she gives you a generous reward from a teapot.",
             "success": "You get most of it, and make several friends.",
             "mild_success": "You recover a ladle and a long story.",
             "mild_failure": "Nobody remembers borrowing anything.",

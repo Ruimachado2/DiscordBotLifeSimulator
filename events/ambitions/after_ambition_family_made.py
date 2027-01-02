@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"flags": ["fulfilled_family"]},
     "title": "Still in the Window",
-    "description": "You told the photographer you were too busy, and he didn't take it lying down. He's still making a fuss on the high street, and now he's selling **tickets to a talk about people who won't sit still**.",
+    "description": "You told the photographer you were too busy, and he is not happy about it. He's still making a fuss on the high street, and now he's selling **tickets to a talk about people who won't sit still**.",
     "options": [
         {
             "label": "Sit for him after all",
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Go to the talk",
-            "description": "Heckle from the front row.",
+            "description": "Shout from the front row.",
             "critical_success": "You give your side so well that the audience demands he pays you a fee for the likeness.",
             "success": "He sees you, goes pink and changes the subject to marrows.",
             "mild_success": "You get one good remark in before the interval.",

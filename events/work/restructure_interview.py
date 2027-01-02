@@ -21,7 +21,7 @@ EVENT = {
         "in_days": 2,
     },
     "title": "Apply for Your Own Job",
-    "description": "You sit across a table from the consultant and a plate of one biscuit. 'So,' she says, 'why should you have the job you already have?'",
+    "description": "You sit across a table from the company's adviser and a plate with one biscuit. 'So,' she says, 'why should you have the job you already have?'",
     "options": [
         {
             "label": "Aim higher",
@@ -84,10 +84,11 @@ EVENT = {
             },
         },
         {
-            "label": "Take voluntary redundancy",
-            "description": "Jump before you're pushed.",
+            "label": "Offer to leave, for money",
+            "key": "take_voluntary_redundancy",
+            "description": "Leave before they make you.",
             "critical_success": "They overpay you and refuse to take it back.",
-            "success": "A handsome package. You skip to the car park.",
+            "success": "A very good payment. You skip to the car park.",
             "mild_success": "A fair sum and a decent cake.",
             "mild_failure": "A modest cheque and a card signed by people you don't know.",
             "failure": "You leave with less than you hoped.",
@@ -109,10 +110,10 @@ EVENT = {
         {
             "label": "Tell them what you really think",
             "description": "All of it.",
-            "critical_success": "The consultant is made redundant instead. You get a rise and the biscuit.",
+            "critical_success": "The adviser loses her job instead. You get a rise and the biscuit.",
             "success": "Your honesty is so refreshing they give you a rise.",
             "mild_success": "They're too startled to do anything but keep you.",
-            "mild_failure": "You keep the job, but your pay is 'under review', downwards.",
+            "mild_failure": "You keep the job, but your pay is 'being looked at', and it goes down.",
             "failure": "They listen, take notes and take a slice of your pay.",
             "critical_failure": "You're removed by a man called Clive. Your job stays behind.",
             "effects": {

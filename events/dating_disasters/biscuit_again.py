@@ -39,7 +39,7 @@ EVENT = {
             "description": "It was always going to end like this.",
             "critical_success": "Your date says they borrowed the coat, the confidence and the job they told you about. You start dating as yourselves.",
             "success": "Your date laughs and says they're allergic anyway. You start dating.",
-            "mild_success": "They're a bit hurt, then curious about what else you've made up. You start dating, on probation.",
+            "mild_success": "They're a bit hurt, then curious about what else you've made up. You start dating, but they'll be watching you.",
             "mild_failure": "They ask if anything about you was true. You pause too long.",
             "failure": "They say it's Biscuit they wanted to see.",
             "critical_failure": "They say they can't trust a person who'd fake a spaniel, and tell the whole park.",

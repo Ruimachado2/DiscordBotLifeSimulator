@@ -13,7 +13,7 @@ EVENT = {
             "description": "You'll be a model prisoner.",
             "critical_success": "She studies your handshake and makes a note: FIRM. You get the room with the sea view.",
             "success": "She nods. You're shown to a clean bunk and given your own spoon.",
-            "mild_success": "She nods, after a pause you could park a van in.",
+            "mild_success": "She nods, after a very long pause.",
             "mild_failure": "Your hand's a bit damp. She wipes hers, slowly.",
             "failure": "You call her 'miss'. It has been a long time since anyone did that.",
             "critical_failure": "You bow. Nobody knows why, least of all you. It goes on your file.",

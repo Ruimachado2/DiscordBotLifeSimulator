@@ -27,7 +27,7 @@ EVENT = {
         },
         {
             "label": "Ask to carry the basket with them",
-            "description": "Sign up and do the rounds. This is joining.",
+            "description": "Join them and go from door to door. This means joining.",
             "conditions": {"flags": ["-llama_follower"]},
             "critical_success": "The whole street hands you worries as if you were born to it. You're a follower now, and a natural.",
             "success": "You do the rounds together and they're lovely company. You've joined the flock.",
@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Say a friendly no",
             "description": "Smile back, harder.",
-            "critical_success": "You out-smile them. They bow and retreat in awe.",
+            "critical_success": "You smile even harder than them. They bow and walk away, amazed.",
             "success": "A warm no, warmly received.",
             "mild_success": "They accept it, and try once more from the gate.",
             "mild_failure": "They agree it's a no for today and put you down for tomorrow.",
@@ -78,11 +78,11 @@ EVENT = {
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "critical_success": "They're so honoured to call on a member that they take away every worry you have.",
-            "success": "They bow, take one small worry as a courtesy and go on their way.",
+            "success": "They bow, take one small worry to be polite and go on their way.",
             "mild_success": "They believe you after a good look at the back of it.",
             "mild_failure": "They ask you to take a turn with the basket.",
             "failure": "You've shown them a plain postcard from your aunt. They read it.",
-            "critical_failure": "You flourish it. Flourishing is noted, and they stay to discuss it.",
+            "critical_failure": "You wave it about proudly. Waving is noticed, and they stay to discuss it.",
         },
     ],
 }

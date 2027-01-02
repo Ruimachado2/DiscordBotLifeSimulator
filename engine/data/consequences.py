@@ -22,21 +22,12 @@ CONSEQUENCE_MAX_FACTOR = 6.0
 QUIET_DAYS_TO_GUARANTEE_CONSEQUENCE = 6
 DAYS_TO_REPEAT_CONSEQUENCE = 30
 
-# On the poll, under an option: it changes something however it goes, or
-# some result of it can come back later.
-STICKS_HINT = "Counts for something however it goes"
-MAY_MATTER_HINT = "Could come back later"
-
 # How to say who picked an option, before its label.
 PICKED_BY = {
     "channel": "the channel chose",
     "fate": "fate chose",
     "chance": "nobody had a say, and it was",
 }
-
-# The hints on a result that matters later. They never say how.
-BOOKED_HINT = "This isn't over. Something will come of it."
-REMEMBERED_HINT = "This will be remembered."
 
 # Big changes in a life, for the turning points: what to say, by the
 # character's field and its new value.

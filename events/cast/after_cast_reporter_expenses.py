@@ -17,8 +17,8 @@ EVENT = {
         "in_days": [2, 8],
     },
     "conditions": {"cast": {"reporter": "met"}, "flags": ["elected_councillor"]},
-    "title": "Sundry Ducks",
-    "description": "You tried to tempt Gary with a better story and it didn't work. This morning's front page reads **'COUNCILLOR AND THE SUNDRY DUCKS'**, over a picture of you looking shifty near a pond.",
+    "title": "All Those Ducks",
+    "description": "You offered Gary a better story and it didn't work. This morning's front page says **'COUNCILLOR AND ALL THOSE DUCKS'**, over a picture of you looking guilty near a pond.",
     "options": [
         {
             "label": "Produce the ducks",
@@ -43,8 +43,8 @@ EVENT = {
             "success": "Repaid. There's nothing left to print.",
             "mild_success": "Repaid, though they print the cheque.",
             "mild_failure": "You pay back the wrong amount.",
-            "failure": "Paying up is reported as 'ROYAL HUSH MONEY'.",
-            "critical_failure": "Your payment bounces on the front page.",
+            "failure": "You pay it back, and the paper calls it 'ROYAL MONEY TO KEEP PEOPLE QUIET'.",
+            "critical_failure": "There's no money for your payment, and that's on the front page.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "money_lost": {
@@ -58,10 +58,10 @@ EVENT = {
         },
         {
             "label": "Wear a disguise",
-            "description": "Lie low until it's chip paper.",
+            "description": "Hide until people forget the story.",
             "critical_success": "You go about as a visiting duck inspector so well that you're offered a fee for an inspection.",
             "success": "Nobody knows you, and by Friday nobody cares.",
-            "mild_success": "Only the postie sees through it.",
+            "mild_success": "Only the postie recognises you.",
             "mild_failure": "Your false beard is in the next edition.",
             "failure": "The geese take your disguise as an insult.",
             "critical_failure": "You're photographed dressed as a duck.",

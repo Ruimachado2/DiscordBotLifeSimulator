@@ -10,7 +10,7 @@
 EVENT = {
     "id": "battle_declaration",
     "title": "A Declaration, Laminated",
-    "description": "By morning there's a notice cable-tied to your gatepost. It's laminated.\n\n'WHEREAS the occupant has tried the patience of this street,' it begins, and it goes on for two sides. At the bottom: 'A state of hostility now exists. Bin days will be observed as normal.' It's signed by Mr Pemberton, Chairman of the Residents' Emergency Committee, a body that didn't exist at teatime yesterday.",
+    "description": "By morning there's a notice tied to your gatepost. It's laminated.\n\n'WHEREAS the occupant has tried the patience of this street,' it begins, and it goes on for two sides. At the bottom: 'A state of hostility now exists. Bin days will be observed as normal.' It's signed by Mr Pemberton, Chairman of the Residents' Emergency Committee, a group that didn't exist at teatime yesterday.",
     "faction": "neighbours",
     "stages": [
         "young_adult",
@@ -70,7 +70,7 @@ EVENT = {
             "critical_success": "It comes apart like wet bread and the halves blow neatly back to his side. Even he looks shaken.",
             "success": "You rip it clean down the middle. Somebody gasps behind a curtain.",
             "mild_success": "You snip it in two with the kitchen scissors. It gets the message across.",
-            "mild_failure": "You fold it in half with great menace. It springs open again.",
+            "mild_failure": "You fold it in half in a very scary way. It springs open again.",
             "failure": "You can't tear laminate. You try teeth.",
             "critical_failure_effects": {"health": -20},
             "critical_failure": "It's laminated. You pull until something in your shoulder goes. The street counts to sixty.",
@@ -87,12 +87,13 @@ EVENT = {
             },
         },
         {
-            "label": "Read every clause for a loophole",
+            "label": "Look for a gap in the rules",
+            "key": "read_every_clause_for_a_loophole",
             "description": "There's always one.",
             "critical_success": "His committee needs three members to be legal and he's counted himself twice. You keep that to yourself, and grin all day.",
             "success": "You find that he's forgotten to ban quite a lot of things. You make a list.",
             "mild_success": "Clause seven forbids raids before breakfast. It's still war, but you can lie in.",
-            "mild_failure": "You find a loophole, but it only covers caravans.",
+            "mild_failure": "You find a gap in the rules, but it only covers caravans.",
             "failure": "Twelve hours in, you can see two of every clause. War it is.",
             "critical_failure": "You find a clause that says reading it means you agree. You've agreed to all of it, including the bin days.",
             "checks": {
@@ -109,7 +110,7 @@ EVENT = {
         {
             "label": "Ask what you're supposed to have done",
             "description": "It does seem a fair question.",
-            "critical_success": "He's so thrown that he offers you a chair. It's still war, but it's a polite one.",
+            "critical_success": "He's so surprised that he offers you a chair. It's still war, but it's a polite one.",
             "success": "He explains, you explain, and you both agree to be enemies in a calm and tidy way.",
             "mild_success": "He names one thing. You remember it. You still don't think it's worth a war, but there we are.",
             "mild_failure": "He says it's in the appendix. There's no appendix yet. He's working on it.",

@@ -16,7 +16,7 @@ EVENT = {
             "description": "He did ask nicely. Once.",
             "critical_failure": "You miss him and hit your mum's handbag. It's hopping.",
             "failure": "He comes back with everything but the tongue.",
-            "mild_failure": "He gets only green feet and is livid.",
+            "mild_failure": "He gets only green feet and is very angry.",
             "mild_success": "A short, damp afternoon. He's satisfied.",
             "success": "He has the best day of his life and owes you for ever.",
             "critical_success": "He returns with a frog medal and never tells a soul anything again.",

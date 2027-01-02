@@ -33,7 +33,7 @@ EVENT = {
             "critical_success": "The bus is named after you and toots whenever it passes. It passes often.",
             "success": "The scouts are thrilled, and the whole street waves as it goes by.",
             "mild_success": "It's second hand and smells of ferret, but they love it.",
-            "mild_failure": "The bus stalls outside your house every week. Still, it's the thought.",
+            "mild_failure": "The bus stalls outside your house every week. Still, they meant well.",
             "failure": "They park it across your drive. They're very grateful about it.",
             "critical_failure": "The brakes were extra. It ends up in the duck pond, on the evening news.",
             "checks": {"social": 1},

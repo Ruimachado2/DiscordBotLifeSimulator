@@ -64,7 +64,7 @@ EVENT = {
             "critical_success": "The optician has a sale and you leave with three pairs and a free case. You never lose one again.",
             "success": "A fine new pair, and a neat lanyard to keep them safe.",
             "mild_success": "A nice new pair, though a bit pricey.",
-            "mild_failure": "The new pair is a slightly wrong prescription. Everything is a little tilted.",
+            "mild_failure": "The new glasses are slightly wrong for your eyes. Everything looks a little tilted.",
             "failure": "You buy the new pair, go home, and find the old pair on your head.",
             "critical_failure": "You buy the new pair and lose them on the walk home.",
             "checks": {"money": 1},

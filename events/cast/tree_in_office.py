@@ -7,9 +7,9 @@
 
 EVENT = {
     "id": "cast_tree_surgery",
-    "title": "Constituency Surgery",
+    "title": "The Tree Holds Office Hours",
     "stages": ["adult"],
-    "description": "Ever since the election, people have been queueing in your garden to tell {tree} about potholes. It did not strictly win anything. Nobody has had the heart to mention this to the queue, or to the tree.\n\n{tree} would like a word with its campaign manager.",
+    "description": "Ever since the election, people have been queueing in your garden to tell {tree} about holes in the road. It didn't really win anything. Nobody has had the heart to tell the people in the queue, or the tree.\n\n{tree} would like a word with its campaign manager.",
     "once": True,
     "conditions": {"cast": {"tree": {"min": 1}}},
     "after": {
@@ -21,8 +21,8 @@ EVENT = {
     "options": [
         {
             "label": "Manage the queue",
-            "description": "Tickets, like a deli counter.",
-            "critical_success": "Every pothole is logged and, astonishingly, the council fixes three. {tree} is carried round the garden in spirit.",
+            "description": "Give out tickets, like at a shop counter.",
+            "critical_success": "Every pothole is written down and, amazingly, the council fixes three. The whole garden cheers {tree}.",
             "success": "The queue moves. {tree} listens beautifully and promises nothing, like a professional.",
             "mild_success": "Most people leave happy. One leaves with a conker.",
             "mild_failure": "You run out of tickets and start using leaves. {tree} takes offence.",

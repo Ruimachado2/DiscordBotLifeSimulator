@@ -12,11 +12,7 @@ EVENT = {
     "weight": 0.5,
     "title": "The Lottery Ticket",
     "description": (
-        "The corner shop has a new sign: 'TONIGHT'S JACKPOT: STUPIDLY "
-        "LARGE'. The shopkeeper winks at you. A stranger outside is "
-        "muttering lucky numbers at a pigeon.\n\n"
-        "On the pavement, right by your foot, lies a crumpled ticket "
-        "nobody seems to own."
+        "The corner shop has a new sign: 'TONIGHT'S JACKPOT: STUPIDLY LARGE'. The shopkeeper winks at you. A stranger outside is quietly saying lucky numbers to a pigeon.\n\nOn the pavement, right by your foot, lies a crumpled ticket that nobody seems to own."
     ),
     "options": [
         {
@@ -28,7 +24,7 @@ EVENT = {
                     "failure": "Not a single number. Gary says this proves the marrow is the only sensible investment.",
                 }
             ],
-            "description": "Somebody has to win. Statistically, not you.",
+            "description": "Somebody has to win. The numbers say it will not be you.",
             "critical_success": (
                 "Every number matches. Every single one. You scream so loudly "
                 "the shopkeeper drops a tray of scotch eggs. The JACKPOT is "
@@ -40,8 +36,7 @@ EVENT = {
                 "laugh."
             ),
             "mild_success": (
-                "Three numbers. You win a small prize and a free ticket, "
-                "which you frame. Half a thrill, but a thrill."
+                "Three numbers. You win a small prize and a free ticket, which you frame. Not very exciting, but a bit exciting."
             ),
             "mild_failure": (
                 "Two numbers, one of which you swear was nearly a third. "
@@ -99,7 +94,7 @@ EVENT = {
         },
         {
             "label": "Hand the found ticket to the stranger",
-            "description": "Good karma is a sort of currency.",
+            "description": "Doing good things brings good luck.",
             "critical_success": (
                 "The stranger checks the ticket and it's a JACKPOT winner. "
                 "They burst into tears, hug you, the pigeon and the "
@@ -110,8 +105,7 @@ EVENT = {
                 "everyone in the queue you're a saint. You feel wonderful."
             ),
             "mild_success": (
-                "The stranger thanks you, then asks for your lucky numbers "
-                "too. Half a warm glow, half a strange conversation."
+                "The stranger thanks you, then asks for your lucky numbers too. You feel a bit warm inside and a bit confused."
             ),
             "mild_failure": (
                 "The stranger stares at the ticket, then at you, and "
@@ -142,25 +136,21 @@ EVENT = {
             ],
             "description": "The only guaranteed win is not playing.",
             "critical_success": (
-                "Smug about not gambling, you put your hands in your coat "
-                "pocket and find a winning ticket you bought two years ago. "
-                "It's still valid. The universe rewards restraint."
+                "You feel very pleased that you don't gamble. Then you put your hand in your coat pocket and find a winning ticket you bought two years ago. It still works. Being careful pays."
             ),
             "success": (
                 "You walk past the shop with a calm, wise expression. Your "
                 "money stays exactly where it is, and so does your peace."
             ),
             "mild_success": (
-                "You keep your money, though you do check the results that "
-                "night. Just to be sure. You feel half wise."
+                "You keep your money, though you do check the results that night. Just to be sure. You feel fairly wise."
             ),
             "mild_failure": (
                 "You spend the evening wondering 'what if'. You know what "
                 "if: nothing. But still, what if."
             ),
             "failure": (
-                "Your neighbour wins a modest prize and won't stop talking "
-                "about it over the fence. You smile through gritted teeth."
+                "Your neighbour wins a small prize and won't stop talking about it over the fence. You force yourself to smile."
             ),
             "critical_failure": (
                 "Your usual numbers come up. The numbers you always play. "

@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "Most leave happy, one leaves with your mug.",
             "mild_failure": "You run out of napkins and draw on the wallpaper.",
             "failure": "They all want milk in different centuries.",
-            "critical_failure": "They decide your hall is a forum and hold elections in it.",
+            "critical_failure": "They decide your hall is a town square and hold elections in it.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"social": 1},
@@ -44,7 +44,7 @@ EVENT = {
         },
         {
             "label": "Draw one very good map",
-            "description": "Teach a driver to fish.",
+            "description": "Teach them to find the way.",
             "critical_success": "Your map is copied onto wax tablets for the whole empire. A mosaic of you arrives.",
             "success": "One map, neatly drawn, and they file off behind the leader.",
             "mild_success": "They follow it, apart from the roundabout.",
@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "They go, then come back for directions to next door.",
             "mild_failure": "You feel a bit mean as they shuffle off in sandals.",
             "failure": "The neighbours send them straight back with a note.",
-            "critical_failure": "Your neighbours see the lot of them leave your house and draw conclusions.",
+            "critical_failure": "Your neighbours see them all leave your house and guess the wrong thing.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "standing": {

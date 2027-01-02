@@ -21,8 +21,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["ran_a_10k"]},
-                    "success": "The laps are nothing after a 10K. The swan looks at you, then at its clipboard, and hisses a new, longer lap into existence.",
-                    "mild_success": "You coast through the running and come unstuck at the press-ups. The swan notes it down.",
+                    "success": "The laps are easy after a 10K. The swan looks at you, then at its clipboard, and hisses a new, longer lap.",
+                    "mild_success": "You find the running easy and then fail at the press-ups. The swan notes it down.",
                     "failure": "You pace it like a 10K. The swan does not do pacing. It stands on your back and hisses the count over you.",
                 }
             ],
@@ -32,7 +32,7 @@ EVENT = {
             "mild_success": "You get through most of it, and only get hissed at for 'lazy knees' twice.",
             "mild_failure": "You stop for a breather and the swan stares at you until you start again, crying slightly.",
             "failure": "You collapse on the third lap. The swan stands on your back and hisses the count over you.",
-            "critical_failure": "The swan decides you're a deserter and chases you round the park for an hour. Best cardio you've ever done. Worst morning of your life.",
+            "critical_failure": "The swan decides you're trying to run away from the army and chases you round the park for an hour. Best exercise you've ever done. Worst morning of your life.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+L", "stress": "+XS"},
             "failure_effects": {"health": -20},
@@ -84,9 +84,9 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["wanted_geese"]},
-                    "success": "You get to the gate before the geese recognise you. Just.",
+                    "success": "You get to the gate just before the geese recognise you.",
                     "mild_success": "The swan makes a note of your description. You know who it's for.",
-                    "failure": "The swan doesn't even need to honk for backup. The geese were already looking for you.",
+                    "failure": "The swan doesn't even need to honk for help. The geese were already looking for you.",
                 }
             ],
             "description": "You don't take orders from birds.",

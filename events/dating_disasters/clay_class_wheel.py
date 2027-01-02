@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Make one pot together",
             "description": "Four hands.",
-            "critical_success": "The pot comes out perfect, and you agree it needs joint custody. You've been a couple ever since firing day.",
+            "critical_success": "The pot comes out perfect, and you both want to keep it. You've been a couple ever since the day it was baked.",
             "success": "It's a lopsided jug and you both adore it. You're seeing each other on non-pottery nights too.",
             "mild_success": "It's more of an ashtray, but you go for chips to celebrate, and the chips become a regular thing.",
             "mild_failure": "The pot collapses and so does the conversation.",
@@ -36,8 +36,8 @@ EVENT = {
             "label": "Show off on the wheel",
             "description": "You watched a video.",
             "critical_success": "You throw a vase so fine that the tutor applauds. Your partner at the wheel asks you to dinner and never really leaves.",
-            "success": "A very respectable bowl appears. They're impressed, and you start stepping out together.",
-            "mild_success": "Your mug has no handle and two rims, and they find you charming enough to start seeing.",
+            "success": "A very respectable bowl appears. They're impressed, and you start seeing each other.",
+            "mild_success": "Your mug has no handle and two rims, and they find you charming enough to start seeing you.",
             "mild_failure": "The wheel goes too fast and the clay goes everywhere except up.",
             "failure": "You make something that the whole class agrees not to mention.",
             "critical_failure": "Your pot reaches the ceiling light and stays there.",
@@ -80,7 +80,7 @@ EVENT = {
             "mild_success": "You learn most of them, and that 'oatmeal' is brown.",
             "mild_failure": "The labels were already wrong and now they're wronger.",
             "failure": "You drop a tub of green. It will be on your shoes for ever.",
-            "critical_failure": "The whole shelf comes down. The class gets a new shelf rota with your name at the top.",
+            "critical_failure": "The whole shelf comes down. The class makes a new list of who looks after the shelf, with your name at the top.",
             "effects": {
                 "intelligence": "+S",
             },

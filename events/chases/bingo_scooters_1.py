@@ -11,10 +11,7 @@ EVENT = {
     "id": "chase_bingo_scooters_1",
     "title": "Forty Mobility Scooters",
     "description": (
-        "CHASE. They've been after you since last night. Forty pensioners on mobility "
-        "scooters, top speed four miles an hour, in a tight wedge formation. They are "
-        "relentless. They have flasks of tea. They do not need to sleep.\n\n"
-        "Doris is at the front, and she's blowing a whistle."
+        "CHASE. They've been after you since last night. Forty old people on mobility scooters, going four miles an hour at most, in a tight group shaped like an arrow. They never give up. They have flasks of tea. They do not need to sleep.\n\nDoris is at the front, and she's blowing a whistle."
     ),
     "followup_only": True,
     "no_tokens": True,
@@ -24,15 +21,15 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_a_chase"]},
-                    "success": "This isn't your first chase. You pace yourself like an old hand and their batteries give out before your legs do. You're free.",
-                    "failure": "You've done this before and you got cocky. They cut you off at the zebra crossing. You escape through a garden, scratched.",
+                    "success": "This isn't your first chase. You don't tire yourself out, and their batteries run out before your legs do. You're free.",
+                    "failure": "You've done this before and you got too sure of yourself. They block you at the zebra crossing. You escape through a garden, scratched.",
                 }
             ],
             "description": "Four miles an hour. You can do five, surely.",
             "critical_success": "You jog off, then run, then catch a bus. The scooters are left far behind. Doris shakes her fist at the bus. You're free.",
             "success": "You run until the whistle fades. Their batteries give out before your legs do. You're free.",
             "mild_success": "It takes all morning, but they need to charge their scooters. You slip away.",
-            "mild_failure": "You get a stitch. Doris gains. You keep going, but they're still on your tail.",
+            "mild_failure": "You get a pain in your side. Doris gets closer. You keep going, but they're still behind you.",
             "failure": "They cut you off at the zebra crossing. You escape through a garden, scratched, and they follow.",
             "critical_failure": "A scooter runs over your foot. You hobble away and they follow at a steady four miles an hour.",
             "checks": {"fitness": 1},
@@ -57,10 +54,10 @@ EVENT = {
         {
             "label": "Settle up with Doris",
             "key": "hand_back_the_money",
-            "description": "Whatever she says you owe for the jar. And the tea.",
+            "description": "Pay whatever she says you owe for the jar. And the tea.",
             "critical_success": "You pay for the lot, jar included, and they're so touched they invite you to bingo next week. The chase is over and you have forty new grandparents.",
             "success": "You pay every penny she asks, plus interest. Doris accepts with a sniff. It's over.",
-            "mild_success": "They take your money and give you a stern talking-to. It's over.",
+            "mild_success": "They take your money and tell you off. It's over.",
             "mild_failure": "They take your money and your scarf. It's over, but you're cold.",
             "failure": "They take your money and run you over anyway, gently. It's over.",
             "critical_failure": "They take your money and tell the whole town. It's over, but the town isn't.",

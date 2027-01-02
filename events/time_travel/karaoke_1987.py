@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "win",
         "in_days": [4, 12],
     },
-    "description": "The local paper has a feature: 'WHO WAS THE MYSTERY SINGER OF 1987?' A retired barman remembers a stranger who did a song years before it was written, drank up, went to the loo and never came out. There's an artist's impression. It's your face, with shoulder pads.",
+    "description": "The local paper has a feature: 'WHO WAS THE MYSTERY SINGER OF 1987?' A retired barman remembers a stranger who did a song years before it was written, finished their drink, went to the loo and never came out. There's a drawing. It's your face, with shoulder pads.",
     "options": [
         {
             "label": "Own up and sing it again",
@@ -45,7 +45,7 @@ EVENT = {
             "success": "The paper pays a nice little fee for 'singer's child tells all'. You don't correct them.",
             "mild_success": "They pay a small fee and get your name wrong.",
             "mild_failure": "The reporter asks your date of birth, does some sums and leaves without paying.",
-            "failure": "They run it as 'local oddball claims to be old'. No fee.",
+            "failure": "They run it as 'strange local claims to be old'. No fee.",
             "critical_failure": "They want the shoulder pads back as evidence. You haven't got them, and they bill you for the photographer.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},

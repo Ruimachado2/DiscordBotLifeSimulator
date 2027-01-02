@@ -3,7 +3,7 @@
 EVENT = {
     "id": "wolf_sports_day",
     "title": "The Sports Day",
-    "description": "You've been asked to make up the numbers at the village sports day. Someone has just thrown a ball, and every hair on your arms has noticed.",
+    "description": "You've been asked to help fill the teams at the village sports day. Someone has just thrown a ball, and every hair on your arms has noticed.",
     "forms": ["werewolf"],
     "weight": 3,
     "conditions": {},
@@ -16,7 +16,7 @@ EVENT = {
             "mild_failure": "You stop halfway for a scratch.",
             "mild_success": "A respectable finish.",
             "success": "You win without once fetching anything.",
-            "critical_success": "A village record. They put it down to clean living.",
+            "critical_success": "A village record. They put it down to healthy living.",
             "difficulty": "hard",
             "checks": {
                 "stress": -1,

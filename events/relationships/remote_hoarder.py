@@ -47,7 +47,7 @@ EVENT = {
         },
         {
             "label": "Walk up and change the channel by hand",
-            "description": "Like it is 1982.",
+            "description": "Like in the old days, in 1982.",
             "critical_success": "You and {partner} spend the evening taking turns to walk to the telly and back. It becomes a game and the fitness is a bonus.",
             "success": "{partner} is so impressed by your commitment that they give back the remote on the spot. You feel oddly powerful.",
             "mild_success": "You flick through all five channels. {partner} says nothing, but the remote soon turns up on the sofa.",

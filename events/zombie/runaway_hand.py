@@ -11,10 +11,7 @@ EVENT = {
     "forms": ["zombie"],
     "title": "The Runaway Hand",
     "description": (
-        "You wake up to find one of your hands has come off in the night. "
-        "That's fine. It happens.\n\n"
-        "What's less fine is that it's scuttling across the kitchen on "
-        "its fingers, with your bus pass, towards the cat flap."
+        "You wake up to find one of your hands has come off in the night. That's fine. It happens.\n\nWhat's less fine is that it's running across the kitchen on its fingers, with your bus pass, towards the cat flap."
     ),
     "options": [
         {
@@ -27,12 +24,12 @@ EVENT = {
                 },
             ],
             "description": "It's got your bus pass. This is war.",
-            "critical_success": "You catch the hand at the bus stop, give it a firm talking-to and sew it back on. It's never been better behaved.",
+            "critical_success": "You catch the hand at the bus stop, tell it off firmly and sew it back on. It's never been better behaved.",
             "success": "You catch it by the postbox and take it home in your pocket.",
             "mild_success": "You catch it, but it's already spent your bus pass on a trip to the seaside and back.",
             "mild_failure": "It gets on a bus. You chase the bus. You lose. The hand waves out of the window.",
             "failure": "You trip over the kerb chasing it and lose a foot too. Now they're both off together.",
-            "critical_failure": "You chase it across the dual carriageway. It makes it. Most of you doesn't.",
+            "critical_failure": "You chase it across the busy main road. It makes it. Most of you doesn't.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "health": "+M"},
@@ -46,7 +43,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "zombie_hand_postcard"}]},
                     "success": "You know this hand's taste in biscuits by now. It comes back, you grab it, and it sulks for an hour.",
-                    "failure": "It has been on holiday and come back with standards. It takes the whole packet and goes under the floorboards.",
+                    "failure": "It has been on holiday and come back fussier. It takes the whole packet and goes under the floorboards.",
                 }
             ],
             "description": "Everyone loves a custard cream.",
@@ -109,7 +106,7 @@ EVENT = {
             "mild_success": "{hench} gets it back, then asks for danger money.",
             "mild_failure": "{hench} comes back with the wrong hand. It's very nice, but it isn't yours.",
             "failure": "{hench} gets on the bus after it and isn't seen until teatime.",
-            "critical_failure": "{hench} and the hand hit it off and go to the pub on your bus pass.",
+            "critical_failure": "{hench} and the hand become great friends and go to the pub on your bus pass.",
             "conditions": {"flags": ["has_henchperson"]},
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},

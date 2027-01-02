@@ -6,7 +6,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Metal Detector",
-    "description": "A man at the club is giving up detecting on account of his knees, and lends you his machine. He says the beach has 'never been properly done'.",
+    "description": "A man at the club is giving up metal detecting because of his knees, and lends you his machine. He says the beach has 'never been properly done'.",
     "options": [
         {
             "label": "Sweep the whole beach",
@@ -46,7 +46,7 @@ EVENT = {
             "label": "Find your neighbour's lost ring",
             "description": "They've asked everyone.",
             "critical_success": "You find it in five minutes, and they insist on a reward and a cake.",
-            "success": "There it is under the rhubarb. You're the toast of the street.",
+            "success": "There it is under the rhubarb. The whole street thinks you're wonderful.",
             "mild_success": "You find an older ring, which raises questions, but they're pleased you tried.",
             "mild_failure": "You find only the rhubarb's label.",
             "failure": "You dig up most of the rhubarb.",
@@ -103,9 +103,9 @@ EVENT = {
         },
         {
             "label": "Give it back",
-            "description": "Knees are catching.",
+            "description": "Bad knees might spread.",
             "critical_success": "He's so touched you tried that he gives you his jar of old coins anyway.",
-            "success": "He takes it back with a nod and buys you a half.",
+            "success": "He takes it back with a nod and buys you a small beer.",
             "mild_success": "He talks about finds for two hours, pleasantly enough.",
             "mild_failure": "He talks about his knees for three.",
             "failure": "He insists you broke it.",

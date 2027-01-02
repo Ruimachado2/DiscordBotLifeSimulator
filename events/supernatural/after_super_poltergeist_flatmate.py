@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"living": "shared"},
     "title": "A Letter in Spidery Writing",
-    "description": "**Your gift of milk** still rankles with the poltergeist. A letter has arrived in spidery writing: 'I HAVE BEEN INSULTED SINCE TUESDAY. YOU MAY APOLOGISE IN THE FORM OF PUDDING.'",
+    "description": "The poltergeist is still upset about **your gift of milk**. A letter has arrived in spidery writing: 'I HAVE BEEN INSULTED SINCE TUESDAY. YOU MAY APOLOGISE IN THE FORM OF PUDDING.'",
     "options": [
         {
             "label": "Make it a pudding",
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Write back firmly",
             "description": "You will not be bullied by the deceased.",
-            "critical_success": "It's so impressed by your penmanship that it asks to be pen friends.",
+            "critical_success": "It's so impressed by your handwriting that it asks to be pen friends.",
             "success": "It replies with one word: 'FAIR.'",
             "mild_success": "It corrects your spelling and lets the matter drop.",
             "mild_failure": "It replies at length. Very great length.",
@@ -58,10 +58,10 @@ EVENT = {
             "description": "It's dead. It can wait.",
             "critical_success": "It gets bored and takes up knitting. A scarf arrives by way of peace.",
             "success": "Nothing more is heard. You walk about unhaunted.",
-            "mild_success": "A tap drips at you, reproachfully.",
+            "mild_success": "A tap drips at you, as if telling you off.",
             "mild_failure": "Your tea goes cold the moment you pour it.",
             "failure": "Every light in the house flickers out the word 'RUDE'.",
-            "critical_failure": "It shakes the plates off the shelves, one by one, until you eat a pudding in surrender.",
+            "critical_failure": "It shakes the plates off the shelves, one by one, until you give up and eat a pudding.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-S"},

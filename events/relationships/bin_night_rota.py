@@ -19,7 +19,7 @@ EVENT = {
             "success": "The bins go out and nobody argues. {partner} says it is the nicest thing you've done all week, and means it.",
             "mild_success": "You drag the bins out and spill a little. {partner} says nothing about the trail of rubbish, which is the kindest thing of all.",
             "mild_failure": "You take out the wrong bins and the recycling goes in with the rubbish. {partner} puts a hand over their eyes.",
-            "failure": "You put the bins out on the wrong day, a week early, and a fox has a party. {partner} cleans up and says nothing, with force.",
+            "failure": "You put the bins out on the wrong day, a week early, and a fox has a party. {partner} cleans up without a word, and makes sure you notice.",
             "critical_failure": "You take out the bins and lock yourself out. It's raining. {partner} watches you from the window for a full minute before opening it.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S", "social": "+S"},
@@ -29,15 +29,15 @@ EVENT = {
             "label": "Race to the bins",
             "description": "First to the kerb wins. Loser makes tea.",
             "critical_success": "You and {partner} sprint down the path, laughing like children. You tie, shake hands and make tea together at midnight.",
-            "success": "You win by a nose and {partner} makes a great show of being a bad loser. The tea is excellent.",
-            "mild_success": "You lose by a whisker. {partner} makes you tea in a clear, victorious silence.",
+            "success": "You only just win and {partner} makes a great show of being a bad loser. The tea is excellent.",
+            "mild_success": "You only just lose. {partner} makes you tea in a proud, winning silence.",
             "mild_failure": "Someone trips on the doormat and the bin bag bursts. You both lose, and the tea goes cold.",
             "failure": "You collide on the path and the bags go everywhere. Your neighbour watches with a bowl of cereal.",
-            "critical_failure": "You both slip on a banana skin from the burst bag and wrap the bin in a heap. The lorry drives past and waves.",
+            "critical_failure": "You both slip on a banana skin from the burst bag and end up in a heap around the bin. The lorry drives past and the driver waves.",
             "text_variants": [
                 {
                     "conditions": {"cast": {"neighbour": "met"}},
-                    "success": "You win by a nose. {neighbour}, who has been timing these, announces a new street record.",
+                    "success": "You only just win. {neighbour}, who has been timing these, announces a new street record.",
                     "mild_failure": "You collide on the path and {neighbour} awards the round to {partner}.",
                     "failure": "The bags go everywhere. {neighbour} identifies several items aloud.",
                 }

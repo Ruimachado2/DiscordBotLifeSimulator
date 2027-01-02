@@ -3,7 +3,7 @@
 EVENT = {
     "id": "celeb_posthumous_sales",
     "title": "Better Than Ever",
-    "description": "The label rings, thrilled. Since you were officially declared dead your records have never sold so well. They'd be grateful if you didn't spoil it.",
+    "description": "Your record company rings, very happy. Since you were officially declared dead, your records have been selling better than ever. They'd be grateful if you didn't spoil it.",
     "weight": 3,
     "conditions": {
         "flags": ["signed_rockstar"],
@@ -20,13 +20,13 @@ EVENT = {
     "options": [
         {
             "label": "Stay quietly dead",
-            "description": "Take the royalties.",
+            "description": "Take the music money.",
             "critical_failure": "You're spotted buying milk and the label sues.",
             "failure": "A fan recognises your walk.",
             "mild_failure": "A dull month in a hat.",
             "mild_success": "The cheques arrive.",
-            "success": "A very profitable silence.",
-            "critical_success": "You release a 'lost tape' and it outsells the lot.",
+            "success": "You stay silent and make a lot of money.",
+            "critical_success": "You release a 'lost recording' and it sells more than all the others.",
             "checks": {
                 "stress": -1,
             },

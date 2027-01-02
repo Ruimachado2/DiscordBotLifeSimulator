@@ -21,7 +21,7 @@ EVENT = {
             "label": "Go in and look",
             "description": "Take a torch.",
             "critical_success": "It's an old badger with a chest cold and a biscuit tin of lost coins, which he insists you have for asking after him.",
-            "success": "It's a hedgehog, snoring far above its weight. You sleep much better for knowing.",
+            "success": "It's a hedgehog, snoring very loudly for its size. You sleep much better for knowing.",
             "mild_success": "You hear it, but only see its slippers.",
             "mild_failure": "Something sneezes in your face.",
             "failure": "The door swings shut and you spend the afternoon under there.",

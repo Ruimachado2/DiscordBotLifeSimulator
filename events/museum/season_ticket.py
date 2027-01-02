@@ -8,7 +8,7 @@
 EVENT = {
     "id": "mus_season_ticket",
     "title": "The Season Ticket",
-    "description": "The very old pigeon you caught at the museum has turned up on your windowsill. It holds its season ticket in its beak. The ticket has run out, and it seems to think that's your doing.",
+    "description": "The very old pigeon you caught at the museum is on your windowsill. It holds its season ticket, the card that lets it into the museum all year, in its beak. The ticket has run out, and it seems to think that is your fault.",
     "after": {
         "event": "mus_night_watch",
         "option": "set_a_trap",
@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Renew it for the pigeon",
             "description": "It's only fair.",
-            "critical_success": "The curator is so touched she renews it free and gives you one to match.",
+            "critical_success": "The museum manager is so touched that she renews it for free and gives you one to match.",
             "success": "A new ticket. The pigeon bows, very stiffly.",
             "mild_success": "The pigeon accepts it, but complains about the photo.",
             "mild_failure": "The form wants the pigeon's postcode.",

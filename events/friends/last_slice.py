@@ -5,8 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Last Slice",
     "description": (
-        "There is one slice of pizza left. Four of you are staring at it. Nobody has spoken for a full minute.\n\n"
-        "It has gone cold. It has gone past cold. It has become a symbol."
+        "There is one slice of pizza left. Four of you are staring at it. Nobody has spoken for a full minute.\n\nIt has gone cold. It has gone past cold. It is now about much more than pizza."
     ),
     "options": [
         {
@@ -18,9 +17,9 @@ EVENT = {
                     "failure": "Three people say 'if you're sure' and you admit it's promised to a goose. That takes some explaining.",
                 }
             ],
-            "description": "Politeness is a power move.",
-            "critical_success": "Everybody insists you take it. You do, with grace, and the table applauds your humility.",
-            "success": "Your generosity sets off a chain of politeness so long that you all go home hungry, glowing with virtue.",
+            "description": "Being polite is a way to win.",
+            "critical_success": "Everybody insists you take it. You do, very politely, and the table claps for your modesty.",
+            "success": "Everyone is so polite for so long that you all go home hungry, feeling very good about yourselves.",
             "mild_success": "Someone takes it, thanks you warmly and later buys you chips.",
             "mild_failure": "You offer it, they accept at once, and you realise you were hoping they wouldn't.",
             "failure": "You offer it and three people say 'if you're sure' at the same time. You were not sure.",
@@ -48,7 +47,7 @@ EVENT = {
             "description": "Settle it like grown-ups.",
             "critical_success": "You win seven rounds in a row and the others demand a recount. It's the best game of rock, paper, scissors in history.",
             "success": "You win it fair and square. The slice is delicious, and warm with victory.",
-            "mild_success": "You win the first round but lose the second, and the third is declared void because someone sneezed.",
+            "mild_success": "You win the first round but lose the second, and the third does not count because someone sneezed.",
             "mild_failure": "You lose to a person who says 'paper' before every throw and then throws paper.",
             "failure": "Everyone throws scissors for six rounds. Somebody storms off with the pizza box.",
             "critical_failure": "You throw rock at a table of paper. The slice goes to someone who doesn't even like pizza.",
@@ -60,7 +59,7 @@ EVENT = {
             "label": "Cut it into four",
             "description": "Fairness. Mathematics. Crumbs.",
             "critical_success": "You cut four exact quarters with a butter knife and surgical calm. Someone cries, and not about the pizza.",
-            "success": "The slices are almost equal. A bit of pepperoni is traded and everyone leaves satisfied.",
+            "success": "The slices are almost equal. Someone swaps a bit of pepperoni and everyone leaves happy.",
             "mild_success": "The cuts are a little wonky. Somebody gets mostly crust and says it's fine in a voice that isn't.",
             "mild_failure": "One slice is bigger and there's a long discussion about whose it is. It takes longer than the pizza ever did.",
             "failure": "The slice collapses into a puddle of cheese. You all stare at it like a stain on the carpet.",
@@ -77,7 +76,7 @@ EVENT = {
             "mild_success": "You eat it. A few eyes narrow, but the pizza was cold anyway.",
             "mild_failure": "You eat it, but too slowly. Everyone watches every chew.",
             "failure": "You choke slightly, and the table pats your back in a way that feels a little like revenge.",
-            "critical_failure": "It turns out the slice was someone's dinner for tomorrow. They'd labelled it. In tiny writing.",
+            "critical_failure": "It turns out the slice was someone's dinner for tomorrow. They'd put their name on it. In tiny writing.",
             "checks": {"stress": -1},
             "failure_effects": {"social": "-M"},
             "effects": {"happiness": "+L", "social": "-S"},
@@ -87,9 +86,9 @@ EVENT = {
             "description": "A master baker does not fight over crusts.",
             "conditions": {"experiences": ["master_baker"]},
             "critical_success": "Twenty minutes later there is a whole pizza, better than the bought one. Your friends openly weep.",
-            "success": "Fresh pizza for all. The cold slice is retired with honours.",
+            "success": "Fresh pizza for all. The cold slice is no longer needed.",
             "mild_success": "The dough needs longer, but it's eaten with enthusiasm.",
-            "mild_failure": "By the time it's proved, everyone has gone home.",
+            "mild_failure": "By the time the dough is ready, everyone has gone home.",
             "failure": "You use icing sugar for flour. It is certainly a pizza.",
             "critical_failure": "The oven catches. The cold slice is the only thing saved.",
             "checks": {"intelligence": 1},

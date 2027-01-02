@@ -22,10 +22,11 @@ EVENT = {
         "senior",
     ],
     "title": "Portraits by the Reception Class",
-    "description": "The reception class saw you take the grown-ups' race very seriously and **come badly unstuck**. They have now painted it. Twenty-six pictures of your face are up in the school hall, and you're invited to the opening.\n\nSome of the paintings have captions.",
+    "description": "The reception class saw you take the grown-ups' race very seriously and **go badly wrong**. They have now painted it. Twenty-six pictures of your face are up in the school hall, and you're invited to the opening.\n\nSome of the paintings have captions.",
     "options": [
         {
-            "label": "Attend with good grace",
+            "label": "Go, and be nice about it",
+            "key": "attend_with_good_grace",
             "description": "Admire every single one.",
             "critical_success": "You praise each artist in turn. By the end they've made you a medal out of a jar lid, and you treasure it.",
             "success": "You laugh in all the right places. You're a school favourite now.",
@@ -38,7 +39,8 @@ EVENT = {
             "conduct": "kind",
         },
         {
-            "label": "Set the record straight",
+            "label": "Explain what really happened",
+            "key": "set_the_record_straight",
             "description": "Give a short talk on what happened.",
             "critical_success": "Your talk on getting back up again is so good that the headteacher has tears in her eyes.",
             "success": "The children accept your version, more or less.",
@@ -57,7 +59,7 @@ EVENT = {
             "success": "A good week's running. You feel much better about everything.",
             "mild_success": "You manage two laps and a long sit down.",
             "mild_failure": "The children come to watch, with clipboards.",
-            "failure": "Your shoelaces betray you, outside the school.",
+            "failure": "Your shoelaces come undone and trip you, outside the school.",
             "critical_failure": "You strain something doing lunges and there's a new painting by Friday.",
             "effects": {"fitness": "+M"},
             "failure_effects": {"health": "-S", "happiness": "-S"},

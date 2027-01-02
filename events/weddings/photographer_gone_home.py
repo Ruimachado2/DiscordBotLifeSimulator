@@ -53,11 +53,11 @@ EVENT = {
         },
         {
             "label": "Hand it to a child",
-            "description": "Delegate.",
+            "description": "Give someone else the job.",
             "critical_success": "The child is a genius. You take the credit and feel marvellous about it.",
             "success": "Charming, wonky and everyone adores them.",
             "mild_success": "Mostly knees, but happy knees.",
-            "mild_failure": "The child photographs a worm, extensively.",
+            "mild_failure": "The child takes lots and lots of photos of a worm.",
             "failure": "The child drops the camera in the punch.",
             "critical_failure": "The child sells the camera and you have to replace it.",
             "difficulty": "easy",

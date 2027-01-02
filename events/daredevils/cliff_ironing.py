@@ -9,17 +9,14 @@ EVENT = {
     "id": "dare_cliff_ironing",
     "title": "Extreme Ironing",
     "description": (
-        "{name} has discovered extreme ironing: pressing shirts in the most dangerous places "
-        "possible. The local club meets on a windy clifftop on Sundays. They have an ironing "
-        "board, a very long extension lead and a basket of crumpled shirts.\n\n"
-        "The club president hands you an iron. 'Creases are the enemy,' she says."
+        "{name}, you've discovered extreme ironing: pressing shirts in the most dangerous places possible. The local club meets on a windy clifftop on Sundays. They have an ironing board, a very long extension lead and a basket of crumpled shirts.\n\nThe club president hands you an iron. 'Creases are the enemy,' she says."
     ),
     "stages": ["young_adult", "adult"],
     "options": [
         {
             "label": "Iron a shirt dangling over the edge",
             "description": "For the photos. For the club. For the crisp collar.",
-            "critical_success": "A perfect collar, crisp in a force-eight gale. Your photo makes the club calendar.",
+            "critical_success": "A perfect collar, crisp in a very strong wind. Your photo makes the club calendar.",
             "success": "You iron a shirt over the drop, and it looks magnificent. The club cheers.",
             "mild_success": "A decent shirt, a little creased at the back. Respectable.",
             "mild_failure": "The wind takes the shirt, and the iron, and your hat.",
@@ -43,10 +40,10 @@ EVENT = {
                     },
                     "success": "It comes back to you from the Extreme Ironing Society: collar first, don't look down. The club cheers.",
                     "mild_success": "A bit rusty since the freshers' fair, but a respectable shirt.",
-                    "failure": "At the freshers' fair they made it look easy. You slide down a muddy slope with the board on top of you.",
+                    "failure": "At the student welcome fair they made it look easy. You slide down a muddy slope with the board on top of you.",
                 },
             ],
-            "deadly": "Pressed for time on a clifftop",
+            "deadly": "Ran out of time on the edge of a cliff",
         },
         {
             "label": "Iron while doing a handstand",
@@ -82,7 +79,7 @@ EVENT = {
             "success": "Everyone loves the tea. You're invited back next week.",
             "mild_success": "Decent tea. It's windy, so it's mostly lukewarm.",
             "mild_failure": "The wind blows the milk away.",
-            "failure": "You plug the kettle into the iron's lead and fuse everything.",
+            "failure": "You plug the kettle into the iron's lead and break all the electrics.",
             "critical_failure": "You spill the tea on the president's shirt basket. Every shirt needs washing again, at your expense.",
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"social": "-S"},

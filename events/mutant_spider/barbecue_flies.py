@@ -6,22 +6,18 @@ EVENT = {
     "conditions": {"flags": ["spider_powers"]},
     "title": "The Barbecue",
     "description": (
-        "It's a sunny afternoon and your auntie is running the barbecue "
-        "like a military operation. The sausages are burnt. The burgers "
-        "are burnt. The salad is somehow burnt.\n\n"
-        "But the flies. Fat, buzzing, delicious-looking flies. Your mouth "
-        "is watering. This is new."
+        "It is a sunny afternoon and your auntie runs the barbecue as if she is leading an army. The sausages are burnt. The burgers are burnt. Even the salad is somehow burnt.\n\nBut the flies. Fat, buzzing, tasty-looking flies. Your mouth is watering. This is new."
     ),
     "options": [
         {
             "label": "Eat a burnt sausage instead",
             "description": "Be normal. Be polite. Chew.",
-            "critical_success": "You eat three sausages and compliment your auntie so warmly she cries. The flies leave in disgust.",
+            "critical_success": "You eat three sausages and say such kind things about your auntie's cooking that she cries. The flies leave, disgusted.",
             "success": "The sausage is charcoal, but you manage. Auntie is proud of you.",
             "mild_success": "You eat it, slowly, while staring at a bluebottle the whole time. Your cousin notices but says nothing.",
             "mild_failure": "Halfway through the sausage, your tongue flicks out and gets a fly. Only one very old guest saw.",
             "failure": "You spit the sausage out and catch three flies on the way. Everyone saw.",
-            "critical_failure": "You eat the sausage, then a fly, then a wasp, then the wasp's friends. You spend the evening in A&E with a very puffy face.",
+            "critical_failure": "You eat the sausage, then a fly, then a wasp, then the wasp's friends. You spend the evening in hospital with a very puffy face.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"social": "+S", "happiness": "+XS"},
@@ -32,7 +28,7 @@ EVENT = {
             "label": "Web up the flies for later",
             "description": "Subtle. Quiet. A little snack in the hedge.",
             "critical_success": "You build a beautiful web in the hedge, catch every fly in the garden and your auntie thanks you for getting rid of them.",
-            "success": "A quiet web, a tidy larder. The barbecue is fly-free and you have a snack for later.",
+            "success": "A quiet web, and plenty of food stored. There are no flies at the barbecue and you have a snack for later.",
             "mild_success": "You catch the flies but also the tablecloth. Lunch is served on the lawn.",
             "mild_failure": "Your uncle walks straight into the web and thinks he's been attacked by a ghost.",
             "failure": "The web catches the dog. The dog is not happy. The dog is still stuck.",
@@ -86,11 +82,12 @@ EVENT = {
             ],
         },
         {
-            "label": "Call on your subjects",
-            "description": "Rank has its privileges.",
+            "label": "Call your spider servants",
+            "key": "call_on_your_subjects",
+            "description": "Being in charge has its benefits.",
             "critical_success": "An honour guard of spiders clears every fly and lays the table in silk. Auntie asks if they do weddings.",
             "success": "Your subjects see off the flies with great discipline. Lovely afternoon.",
-            "mild_success": "Only the reserves turn up, but they try.",
+            "mild_success": "Only the spare spiders turn up, but they try.",
             "mild_failure": "They come for the flies and stay for the potato salad.",
             "failure": "The whole kingdom turns out. Guests leave.",
             "critical_failure": "They web Auntie to her tongs. Nobody has ever been so cross.",

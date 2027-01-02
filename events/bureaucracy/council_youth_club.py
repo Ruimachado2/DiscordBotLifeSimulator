@@ -10,7 +10,7 @@ EVENT = {
     "id": "council_youth_club",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Save the Youth Club?",
-    "description": "The council wants to close the youth club and turn it into 'a flexible space'. There's a public consultation tonight, with squash and a ping-pong table that has one leg on a phone book.",
+    "description": "The council wants to close the youth club and turn it into 'a flexible space'. There's a public meeting tonight, with squash and a ping-pong table that has one leg on a phone book.",
     "options": [
         {
             "label": "Speak up for it",
@@ -18,7 +18,7 @@ EVENT = {
             "critical_success": "You speak so well that the councillors vote on the spot to keep it, and somebody cries into the squash.",
             "success": "The council agrees to keep it for another year. You're thanked by name.",
             "mild_success": "It's saved on Tuesdays only. Still, Tuesdays.",
-            "mild_failure": "You make a good start, lose your thread and finish on the subject of biscuits. The club gets one evening a month.",
+            "mild_failure": "You make a good start, forget what you were saying and finish on the subject of biscuits. The club gets one evening a month.",
             "failure": "You're cut off at two minutes by a bell. The minutes record you as 'a person, speaking'.",
             "critical_failure": "You stand up, knock over the squash and soak the whole planning committee. The vote is taken damply and quickly.",
             "checks": {"social": 1},
@@ -56,7 +56,7 @@ EVENT = {
             "success": "A very pleasant evening. You learn how the town hall actually decides things.",
             "mild_success": "The squash is weak but free.",
             "mild_failure": "You nod at the wrong moment and are counted as voting for the flexible space.",
-            "failure": "Ninety minutes on the word 'flexible'. You may never bend again.",
+            "failure": "Ninety minutes on the word 'flexible'. You never want to hear it again.",
             "critical_failure": "You doze off and wake up as secretary of the Flexible Space Working Group.",
             "effects": {"intelligence": "+S"},
         },

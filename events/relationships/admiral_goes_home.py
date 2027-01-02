@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "title": "The Cruise Is Over",
-    "description": "{partner}'s mum is back from her cruise, brown as a conker, to collect Admiral Pickles.\n\nThe Admiral has been with you long enough to learn things. He clears his throat on the doorstep.",
+    "description": "{partner}'s mum is back from her cruise, very brown from the sun, to collect Admiral Pickles.\n\nThe Admiral has been with you long enough to learn things. He clears his throat on the doorstep.",
     "conditions": {"partner": "married"},
     "after": {"event": "rel_inlaw_parrot", "in_days": [7, 14]},
     "options": [
@@ -37,7 +37,7 @@ EVENT = {
                         ]
                     },
                     "critical_success": "'Well done, dear,' says the Admiral, in your voice. 'Lovely.' Your mother-in-law has to borrow a tissue.",
-                    "success": "The Admiral says 'lovely' and 'well done, dear', just as you taught him. She is visibly softened.",
+                    "success": "The Admiral says 'lovely' and 'well done, dear', just as you taught him. You can see her heart melting.",
                 }
             ],
             "critical_failure_effects": {"social": -30},

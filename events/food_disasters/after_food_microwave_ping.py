@@ -28,7 +28,8 @@ EVENT = {
     "description": "Your **takeaway to escape the microwave** went wrong. The takeaway has sent a text: 'How did we do? Reply honestly. Our manager reads every word.'",
     "options": [
         {
-            "label": "Write a measured complaint",
+            "label": "Write a polite complaint",
+            "key": "write_a_measured_complaint",
             "description": "Firm but fair.",
             "critical_success": "The manager is so moved by your grammar that a free feast arrives that evening.",
             "success": "You get your money back and a kind note.",

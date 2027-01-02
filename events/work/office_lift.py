@@ -13,7 +13,7 @@ EVENT = {
     },
     "once": True,
     "weight": 0.6,
-    "title": "Hot Desking, Vertical",
+    "title": "The Office in the Lift",
     "description": "To save money, your whole department now works in the lift. It's still in use.",
     "options": [
         {
@@ -63,9 +63,9 @@ EVENT = {
             "label": "Make it a feature",
             "description": "Lift meetings only.",
             "critical_success": "A business magazine calls it visionary.",
-            "success": "Productivity soars, floor by floor.",
+            "success": "Everyone gets much more done, floor by floor.",
             "mild_success": "Meetings have never been so brief.",
-            "mild_failure": "Short meetings, but queasy ones.",
+            "mild_failure": "Short meetings, but they make you feel sick.",
             "failure": "Nobody can hear you over 'doors closing'.",
             "critical_failure": "The lift sticks during your meeting, for five hours.",
             "effects": {

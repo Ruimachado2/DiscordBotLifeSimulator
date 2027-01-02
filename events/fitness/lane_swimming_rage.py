@@ -9,10 +9,7 @@ EVENT = {
     "id": "fitness_lane_swimming_rage",
     "title": "Lane Etiquette at the Pool",
     "description": (
-        "It's the Tuesday evening swim at the leisure centre, and {name} is in the medium lane, "
-        "which has become a crowded motorway. Ahead is a man doing breaststroke with his head "
-        "very high out of the water, and behind is a woman doing an aggressive front crawl.\n\n"
-        "A lifeguard with a whistle is watching, hoping for something to happen."
+        "It's the Tuesday evening swim at the leisure centre, and {name} is in the medium lane, which is as crowded as a motorway. In front of you is a man doing breaststroke with his head very high out of the water, and behind you is a woman doing an angry front crawl.\n\nA lifeguard with a whistle is watching, hoping for something to happen."
     ),
     "options": [
         {
@@ -33,9 +30,9 @@ EVENT = {
             "description": "Peace is worth a few places.",
             "critical_success": "The slow lane is a delight: warm, calm and full of friendly retired people who invite you for a coffee.",
             "success": "A lovely, relaxed swim. You do twenty lengths without a single elbow.",
-            "mild_success": "It's quiet but you realise you've been swimming slower than a lilo.",
+            "mild_success": "It's quiet but you realise you've been swimming slower than an air bed.",
             "mild_failure": "A woman in a floral cap tuts at you, for no reason you can see.",
-            "failure": "The slow lane is moving at a glacial pace, and you get cramp from waiting.",
+            "failure": "The slow lane is hardly moving at all, and you get cramp from waiting.",
             "critical_failure": "A group of lessons arrives and you're surrounded by seven-year-olds with armbands.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "fitness": "+XS"},

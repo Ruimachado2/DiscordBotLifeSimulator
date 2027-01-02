@@ -11,15 +11,14 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Parents' Race",
     "description": (
-        "It is sports day at the primary school, and the headteacher has announced a parents' race on a whim, and says any grown-up will do. You were only here for the cake.\n\n"
-        "A man in proper running shoes is stretching next to you. He is doing lunges. He has a stopwatch."
+        "It is sports day at the primary school, and the headteacher has suddenly announced a parents' race, and says any grown-up will do. You were only here for the cake.\n\nA man in proper running shoes is stretching next to you. He is doing lunges. He has a stopwatch."
     ),
     "options": [
         {
             "label": "Run it properly",
             "description": "Sprint. Elbows out.",
             "critical_success": "You cross the line first by a full body length. The children chant your name and the man with the stopwatch asks if you have ever considered coaching.",
-            "success": "You win by a nose, a shoe and a bit of pride. You are given a sticker and a very small medal.",
+            "success": "You only just win, by a nose, a shoe and a bit of pride. You are given a sticker and a very small medal.",
             "mild_success": "You come third and nobody is injured. You are given a sticker that says 'Well Done Grown-Up'.",
             "mild_failure": "You pull a muscle in the first ten metres and finish the race limping and smiling.",
             "failure": "Your shoelace comes undone at full speed. You finish last, on your hands, to a round of polite clapping.",
@@ -30,9 +29,9 @@ EVENT = {
         {
             "label": "Jog at the back",
             "description": "Taking part is what counts.",
-            "critical_success": "You and the last runner cross the line hand in hand. The school photographer catches it and it goes on the prospectus.",
+            "critical_success": "You and the last runner cross the line hand in hand. The school photographer catches it and it goes in the school booklet.",
             "success": "You finish last, and the cheering is so kind that you almost enjoy it.",
-            "mild_success": "You finish near the back, with a stitch, a smile and a free orange segment.",
+            "mild_success": "You finish near the back, with a pain in your side, a smile and a free piece of orange.",
             "mild_failure": "You jog so slowly that the egg-and-spoon children overtake you on the way back.",
             "failure": "A grandmother overtakes you on the final bend and does not look back.",
             "critical_failure": "You stop to tie your shoe, and the sports day moves on to the next event without you. Nobody comes to find you for twenty minutes.",
@@ -49,7 +48,7 @@ EVENT = {
                     "failure": "He stays up, you go down, and a child you have never seen before shouts 'that's not anybody's parent' at the top of their voice.",
                 }
             ],
-            "critical_success": "He goes down in a graceful roll, you stride on to victory, and the parents agree he had it coming.",
+            "critical_success": "He goes down in a graceful roll, you run on to victory, and the parents agree he deserved it.",
             "success": "He stumbles, you win, and he mutters about 'sportsmanship' for the rest of the afternoon.",
             "mild_success": "He wobbles but stays upright. You still beat him, mostly out of nerves.",
             "mild_failure": "You mean to trip him but trip yourself. He steps over you with a polite nod.",
@@ -105,11 +104,12 @@ EVENT = {
             "effects": {"happiness": "+S", "stress": "-S", "money": "-XS"},
         },
         {
-            "label": "Pace it like the 10K",
+            "label": "Run it like the 10K",
+            "key": "pace_it_like_the_10k",
             "description": "You've done this distance many times over.",
             "critical_success": "You glide past the man with the stopwatch so smoothly that he asks you to coach him.",
             "success": "An easy, well-paced win. The stopwatch man writes something down and underlines it.",
-            "mild_success": "You pace for ten kilometres. The race is sixty metres. You still take third.",
+            "mild_success": "You save your energy for a ten kilometre run. The race is sixty metres. You still take third.",
             "mild_failure": "You're still warming up when it ends.",
             "failure": "Your calf remembers the 10K and refuses.",
             "critical_failure": "You run straight on past the line, out of the gates and halfway home.",

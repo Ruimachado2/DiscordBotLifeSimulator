@@ -6,10 +6,7 @@ EVENT = {
     "conditions": {"flags": ["spider_powers"]},
     "title": "Laundry Day",
     "description": (
-        "The washing line has snapped and it's about to rain. You glance "
-        "at your wrists. You glance at the soggy pile of pants.\n\n"
-        "Next door's net curtain twitches. They've been waiting for "
-        "something like this for years."
+        "The washing line has broken and it's about to rain. You look at your wrists. You look at the wet pile of pants.\n\nNext door's curtain moves. They have been waiting years for something like this."
     ),
     "options": [
         {
@@ -46,7 +43,7 @@ EVENT = {
         {
             "label": "Take it all to the launderette",
             "description": "Like a normal person. With normal wrists.",
-            "critical_success": "The launderette's tumble dryer gives you a free extra spin, and a stranger there turns out to be a lovely new friend.",
+            "critical_success": "The machine that dries clothes at the laundry gives you a free extra spin, and a stranger there turns out to be a lovely new friend.",
             "success": "Clean, dry washing and a nice sit down. Normal life has its charms.",
             "mild_success": "Your washing is dry, but someone's red sock got in. Everything is pink. It's quite a nice pink.",
             "mild_failure": "You fall asleep at the launderette and miss the bus. You walk home in the rain with a bag of very wet, very clean pants.",

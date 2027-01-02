@@ -21,7 +21,7 @@ EVENT = {
             "label": "Study them properly",
             "description": "Take notes.",
             "critical_success": "All eleven, first time. Spindle turns quite solid with pride for almost a minute.",
-            "success": "You get ten. He says the eleventh defeated a viscount.",
+            "success": "You get ten. He says the eleventh was too hard even for a lord.",
             "mild_success": "You get the big ones. He calls it a beginning.",
             "mild_failure": "You mix up fish and regret. So does he, secretly.",
             "failure": "You use the pickle fork on soup. He has to lie down, above the table.",
@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "Good food, a few funny looks at the butler.",
             "mild_failure": "Spindle corrects your guests' elbows until they leave early.",
             "failure": "The soup arrives through the vicar.",
-            "critical_failure": "Spindle resigns halfway through pudding, then un-resigns, noisily, all night.",
+            "critical_failure": "Spindle quits halfway through pudding, then changes his mind, noisily, all night.",
             "checks": {
                 "social": 1,
             },

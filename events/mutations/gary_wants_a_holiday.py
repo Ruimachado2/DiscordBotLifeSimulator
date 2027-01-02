@@ -9,9 +9,7 @@ EVENT = {
     "id": "mutation_gary_wants_a_holiday",
     "title": "Gary Wants a Holiday",
     "description": (
-        "Your second head, Gary, has been sulking for days. This morning he finally "
-        "said it: he wants a holiday. A proper one. Somewhere hot.\n\n"
-        "He has already booked it. On your card."
+        "Your second head, Gary, has been sulking for days. This morning he finally said it: he wants a holiday. A proper one. Somewhere hot.\n\nHe has already booked it. On your bank card."
     ),
     "conditions": {"flags": ["mut_second_head"]},
     "weight": 3,
@@ -53,10 +51,10 @@ EVENT = {
         },
         {
             "label": "Send Gary to therapy",
-            "description": "He has a lot to work through.",
+            "description": "He has a lot of problems to talk about.",
             "critical_success": "The therapist is brilliant. Gary opens up, apologises for everything and becomes a calm, supportive head. Life is so much easier.",
             "success": "Gary enjoys therapy a lot. He talks for the whole hour. You learn things about yourself too.",
-            "mild_success": "Therapy helps a bit. Gary now says 'I feel' before every complaint.",
+            "mild_success": "Therapy, which is talking to an expert about your problems, helps a bit. Gary now says 'I feel' before every complaint.",
             "mild_failure": "Gary spends the whole session talking about you. The therapist starts taking notes on you instead.",
             "failure": "The therapist asks which of you is paying. It turns into a fight in the waiting room.",
             "critical_failure": "Gary gets the therapist to agree that the holiday is 'essential self-care'. It's booked again.",

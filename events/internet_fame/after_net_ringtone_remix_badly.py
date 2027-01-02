@@ -22,7 +22,7 @@ EVENT = {
         "adult",
     ],
     "title": "The Sound of the Summer",
-    "description": "Your own **remix of the ringtone** did not go to plan. DJ Brian, undaunted, now wants you on stage at a village fete to 'perform the original ring' live.",
+    "description": "Your own **remix of the ringtone** did not go to plan. This has not put DJ Brian off. He now wants you on stage at a village fete to 'perform the original ring' live.",
     "options": [
         {
             "label": "Ring on cue",
@@ -40,7 +40,7 @@ EVENT = {
         },
         {
             "label": "Bring the kazoo back",
-            "description": "Redemption for the kazoo",
+            "description": "A second chance for the kazoo",
             "critical_success": "You've been practising. The solo is so stirring that DJ Brian kneels.",
             "success": "A clean, confident kazoo. Nobody laughs who isn't meant to.",
             "mild_success": "Two good notes and a wet one.",
@@ -53,9 +53,9 @@ EVENT = {
         {
             "label": "Turn him down politely",
             "description": "The ring has retired",
-            "critical_success": "DJ Brian is deeply moved by your artistic integrity and sends a royalty cheque anyway.",
+            "critical_success": "DJ Brian is deeply moved that you care so much about your art, and sends you some money anyway.",
             "success": "He takes it well. The summer finds another sound.",
-            "mild_success": "He accepts, but samples your 'no'.",
+            "mild_success": "He accepts, but records your 'no' and puts it in a song.",
             "mild_failure": "He asks again every morning for a while.",
             "failure": "He performs it himself, with your name on the poster.",
             "critical_failure": "Your refusal becomes the new remix, and it's enormous.",

@@ -11,9 +11,9 @@ EVENT = {
             "critical_success": "The volunteers saved it, washed it and found a tenner in your jeans.",
             "success": "They hand it back with only a little giggling.",
             "mild_success": "You get most of it back.",
-            "mild_failure": "Your best pants are already on a rail.",
+            "mild_failure": "Your best underpants are already on a rail.",
             "failure": "It's all been sold except one sock.",
-            "critical_failure": "It's in the window on a mannequin, showing the name tag your mum sewed in, and you pay to get it back.",
+            "critical_failure": "It's in the window on a shop dummy, showing the name label your mum sewed in, and you pay to get it back.",
             "effects": {
                 "happiness": "+S",
                 "fitness": "+XS",
@@ -33,11 +33,11 @@ EVENT = {
         },
         {
             "label": "Buy it back quietly",
-            "description": "Admit nothing.",
+            "description": "Say nothing about it.",
             "critical_success": "The label says one pound for the lot, and there's a collectable mixed in with it, which you sell on.",
             "success": "You pay up and nobody is any the wiser.",
             "mild_success": "You pay for half and leave the rest.",
-            "mild_failure": "You're charged designer prices for your own shirt.",
+            "mild_failure": "You're charged a high fashion price for your own shirt.",
             "failure": "You buy the wrong bag, full of a stranger's vests.",
             "critical_failure": "You're outbid for your own dressing gown.",
             "effects": {
@@ -76,7 +76,8 @@ EVENT = {
             },
         },
         {
-            "label": "Write it off",
+            "label": "Forget about them",
+            "key": "write_it_off",
             "description": "They were only clothes.",
             "critical_success": "A week later the shop posts you a cheque: there was a tidy sum in the lining of your old coat.",
             "success": "You feel light and free.",

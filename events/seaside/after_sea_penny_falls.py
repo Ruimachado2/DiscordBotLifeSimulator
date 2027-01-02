@@ -23,11 +23,11 @@ EVENT = {
     "options": [
         {
             "label": "Have another go",
-            "description": "Lightning strikes twice. Surely.",
+            "description": "You could win twice. Surely.",
             "critical_success": "The machine pours coins like a waterfall and you need both pockets and your hat.",
             "success": "Another pleasing clatter in your favour.",
             "mild_success": "You break about even, with style.",
-            "mild_failure": "The coins teeter and stop.",
+            "mild_failure": "The coins wobble on the edge and stop.",
             "failure": "All your change goes in and none comes out.",
             "critical_failure": "You keep feeding it notes until the lights go off.",
             "effects": {"happiness": "+M"},

@@ -10,17 +10,13 @@ EVENT = {
     "id": "celeb_chef_kitchen",
     "title": "Chef Florian Scorch Needs You",
     "description": (
-        "You wander into the wrong door looking for a toilet and end up "
-        "in the kitchen of furious celebrity chef Florian Scorch, live "
-        "on his TV show 'Hot Pan Panic'.\n\n"
-        "He shoves an apron at you, points at a live lobster and a "
-        "blowtorch, and screams that the judges arrive in five minutes."
+        "You open the wrong door looking for a toilet and end up in the kitchen of angry celebrity chef Florian Scorch, live on his TV show 'Hot Pan Panic'.\n\nHe pushes an apron at you, points at a live lobster and a blowtorch, and screams that the judges arrive in five minutes."
     ),
     "options": [
         {
             "label": "Cook something incredible",
-            "description": "Wing it with total confidence.",
-            "critical_success": "Your cheese on toast earns three stars, a book deal and a standing ovation from the lobster. Florian asks to be your apprentice and gives you his scorched apron.",
+            "description": "Just make it up and look confident.",
+            "critical_success": "Your cheese on toast earns three stars, a book deal and loud clapping from the lobster. Florian asks to learn cooking from you and gives you his burnt apron.",
             "success": "You make cheese on toast with a garnish of one leaf. The judges call it 'brave, honest, revolutionary'. Florian weeps and offers you a restaurant.",
             "mild_success": "The judges like it, but say it 'tastes faintly of blowtorch'. Florian offers you a market stall, not a restaurant.",
             "mild_failure": "Your toast is burnt on one side and frozen on the other. The judges are polite. Florian sighs into a tea towel.",
@@ -50,7 +46,7 @@ EVENT = {
             "description": "He has a name now. It's Lionel.",
             "critical_success": "You and Lionel reach the river to a roaring crowd. Lionel waves a claw goodbye and the clip becomes the most watched of the year.",
             "success": "You sprint Lionel to the river live on air. The nation cheers. Lionel becomes the show's new mascot and you its official lobster liaison.",
-            "mild_success": "You free Lionel, but take a wrong turn and release Lionel into the staff toilet. It still counts.",
+            "mild_success": "You free Lionel, but go the wrong way and let him loose in the staff toilet. It still counts.",
             "mild_failure": "Lionel wriggles free halfway, scuttles under the fridge and refuses to come out. You're still looking when the credits roll.",
             "failure": "Lionel does not want to be freed. Lionel wants to fight. Lionel pinches your nose for the entire ad break.",
             "critical_failure": "Lionel clamps on, rides you out of the studio like a horse and steers you off the harbour wall. He swims away. You don't.",
@@ -64,10 +60,10 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "net_ten_second_recipe"}]},
                     "success": "'BEANS ON A CRUMPET,' he screams, recognising you. You out-shout him on the spot and he thanks you for curing him.",
-                    "failure": "'THE CRUMPET PERSON,' he bellows, and finds another octave. You both lose your voices.",
+                    "failure": "'THE CRUMPET PERSON,' he roars, even higher and louder. You both lose your voices.",
                 }
             ],
-            "description": "Fight fire with louder fire.",
+            "description": "Be even louder than him.",
             "critical_success": "Your shout cures Florian, shatters every wine glass on set and gets you your own show: 'Calm Pan Panic'.",
             "success": "You shout so loudly that Florian is stunned into a calm, polite man. He thanks you for curing him. Ratings triple.",
             "mild_success": "Florian calms down, but only while you keep shouting. You lose your voice for a week and Florian follows you around.",
@@ -82,7 +78,7 @@ EVENT = {
             "description": "You came here for one thing.",
             "critical_success": "You find the nicest toilet you've ever seen: heated seat, gentle music, a little fountain. Viewers vote you 'person of the year'.",
             "success": "You calmly walk off set and find the toilet. Relief. Peace. A viewer poll names you 'the most relatable person on TV'.",
-            "mild_success": "You find the toilet, but the camera crew follows you. The lock holds. Just.",
+            "mild_success": "You find the toilet, but the camera crew follows you. The lock only just holds.",
             "mild_failure": "The toilet you find is a decorative one in the middle of the set, and very much on camera.",
             "failure": "The door you open is the walk-in freezer. You're found two hours later next to a frozen trifle, which you've named Steve.",
             "critical_failure": "You lock yourself in a store cupboard by mistake. A sack of flour falls on you, and you spend the live finale as a ghost.",
@@ -95,7 +91,7 @@ EVENT = {
             "critical_success": "The loaf is so good the judges fall silent and Florian Scorch takes off his own hat to you. There's a fee, a feature and a standing ovation.",
             "success": "A perfect crust, a soft middle. The judges have seconds and Florian calls you 'a professional, finally'.",
             "mild_success": "It's a good loaf, a bit rushed. They eat it anyway.",
-            "mild_failure": "No time to prove it. You serve something like a warm doorstop.",
+            "mild_failure": "There was no time for the dough to rise. You serve something warm, heavy and hard.",
             "failure": "Florian opens the oven door to shout at it and it collapses.",
             "critical_failure": "The blowtorch gets to it first. The loaf, the apron and the set all go up.",
             "conditions": {"experiences": ["master_baker"]},

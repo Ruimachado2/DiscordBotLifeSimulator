@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Hand them back to him",
             "description": "Quietly.",
-            "critical_success": "He weeps, and pays you handsomely for your discretion. You didn't ask.",
+            "critical_success": "He cries, and pays you very well to keep quiet. You didn't ask.",
             "success": "He thanks you and slips you something for your trouble.",
             "mild_success": "He takes the bag and nods for a very long time.",
             "mild_failure": "He counts them and asks where the other one is.",

@@ -21,12 +21,12 @@ EVENT = {
         "young_adult",
     ],
     "title": "The Great Woolly Mountain",
-    "description": "Your **no socks sign** did not go as hoped. Your doorstep is still collecting woollens, and it's time to do something with the lot.",
+    "description": "Your **no socks sign** did not go as hoped. Your doorstep is still collecting woolly things, and it's time to do something with the lot.",
     "options": [
         {
             "label": "Make a giant sock monster",
             "description": "Stitch first, ask later.",
-            "critical_success": "He's magnificent. The town gives him pride of place at the fair and you a prize rosette with a purse.",
+            "critical_success": "He's magnificent. The town gives him the best spot at the fair, and you get a prize ribbon and some money.",
             "success": "A cheerful beast that everyone wants to hug.",
             "mild_success": "He's lopsided but lovable.",
             "mild_failure": "His head keeps falling off.",
@@ -59,7 +59,7 @@ EVENT = {
         {
             "label": "Bag them for the jumble sale",
             "description": "Somebody else's problem, nicely.",
-            "critical_success": "The jumble sale does a roaring trade and you're thanked in the newsletter, with a hamper.",
+            "critical_success": "The jumble sale sells a lot and you're thanked in the newsletter, with a hamper.",
             "success": "Gone by lunchtime. Your step is visible again.",
             "mild_success": "Most are taken.",
             "mild_failure": "The bag splits on the way.",

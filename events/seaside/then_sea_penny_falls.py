@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Professor of the Falls",
-    "description": "You **passed your Penny Falls technique on to a child** on the pier. The child has passed it on to others, and a row of small people with pennies is now waiting for the professor.",
+    "description": "You **passed your Penny Falls technique on to a child** on the pier. The child has passed it on to others, and a row of small people with pennies is now waiting for you, 'the professor'.",
     "options": [
         {
             "label": "Hold a proper lesson",
@@ -39,7 +39,7 @@ EVENT = {
             "success": "A few pennies go back in pockets. Victory.",
             "mild_success": "They agree wholeheartedly and then have one go.",
             "mild_failure": "They ask what you did with your own money.",
-            "failure": "The booth man heckles from his hatch.",
+            "failure": "The booth man shouts rude things from his window.",
             "critical_failure": "They vote you the most boring person on the pier.",
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},

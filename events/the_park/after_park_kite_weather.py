@@ -56,11 +56,11 @@ EVENT = {
         },
         {
             "label": "Stay away from the top field",
-            "description": "Let it blow over.",
+            "description": "Wait until people forget.",
             "critical_success": "You find a sheltered walk by the pond that's much nicer, and by the time you're back nobody cares.",
             "success": "A quiet spell, and the card fades in the window.",
             "mild_success": "You keep away, apart from one nervous peek.",
-            "mild_failure": "You miss your usual walk and feel cooped up.",
+            "mild_failure": "You miss your usual walk and feel shut in.",
             "failure": "You see fish shapes in every cloud.",
             "critical_failure": "A huge shadow follows you round the duck pond all afternoon.",
             "effects": {"stress": "-S", "fitness": "+S"},

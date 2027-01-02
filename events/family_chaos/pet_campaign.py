@@ -48,10 +48,10 @@ EVENT = {
             "label": "Say yes",
             "description": "You know who'll clean it.",
             "critical_success": "The rabbit is perfect and {child} really does clean it out, every week, for ever.",
-            "success": "A rabbit joins the family and {child} is beside themselves.",
+            "success": "A rabbit joins the family and {child} is very, very happy.",
             "mild_success": "A rabbit joins the family and you do the cleaning.",
             "mild_failure": "The rabbit arrives and eats the slideshow cable.",
-            "failure": "The rabbit arrives and takes against you personally.",
+            "failure": "The rabbit arrives and decides it doesn't like you.",
             "critical_failure": "The rabbit arrives and tunnels under the sofa, which it now owns.",
             "effects": {
                 "happiness": "+L",
@@ -73,7 +73,7 @@ EVENT = {
             "mild_success": "It goes down fairly well.",
             "mild_failure": "{child} is insulted.",
             "failure": "The felt one is flung.",
-            "critical_failure": "{child} takes you to a tribunal of soft toys.",
+            "critical_failure": "{child} puts you on trial in a court of soft toys.",
             "effects": {
                 "happiness": "+S",
                 "intelligence": "+S",
@@ -102,7 +102,7 @@ EVENT = {
         },
         {
             "label": "Say you'll think about it, then hide",
-            "description": "Tactical retreat.",
+            "description": "Run away for now.",
             "critical_success": "You're not found until the matter is forgotten.",
             "success": "An effective hiding place.",
             "mild_success": "They find you but forget why.",

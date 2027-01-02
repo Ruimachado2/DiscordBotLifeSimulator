@@ -27,9 +27,9 @@ EVENT = {
     "options": [
         {
             "label": "Go again, faster",
-            "description": "A polish of candle wax.",
+            "description": "Rub candle wax on the mat.",
             "critical_success": "You set an unofficial record and they ring a bell in your honour.",
-            "success": "A blistering run. The queue cheers you off the end.",
+            "success": "A lightning-fast run. The queue cheers you off the end.",
             "mild_success": "Fast enough, with a wobble on the last bend.",
             "mild_failure": "The wax is patchy and you stick halfway, squeaking.",
             "failure": "You spin round and arrive backwards, very surprised.",

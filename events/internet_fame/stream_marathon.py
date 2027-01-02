@@ -33,10 +33,10 @@ EVENT = {
         },
         {
             "label": "Do 24 hours and call it a day",
-            "description": "A sensible marathon. A half-marathon of the mind.",
+            "description": "A sensible marathon. Like a half marathon, but for your brain.",
             "critical_success": "A brilliant, funny, cosy 24 hours. Your channel grows and you get a full night's sleep after. Best of both worlds.",
             "success": "A solid day of streaming. Good donations, good fun, and a bed at the end.",
-            "mild_success": "A nice stream, though your voice disappears at hour 18 and you finish in mime.",
+            "mild_success": "A nice stream, though your voice disappears at hour 18 and you finish using only your hands.",
             "mild_failure": "Chat calls you 'weak' and starts an 'unfollow for 100' movement.",
             "failure": "Your internet drops at hour 3 and never comes back. You stream to no one.",
             "critical_failure": "You fall asleep at hour 4, still live. Chat draws on your face using a robot vacuum and a marker.",
@@ -47,7 +47,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "college_night_radio_slot"}]},
                     "success": "After a 3 a.m. radio slot, 24 hours of talking to strangers is nothing. Good donations, good fun, and a bed at the end.",
-                    "failure": "Your internet drops at hour 3. You carry on talking out of radio habit, to nobody, for quite a while.",
+                    "failure": "Your internet drops at hour 3. Out of habit from the radio, you carry on talking to nobody for quite a while.",
                 },
             ],
         },

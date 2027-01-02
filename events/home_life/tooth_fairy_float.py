@@ -39,17 +39,18 @@ EVENT = {
     "max_age": 50,
     "weight": 2,
     "title": "The Tooth Under the Pillow",
-    "description": "There's a tooth under {child}'s pillow, a note with terms, and you have no coins at all.",
+    "description": "There's a tooth under {child}'s pillow, a note with rules, and you have no coins at all.",
     "options": [
         {
-            "label": "Write an IOU",
+            "label": "Leave a promise note",
+            "key": "write_an_iou",
             "description": "In very tiny fairy handwriting.",
             "critical_success": "{child} frames it. It's the most prized thing they own.",
             "success": "{child} is enchanted.",
             "mild_success": "{child} accepts it, with a follow-up question.",
             "mild_failure": "The handwriting looks familiar.",
             "failure": "{child} recognises your spelling.",
-            "critical_failure": "{child} takes the IOU to school as evidence.",
+            "critical_failure": "{child} takes the note to school as evidence.",
             "effects": {
                 "happiness": "+M",
                 "intelligence": "+S",
@@ -99,11 +100,11 @@ EVENT = {
         {
             "label": "Creep in and explain",
             "description": "Tell them the truth, gently.",
-            "critical_success": "{child} already knew and was keeping it going for your sake. You both well up.",
+            "critical_success": "{child} already knew and was keeping it going for your sake. You both start to cry.",
             "success": "It's taken very maturely.",
             "mild_success": "It's taken fairly well.",
             "mild_failure": "{child} asks what else isn't real.",
-            "failure": "Tears, then a lawyer's tone.",
+            "failure": "Tears, then a very serious voice, like a lawyer.",
             "critical_failure": "{child} tells the whole class.",
             "effects": {
                 "stress": "-S",

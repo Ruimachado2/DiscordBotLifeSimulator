@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Do what the tin says",
-            "description": "Third drawer down. Fair enough.",
+            "description": "Third drawer down. Why not?",
             "critical_success": "You find a long-lost button and a ten-pound note. The tin goes quiet, very quietly pleased with itself.",
             "success": "You find a thing you needed and had been looking for for years. The tin says 'There you go' and nothing more.",
             "mild_success": "It was a plain bit of string, but it was a good bit of string.",
@@ -34,7 +34,7 @@ EVENT = {
             "label": "Put it in the cupboard",
             "description": "Out of sight, out of whisper.",
             "critical_success": "It sulks for a day, then starts whispering things like 'Well done on the cupboard'. You both feel better.",
-            "success": "Muffled but peaceful. You hear only the occasional 'Left a bit'.",
+            "success": "Quiet and peaceful. You hear only the occasional 'Left a bit'.",
             "mild_success": "It goes quiet. You miss it, a little, which seems odd.",
             "mild_failure": "It whispers through the door. The cupboard now has a very faint opinion on tea.",
             "failure": "It sulks so loudly that the cupboard hums. You can't find the cups.",
@@ -81,7 +81,7 @@ EVENT = {
         {
             "label": "Let Pib have a word with it",
             "description": "One voice from nowhere to another.",
-            "critical_success": "Pib climbs in, chats for an hour and comes out crying, with a shortbread recipe and the whereabouts of a wad of old notes.",
+            "critical_success": "Pib climbs in, chats for an hour and comes out crying, with a shortbread recipe and news of where to find a bundle of old banknotes.",
             "success": "They get on. The tin whispers its pranks to him instead, and you get some peace.",
             "mild_success": "Pib reports it's 'somebody's aunt' and loses interest.",
             "mild_failure": "Pib eats a thimble.",

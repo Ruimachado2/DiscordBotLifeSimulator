@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Talk Wilf down the ladder",
             "description": "One rung at a time.",
-            "critical_success": "Wilf comes down and writes you into the list, under things that are all right.",
+            "critical_success": "Wilf comes down and adds you to the list of things that are all right.",
             "success": "Down safely, and grateful.",
             "mild_success": "Down, after an hour.",
             "mild_failure": "Wilf goes back up to check something.",
@@ -46,9 +46,9 @@ EVENT = {
         {
             "label": "Shout that it's not that high",
             "description": "From the café.",
-            "critical_success": "It works. Wilf jumps, surfaces roaring and buys you chips for a week.",
+            "critical_success": "It works. Wilf jumps, comes up shouting with joy and buys you chips for a week.",
             "success": "Wilf jumps out of sheer annoyance.",
-            "mild_success": "Wilf tuts.",
+            "mild_success": "Wilf makes a cross little noise.",
             "mild_failure": "Wilf shouts back.",
             "failure": "The whole baths takes Wilf's side.",
             "critical_failure": "Wilf comes down, goes home and sends you a list about you.",

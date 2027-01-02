@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "You keep the tent, but lose your sleeping bag to the wind.",
             "mild_failure": "The tent drags you across the field before letting go.",
             "failure": "The tent takes off with you holding on and drops you in a cowpat field.",
-            "critical_failure": "The tent soars into the night sky with you clinging to the guy ropes, last seen heading north.",
+            "critical_failure": "The tent flies up into the night sky with you hanging on to the ropes, last seen heading north.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-S", "mild_success": "-XS"},
@@ -39,7 +39,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The deckchair taught you where the strain goes. The tent stays down.",
+                    "success": "You learnt from the deckchair where to hold on. The tent stays down.",
                 }
             ],
         },
@@ -84,7 +84,7 @@ EVENT = {
             "mild_success": "You get shelter, but have to milk a cow at 5am to pay for it.",
             "mild_failure": "The farmer turns you away and his goose chases you back to the field.",
             "failure": "The farmer thinks you're burglars. You spend the night explaining to a sleepy policeman.",
-            "critical_failure": "The farmer lets you in, then makes you help with the lambing all night. You see things.",
+            "critical_failure": "The farmer lets you in, then makes you help the sheep have their lambs all night. You see things you can't forget.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
         },

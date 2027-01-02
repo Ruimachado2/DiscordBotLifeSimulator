@@ -3,7 +3,7 @@
 EVENT = {
     "id": "flumpania_perishable",
     "title": "Anything Perishable?",
-    "description": "The border guard has a new form and one question. 'Are you,' he reads, spoon poised, 'perishable?'",
+    "description": "The border guard has a new form and one question. 'Are you,' he reads, holding his spoon ready, 'perishable?' (Will you go bad, like old food?)",
     "forms": ["zombie"],
     "place": "flumpania",
     "weight": 3,
@@ -17,7 +17,7 @@ EVENT = {
             "mild_failure": "You're put in the cool room with the cheese for the day.",
             "mild_success": "He lets you through with a sticker: EAT SOON.",
             "success": "He stamps you as vintage, with respect.",
-            "critical_success": "You're declared a national delicacy and given an honorary feather.",
+            "critical_success": "You're declared a famous national food and given an honorary feather.",
             "checks": {
                 "social": 1,
             },

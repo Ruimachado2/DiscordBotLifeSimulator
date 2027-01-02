@@ -34,7 +34,7 @@ EVENT = {
             "label": "Eat the evidence",
             "description": "Make your own luck.",
             "critical_success": "You chat them up with a mouth full of crumbs and it's the best line they ever heard. You're a couple.",
-            "success": "Your own patter does the job, and soon you're going out.",
+            "success": "Your own chat does the job, and soon you're going out.",
             "mild_success": "It takes a lot of noodles, but you start seeing each other.",
             "mild_failure": "You cough crumbs at them.",
             "failure": "You swallow the paper and have to sit down.",
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Ask the stallholder to explain",
             "description": "Who writes these?",
-            "critical_success": "The stallholder confesses all, and gives you a job lot of very nice ones.",
+            "critical_success": "The stallholder confesses all, and gives you a big bag of very nice ones.",
             "success": "An interesting ten minutes about printing.",
             "mild_success": "A short answer.",
             "mild_failure": "'They're just biscuits.'",

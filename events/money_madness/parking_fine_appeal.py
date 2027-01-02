@@ -8,22 +8,23 @@ EVENT = {
     "description": "A parking fine for £60 has arrived. The photo shows your car, parked outside a house that is not yours, in a town you have never been to, at 3am.\n\nYour car is on the drive. You can see it from here.",
     "options": [
         {
-            "label": "Appeal it in writing",
+            "label": "Complain in writing",
+            "key": "appeal_it_in_writing",
             "text_variants": [
                 {
                     "conditions": {"flags": ["heist_caught"]},
-                    "success": "The fine is cancelled with a very brief apology. Nobody has checked your name against the marrow business. You breathe out.",
-                    "failure": "The appeals officer is on the village show committee. He remembers the marrow. The fine stays exactly where it is.",
+                    "success": "The fine is cancelled with a very short apology. Nobody has linked your name to the marrow business. You breathe out.",
+                    "failure": "The person reading your complaint helps to run the village show. He remembers the marrow. The fine stays exactly where it is.",
                 }
             ],
             "description": "Very polite. Quite long.",
             "critical_success": "The fine is cancelled and the council sends you a gift voucher, a mug and a letter that says 'sorry again'.",
             "success": "The fine is cancelled with a very brief apology.",
-            "mild_success": "The fine drops to £30 on a technicality.",
+            "mild_success": "Because of a small rule, the fine drops to Â£30.",
             "mild_failure": "You are asked for more evidence. You send a photo of your car on the drive and a thumbs-up.",
-            "failure": "Your appeal is lost, then found, then lost again. The fine is the same.",
+            "failure": "Your complaint is lost, then found, then lost again. The fine is the same.",
             "money_lost": {"critical_failure": -90},
-            "critical_failure": "Your appeal is rejected and the fine doubles. It also includes a fine for 'tone'.",
+            "critical_failure": "Your complaint is refused and the fine doubles. There is also a new fine for being rude.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},
             "standing": {"critical_success": {"council": "+1"}},
@@ -39,7 +40,7 @@ EVENT = {
                 }
             ],
             "description": "Look them in the eye.",
-            "critical_success": "The clerk is so charmed that the fine is cancelled and your next three are pre-forgiven.",
+            "critical_success": "The worker likes you so much that the fine is cancelled and your next three are forgiven in advance.",
             "success": "The clerk looks at your car on the drive photo and laughs. The fine is gone.",
             "mild_success": "The clerk halves the fine and gives you a biscuit.",
             "mild_failure": "A kind clerk takes a look and says it is out of their hands.",

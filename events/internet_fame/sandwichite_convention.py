@@ -45,17 +45,17 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You sell 4,000 'Justice For The King' tote bags, the king your tuna sandwich betrayed, and sign crusts for a queue that loops the building.",
-                    "failure": "You price everything in pence. A devotee asks what the sandwich did and you've forgotten your own story. You make £11.",
+                    "success": "You sell 4,000 'Justice For The King' shopping bags, for the king your tuna sandwich betrayed, and sign bread crusts for a queue that goes round the building.",
+                    "failure": "You price everything in pence. A fan asks what the sandwich did and you've forgotten your own story. You make £11.",
                 }
             ],
-            "description": "Holy relics, £20 each.",
-            "critical_success": "You sell out of everything, including the stand itself. Someone buys the till roll as a holy relic. You need a second suitcase for the money.",
-            "success": "You sell 4,000 'The Sandwich Knows' tote bags and sign crusts for a queue that loops the building twice.",
+            "description": "Holy objects, £20 each.",
+            "critical_success": "You sell out of everything, including the stand itself. Someone even buys the paper roll from your till as a holy object. You need a second suitcase for the money.",
+            "success": "You sell 4,000 'The Sandwich Knows' shopping bags and sign bread crusts for a queue that goes round the building twice.",
             "mild_success": "You sell plenty, but the card machine is down. You take payment in coins, IOUs and one rather nice cheese.",
             "mild_failure": "Half the stock says 'The Sandwitch Knows'. You sell a few to people who think it's a witch thing.",
             "failure": "You price everything in pence by mistake. You sell out in eight minutes and make £11.",
-            "critical_failure": "A wasp lands on the till, you knock the stand over, and the crowd takes it as a sign that everything is free. You give away 4,000 tote bags.",
+            "critical_failure": "A wasp lands on the till, you knock the stand over, and the crowd thinks it means everything is free. You give away 4,000 shopping bags.",
             "checks": {"intelligence": 1, "money": 1},
             "effects": {"money": "+M", "social": "+S"},
         },
@@ -76,7 +76,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_future_comments"}]},
-                    "success": "You declare 'the soup is coming', having had a tip from next week. The room erupts. A soup company offers a seven-figure sponsorship.",
+                    "success": "You declare 'the soup is coming', because someone from next week told you. The room goes wild. A soup company offers a seven-figure sponsorship.",
                     "failure": "A rival prophet declares 'the soup is NOT coming'. Your account from next week has gone strangely quiet. The schism lasts nine hours.",
                 }
             ],
@@ -86,7 +86,7 @@ EVENT = {
             "mild_success": "The room loves the prophecy, but the soup company pays mostly in soup. You now own 2,000 tins of minestrone and a little money.",
             "mild_failure": "Nobody understands 'the soup is coming', and half the crowd goes off to look for it. They come back hours later, damp and suspicious.",
             "failure": "A rival prophet in the crowd declares 'the soup is NOT coming'. The schism lasts nine hours and involves a food fight.",
-            "critical_failure": "You declare 'the soup is coming'. A soup lorry crashes into the lobby. The baguette statue drowns in mulligatawny, and everyone blames you.",
+            "critical_failure": "You declare 'the soup is coming'. A soup lorry crashes into the lobby. The baguette statue drowns in curry soup, and everyone blames you.",
             "conditions": {"social": {"min": 50}},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+M", "social": "+M"},

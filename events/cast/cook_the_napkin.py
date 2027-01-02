@@ -62,7 +62,7 @@ EVENT = {
             "success": "A splash of something extra, and it's a triumph.",
             "mild_success": "It's different. Not better. Different.",
             "mild_failure": "You added too much of everything.",
-            "failure": "It tastes of hubris and cloves.",
+            "failure": "It tastes of showing off and cloves.",
             "critical_failure": "It sets like a paving slab. You somehow know that {cook} knows.",
             "checks": {
                 "intelligence": 1,

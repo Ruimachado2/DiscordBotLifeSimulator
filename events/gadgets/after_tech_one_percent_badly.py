@@ -45,7 +45,7 @@ EVENT = {
             "critical_success": "You rescue a stranger on one per cent who turns out to be very generous indeed.",
             "success": "People are so grateful. You're a local hero.",
             "mild_success": "You help one person, with the third cable you try.",
-            "mild_failure": "Nobody has the same end.",
+            "mild_failure": "Nobody's phone has the same kind of plug.",
             "failure": "Someone walks off with your best one.",
             "critical_failure": "Your bag of cables is mistaken for eels and causes a scene.",
             "effects": {"social": "+M", "happiness": "+S"},

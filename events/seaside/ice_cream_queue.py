@@ -55,7 +55,7 @@ EVENT = {
             "label": "Let the goose have it",
             "description": "Diplomacy.",
             "critical_success": "The goose bows, and later a coin appears on your towel. You are a friend of the flock.",
-            "success": "The goose accepts your tribute with grave courtesy.",
+            "success": "The goose accepts your gift with very serious manners.",
             "mild_success": "The goose takes it without a glance.",
             "mild_failure": "The goose wanted a wafer.",
             "failure": "The goose takes your wallet along with it.",
@@ -87,7 +87,7 @@ EVENT = {
         {
             "label": "Split it three ways",
             "description": "With a lolly stick.",
-            "critical_success": "A surgical cut. The queue applauds and the van man refunds you.",
+            "critical_success": "A perfect cut. The queue applauds and the van man gives you your money back.",
             "success": "Everyone gets a fair third, and nobody pecks.",
             "mild_success": "It's two crumbs and a stick.",
             "mild_failure": "It shatters.",

@@ -46,10 +46,10 @@ EVENT = {
         },
         {
             "label": "Keep your curtains shut and wait",
-            "description": "Committees always fizzle out.",
-            "critical_success": "The committee falls apart in a row about parking. Nobody mentions you again.",
+            "description": "Committees never last.",
+            "critical_success": "The committee breaks up after an argument about parking. Nobody mentions you again.",
             "success": "After two meetings, people lose interest. The leaflets stop.",
-            "mild_success": "It fizzles, slowly. Somebody still crosses the road when they see you.",
+            "mild_success": "It slowly dies out. Somebody still crosses the road when they see you.",
             "mild_failure": "The committee gets a logo. And a website. You're on the website.",
             "failure": "The committee starts night patrols. They walk past your house with torches every hour.",
             "critical_failure": "The committee gets a grant from the council. They spend it on floodlights pointed at your house.",

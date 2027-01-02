@@ -182,7 +182,7 @@ def show_poll(event: Event, character: Character) -> list[Option]:
     because = engine.because_text(engine.event_cause(event, character))
 
     if because:
-        say(cyan(f"\n  {EMOJI.BECAUSE} {because.replace('*', '')}"))
+        say(cyan(f"\n  {EMOJI.BECAUSE} This links to your past. {because.replace('*', '')}"))
 
     risk = engine.meltdown_risk_text(character)
 
@@ -365,10 +365,6 @@ def show_results(report: DayReport, votes_text: str | None = None) -> None:
 
         say()
         wrap(result["narrative"])
-        hint = engine.memory_hint(report)
-
-        if hint:
-            say(cyan(f"\n  {EMOJI.REMEMBERED} {hint}"))
 
         if result["modifiers"]:
             reasons = ", ".join(

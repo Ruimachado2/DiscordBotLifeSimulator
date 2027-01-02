@@ -22,14 +22,14 @@ EVENT = {
         "senior",
     ],
     "title": "The Pigeon Sends Word",
-    "description": "Handing that **found ticket to the stranger** went about as badly as a kind thought can. Today the shopkeeper says a pigeon has been waiting outside for you, looking meaningful.",
+    "description": "You gave a **found ticket to a stranger**. It was a kind idea, but it went very badly. Today the shopkeeper says a pigeon has been waiting outside for you, and it looks like it has something to tell you.",
     "options": [
         {
             "label": "Follow the pigeon",
             "description": "It may know things",
             "critical_success": "It leads you to a lost purse with a grateful owner and a splendid reward.",
             "success": "You find a tenner under a bench. The pigeon takes a bow.",
-            "mild_success": "It leads you to half a pasty. Its heart is in the right place.",
+            "mild_success": "It leads you to half a pasty. It is trying its best.",
             "mild_failure": "It walks you round the block three times.",
             "failure": "It leads you into a muddy ditch.",
             "critical_failure": "It leads you to the top of a fire escape and leaves.",
@@ -59,7 +59,7 @@ EVENT = {
         {
             "label": "Swear off luck",
             "description": "A sensible hobby instead",
-            "critical_success": "You take up jam-making, find you're brilliant at it and sell the lot.",
+            "critical_success": "You start making jam, you are brilliant at it and you sell it all.",
             "success": "You spend the money you'd have gambled on seeds. Very soothing.",
             "mild_success": "You last a week before guessing the weight of a cake.",
             "mild_failure": "You keep hearing numbers.",

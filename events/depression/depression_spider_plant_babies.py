@@ -30,7 +30,7 @@ EVENT = {
         },
     ],
     "title": "It Had Babies",
-    "description": "The spider plant, the one that was nearly done for, has thrown out long arms with little plants on the ends. Seven of them.\n\nYou did that. A glass of water and a bit of noticing, and now there are seven.",
+    "description": "The spider plant, the one that was nearly dead, has grown long arms with little plants on the ends. Seven of them.\n\nYou did that. A glass of water and a bit of noticing, and now there are seven.",
     "options": [
         {
             "label": "Pot them all up",
@@ -62,7 +62,7 @@ EVENT = {
         {
             "label": "Just look at them for a while",
             "description": "That counts.",
-            "critical_success": "You sit with a cup of tea and feel, for the first time in ages, plainly pleased with something.",
+            "critical_success": "You sit with a cup of tea and feel, for the first time in ages, simply happy about something.",
             "success": "A few minutes of green and quiet. It helps.",
             "mild_success": "Nice enough. The kettle goes cold.",
             "mild_failure": "You start counting the leaves that have gone brown.",

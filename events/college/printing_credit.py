@@ -6,22 +6,18 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "Four Pence of Printing Credit",
     "description": (
-        "It is 3 a.m. and your essay is due at nine. The library printer is in a "
-        "dim corner, humming gently to itself. You have forty-three pages to print "
-        "and four pence of credit.\n\n"
-        "A machine beside it sells credit for coins, but it only takes exact "
-        "change, and has never been seen to give any back."
+        "It is 3 a.m. and your essay is due at nine. The library printer is in a dark corner, humming quietly to itself. You have forty-three pages to print and only four pence on your printing card.\n\nA machine beside it sells printing money for coins, but it only takes the exact amount, and has never been seen to give change."
     ),
     "options": [
         {
             "label": "Print only the important pages",
-            "description": "Edit your essay by sheer panic.",
+            "description": "Cut your essay in a panic.",
             "critical_success": "You cut it to eight pages. It is the best thing you've ever written, and you wonder why you bothered with the rest.",
             "success": "The shorter version is sharper than the long one. You hand it in feeling clever.",
             "mild_success": "It's a bit short, but it makes its point, at least in places.",
             "mild_failure": "You cut a vital page by mistake, and the conclusion arrives in a puzzled silence.",
             "failure": "You print the wrong eight pages. They are about a different essay.",
-            "critical_failure": "You print eight copies of the bibliography, and the printer looks very pleased with itself.",
+            "critical_failure": "You print eight copies of your list of books, and the printer looks very pleased with itself.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M", "intelligence": "-XS"},
@@ -30,7 +26,7 @@ EVENT = {
             "label": "Beg a stranger for credit",
             "description": "There is a person asleep over a textbook. They look kind.",
             "critical_success": "They wake up, hand over their whole card and say 'good luck' with such sincerity that you tear up a little.",
-            "success": "They give you a quid's worth of credit and go back to sleep.",
+            "success": "They give you a pound of printing money and go back to sleep.",
             "mild_success": "They give you ten pence, a sympathetic look and an apple core.",
             "mild_failure": "They wake up grumpy, and tell you that this is a quiet zone.",
             "failure": "They are not asleep. They are a librarian, and they are very patient about it.",
@@ -41,12 +37,12 @@ EVENT = {
         },
         {
             "label": "Email it and hope",
-            "description": "The submission portal is open until nine. Probably.",
+            "description": "The upload page is open until nine. Probably.",
             "critical_success": "You send it at 3.04 a.m. and receive an automated reply, which is warm and says 'received'.",
-            "success": "It goes through with eight hours to spare, and you sleep like a stone.",
+            "success": "It goes through with eight hours to spare, and you sleep very deeply.",
             "mild_success": "It goes through, with a note that your file name is 'essay_final_FINAL2'.",
-            "mild_failure": "The portal is slow and you watch the little wheel for forty minutes.",
-            "failure": "The portal says 'file too large' in a way that sounds personal.",
+            "mild_failure": "The website is slow and you watch the little circle spin for forty minutes.",
+            "failure": "The website says 'file too large' in a way that feels personal.",
             "critical_failure": "The portal crashes. You are told in the morning that your essay is 'in the queue'.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -54,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Write the rest by hand",
-            "description": "Medieval, but effective.",
+            "description": "Old-fashioned, but it works.",
             "critical_success": "Your handwriting is beautiful at 4 a.m., and your lecturer says it reads like a 'confident manuscript'.",
             "success": "Your hand cramps, but it is done, and it has character.",
             "mild_success": "It is mostly legible, and one page has a coffee ring.",

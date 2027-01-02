@@ -16,8 +16,7 @@ EVENT = {
     },
     "once": True,
     "title": "An Egg at the Pond",
-    "description": "The happy pair from the pond have an egg. A very precisely folded card asks "
-    "whether, having turned up in a hat, you would mind sitting with it for an hour.",
+    "description": "The couple from the pond have an egg. A very precisely folded card asks whether, having turned up in a hat, you would mind sitting with it for an hour.",
     "options": [
         {
             "label": "Sit very still beside it",
@@ -40,7 +39,7 @@ EVENT = {
             "critical_success": "It hatches while you're there. The gosling looks at the hat, "
             "then at you, and every goose in town bows for a week.",
             "success": "A peaceful hour. You're thanked with a polished stone and a long nod.",
-            "mild_success": "You get pins and needles but never move.",
+            "mild_success": "Your legs go numb, but you never move.",
             "mild_failure": "You doze off and are woken by a hiss.",
             "failure": "You sneeze on the egg. It is taken personally.",
             "critical_failure": "You wander off for a snack and return to the whole family "
@@ -56,7 +55,7 @@ EVENT = {
             "critical_success": "The egg rocks at all the good bits. You're asked to come every "
             "week, and bring the hat.",
             "success": "A lovely story. The mother goose listens to the end.",
-            "mild_success": "You do the voices. One voice is unwise.",
+            "mild_success": "You do the voices. One voice is a bad idea.",
             "mild_failure": "You pick a story with a fox in it.",
             "failure": "The father goose reads over your shoulder and hisses at the plot.",
             "critical_failure": "You've brought a cookery book. It falls open at the omelettes.",
@@ -79,9 +78,10 @@ EVENT = {
             "difficulty": "easy",
         },
         {
-            "label": "Order up a guard",
+            "label": "Order some goose guards",
+            "key": "order_up_a_guard",
             "description": "You've given orders to geese before.",
-            "critical_success": "Forty geese ring the pond in perfect order. The parents are overcome and lay a polished stone at your feet.",
+            "critical_success": "Forty geese ring the pond in perfect order. The parents are very moved and lay a polished stone at your feet.",
             "success": "A smart sentry takes over and you're praised for your leadership.",
             "mild_success": "A sentry arrives, eventually, and eats your biscuits.",
             "mild_failure": "The sentry wants to see the medal again, and again.",

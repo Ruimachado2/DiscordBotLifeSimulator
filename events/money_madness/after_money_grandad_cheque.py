@@ -28,7 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Teach him to send messages",
-            "description": "Messages are free. Pennies are not the post.",
+            "description": "Messages are free. Pennies are not letters.",
             "critical_success": "He picks it up at once, and sends a kind note with a proper present of money to say thank you.",
             "success": "He sends his first real message. It says HELLO.",
             "mild_success": "He gets the hang of it, mostly in capitals.",
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Send him a penny back",
             "description": "With your own message. Start a chat.",
-            "critical_success": "It becomes a cherished ritual, and his next reply arrives with rather more than a penny.",
+            "critical_success": "It becomes a lovely habit, and his next reply arrives with rather more than a penny.",
             "success": "You swap pennies and tiny news all week.",
             "mild_success": "He is delighted, and sends two.",
             "mild_failure": "He thinks you are returning his gift and sulks.",
@@ -59,7 +59,7 @@ EVENT = {
             "description": "Some things are better in person.",
             "critical_success": "You spend a golden afternoon hearing stories that nobody has heard in years.",
             "success": "Tea, cake and a very good chat.",
-            "mild_success": "A nice visit, with a long interlude about hedges.",
+            "mild_success": "A nice visit, with a long break to talk about hedges.",
             "mild_failure": "He is out, showing his phone to a man at the shop.",
             "failure": "He makes you watch him send pennies for two hours.",
             "critical_failure": "You sit on the cake on the bus.",

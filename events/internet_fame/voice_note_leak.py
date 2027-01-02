@@ -6,19 +6,15 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "title": "The Wrong Voice Note",
     "description": (
-        "You sent a four-minute voice note, in which you rant about the "
-        "weather, your boss's shirts and the idea of beige, to a group chat "
-        "of two hundred people. It was meant for one friend.\n\n"
-        "Somebody has set it to music. It is now number three in a "
-        "playlist you didn't know existed."
+        "You sent a four-minute voice note, in which you complain about the weather, your boss's shirts and the idea of beige, to a group chat of two hundred people. It was meant for one friend.\n\nSomebody has set it to music. It is now number three in a playlist you didn't know existed."
     ),
     "options": [
         {
             "label": "Own it",
             "description": "Yes, that was me. Yes, the shirts are awful.",
             "critical_success": "Owning it makes you a hero of the beige-hating community. A national paint brand sends you a bright pink sample.",
-            "success": "People love how unashamed you are. The voice note becomes a catchphrase and, mercifully, a good one.",
-            "mild_success": "Some people find it funny and some find it rude. You feel roughly equal on both counts.",
+            "success": "People love how unashamed you are. The voice note becomes a catchphrase and, luckily, a good one.",
+            "mild_success": "Some people find it funny and some find it rude. It is about half and half.",
             "mild_failure": "You say 'that was me' and several people reply 'we know' with a sad face.",
             "failure": "Your boss's shirts are mentioned by name. Your boss has a very good memory.",
             "critical_failure": "Your boss, it turns out, is in the group chat. The shirt, it turns out, was a present from his late wife.",
@@ -40,7 +36,7 @@ EVENT = {
             "label": "Delete it everywhere",
             "description": "Stealth. Speed. Shame.",
             "critical_success": "You vanish every copy in minutes. It is as if the beige never happened, and you feel oddly sad about it.",
-            "success": "You delete the original and ask kindly for the rest. Most people oblige.",
+            "success": "You delete the original and ask kindly for the rest. Most people do as you ask.",
             "mild_success": "You delete most of it. A few copies live on, in dark corners of the internet.",
             "mild_failure": "You delete the wrong note instead, a lovely one to your gran.",
             "failure": "Deleting it makes people want to hear it. It's re-posted six times by lunch.",
@@ -64,7 +60,7 @@ EVENT = {
         },
         {
             "label": "Turn off your phone for a day",
-            "description": "Let the storm pass. Make toast.",
+            "description": "Wait until it's all over. Make toast.",
             "critical_success": "A peaceful day of toast and cardigans. By the time you turn it on, the internet has found a goat on a roof.",
             "success": "You make beans on toast and read a book. The world has moved on by morning.",
             "mild_success": "Mostly peaceful, except for the very loud silence where the notifications used to be.",

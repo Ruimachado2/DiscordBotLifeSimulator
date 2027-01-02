@@ -13,7 +13,7 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "Nil by Mouth",
+    "title": "No Breakfast Today",
     "description": "It's operation day. You're in a gown that doesn't shut, and someone has drawn an arrow on your knee.",
     "options": [
         {
@@ -42,7 +42,7 @@ EVENT = {
             "critical_success": "They take out an old splinter for free.",
             "success": "They take extra care over you.",
             "mild_success": "A nice chat, a decent job.",
-            "mild_failure": "They put you under mid-sentence.",
+            "mild_failure": "They put you to sleep in the middle of a sentence.",
             "failure": "They ask for a different patient.",
             "critical_failure": "You distract them so badly they do your other knee.",
             "effects": {
@@ -60,7 +60,7 @@ EVENT = {
             "label": "Lose your nerve and go home",
             "description": "In the gown.",
             "critical_success": "The sprint for the door cures you.",
-            "success": "A brisk walk home and it clicks back into place.",
+            "success": "A quick walk home and your knee clicks back into place.",
             "mild_success": "You go home. The knee isn't so bad.",
             "mild_failure": "You go home and feel foolish.",
             "failure": "You get home, and the knee gets worse.",

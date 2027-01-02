@@ -27,7 +27,7 @@ EVENT = {
                         ]
                     },
                     "success": "It remembers last time, and is back on its stick before you've finished asking.",
-                    "failure": "It has not forgiven you for the committee. The birds take its side and you are pelted with peas.",
+                    "failure": "It is still angry that you reported it to the committee. The birds take its side and you are pelted with peas.",
                 },
                 {
                     "conditions": {
@@ -39,8 +39,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "As former staff, you know exactly which stick it came off. Order is restored.",
-                    "failure": "The birds remember your resignation and take its side. You are pelted with peas.",
+                    "success": "You used to work for it, so you know exactly which stick it came off. Order is restored.",
+                    "failure": "The birds remember that you quit and take its side. You are pelted with peas.",
                 },
             ],
             "description": "Back on its stick.",

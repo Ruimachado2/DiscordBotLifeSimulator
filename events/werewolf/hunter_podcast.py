@@ -8,11 +8,7 @@ EVENT = {
     "no_tokens": True,
     "title": "The Monster Hunter Podcast",
     "description": (
-        "A man with a beard, a headset and a single silver bullet on a "
-        "chain has knocked on your door. He hosts 'Fur Real', a podcast "
-        "about hunting werewolves. It has eleven listeners.\n\n"
-        "'I'm doing a live episode,' he says, 'and I've got a hunch about "
-        "you.' A tiny camera blinks red on his hat."
+        "A man with a beard, a headset and a single silver bullet on a chain has knocked on your door. He hosts 'Fur Real', a podcast about hunting werewolves. It has eleven listeners.\n\n'I'm doing a live episode,' he says, 'and I've got a feeling about you.' A tiny camera blinks red on his hat."
     ),
     "options": [
         {
@@ -88,14 +84,15 @@ EVENT = {
             "mild_success": "He leaves, but he puts a leaflet through the door. It's about silver.",
             "mild_failure": "Your tail sticks out from behind the sofa. He takes a photo through the window.",
             "failure": "You sneeze. He hears it. He camps outside for a week.",
-            "critical_failure": "You howl in your sleep behind the sofa. His camera catches it. It's his first ever hit.",
+            "critical_failure": "You howl in your sleep behind the sofa. His camera catches it. It's his first ever popular episode.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },
         {
-            "label": "Get Gary on the case",
+            "label": "Ask Gary to help",
+            "key": "get_gary_on_the_case",
             "description": "Reporter against podcaster.",
             "conditions": {"cast": {"reporter": "met"}},
             "critical_success": "Gary exposes the podcast's eleven listeners as one man with ten phones. It never airs again.",

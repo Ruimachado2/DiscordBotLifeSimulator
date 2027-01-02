@@ -38,8 +38,8 @@ EVENT = {
         {
             "label": "Cram at break",
             "description": "Get the phrasebook out first.",
-            "critical_success": "It all sticks. By home time you're dreaming in Spanish, and the language teacher is dabbing her eyes.",
-            "success": "You learn enough to manage the tour and then some.",
+            "critical_success": "It all sticks. By home time you're dreaming in Spanish, and the language teacher is wiping away happy tears.",
+            "success": "You learn enough to manage the tour, and even more.",
             "mild_success": "You manage the tour with the book open the whole way.",
             "mild_failure": "You learn only the chapter about lost luggage and steer everything towards it.",
             "failure": "The words fall out of your head at the school gate.",

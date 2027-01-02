@@ -95,7 +95,7 @@ EVENT = {
                 ],
             },
             "critical_success": "You finish a week's round in an hour, including next week's. {postie} is so happy she sorts you a card with money in.",
-            "success": "Windows down, post flying out of hands into letterboxes. She has never been home so early.",
+            "success": "Windows down, post flying out of your hands into letterboxes. She has never been home so early.",
             "mild_success": "You do most of it. She makes you stop at every gate.",
             "mild_failure": "You keep overshooting and reversing.",
             "failure": "The wind takes a tray of next spring's post out of the window.",

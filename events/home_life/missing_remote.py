@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Search methodically",
             "description": "Room by room, cushion by cushion.",
-            "critical_failure": "You lift the sofa and find a world beneath it: crumbs, coins and a very old biscuit. The remote is not there. You are bitten by a rogue crayon.",
+            "critical_failure": "You lift the sofa and find a world beneath it: crumbs, coins and a very old biscuit. The remote is not there. You are stabbed by a sneaky crayon.",
             "failure": "You search for an hour and find the remote's batteries, but not the remote. Somehow it feels worse.",
             "mild_failure": "You find nine remotes for devices you no longer own. The right one is not among them.",
             "mild_success": "You find the remote wedged inside the sofa. The mop is still going, and you quietly nod to it in respect.",
@@ -34,7 +34,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"pets": {"min": 1}},
-                    "success": "{pet} is moved off the sofa and there it is, warm. Applause. Biscuits. {pet} is unrepentant.",
+                    "success": "{pet} is moved off the sofa and there it is, warm. Applause. Biscuits. {pet} is not sorry at all.",
                     "failure": "The search party finds nothing. {pet} watches the whole thing without getting up, which is suspicious.",
                 },
                 {
@@ -49,7 +49,7 @@ EVENT = {
                     "mild_failure": "You find a remote, but it's the wrong remote, and there's nobody to blame.",
                     "mild_success": "You ask the empty room, firmly, and the remote turns up in a plant pot. You don't ask yourself how.",
                     "success": "You ask out loud, feel silly, look down and there it is under the telly. Applause, by you. Biscuits, also you.",
-                    "critical_success": "The remote is found, and so are the good scissors, missing for years. You have a takeaway to celebrate, and nobody wants a chip.",
+                    "critical_success": "The remote is found, and so are the good scissors, missing for years. You have a takeaway to celebrate, and nobody steals your chips.",
                 },
             ],
             "label": "Ask the household to help",
@@ -77,8 +77,8 @@ EVENT = {
             ],
             "description": "If you can't beat it, join it.",
             "critical_failure": "The mop arrives and turns out to be a wet cloth on a stick. You also discover you have signed up to receive a mop every month.",
-            "failure": "The mop is fine, but you spent a whole evening in the grip of a man shouting about 'revolutionary absorption'.",
-            "mild_failure": "The mop cleans the kitchen floor decently, if not revolutionarily. You feel a bit silly but a bit clean.",
+            "failure": "The mop is fine, but you spent a whole evening watching a man shout about its 'amazing soaking power'.",
+            "mild_failure": "The mop cleans the kitchen floor quite well, but nothing amazing. You feel a bit silly but a bit clean.",
             "mild_success": "The mop does what it says. The kitchen floor gleams, and you spend the evening admiring your reflection in it.",
             "success": "The mop is brilliant. You find yourself telling visitors about it. They quietly back away, but they can't deny the floor.",
             "critical_success": "The mop is so good you buy another for a friend, and they send you a thank-you card in the form of the remote, which you suddenly remember lending them.",

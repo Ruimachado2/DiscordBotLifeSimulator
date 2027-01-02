@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Word Gets Round",
-    "description": "The tortoise came through your care very well. His owners have told everyone, and there's now **a goldfish, a stick insect and a very old rabbit** wanting you.",
+    "description": "You looked after the tortoise very well. His owners have told everyone, and now **a goldfish, a stick insect and a very old rabbit** need you to look after them.",
     "options": [
         {
             "label": "Take them all in",
@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "Everyone survives. You're tired.",
             "mild_failure": "The stick insect becomes hard to tell from a stick.",
             "failure": "The rabbit eats a slipper.",
-            "critical_failure": "The rabbit goes through your wires, and the goldfish watches.",
+            "critical_failure": "The rabbit chews through your wires, and the goldfish watches.",
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
             "conduct": "kind",
@@ -49,9 +49,10 @@ EVENT = {
             "money_lost": {"failure": "-S", "critical_failure": "-S"},
         },
         {
-            "label": "Retire undefeated",
-            "description": "One tortoise is a career",
-            "critical_success": "They understand completely, and the tortoise's owners send round a cake for past service.",
+            "label": "Stop while you're ahead",
+            "key": "retire_undefeated",
+            "description": "One tortoise is enough",
+            "critical_success": "They understand completely, and the tortoise's owners send round a cake to thank you for your help.",
             "success": "You keep your perfect record.",
             "mild_success": "They're a bit put out, but fine.",
             "mild_failure": "The rabbit's owner asks three more times.",

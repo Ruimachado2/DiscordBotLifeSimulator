@@ -9,12 +9,7 @@ EVENT = {
     "id": "job_parrot_interview",
     "title": "The Parrot Will See You Now",
     "description": (
-        "You arrive to be interviewed for a day's temping at Featherstone & Partners. The "
-        "receptionist leads you into a boardroom where a large green "
-        "parrot sits at the head of the table, wearing a tiny tie.\n\n"
-        "'Mr Pickles will be conducting your interview,' she says, and "
-        "leaves. The parrot stares at you. 'WHAT'S YOUR WEAKNESS?' it "
-        "squawks."
+        "You arrive to be interviewed for one day of office work at Featherstone & Partners. The receptionist leads you into a meeting room where a large green parrot sits at the head of the table, wearing a tiny tie.\n\n'Mr Pickles will be conducting your interview,' she says, and leaves. The parrot stares at you. 'WHAT'S YOUR WEAKNESS?' it squawks."
     ),
     "options": [
         {
@@ -64,7 +59,7 @@ EVENT = {
                 "hired for the afternoon as Senior Bird Liaison, at double the rate."
             ),
             "mild_success": "Your squawk impresses Mr Pickles, who hires you on the spot, but only as a translator, for one meeting, paid partly in seeds.",
-            "mild_failure": "Your squawk is fine, but your parrot accent is so regional that Mr Pickles laughs for ten minutes. You leave without the job, to more laughter.",
+            "mild_failure": "Your squawk is fine, but your parrot accent is so strong that Mr Pickles laughs for ten minutes. You leave without the job, to more laughter.",
             "failure": (
                 "Your squawk is apparently a deeply rude word in parrot. "
                 "Mr Pickles gasps, calls security, and security is "
@@ -84,7 +79,7 @@ EVENT = {
                 "the CEO got hired too."
             ),
             "mild_success": "Mr Pickles takes the cracker and hires you for the day, but now expects one every hour, warmed, on a tiny plate.",
-            "mild_failure": "Mr Pickles takes the cracker, eats it slowly, then squawks 'NEXT CANDIDATE'. You've been played by a parrot.",
+            "mild_failure": "Mr Pickles takes the cracker, eats it slowly, then squawks 'NEXT CANDIDATE'. A parrot has tricked you.",
             "failure": (
                 "Mr Pickles reports you to the ethics committee, which is "
                 "three pigeons. You are banned from the building and the "
@@ -96,7 +91,7 @@ EVENT = {
         },
         {
             "label": "Ask who's interviewing who",
-            "description": "Flip it. Grill the parrot.",
+            "description": "Turn it round. Question the parrot.",
             "critical_success": "Mr Pickles confesses everything, resigns and flies out of the window. The board makes you chief executive until five o'clock. The tiny tie is yours.",
             "success": (
                 "Mr Pickles crumbles under your questioning and admits he "
@@ -116,9 +111,9 @@ EVENT = {
         },
         {
             "label": "Tell him about your travels",
-            "description": "He's from somewhere warm. Allegedly.",
+            "description": "He's from somewhere warm. So he says.",
             "critical_success": "You describe a jungle you once saw from a coach. Mr Pickles weeps, makes you a partner until teatime and asks you to take him next time.",
-            "success": "Mr Pickles listens, rapt, to every hostel story. You are hired as Head of Abroad, today only.",
+            "success": "Mr Pickles listens to every hostel story, fascinated. You are hired as Head of Abroad, today only.",
             "mild_success": "He enjoys the first hour. You are hired for the afternoon, to tell the rest.",
             "mild_failure": "He asks to see the photos, and there are only ones of your thumb.",
             "failure": "It turns out he's been to all of those places, business class. He is not impressed.",

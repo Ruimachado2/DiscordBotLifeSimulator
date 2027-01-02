@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Tea Stop",
-    "description": "You **invited the Hoovermatic salesperson in for tea**, and it has told its friends. A short, polite queue of intergalactic salesbeings now stretches from your step, each holding a suitcase.",
+    "description": "You **invited the Hoovermatic salesperson in for tea**, and it has told its friends. A short, polite queue of alien salespeople now stretches from your step, each holding a suitcase.",
     "options": [
         {
             "label": "Put the kettle on",

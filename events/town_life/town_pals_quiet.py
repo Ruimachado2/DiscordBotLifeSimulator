@@ -4,7 +4,7 @@ EVENT = {
     "id": "town_pals_quiet",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Two Flasks, One Bench",
-    "description": "{pal_a} and {pal_b} are sitting on a bench saying nothing at all, extremely companionably. There's just room on the end.",
+    "description": "{pal_a} and {pal_b} are sitting on a bench, saying nothing at all and very happy about it. There's just room for you on the end.",
     "conditions": {"town": {"pal": {"min": 1}}},
     "options": [
         {
@@ -30,7 +30,7 @@ EVENT = {
             "label": "Ask their secret",
             "description": "How does one get a friend like that?",
             "critical_success": "They tell you, and it's so wise that you write it inside your hat.",
-            "success": "They tap their flasks meaningfully, and share.",
+            "success": "They tap their flasks, as if that explains it, and share.",
             "mild_success": "They shrug and pour you a half cup.",
             "mild_failure": "They give you the sort of look reserved for people who talk on benches.",
             "failure": "They move to another bench.",

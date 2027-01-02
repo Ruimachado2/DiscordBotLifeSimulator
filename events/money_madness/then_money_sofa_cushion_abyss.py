@@ -25,7 +25,8 @@ EVENT = {
     "description": "Your peace offering to the sofa went badly: it took what it was given and wanted more. Today **it is jingling louder than ever**.",
     "options": [
         {
-            "label": "Hire an upholsterer",
+            "label": "Hire a sofa repairer",
+            "key": "hire_an_upholsterer",
             "description": "Professional help",
             "critical_success": "She unpicks one seam and out pours everything it ever took, and then some.",
             "success": "She stitches it shut with a firm hand. Silence.",
@@ -47,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Sit on the floor",
-            "description": "Starve it out",
+            "description": "Wait until it gets hungry",
             "critical_success": "After a week it pushes all your coins out on to the rug as a surrender.",
             "success": "It gets bored and goes quiet.",
             "mild_success": "Your back aches, but your pockets are safe.",
@@ -64,7 +65,7 @@ EVENT = {
             "description": "Softly, softly",
             "critical_success": "It snores gently, a cushion flops open and there lies a heap of coins, yours for the taking.",
             "success": "It drops off, and you sit in peace.",
-            "mild_success": "It dozes, with one eye on your pocket. It has no eyes.",
+            "mild_success": "It half sleeps, with one eye on your pocket. It has no eyes.",
             "mild_failure": "It jingles along, off the beat.",
             "failure": "It wants another verse, every hour.",
             "critical_failure": "It wakes with a roar of springs and swallows your shoe.",

@@ -22,7 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Declare a village holiday",
-            "description": "Your first act: fun, mandatory.",
+            "description": "Your first act: fun for everyone, by order.",
             "critical_success": (
                 "Puddlecombe Day is so good it becomes a national holiday. "
                 "The cheese race is on television and the square gets a "
@@ -56,7 +56,8 @@ EVENT = {
             "deadly": "Flattened by the ceremonial cheese",
         },
         {
-            "label": "Fix the village finances",
+            "label": "Fix the village money",
+            "key": "fix_the_village_finances",
             "description": "The budget is a shoebox of buttons.",
             "critical_success": (
                 "Under the buttons you also find a rare stamp and a heap of gold coins in the duck pond. Little Puddlecombe becomes the richest village in the county and votes its accidental mayor an enormous thank-you payment."
@@ -111,14 +112,10 @@ EVENT = {
                 "pond. The villagers politely pretend not to have seen."
             ),
             "failure": (
-                "Bramble eats your sash, your speech and the mayoral "
-                "chain, then stages a coup. You are overthrown by a goat "
-                "and banished to the next village."
+                "Bramble eats your sash, your speech and the mayoral chain, then takes over. A goat has your job, and you are sent away to the next village."
             ),
             "critical_failure": (
-                "Bramble rallies the sheep, two ducks and the vicar against "
-                "you. You are overthrown and spend the night hiding in the "
-                "bell tower."
+                "Bramble gets the sheep, two ducks and the vicar on his side against you. You are thrown out and spend the night hiding in the bell tower."
             ),
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-M", "happiness": "+S"},

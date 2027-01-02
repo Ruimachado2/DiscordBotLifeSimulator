@@ -9,7 +9,7 @@ EVENT = {
     "id": "wx_first_nice_day",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The First Nice Day in Ages",
-    "description": "For the first time in ages, it is nearly warm. By law, someone must now light a barbecue, and the eyes of the whole gathering have settled on you.",
+    "description": "For the first time in ages, it is nearly warm. By law, someone must now light a barbecue, and everyone is looking at you.",
     "options": [
         {
             "label": "Light it with confidence",
@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "Black outside, pink inside, eaten politely.",
             "mild_failure": "It takes until dark to get a glow.",
             "failure": "Your eyebrows go up with the flames.",
-            "critical_failure": "The fence catches, then the shed. The sun goes in out of embarrassment.",
+            "critical_failure": "The fence catches fire, then the shed. The sun hides behind a cloud, embarrassed.",
             "checks": {
                 "intelligence": 1,
                 "stress": -1,
@@ -39,13 +39,13 @@ EVENT = {
         },
         {
             "label": "Lie in the sun instead",
-            "description": "Let others sweat.",
+            "description": "Let others do the hard work.",
             "critical_success": "You wake golden, rested and handed a plate with the best bits on.",
             "success": "A lovely doze on the grass.",
             "mild_success": "Lovely, apart from one pink ear.",
             "mild_failure": "You burn in the shape of the deckchair.",
             "failure": "You turn the colour of a post box.",
-            "critical_failure": "You sleep with a doughnut ring on your stomach and wear the mark for weeks.",
+            "critical_failure": "You fall asleep with a ring doughnut on your stomach and have the mark for weeks.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-L",
@@ -79,13 +79,13 @@ EVENT = {
         },
         {
             "label": "Cook it on a coal shovel",
-            "description": "The railway way.",
+            "description": "The way train drivers did it.",
             "critical_success": "Breakfast, lunch and dinner off one shovel. The butcher asks if you do weddings.",
             "success": "Smoky, sizzling and perfect. Everyone wants to hold the shovel.",
             "mild_success": "It tastes faintly of coal. Some like that.",
             "mild_failure": "The handle gets too hot to hold.",
             "failure": "The sausages slide off one at a time into the grass.",
-            "critical_failure": "The shovel had not been washed. Not once, since steam.",
+            "critical_failure": "The shovel had not been washed. Not once, since the days of steam trains.",
             "conditions": {
                 "happened": [
                     {

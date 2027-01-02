@@ -11,7 +11,7 @@
 EVENT = {
     "id": "trip_undergrowth",
     "title": "The First Night",
-    "description": "Ten steps in, you can't hear the traffic any more.\n\nTwenty steps in, the trees are older than the road. You've been walking since breakfast. By your reckoning you've crossed the roundabout three times.\n\nIt's getting dark. Something's rustling, and then it's politely not rustling.",
+    "description": "Ten steps in, you can't hear the traffic any more.\n\nTwenty steps in, the trees are older than the road. You've been walking since breakfast. You think you've crossed the roundabout three times.\n\nIt's getting dark. Something's rustling, and then it politely stops.",
     "followup_only": True,
     "faction": None,
     "after": {
@@ -31,7 +31,7 @@ EVENT = {
             "mild_success": "You find the first landmark: a traffic cone with moss up to its middle.",
             "mild_failure": "You follow it to a place marked 'lunch', which it isn't. In a temper, you fold it wrong for good.",
             "failure": "A gust takes the map up into a tree, where it opens itself properly for the first time.",
-            "critical_failure": "You follow the map all evening. You're standing on it when you notice that it's the A-road to Puddlecombe.",
+            "critical_failure": "You follow the map all evening. Then you notice that it's a map of the main road to Puddlecombe.",
             "checks": {
                 "intelligence": 1,
             },
@@ -101,7 +101,7 @@ EVENT = {
             "critical_success": "You leave one crust on a stump, for manners. By morning there's an apple there instead.",
             "success": "You eat every one, sitting on a log, and tell each other's worst jokes. Or your own.",
             "mild_success": "You finish the last of them in the dark. It's a good, plain supper.",
-            "mild_failure": "The egg ones went first, and they'd gone some time ago. You bury the rest.",
+            "mild_failure": "You ate the egg ones first, and they were already bad. You bury the rest.",
             "failure": "You put them down for one moment. There's just a neat square of paper left, folded.",
             "critical_failure": "You unwrap them, and something reaches out of the dark, very gently, and takes the lot.",
             "checks": {
@@ -162,7 +162,7 @@ EVENT = {
             "label": "Keep walking",
             "description": "It's a roundabout. It has to end.",
             "critical_success": "You walk until the trees thin out, and there's the moon, and under it a path. It's been swept.",
-            "success": "You get into a sort of rhythm. The trees seem to budge up for you.",
+            "success": "You get into a sort of rhythm. The trees seem to move over to let you past.",
             "mild_success": "You find a place to lie down that isn't all roots.",
             "mild_failure": "You walk until your feet give up, somewhere that's no different from anywhere else.",
             "failure": "You walk into a pond. You walk out of the pond. You walk into the pond.",
@@ -187,7 +187,7 @@ EVENT = {
         {
             "label": "Climb something and look",
             "description": "There's a tall one with a road sign grown into it.",
-            "critical_success": "You see the middle, plain as a plate, and smoke going up from it in a thin, straight line. Somebody's got the kettle on.",
+            "critical_success": "You see the middle very clearly, and smoke going up from it in a thin, straight line. Somebody's got the kettle on.",
             "success": "From the top you can see it: a pale, flat circle in the very middle. You point at it. You're pointing at nothing by the time you're down, but you know.",
             "mild_success": "Leaves, leaves and one light, a long way in. A light's something.",
             "mild_failure": "You get halfway up. An owl moves along to let you past, and you can't face it.",

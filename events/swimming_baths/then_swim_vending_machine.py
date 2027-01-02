@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "Health and Safety",
-    "description": "**Your attempt to mend the soup machine went badly.** The leisure centre has responded in the fullest way it knows: a safety video, and they think you'd be perfect as the Person Who Gets It Wrong.",
+    "description": "**Your attempt to mend the soup machine went badly.** The leisure centre has answered in the most serious way it can: a safety video, and they think you'd be perfect as the Person Who Gets It Wrong.",
     "options": [
         {
             "label": "Play the part",
@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Politely refuse",
             "description": "You've suffered enough",
-            "critical_success": "They understand completely, take down the fuss and give you a month of free swims.",
+            "critical_success": "They understand completely, stop making a fuss and give you a month of free swims.",
             "success": "They use a cardboard cut-out. Fine.",
             "mild_success": "They use a cut-out of you.",
             "mild_failure": "They use the security camera footage.",

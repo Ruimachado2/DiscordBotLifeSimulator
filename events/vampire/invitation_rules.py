@@ -64,7 +64,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "A few people come out to keep you company. You've had worse nights outside a stranger's flap.",
+                    "success": "A few people come out to keep you company. You've had worse nights outside a stranger's cat flap.",
                 },
             ],
         },

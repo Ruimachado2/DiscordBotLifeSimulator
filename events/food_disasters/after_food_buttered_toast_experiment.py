@@ -42,7 +42,7 @@ EVENT = {
             "success": "A spirited debate, and most of the hall sides with toast.",
             "mild_success": "A draw, followed by shared refreshments.",
             "mild_failure": "The professor has charts. So many charts.",
-            "failure": "You call a crumpet 'basically toast' and lose the room.",
+            "failure": "You call a crumpet 'basically toast' and the whole room turns against you.",
             "critical_failure": "It ends in a butter fight and you are billed for the hall curtains.",
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"happiness": "-S"},

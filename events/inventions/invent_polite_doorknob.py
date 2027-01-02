@@ -10,11 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Polite Doorknob",
     "description": (
-        "You've fitted your front door with a doorknob that says 'after "
-        "you' to anyone who turns it. It is a voice chip, a very small "
-        "speaker and a deep sense of etiquette. It has a limited "
-        "vocabulary and a strong sense of duty.\n\n"
-        "The postman is approaching, and the knob is warming up."
+        "You've fitted your front door with a doorknob that says 'after you' to anyone who turns it. It is a voice chip, a very small speaker and very good manners. It only knows a few words and takes its job very seriously.\n\nThe postman is approaching, and the knob is warming up."
     ),
     "options": [
         {
@@ -40,7 +36,7 @@ EVENT = {
                         ],
                     },
                     "mild_success": "Your lodger answers first, hears 'after you' and takes the parcel in.",
-                    "success": "The knob says 'after you' to the postman, and pointedly nothing to the goose.",
+                    "success": "The knob says 'after you' to the postman, and makes a point of saying nothing to the goose.",
                     "failure": "The knob says 'after you' to the goose, who has been waiting for an invitation. So have his friends.",
                 },
                 {
@@ -54,9 +50,9 @@ EVENT = {
                 },
             ],
             "description": "Real-world conditions.",
-            "critical_success": "The postman is charmed, tells the whole round and people come to say hello to your door. You get free biscuits for a week.",
+            "critical_success": "The postman loves it and tells everyone on his route, and people come to say hello to your door. You get free biscuits for a week.",
             "success": "The postman says 'thank you' back and goes away smiling. The door has made a friend.",
-            "mild_success": "The postman looks startled but then laughs. He tips an imaginary hat at your door.",
+            "mild_success": "The postman looks surprised but then laughs. He pretends to lift a hat to your door.",
             "mild_failure": "The knob says 'after you' so many times the postman gets stuck in a loop and leaves the parcel on the step.",
             "failure": "The postman drops a parcel in fright and a small, fragile thing inside makes a worrying noise.",
             "critical_failure": "The postman is so startled he runs off with your letters. You get none for a month and pay to chase them.",
@@ -69,7 +65,7 @@ EVENT = {
             "description": "A knob has to say more than one thing.",
             "critical_success": "You teach it 'lovely day' and 'mind the step' and it becomes the star of the street. People knock just to hear it.",
             "success": "The knob gains six phrases and a tiny cough. Guests are delighted.",
-            "mild_success": "You add 'cheerio' and it works a treat, except in the rain, when it just mumbles.",
+            "mild_success": "You add 'cheerio' and it works very well, except in the rain, when it just mumbles.",
             "mild_failure": "You add 'mind the step' and the knob says it at midnight when you're coming home.",
             "failure": "The new phrases mix up and the knob says 'after step, mind you'. Visitors are baffled.",
             "critical_failure": "The knob learns a rude word from your telly and uses it on a vicar. You get a letter.",
@@ -82,7 +78,7 @@ EVENT = {
             "critical_success": "The bathroom door says 'occupied, take your time', and your whole household is far calmer. Even the spiders respect it.",
             "success": "It says 'one moment, please' to anyone who tries the handle. Queues go down and the household is calmer.",
             "mild_success": "It works most of the time, apart from the occasional 'after you', which is a bit unfortunate.",
-            "mild_failure": "The knob says 'after you' to someone who really did not want to go first. You have a few explaining chats.",
+            "mild_failure": "The knob says 'after you' to someone who really did not want to go first. You have some explaining to do.",
             "failure": "The knob says 'occupied' to everyone all day, so nobody can get in. You are stuck outside with a very full bladder.",
             "critical_failure": "The knob locks in the middle of the night and politely refuses to let you out for two hours. You stay on the floor with a book.",
             "checks": {"health": 1},
@@ -91,7 +87,7 @@ EVENT = {
         {
             "label": "Switch it off and use a normal one",
             "description": "Politeness may be overrated.",
-            "critical_success": "You are happy, with a plain brass knob and a clean conscience. A very small voice says 'thank you' as you leave. It's the best compliment.",
+            "critical_success": "You are happy, with a plain brass knob and nothing to feel bad about. A very small voice says 'thank you' as you leave. It's the best compliment.",
             "success": "The door is silent and plain and you're relieved. A quiet, normal life resumes.",
             "mild_success": "You fit a plain knob and are glad, but you miss the voice a bit.",
             "mild_failure": "The plain knob sticks, squeaks and falls off. It's worse than the polite one ever was.",

@@ -11,11 +11,7 @@ EVENT = {
     "weight": 0.3,
     "title": "The Book Club Takes a Turn",
     "description": (
-        "Your book club is discussing a rather bleak Scandinavian novel when "
-        "three new members arrive. They are tall, grey and very keen. One of "
-        "them has brought snacks that are still moving.\n\n"
-        '"We have read the book," says the tallest. "We read it nine hundred '
-        'times. We have notes."'
+        "Your book club is talking about a rather sad novel from Sweden when three new members arrive. They are tall, grey and very keen. One of them has brought snacks that are still moving.\n\n'We have read the book,' says the tallest. 'We read it nine hundred times. We have notes.'"
     ),
     "options": [
         {
@@ -35,12 +31,12 @@ EVENT = {
                     "failure": "Their notes on the sequel give away the ending of tonight's book too, somehow.",
                 },
             ],
-            "description": "A fresh pair of tentacles.",
+            "description": "A new way of seeing it.",
             "critical_success": "Their notes are astonishing. The club has never had a better evening, and the librarian cries at the point about the herring.",
-            "success": "Their reading is startling and a bit alarming, but everybody learns something about the herring.",
+            "success": "Their ideas about the book are surprising and a bit worrying, but everybody learns something about the herring.",
             "mild_success": "The notes run to four hundred pages. You skim them and nod at the right moments.",
             "mild_failure": "The notes mostly say 'why' in the margins. It is hard to disagree.",
-            "failure": "They have misread the entire book as a cookery manual and the evening turns into a row about stew.",
+            "failure": "They think the whole book is about cooking and the evening turns into a fight about stew.",
             "critical_failure": "Their notes conclude that all humans are herring. The chair has to go for a lie-down.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "happiness": "+S"},
@@ -65,7 +61,7 @@ EVENT = {
             "critical_success": "You choose a warm romantic comedy. Everybody, in all galaxies, agrees it is the best book they've read.",
             "success": "Your choice is a gentle mystery, and the aliens love it so much they want to read it nine hundred times.",
             "mild_success": "The group agrees to your book on the condition that you bring biscuits.",
-            "mild_failure": "The aliens vote for a book on drainage. Your pick loses by one tentacle.",
+            "mild_failure": "The aliens vote for a book on drains. Your choice loses by one tentacle.",
             "failure": "Your suggestion is declared 'too hopeful' and replaced by a dictionary.",
             "critical_failure": "You choose a book that turns out to be about a tentacled villain. Mistakes are made. Apologies are demanded.",
             "checks": {"intelligence": 1, "social": 1},
@@ -80,7 +76,7 @@ EVENT = {
             "mild_success": "You leave early, though you feel slightly bad about the snacks.",
             "mild_failure": "Someone spots you at the door and you have to say goodbye to every single member individually.",
             "failure": "The aliens decide you were the best reader and follow you home to ask more questions.",
-            "critical_failure": "They walk you to your door, take notes on your hallway and leave a review of your coat rack.",
+            "critical_failure": "They walk you to your door, take notes on your hallway and write a bad review of your coat rack.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": 15},
@@ -89,7 +85,7 @@ EVENT = {
                     "conditions": {
                         "happened": [{"event": "alien_bingo_infiltration", "option": "expose_them"}]
                     },
-                    "success": "The new members clock you from the bingo and suddenly find their snacks fascinating. Nobody stops you slipping home.",
+                    "success": "The new members remember you from the bingo and suddenly find their snacks very interesting. Nobody stops you slipping home.",
                     "failure": "The new members recognise you from the bingo. They follow you home to ask how you knew they weren't from Kent.",
                 },
                 {

@@ -4,13 +4,9 @@
 EVENT = {
     "id": "spider_pigeon_protection",
     "conditions": {"flags": ["spider_powers"]},
-    "title": "The Pigeon Protection Racket",
+    "title": "The Pigeons Want Payment",
     "description": (
-        "A large, scarred pigeon lands on your windowsill at dawn. Behind "
-        "it, forty more line the gutter in silence.\n\n"
-        "It drops a breadcrumb on the sill and taps it twice. You somehow "
-        "understand. These are your rooftops now, and rooftops have a "
-        "price."
+        "A large pigeon covered in scars lands on your windowsill at dawn. Behind it, forty more sit along the gutter in silence.\n\nIt drops a breadcrumb on the windowsill and taps it twice. Somehow you understand. These are your rooftops now, and you have to pay to use them."
     ),
     "options": [
         {
@@ -45,8 +41,8 @@ EVENT = {
         {
             "label": "Report them to the council",
             "description": "There must be a form for this.",
-            "critical_success": "The council sends a falconer. The pigeons sign a peace treaty, in triplicate, and leave forever.",
-            "success": "The council puts up spikes on every roof. The pigeons move to the next town and the council remembers your civic spirit.",
+            "critical_success": "The council sends a person with a hunting bird. The pigeons sign a peace agreement, three copies, and leave for ever.",
+            "success": "The council puts spikes on every roof. The pigeons move to the next town and the council remembers how helpful you were.",
             "mild_success": "The council sends a leaflet called 'Living With Pigeons'. Oddly, the pigeons read it and calm down.",
             "mild_failure": "The council asks you to fill in Form P1-GEON. You run out of ink on page nine.",
             "failure": "The council says the pigeons have a valid licence. You are now paying them officially.",

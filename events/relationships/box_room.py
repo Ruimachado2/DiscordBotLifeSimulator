@@ -70,7 +70,7 @@ EVENT = {
             "success": "It's a lovely little den.",
             "mild_success": "It's a den with one chair, and you both want it.",
             "mild_failure": "It becomes a box room with a chair.",
-            "failure": "You knock over the tin on the carpet.",
+            "failure": "You knock the paint tin over on the carpet.",
             "critical_failure": "The shelves come down on the whole collection.",
             "effects": {
                 "happiness": "+M",

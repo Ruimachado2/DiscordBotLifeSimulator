@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "The Café Has Read It",
-    "description": "**The café that printed your forty-page report** ran off a spare copy and left it by the sugar. Regulars are hooked. The owner asks when there'll be a sequel.",
+    "description": "**The café that printed your forty-page report** ran off a spare copy and left it by the sugar. Regulars love it. The owner asks when there'll be a sequel.",
     "options": [
         {
             "label": "Write part two",

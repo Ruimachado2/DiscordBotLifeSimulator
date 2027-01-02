@@ -9,16 +9,13 @@ EVENT = {
     "once": True,
     "title": "Waking Up Different",
     "description": (
-        "You wake up stuck to the ceiling. Literally. You can sense "
-        "your phone ringing before it makes a sound, and you just "
-        "bent a metal spoon by accident while stirring your tea.\n\n"
-        "That spider was definitely not normal."
+        "You wake up stuck to the ceiling. Really. You can sense your phone ringing before it makes a sound, and you just bent a metal spoon by accident while stirring your tea.\n\nThat spider was definitely not normal."
     ),
     "options": [
         {
             "label": "Test your limits",
             "description": "Rooftops, walls, how far can you jump?",
-            "critical_success": "You run up the side of a skyscraper, watch the sunrise from the top and climb down again. A window cleaner offers you a job on the spot.",
+            "critical_success": "You run up the side of a very tall building, watch the sunrise from the top and climb down again. A window cleaner offers you a job on the spot.",
             "success": "You leap between buildings like it's nothing. This is the best day ever!",
             "mild_success": "You clear every rooftop but one, which you just about cling to by your fingertips. Brilliant fun, though your arms ache for a week.",
             "mild_failure": "You stick to a wall halfway up and can't unstick. The fire brigade gets you down an hour later, and someone films the whole thing.",
@@ -48,7 +45,7 @@ EVENT = {
             "success": "Your friend is amazed and swears to keep your secret forever.",
             "mild_success": "Your friend believes you and promises to keep quiet, but now winks at you in public. Loudly. Every single time.",
             "mild_failure": "Your friend thinks it's a prank. You stick to the ceiling to prove it. They still think it's a prank, just a very good one.",
-            "failure": "Your friend thinks you're having a breakdown and tells your parents.",
+            "failure": "Your friend thinks you're having a mental breakdown and tells your parents.",
             "critical_failure": "Your friend faints, wakes up and tells the entire group chat you've joined a cult. Your parents want to know if you're eating properly.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
@@ -57,7 +54,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["best_friend"]},
                     "success": "{friend} is amazed and swears to keep your secret forever, then asks if you can get things off high shelves.",
-                    "failure": "{friend} thinks you're having a breakdown and tells your parents.",
+                    "failure": "{friend} thinks you're having a mental breakdown and tells your parents.",
                 }
             ],
         },

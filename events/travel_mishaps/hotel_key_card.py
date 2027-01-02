@@ -5,14 +5,13 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Key Card Won't Work",
     "description": (
-        "It is late. You have tapped the key card on the door of room 214 eleven times. The little light stays red, like a very small and sarcastic traffic signal.\n\n"
-        "A voice inside the room says, 'Yes?' It is not a voice you were expecting."
+        "It is late. You have tapped the key card on the door of room 214 eleven times. The little light stays red, like a very small and very rude traffic light.\n\nA voice inside the room says, 'Yes?' It is not a voice you were expecting."
     ),
     "options": [
         {
             "label": "Apologise and walk away",
-            "description": "Politely, with a hurry.",
-            "critical_success": "You discover your room is 241, two doors down, and has a free bottle of fizz. The wrong room's guest sends a card.",
+            "description": "Politely, and quickly.",
+            "critical_success": "You discover your room is 241, two doors down, and has a free bottle of fizzy wine. The wrong room's guest sends a card.",
             "success": "You head back to reception, apologising to the corridor as you go, and get a new card.",
             "mild_success": "You find the right room after wandering past six more doors. Good enough.",
             "mild_failure": "You apologise so much that the voice in room 214 invites you in for a cup of tea. You decline, after a pause.",

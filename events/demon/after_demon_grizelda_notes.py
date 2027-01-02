@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Set a petty task",
             "description": "First to annoy a parking meter wins.",
-            "critical_success": "The whole high street is mildly inconvenienced and you're left in peace for days. You find their forgotten winnings.",
+            "critical_success": "The whole high street is a little bit annoyed and you're left in peace for days. You find their forgotten winnings.",
             "success": "They're off doing tiny crimes somewhere else.",
             "mild_success": "They go, but keep sending reports.",
             "mild_failure": "The tiny crimes happen in your hall.",
@@ -50,12 +50,12 @@ EVENT = {
         {
             "label": "Admit you're pettier",
             "description": "Tell them about the biscuit incident.",
-            "critical_success": "They're both so awed by your grudge that they bow and leave you a small blessing.",
+            "critical_success": "They're both so impressed by how long you've stayed angry that they bow and leave you a small blessing.",
             "success": "They agree you've got real talent and let you keep the peace.",
             "mild_success": "They're impressed, and ask for details until midnight.",
             "mild_failure": "The cloud has heard it before.",
             "failure": "Pib says it's amateur stuff and demonstrates on your shoes.",
-            "critical_failure": "They found a fan club for your grudge, and it meets in your bathroom.",
+            "critical_failure": "They start a fan club for your grudge, and it meets in your bathroom.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S", "social": "-XS"},
             "checks": {"social": 1},

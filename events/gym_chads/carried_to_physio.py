@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Get on the door",
-            "description": "Resistance is pointless.",
+            "description": "There's no point saying no.",
             "critical_failure": "They forget which way up the door goes.",
             "failure": "They carry you to the wrong building, proudly.",
             "mild_failure": "They stop for squats, with you as the weight.",
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Say you're fine",
             "description": "You are not fine.",
-            "critical_failure": "You demonstrate, and something goes twang.",
+            "critical_failure": "You show them, and something goes snap.",
             "failure": "They're gently disappointed.",
             "mild_failure": "They leave you a protein bar.",
             "mild_success": "They respect your wishes, sadly.",

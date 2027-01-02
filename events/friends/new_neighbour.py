@@ -20,7 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Bring round a welcome cake",
-            "description": "The classic neighbourly move.",
+            "description": "What good neighbours always do.",
             "critical_success": "They love the cake so much they cry. By midnight you've swapped keys, life stories and recipes. You've found a best friend, and a reason to bake.",
             "success": "They invite you in. Three hours and two pots of tea later, you've found a best friend for life.",
             "mild_success": "They love you but not the cake. You become best friends on the strict understanding that they now do all the baking.",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Ask about the canoe",
             "description": "Nobody has a canoe without a story.",
-            "critical_success": "The canoe once crossed the Channel with a goat in it. By the end of summer you've crossed it again together. Best friends, and very good paddlers.",
+            "critical_success": "The canoe once crossed the sea to France with a goat in it. By the end of summer you've crossed it again together. Best friends, and very good paddlers.",
             "success": "The story is incredible. The next weekend you're paddling down a river together. Friends forever.",
             "mild_success": "The story is great and you become best friends, but they now insist on canoeing every Sunday at 5 a.m. Rain or shine. Mostly rain.",
             "mild_failure": "The story is about a canoe they found in a skip. It takes forty minutes to tell and has no ending. You smile, nod and go home.",
@@ -70,7 +70,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Box nine turns out to be a parcel of yours that was never carded. You're laughing like old friends by teatime.",
+                    "success": "Box nine turns out to be a parcel of yours that went missing, with no card to say where it was. You're laughing like old friends by teatime.",
                 },
             ],
             "critical_failure_effects": {"social": -20, "happiness": -20},
@@ -79,7 +79,7 @@ EVENT = {
             "label": "Keep yourself to yourself",
             "description": "A polite wave is plenty.",
             "critical_success": "Your waves become so perfectly timed that it's like a dance. People come from three streets away to watch the two of you nod at each other.",
-            "success": "You exchange friendly waves for years. It's a perfectly good arrangement.",
+            "success": "You wave in a friendly way for years. It's a perfectly good arrangement.",
             "mild_success": "You exchange polite waves, though they always seem to want a chat. You perfect a wave that also says 'sorry, can't stop'.",
             "mild_failure": "Your polite wave is taken as an invitation, and they turn up with a canoe paddle and a bottle of something. You hide behind the sofa.",
             "failure": "They wave so enthusiastically every single morning that you start leaving through the back door.",

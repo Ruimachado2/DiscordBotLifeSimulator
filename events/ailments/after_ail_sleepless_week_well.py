@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Let them in",
             "description": "It's a big enough shed. Nearly.",
-            "critical_success": "Three of you sleep like dormice among the flowerpots. They bring bacon rolls in the morning.",
+            "critical_success": "Three of you sleep very deeply among the flowerpots. They bring bacon rolls in the morning.",
             "success": "Everyone sleeps. There's only a little snoring.",
             "mild_success": "You get some sleep, with someone's elbow for a pillow.",
             "mild_failure": "One of them talks about their guttering until four.",
@@ -38,7 +38,7 @@ EVENT = {
         },
         {
             "label": "Charge by the night",
-            "description": "A flowerpot-side suite",
+            "description": "A bed next to the flowerpots",
             "critical_success": "You're fully booked by Friday, and someone leaves a tip in a flowerpot.",
             "success": "A few coins a night. The shed pays its way.",
             "mild_success": "They pay in biscuits and one small coin.",

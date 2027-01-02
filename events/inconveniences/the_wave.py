@@ -17,8 +17,8 @@ EVENT = {
             "critical_failure": "You stretch so hard something clicks and stays clicked.",
             "failure": "Nobody believes in the stretch. Nobody.",
             "mild_failure": "Half a stretch, half a wave. All awkward.",
-            "mild_success": "Most of them buy it.",
-            "success": "A seamless stretch. Olympic.",
+            "mild_success": "Most of them believe it.",
+            "success": "A perfect stretch, good enough for the Olympics.",
             "critical_success": "Passers-by join in. You've started a morning class.",
             "effects": {
                 "stress": "-S",
@@ -32,7 +32,8 @@ EVENT = {
             },
         },
         {
-            "label": "Commit to the wave",
+            "label": "Keep on waving",
+            "key": "commit_to_the_wave",
             "description": "For ever, if need be.",
             "critical_failure": "You're still waving at dusk. A bus stops for you. Then another.",
             "failure": "They both stare until your arm gives in.",

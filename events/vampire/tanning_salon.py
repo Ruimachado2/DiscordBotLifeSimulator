@@ -8,11 +8,7 @@ EVENT = {
     "no_tokens": True,
     "title": "The Tanning Salon",
     "description": (
-        "Your friend Tracey thinks you look 'a bit peaky'. She's booked "
-        "you twenty minutes on the sunbed at Glow For It, as a birthday "
-        "present. She's very proud of herself.\n\n"
-        "The sunbed hums. It is very bright. Tracey is waving from "
-        "reception."
+        "Your friend Tracey thinks you look 'a bit pale and poorly'. She's booked you twenty minutes on the sunbed at Glow For It, as a birthday present. She's very proud of herself.\n\nThe sunbed hums. It is very bright. Tracey is waving from reception."
     ),
     "options": [
         {
@@ -52,7 +48,7 @@ EVENT = {
             "success": "Tracey takes it surprisingly well. She swaps your sunbed for a nice massage.",
             "mild_success": "Tracey believes you, but now she keeps asking you to turn into a bat at parties.",
             "mild_failure": "Tracey thinks you're joking and books you a double session.",
-            "failure": "Tracey thinks you're mocking her present and storms off. She un-follows you everywhere.",
+            "failure": "Tracey thinks you're making fun of her present and storms off. She stops following you everywhere online.",
             "critical_failure": "Tracey believes you and tells the whole salon, who tell the local paper. There are hunters in the car park.",
             "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Tracey"},
             "text_variants": [

@@ -48,7 +48,7 @@ EVENT = {
         },
         {
             "label": "Film {rival} having a meltdown",
-            "description": "Wind them up until they snap. On camera.",
+            "description": "Annoy them until they explode. On camera.",
             "critical_success": "It takes one comment about their parking. {rival} explodes, magnificently, in the supermarket. Your video gets twice the views of theirs.",
             "success": "You get {rival} ranting at a pigeon. It's not as good as theirs, but it's close.",
             "mild_success": "{rival} gets cross, but only a bit. The video is mostly them sighing.",

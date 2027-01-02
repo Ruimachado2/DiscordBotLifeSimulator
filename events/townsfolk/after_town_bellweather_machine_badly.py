@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Send her a bill",
             "description": "Someone has to pay for the mess.",
-            "critical_success": "She pays up cheerfully, with extra, from a biscuit tin fat with pension.",
+            "critical_success": "She pays up cheerfully, with extra, from a biscuit tin full of pension money.",
             "success": "She settles up without fuss.",
             "mild_success": "She pays in pram wheels and a little cash.",
             "mild_failure": "She sends one back for your part in it.",

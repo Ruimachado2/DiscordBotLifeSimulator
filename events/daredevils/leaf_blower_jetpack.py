@@ -4,10 +4,7 @@ EVENT = {
     "id": "dare_leaf_blower_jetpack",
     "title": "The Leaf Blower Jetpack",
     "description": (
-        "After watching one video online, {name} has gaffer-taped six petrol leaf blowers to a "
-        "camping rucksack. It's very loud. It smells of petrol and confidence. The whole street "
-        "has come out to watch, and the man at number nine has a fire extinguisher ready.\n\n"
-        "The countdown has started. Nobody knows who started it."
+        "After watching one video online, {name}, you've stuck six petrol leaf blowers to a camping rucksack with strong tape. It's very loud. It smells of petrol and confidence. The whole street has come out to watch, and the man at number nine has a fire extinguisher ready.\n\nThe countdown has started. Nobody knows who started it."
     ),
     "stages": ["young_adult", "adult"],
     "options": [
@@ -33,7 +30,7 @@ EVENT = {
             "label": "Test it on half power",
             "description": "Three blowers. Gentle. Scientific.",
             "critical_success": "A smooth, controlled hover. An engineering student offers to buy the design.",
-            "success": "You hop a metre off the ground and land neatly. Proof of concept!",
+            "success": "You hop a metre off the ground and land neatly. It works!",
             "mild_success": "You shuffle along the ground at speed. Not flying, but not nothing.",
             "mild_failure": "The rucksack catches fire. You roll around until it goes out.",
             "failure": "A blower comes loose and hits you round the head.",

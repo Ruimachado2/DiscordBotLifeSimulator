@@ -40,7 +40,7 @@ EVENT = {
         },
         {
             "label": "Pay them in biscuits to do it",
-            "description": "Bribery, the old way.",
+            "description": "Bribes, the old way.",
             "critical_success": "For one packet they sort your whole phone and throw in a trick that makes your friends gasp.",
             "success": "Done, crumbs and all.",
             "mild_success": "It's mostly done. The biscuits are entirely done.",

@@ -5,8 +5,7 @@ EVENT = {
     "stages": ["senior"],
     "title": "Bingo Night at the Hall",
     "description": (
-        "You have one number left. Everyone else in the village hall has one number left too, and the caller is a woman called Maureen who enjoys a pause.\n\n"
-        "The jackpot is a hamper, a meat raffle voucher and a tin of biscuits older than the hall."
+        "You have one number left. Everyone else in the village hall has one number left too, and the caller is a woman called Maureen who likes to make you wait.\n\nThe jackpot is a hamper, a meat raffle voucher and a tin of biscuits older than the hall."
     ),
     "options": [
         {
@@ -24,7 +23,7 @@ EVENT = {
                     "success": "Your timing is perfect and the prize is yours. Maureen checks your card twice, out of respect for the council, then smiles.",
                     "mild_failure": "You shout one number early. Jean mutters that this is exactly what you're like on the council.",
                     "failure": "Your card has the wrong number on it. 'And that,' says Maureen, 'is why some of us didn't vote for you.'",
-                    "critical_success": "A perfect card. Maureen asks if you'd like to open the hall extension you still haven't quite got built. You wave regally with a tin of biscuits.",
+                    "critical_success": "A perfect card. Maureen asks if you'd like to open the hall extension you still haven't quite got built. You wave like royalty with a tin of biscuits.",
                 },
                 {
                     "conditions": {
@@ -36,7 +35,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "critical_success": "You have the raffle luck. The hamper, the voucher and the tin are all yours.",
+                    "critical_success": "Your luck with raffles is working. The hamper, the voucher and the tin are all yours.",
                 },
             ],
             "checks": {"intelligence": 1, "social": 1},
@@ -56,7 +55,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["will_written"]},
                     "success": "You wait, you win, and you add the tin of biscuits to your will on the back of the card. The room is quietly envious.",
-                    "mild_success": "You win a line, not the house. The biscuits will not be troubling your solicitor.",
+                    "mild_success": "You win a line, not the house. You won't need to put the biscuits in your will.",
                     "failure": "You wait too long. Jean wins with a roar, and asks if the hamper she isn't getting is in your will.",
                 },
             ],
@@ -69,7 +68,7 @@ EVENT = {
             "conduct": "selfish",
             "description": "She has a good-looking card.",
             "critical_success": "Her card wins at once. She is delighted to share the prize and you have a new friend for life.",
-            "success": "You swap, and her card turns up trumps. You split the hamper.",
+            "success": "You swap, and her card does brilliantly. You split the hamper.",
             "mild_success": "Her card is a bit better. You win the tin of peaches between you.",
             "mild_failure": "She says no and holds her card to her chest like a hymn book.",
             "failure": "You swap and her old card wins. She says very little and you feel it.",
@@ -86,7 +85,7 @@ EVENT = {
                         ]
                     },
                     "success": "Your neighbour swaps without a murmur. 'Anyone who got up that hill can have my card,' she says, and you split the hamper.",
-                    "failure": "She swaps, you lose, and she says the hill has gone to your head.",
+                    "failure": "She swaps, you lose, and she says climbing that hill has made you big-headed.",
                 }
             ],
             "checks": {"social": 1},

@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Say yes",
             "description": "Before they finish.",
-            "critical_success": "You shout yes so joyfully that the neighbours come round with fizz. The wedding is glorious.",
+            "critical_success": "You shout yes so joyfully that the neighbours come round with fizzy wine. The wedding is glorious.",
             "standing": {
                 "critical_success": {
                     "neighbours": "+1",
@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "You say yes through a mouthful. It counts, and so does the wedding that follows.",
             "mild_failure": "You say yes, but the candle catches the tea towel and they decide to ask again another day.",
             "failure": "The smoke alarm drowns you out. They take it as a no and put the ring away.",
-            "critical_failure": "You laugh from sheer nerves and can't stop. They blow out the candle.",
+            "critical_failure": "You're so nervous that you laugh and can't stop. They blow out the candle.",
             "sets": {
                 "partner": "married",
             },
@@ -47,7 +47,7 @@ EVENT = {
             "mild_success": "It gets confusing about who's saying yes, but you end up married.",
             "mild_failure": "They think you're mocking them.",
             "failure": "The two of you bump heads kneeling down, and the evening ends with frozen peas.",
-            "critical_failure": "You produce a washer from the drawer as your ring. It's not the moment.",
+            "critical_failure": "As your ring, you offer a little metal washer from the drawer. It's not the moment.",
             "sets": {
                 "partner": "married",
             },
@@ -86,7 +86,7 @@ EVENT = {
             "critical_success": "You're so convincing that they stand up relieved and admit they weren't ready either.",
             "success": "They laugh and save it for later.",
             "mild_success": "They narrow their eyes and get up.",
-            "mild_failure": "'Yes,' they say coldly. 'My dignity.'",
+            "mild_failure": "'Yes,' they say coldly. 'My pride.'",
             "failure": "They see straight through you.",
             "critical_failure": "You help them look under the table for twenty minutes, and then they cry.",
             "effects": {

@@ -10,21 +10,18 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Retired Footballer's Car Boot",
     "description": (
-        "At the car boot sale, a table of old medals, boots and enormous cups is "
-        "being run by Terry 'Tank' Ogilvie, a retired footballer who once scored in a "
-        "cup final. With his knee.\n\n"
-        "His wife has told him to clear the loft. He is deeply sad about every single "
-        "item and priced them all at fifty pence."
+        "At the car boot sale, Terry 'Tank' Ogilvie, a retired footballer, has a table of old medals, boots and enormous cups. He once scored in a cup final. With his knee.\n\nHis wife has told him to empty the loft. He is very sad to sell every single thing and priced them all at fifty pence."
     ),
     "options": [
         {
-            "label": "Haggle for the cup",
-            "description": "The biggest one left. He is clearly emotional. Strike.",
-            "critical_success": "Terry is so impressed by your haggling that he lets you have the cup, the boots and a signed knee-guard for a pound.",
+            "label": "Bargain for the cup",
+            "key": "haggle_for_the_cup",
+            "description": "The biggest one left. He is clearly emotional. Do it now.",
+            "critical_success": "Terry is so impressed by your bargaining that he lets you have the cup, the boots and a signed knee pad for a pound.",
             "success": "You get the cup for pennies, and he sends you off with a story about how it was once filled with soup.",
             "mild_success": "You get the cup for fifty pence, but have to promise it will 'go to a good shelf'.",
             "mild_failure": "Terry sniffs, refuses and says the cup is not for sale to people who haggle. Then he sells it to you anyway, at full price.",
-            "failure": "You haggle him to tears. He gives you the cup out of sheer despair, and you feel dreadful.",
+            "failure": "You keep arguing the price until he cries. He gives you the cup because he gives up, and you feel dreadful.",
             "critical_failure": "You offer ten pence and he bursts into noisy sobs. His wife marches over and makes you buy the whole table.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+M"},
@@ -68,10 +65,10 @@ EVENT = {
         {
             "label": "Buy a single sock",
             "description": "A modest, polite purchase.",
-            "critical_success": "The sock turns out to have been worn in the final. Terry gets quietly emotional and tells everybody about the sock.",
+            "critical_success": "It turns out that the sock was worn in the final. Terry gets quietly emotional and tells everybody about it.",
             "success": "It is a very nice sock, and Terry gives you a cheery thumbs-up. You wear it with pride.",
             "mild_success": "It's a sock. It is a perfectly serviceable sock.",
-            "mild_failure": "It's a sock, but it has a distinct smell of 1994. You are not sure why you bought it.",
+            "mild_failure": "It's a sock, but it has smelled since 1994. You are not sure why you bought it.",
             "failure": "The sock has a hole and a small note saying 'not lucky'. Terry then asks for the fifty pence back as a deposit.",
             "critical_failure": "You buy the sock, and the matching sock turns out to be on a nearby stall at five pounds. You buy that too.",
             "checks": {"stress": -1},
@@ -80,9 +77,10 @@ EVENT = {
             "money_lost": {"mild_success": "-XS", "success": "-XS", "critical_success": "-XS"},
         },
         {
-            "label": "Challenge him to keepie-uppies",
+            "label": "Challenge him to kick a ball up",
+            "key": "challenge_him_to_keepie_uppies",
             "description": "With a rolled-up sock.",
-            "critical_success": "You hit forty in a row and Terry declares you 'a natural'. He crowns you with a cup and gives you the sock.",
+            "critical_success": "You kick it up forty times in a row and Terry says you're 'a natural'. He puts a cup on your head and gives you the sock.",
             "success": "You manage a respectable twelve before Terry cheers. A little crowd gathers.",
             "mild_success": "You get four, which is fine, and he nods approvingly while pretending not to count.",
             "mild_failure": "You get two, and the sock lands in someone's casserole.",
@@ -103,7 +101,7 @@ EVENT = {
                         ]
                     },
                     "success": "Terry squints. 'You're the Big Steve from the cup final.' You manage twelve and he is deeply honoured.",
-                    "failure": "'You scored in a cup final?' says Terry, watching the ball go into the bric-a-brac.",
+                    "failure": "'You scored in a cup final?' says Terry, watching the ball fly into the old junk.",
                 },
             ],
         },

@@ -4,10 +4,7 @@ EVENT = {
     "id": "freak_balloon_bunch_lift",
     "title": "The Balloon Bunch",
     "description": (
-        "You are carrying sixty helium balloons to a child's birthday party. "
-        "A sudden gust of wind has just lifted your trainers a polite six inches "
-        "off the pavement.\n\n"
-        "A lollipop lady watches, seriously. You rise another six inches."
+        "You are carrying sixty helium balloons to a child's birthday party. A sudden gust of wind has just lifted your trainers a neat six inches off the pavement.\n\nA lollipop lady (the one who helps children cross the road) watches, seriously. You rise another six inches."
     ),
     "options": [
         {
@@ -30,7 +27,7 @@ EVENT = {
             "success": "You get a splendid view of the rooftops and drift down at the park. A passer-by takes a very good photograph.",
             "mild_success": "You hang at head height for a bit, then slowly come down. You are a little dizzy but happy.",
             "mild_failure": "You drift gently into a lamppost and stay there for twenty minutes while someone fetches a ladder.",
-            "failure": "A crosswind pushes you over the allotment. You land in a bean row and the beans do not mind. The gardener does.",
+            "failure": "A side wind pushes you over the allotment. You land in a bean row and the beans do not mind. The gardener does.",
             "critical_failure": "You float into a flock of pigeons, which mistake you for a sky party. You come down with a lot of apologies and feathers.",
             "critical_failure_effects": {"health": -25},
             "checks": {"fitness": 1},
@@ -58,7 +55,7 @@ EVENT = {
             "mild_failure": "You pop three, then your keys fly out of your hand. The keys are found, eventually, on a roof.",
             "failure": "The bangs spook a horse and the horse spooks a policeman. You come down to a very formal conversation.",
             "critical_failure": "You pop all sixty at once, just as you clear the church weathercock. It's a long way down and the wheelie bin isn't there to meet you.",
-            "deadly": "Popped all sixty balloons at once, at roof height",
+            "deadly": "Burst all sixty balloons at once, as high as the roof",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": -15},

@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Pick your own queue",
             "description": "Instinct is a good sensor too.",
-            "critical_success": "You pick the shortest queue by a nose and the sensor sulks. You feel like a legend.",
+            "critical_success": "You pick a queue that is only just the shortest and the sensor sulks. You feel like a legend.",
             "success": "You choose well, and chuckle at the sensor's beeps. A small win for human wisdom.",
             "mild_success": "Your queue is fine, and not much slower than the sensor would have found.",
             "mild_failure": "You choose queue two, which moves slowly because of a talkative customer.",

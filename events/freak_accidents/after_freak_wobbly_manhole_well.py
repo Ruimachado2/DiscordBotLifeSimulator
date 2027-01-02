@@ -50,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Let him have it",
-            "description": "Retire gracefully from manholes.",
+            "description": "Stop dancing on manholes, politely.",
             "critical_success": "You applaud so warmly that he teaches you to tap dance for nothing.",
             "success": "It's nice to watch for once.",
             "mild_success": "You watch, with only a small pang.",

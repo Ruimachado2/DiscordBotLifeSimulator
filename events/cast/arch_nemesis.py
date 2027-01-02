@@ -8,12 +8,9 @@
 
 EVENT = {
     "id": "cast_arch_nemesis",
-    "title": "Arch-Nemesis",
+    "title": "Your Great Enemy",
     "description": (
-        "{rival} has finally snapped. There is now a billboard on the roundabout with "
-        "your face on it and the words 'THIS PERSON RETURNS SHOPPING TROLLEYS BADLY'.\n\n"
-        "A note through your door says: 'Midnight. The village green. Come alone. "
-        "Bring a sword (or a sensible equivalent)'."
+        "{rival} has finally lost their temper for good. There is now a huge advert board on the roundabout with your face on it and the words 'THIS PERSON RETURNS SHOPPING TROLLEYS BADLY'.\n\nA note through your door says: 'Midnight. The village green. Come alone. Bring a sword (or a sensible equivalent)'."
     ),
     "conditions": {"cast": {"rival": {"max": -4}}},
     "weight": 3,
@@ -21,7 +18,7 @@ EVENT = {
         {
             "label": "Meet them at midnight",
             "description": "With a sword (a baguette).",
-            "critical_success": "Your baguette duel on the village green is legendary. {rival} yields, drops their bread and leaves town forever, muttering. You have won, and you know it.",
+            "critical_success": "Your sword fight with bread on the village green becomes legend. {rival} gives up, drops their bread and leaves town for ever, muttering. You have won, and you know it.",
             "success": "You win the duel. {rival} storms off, beaten, and puts their house up for sale the next morning. Peace at last, and you walk a little taller.",
             "mild_success": "You both end up covered in breadcrumbs. Nobody wins, but {rival} respects you now, grudgingly.",
             "mild_failure": "{rival}'s baguette is longer. You retreat with dignity and a bruised elbow.",
@@ -36,14 +33,15 @@ EVENT = {
             "deadly": "Lost a midnight baguette duel with an arch-nemesis",
         },
         {
-            "label": "Put up a bigger billboard",
+            "label": "Put up a bigger advert board",
+            "key": "put_up_a_bigger_billboard",
             "description": "Two can play at that game.",
-            "critical_success": "Your billboard is lit up, animated and has a jingle. {rival} sees it, laughs despite themselves, and sends a white flag. Truce.",
-            "success": "Your billboard is bigger and funnier. The town takes your side. {rival} quietly takes theirs down.",
-            "mild_success": "Your billboard goes up next to theirs. The town is enjoying the war a lot. So are you.",
-            "mild_failure": "Your billboard has a spelling mistake. {rival} puts up a third billboard pointing it out.",
-            "failure": "The council fines you both and puts up a billboard saying 'PLEASE STOP'. {rival} paid theirs in advance.",
-            "critical_failure": "Your billboard falls onto {rival}'s car. It's only a little dented, but you're in court for a month.",
+            "critical_success": "Your advert board has lights, moving pictures and its own song. {rival} sees it, can't help laughing, and waves a white flag. The war is over.",
+            "success": "Your board is bigger and funnier. The town takes your side. {rival} quietly takes theirs down.",
+            "mild_success": "Your board goes up next to theirs. The town is enjoying the war a lot. So are you.",
+            "mild_failure": "Your board has a spelling mistake. {rival} puts up a third board pointing it out.",
+            "failure": "The council fines you both and puts up a board saying 'PLEASE STOP'. {rival} paid their fine before it was even asked for.",
+            "critical_failure": "Your board falls onto {rival}'s car. It's only a little dented, but you're in court for a month.",
             "checks": {"intelligence": 1, "money": 1},
             "effects": {"social": "+M", "money": "-M"},
             "failure_effects": {"stress": "+M"},

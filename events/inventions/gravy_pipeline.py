@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Gravy Pipeline",
     "description": (
-        "Tired of the hot-gravy-in-a-jug dance at every Sunday roast, you have built a "
-        "pipeline from the kitchen to the dining table. It has a tap at every seat. "
-        "It runs along the ceiling and through two walls.\n\n"
-        "You are very proud. The pipework is mostly drainpipe and the pump is a bit loud. "
-        "Your dinner guests are arriving in ten minutes."
+        "You are tired of passing a hot jug of gravy around at every Sunday roast, so you have built a pipeline from the kitchen to the dining table. It has a tap at every seat. It runs along the ceiling and through two walls.\n\nYou are very proud. The pipes are mostly drainpipe and the pump is a bit loud. Your dinner guests are arriving in ten minutes."
     ),
     "options": [
         {
@@ -50,7 +46,7 @@ EVENT = {
             "mild_success": "Most taps work, one spits, and your uncle is gravy-splashed. He decides it's a compliment.",
             "mild_failure": "The tap at seat three sprays the tablecloth and Gran says it's 'very modern'. You mop up for an hour.",
             "failure": "The pump surges and the ceiling drips for ten minutes. Nobody finishes their dinner.",
-            "critical_failure": "The whole pipeline bursts at once. A brown wave carries you down the hall, out of the front door and into legend. Next door's dog is inconsolable for nearly four seconds.",
+            "critical_failure": "The whole pipeline bursts at once. A brown wave carries you down the hall, out of the front door and into legend. Next door's dog is very sad for nearly four seconds.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"money": "-S"},
@@ -74,7 +70,7 @@ EVENT = {
         {
             "label": "Patent it",
             "description": "Gravy pipelines are the future.",
-            "critical_success": "A big food company licenses the pipeline for restaurants. Your pocket is gravy-coloured with gold.",
+            "critical_success": "A big food company pays to use your pipeline in restaurants. You make piles and piles of money.",
             "success": "The patent office is curious and a food magazine writes a nice piece. You make a bit from licensing.",
             "mild_success": "The patent is approved, though the examiner has a lot of questions about the ceiling.",
             "mild_failure": "The patent is refused because it is 'too much like a pipe'. You pay the fee all the same.",
@@ -88,7 +84,7 @@ EVENT = {
         {
             "label": "Take it down and use a jug",
             "description": "A jug is perfectly fine.",
-            "critical_success": "The jug is a revelation. You enjoy the simplest roast in years and a lovely snooze afterwards.",
+            "critical_success": "The jug is a wonderful surprise. You enjoy the simplest roast in years and a lovely sleep afterwards.",
             "success": "The roast goes smoothly. The pipeline is stored in the shed beside your other good ideas.",
             "mild_success": "The jug does its job, though Dad says 'it's not the same'. He has seconds.",
             "mild_failure": "You take the pipeline down, but one piece stays up, and drips on the pudding.",

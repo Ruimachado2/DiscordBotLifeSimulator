@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Match every last one",
             "description": "A great sorting.",
-            "critical_success": "All sixty are paired and delivered. The street throws you a small party with a sock bunting.",
+            "critical_success": "All sixty are paired and delivered. The street throws you a small party with socks hung up like flags.",
             "success": "You reunite nearly all of them and receive a great many biscuits.",
             "mild_success": "You pair most and give the rest to a puppet maker.",
             "mild_failure": "You end up with thirty pairs that nearly match.",
@@ -46,11 +46,11 @@ EVENT = {
         {
             "label": "Charge a penny a sock",
             "description": "A lost property business.",
-            "critical_success": "The penny service booms and someone tips you a pound for a lucky one.",
+            "critical_success": "The penny service is very popular and someone tips you a pound for a lucky one.",
             "success": "Sixty socks, a jar of coins. A tidy afternoon.",
             "mild_success": "Some people pay. Some say they never liked that sock.",
             "mild_failure": "Nobody pays, and now you own sixty socks.",
-            "failure": "The street calls you a sock profiteer.",
+            "failure": "The street says you're getting rich from their socks.",
             "critical_failure": "You wash them all first and flood the floor.",
             "effects": {"money": "+S"},
             "failure_effects": {"social": "-S"},

@@ -26,7 +26,7 @@ EVENT = {
             "critical_success": "You reach the sponge. Nobody has ever reached the sponge. There's a coin down there, and quite a lot of other people's jewellery.",
             "success": "You go in at the shallow end and come out happy.",
             "mild_success": "You make a dent. The lifeguard throws you a biscuit.",
-            "mild_failure": "You get into difficulties around the custard.",
+            "mild_failure": "You get stuck somewhere around the custard.",
             "failure": "You're pulled out by the ankles, and made to lie on your side.",
             "critical_failure": "You go under. They drain it, layer by layer, and find only your spoon. You are remembered in the custard.",
             "checks": {"happiness": 1},

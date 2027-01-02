@@ -27,7 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Play the mysterious artist",
-            "description": "Black jumper, long pauses",
+            "description": "Black jumper, long silences",
             "critical_success": "You say 'what IS a nose?' and a collector buys three blank canvases on the spot.",
             "success": "They're enthralled. You sell the picture.",
             "mild_success": "They like you, but want to see more legs.",
@@ -58,8 +58,8 @@ EVENT = {
         },
         {
             "label": "Tell them it was a mistake",
-            "description": "Honesty is the best varnish",
-            "critical_success": "They say all the greats began that way, and give you a year's supply of paint.",
+            "description": "It's best to be honest",
+            "critical_success": "They say all the great painters began that way, and give you a year's supply of paint.",
             "success": "They're kind about it and there's cake.",
             "mild_success": "They nod, but still hang it by the toilets.",
             "mild_failure": "They think that's part of the act.",

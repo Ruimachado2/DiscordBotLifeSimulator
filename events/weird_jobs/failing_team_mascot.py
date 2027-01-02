@@ -29,7 +29,7 @@ EVENT = {
                 "Nobody cares."
             ),
             "mild_success": "Your dance inspires one player, who scores a stunning goal. In the wrong net. It's still the most exciting thing the club has seen in years.",
-            "mild_failure": "You pull a hamstring on the first leaf-shake and spend the rest of the match doing a dignified foam lean against the fence.",
+            "mild_failure": "You hurt your leg on the first leaf-shake and spend the rest of the match leaning against the fence, in a very dignified way.",
             "failure": (
                 "You trip over your own roots, roll down the stands and "
                 "knock the referee into the river. The Turnips are "
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Start a fight with their mascot",
-            "description": "Their giant foam eagle has it coming.",
+            "description": "Their giant foam eagle deserves it.",
             "critical_success": "You defeat the foam eagle with a flying turnip elbow. The crowd invades the pitch to carry you off, and the eagle asks for your autograph.",
             "success": (
                 "After a dramatic slow-motion foam battle, the eagle "
@@ -76,7 +76,7 @@ EVENT = {
                 "turnip is cursing them. Two of them quit and join a "
                 "knitting circle."
             ),
-            "critical_failure": "The referee hears the turnip shouting and sends you off. Without their mascot, the Turnips lose so badly they're relegated into a league invented for the occasion.",
+            "critical_failure": "The referee hears the turnip shouting and sends you off. Without their mascot, the Turnips lose so badly that they're moved down into a new league invented just for them.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "social": "+S", "money": "+XS"},
             "text_variants": [
@@ -87,7 +87,7 @@ EVENT = {
                         ],
                     },
                     "success": "You've studied the game from your season ticket seat, mostly between pies. Your tactics are sound, for once. The Turnips draw.",
-                    "mild_success": "Season-ticket wisdom gets them a corner, their first since spring.",
+                    "mild_success": "All those matches you watched help. They get a corner, their first since spring.",
                     "failure": "You coach them like your own team. They lose like your own team.",
                 },
             ],
@@ -95,7 +95,7 @@ EVENT = {
         {
             "label": "Hide inside the costume",
             "description": "Just sit. Be turnip. Wait it out.",
-            "critical_success": "You sit so still for 90 minutes that a monk in the crowd asks to study with you. You get paid, plus a bonus for your 'aura'.",
+            "critical_success": "You sit so still for 90 minutes that a monk in the crowd asks to learn from you. You get paid, plus extra for being so calm.",
             "success": (
                 "You sit perfectly still for 90 minutes. Fans assume you "
                 "are a statue and leave flowers. You get paid and feel "

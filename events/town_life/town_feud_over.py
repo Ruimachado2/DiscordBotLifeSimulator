@@ -4,7 +4,7 @@ EVENT = {
     "id": "town_feud_over",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Long Silence",
-    "description": "{feud_a} and {feud_b} are not speaking, and are not speaking on the same bus, on either side of you, for the whole route.",
+    "description": "{feud_a} and {feud_b} are not speaking to each other. They're doing it on your bus, one on each side of you, for the whole journey.",
     "conditions": {"town": {"feud": {"min": 1}}},
     "options": [
         {
@@ -12,7 +12,7 @@ EVENT = {
             "description": "In turns.",
             "critical_success": "By the last stop you've got them both laughing at the same story.",
             "success": "A lively journey, carefully balanced.",
-            "mild_success": "You manage, with a crick in your neck.",
+            "mild_success": "You manage it, but your neck hurts from all the turning.",
             "mild_failure": "You call one by the other's name.",
             "failure": "They each think you prefer the other.",
             "critical_failure": "You start a three-way argument that stops the bus.",
@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Pretend to be asleep",
             "description": "Snore gently.",
-            "critical_success": "You nod off for real and wake up to find they've made friends over your head.",
+            "critical_success": "You really do fall asleep, and wake up to find they've made friends over your head.",
             "success": "You're left in peace.",
             "mild_success": "You're left in peace apart from an elbow.",
             "mild_failure": "You snore too well and they both notice.",
@@ -34,12 +34,12 @@ EVENT = {
         },
         {
             "label": "Get off early",
-            "description": "You could do with the walk.",
+            "description": "A walk would be good for you.",
             "critical_success": "You walk home in glorious sunshine and find a tenner.",
             "success": "A pleasant stroll.",
             "mild_success": "A pleasant stroll with a brief shower.",
             "mild_failure": "It's much further than you thought.",
-            "failure": "It pours.",
+            "failure": "It rains very hard.",
             "critical_failure": "You get off at the wrong stop and have to be fetched.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S"},

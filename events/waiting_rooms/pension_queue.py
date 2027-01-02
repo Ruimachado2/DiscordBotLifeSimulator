@@ -8,18 +8,18 @@
 EVENT = {
     "id": "wait_pension_queue",
     "stages": ["senior"],
-    "title": "The Early Birds",
+    "title": "The Early Queue",
     "description": "The surgery opens at eight. You arrive at quarter past six and there's already a queue of folding stools. Their leader has a clipboard.",
     "options": [
         {
             "label": "Challenge for leadership",
             "description": "That clipboard could be yours.",
-            "critical_success": "A bloodless coup over a flask of tea. The clipboard is yours and they're relieved.",
-            "success": "You win the vote and reform the stool system.",
+            "critical_success": "You take over peacefully, with a flask of tea. The clipboard is yours and they're relieved.",
+            "success": "You win the vote and change the rules about the stools.",
             "mild_success": "You're made deputy, with a biro.",
-            "mild_failure": "Your motion is deferred until someone's hip is done.",
+            "mild_failure": "Your idea has to wait until someone's hip is fixed.",
             "failure": "You're sent to the back of the queue.",
-            "critical_failure": "You're struck from the clipboard, and it's as if you never existed.",
+            "critical_failure": "Your name is crossed off the clipboard, and it's as if you never existed.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "difficulty": "hard",
@@ -27,9 +27,9 @@ EVENT = {
         },
         {
             "label": "Bring a flask and join",
-            "description": "If you can't beat them.",
+            "description": "If you can't beat them, join them.",
             "critical_success": "Your tea is so good that you're moved to the front by popular demand.",
-            "success": "You're in by ten past eight with three new acquaintances.",
+            "success": "You're in by ten past eight, with three new friends.",
             "mild_success": "You get the last appointment before lunch.",
             "mild_failure": "Your stool sinks into the flower bed.",
             "failure": "Your flask leaks into the leader's shoe.",
@@ -51,13 +51,13 @@ EVENT = {
         },
         {
             "label": "Run it the salon way",
-            "description": "You've held the window chair. This is nothing.",
-            "critical_success": "By nine the queue has a constitution, a tea rota and you as president for life.",
-            "success": "Two motions and a biscuit later, you're at the front.",
-            "mild_success": "You get the second spot and a grudging nod.",
+            "description": "You've won the best chair at the salon. This is easy.",
+            "critical_success": "By nine the queue has its own rules, a list of who makes the tea and you as president for life.",
+            "success": "Two votes and a biscuit later, you're at the front.",
+            "mild_success": "You get the second spot, and a nod they don't want to give.",
             "mild_failure": "Somebody here goes to your salon and tells them what you're like.",
             "failure": "The clipboard man has heard of you and is ready.",
-            "critical_failure": "A vote of no confidence is carried before you've sat down.",
+            "critical_failure": "They vote against you before you've even sat down.",
             "conditions": {
                 "happened": [
                     {

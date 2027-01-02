@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "One more night",
             "description": "The public wants you.",
-            "critical_success": "Your final performance is spoken of in hushed tones. Ray shares the takings and names the second carriage after you.",
+            "critical_success": "People talk about your last show in whispers. Ray shares the takings and names the second carriage after you.",
             "success": "You get screams all evening and a fair share of the takings.",
             "mild_success": "You're decent, though the porridge goes cold early. Ray manages a few coins.",
             "mild_failure": "The crowd has heard about you and is ready. They scare you instead.",
@@ -47,7 +47,8 @@ EVENT = {
             "sets": {"flags": ["mood_smug"]},
         },
         {
-            "label": "Retire at the top",
+            "label": "Stop while you're the best",
+            "key": "retire_at_the_top",
             "description": "Leave them wanting more.",
             "critical_success": "Your refusal only adds to the legend. Ray hangs your sheet in the booth like a football shirt.",
             "success": "Ray understands. You part with a firm handshake and a free ride.",

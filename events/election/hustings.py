@@ -11,13 +11,9 @@
 
 EVENT = {
     "id": "election_hustings",
-    "title": "The Hustings",
+    "title": "The Election Debate",
     "description": (
-        "The great debate. The village hall is packed: forty chairs, sixty people and "
-        "one goat at its own lectern. The chair of the debate is the vicar, who has "
-        "brought a bell and is not afraid to use it.\n\n"
-        "First question, from a woman at the back: 'What are you going to do about the "
-        "potholes?' The goat has already answered by eating the question card."
+        "The great debate. The village hall is packed: forty chairs, sixty people and one goat at its own lectern. The vicar is in charge, and has brought a bell and is not afraid to use it.\n\nFirst question, from a woman at the back: 'What are you going to do about the potholes?' The goat has already answered by eating the question card."
     ),
     "followup_only": True,
     "options": [
@@ -26,7 +22,7 @@ EVENT = {
             "description": "Facts. Figures. A map with circles on it.",
             "critical_success": "You name every pothole in town, by street and depth. The hall gives you a standing ovation. The goat looks at its hooves.",
             "success": "A clear, sensible plan for the potholes. People nod. Someone at the back says 'finally'.",
-            "mild_success": "Your plan is good, but your map is upside down. People get the gist.",
+            "mild_success": "Your plan is good, but your map is upside down. People understand the main idea.",
             "mild_failure": "You talk about potholes for forty minutes. The vicar rings the bell three times. People drift off.",
             "failure": "You can't remember a single pothole. A man stands up and lists six. He gets the applause.",
             "critical_failure": "You fall into a pothole on the way to the lectern. It was inside the hall. Nobody knew it was there either.",
@@ -38,7 +34,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "time_reginald_at_large"}]},
-                    "success": "You quote your Victorian lodger on potholes. 'A disgrace to the Empire,' you thunder, and the hall rises.",
+                    "success": "You quote your Victorian lodger on potholes. 'A disgrace to the Empire,' you shout, and the hall rises.",
                     "failure": "All you can remember is Sir Reginald's view on hats, so you give it. At length.",
                 },
             ],
@@ -71,7 +67,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You've had a goat after your job before and you know their tricks. You never break eye contact, and the hall gives it to you.",
+                    "success": "You've had a goat after your job before and you know their tricks. You never look away, and the hall decides you've won.",
                     "mild_success": "You remember Bartleby and keep your notes well out of reach.",
                     "failure": "You have a flashback to Bartleby in his tiny tie and shout 'not again'. The microphone is on.",
                 },
@@ -83,7 +79,7 @@ EVENT = {
             "conditions": {"flags": ["election_slogan"]},
             "critical_success": "The whole hall chants your slogan. The vicar joins in. The goat, unsettled, eats its own lectern.",
             "success": "Half the hall chants your slogan back at you. It's a good sound. The goat's supporters look worried.",
-            "mild_success": "A few people join in. Then a few more. It's not a roar, but it's a rumble.",
+            "mild_success": "A few people join in. Then a few more. It's not very loud yet, but it's growing.",
             "mild_failure": "Nobody joins in. You finish the slogan alone, quite loudly.",
             "failure": "The goat's supporters start a louder chant: 'BRAM-BLE!' You are drowned out.",
             "critical_failure": "You forget your own slogan halfway through and shout the goat's name instead. It gets the biggest cheer of the night.",
@@ -136,7 +132,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "It's your own sponge, the rosette sort. The goat has nothing like it. So do you go down well, by association.",
+                    "success": "It's your own prize-winning sponge. The goat has nothing like it. People like the cake, so they like you.",
                     "failure": "It's your own sponge, so they can't call it shop-bought. They call it bribery instead, and the vicar confiscates it.",
                 }
             ],
@@ -178,7 +174,7 @@ EVENT = {
         },
         {
             "label": "Stand up and say what the walls told you",
-            "description": "You've gone quite mad. So far it's polling well.",
+            "description": "You've gone quite mad. So far voters like it.",
             "critical_failure": "You bite the lectern. Even the goat looks worried.",
             "failure": "You address the ceiling for an hour.",
             "mild_failure": "They're not sure, but they remember you.",

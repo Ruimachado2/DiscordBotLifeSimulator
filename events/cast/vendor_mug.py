@@ -34,7 +34,7 @@ EVENT = {
             "critical_success": "It tastes of being thanked properly. You've never felt so warm from something so cold. {vendor} tips his hat.",
             "success": "It's 'Somebody Was Kind To Me', and it's delicious. You keep the mug in the freezer out of respect.",
             "mild_success": "It's pleasant, with a hint of washing-up liquid. {vendor} is pleased you tried.",
-            "mild_failure": "It's so cold your teeth file a complaint. {vendor} watches you try to smile.",
+            "mild_failure": "It's so cold that your teeth hurt. {vendor} watches you try to smile.",
             "failure": "You gulp it and sit with your head in your hands for ten minutes. He takes it the wrong way.",
             "critical_failure": "Your lips stick to the mug. He has to drive you about until they let go, and isn't happy about the detour.",
             "checks": {

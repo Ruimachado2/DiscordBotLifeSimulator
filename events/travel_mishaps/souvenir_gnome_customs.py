@@ -10,8 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Souvenir at Customs",
     "description": (
-        "You bought a garden gnome on holiday. It seemed a good idea at the time. It is a metre tall, painted a very detailed shade of smug, and it is in your hand luggage.\n\n"
-        "The customs officer looks at the gnome. The gnome looks at the customs officer. 'Anything to declare?' she says."
+        "You bought a garden gnome on holiday. It seemed a good idea at the time. It is a metre tall, painted with a very smug face, and it is in your hand luggage.\n\nThe customs officer looks at the gnome. The gnome looks at the customs officer. 'Anything to declare?' she says."
     ),
     "options": [
         {
@@ -20,10 +19,10 @@ EVENT = {
             "description": "Honesty is the best policy.",
             "critical_success": "The officer is delighted, takes a photo with the gnome and waves you through with a free sticker.",
             "success": "She stamps a form, laughs once and lets you pass. The gnome gets a tiny passport stamp.",
-            "mild_success": "You pay a small duty on the gnome and are on your way. It is a fair price.",
-            "mild_failure": "You wait forty minutes while a supervisor decides what category a gnome is.",
-            "failure": "The gnome is classed as 'ornamental livestock' and you pay a fee for a licence.",
-            "critical_failure": "The gnome is impounded for a week 'pending a character reference'. You pay a fee and fill in six forms.",
+            "mild_success": "You pay a small tax on the gnome and are on your way. It is a fair price.",
+            "mild_failure": "You wait forty minutes while a supervisor decides what kind of thing a gnome is.",
+            "failure": "The officer decides the gnome is a farm animal used for decoration, and you pay a fee for a licence.",
+            "critical_failure": "The gnome is locked away for a week until someone can say it is well behaved. You pay a fee and fill in six forms.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S", "happiness": "+S", "money": "-XS"},
         },
@@ -31,7 +30,7 @@ EVENT = {
             "label": "Pretend it's a toddler",
             "conduct": "shifty",
             "description": "Put a hat on it. Carry it carefully.",
-            "critical_success": "The officer coos, offers the gnome a sweet and waves you through. You have never felt so trusted.",
+            "critical_success": "The officer says 'aww', offers the gnome a sweet and waves you through. You have never felt so trusted.",
             "success": "The disguise works long enough. You are through the gate before anyone looks twice.",
             "mild_success": "She is not fooled, but she is amused enough to let you through.",
             "mild_failure": "The gnome falls off your shoulder and bounces down the escalator. Nobody says anything.",
@@ -45,7 +44,7 @@ EVENT = {
             "description": "It was a mistake anyway.",
             "critical_success": "The gnome is adopted by the airport staff, who put it by the information desk, where it becomes a minor local hero. You feel strangely at peace.",
             "success": "You leave it on a bench with a note saying 'be kind'. A little sad, a lot lighter.",
-            "mild_success": "You feel a small pang of guilt, but the walk to the bus is much easier.",
+            "mild_success": "You feel a little guilty, but the walk to the bus is much easier.",
             "mild_failure": "A cleaner follows you with the gnome saying 'you dropped this'. You take it back.",
             "failure": "The gnome is returned to you by security in a see-through bag. You pay for the bag.",
             "critical_failure": "The airport broadcasts 'Would the owner of the gnome please return to the desk?' three times. You do.",
@@ -56,9 +55,9 @@ EVENT = {
         {
             "label": "Make a run for it",
             "description": "Sprint. Gnome under one arm.",
-            "critical_success": "You vault the barrier, hit the taxi rank and are home before the gnome is missed. You are briefly the fastest person in the airport.",
+            "critical_success": "You jump over the barrier, reach the taxis and are home before the gnome is missed. For a short time you are the fastest person in the airport.",
             "success": "A burst of speed carries you to the exit. Security is more confused than angry.",
-            "mild_success": "You get through the doors, huffing, with the gnome's hat in your hand.",
+            "mild_success": "You get through the doors, out of breath, with the gnome's hat in your hand.",
             "mild_failure": "You trip over a suitcase and the gnome rolls across the floor, unbroken and smug.",
             "failure": "You are caught by a man on a luggage trolley, who is quite good at it.",
             "critical_failure": "The gnome's head comes off and you run through the airport carrying it, which is somehow worse.",

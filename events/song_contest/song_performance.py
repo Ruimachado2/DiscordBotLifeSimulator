@@ -13,7 +13,7 @@
 EVENT = {
     "id": "song_performance",
     "title": "Three Minutes",
-    "description": "'And finally,' says a voice in the dark, 'the town.'\n\nTwo lights come on. One is pointing at the sea. The wind machine is blowing a gale, because it is one.\n\nSomewhere out there is an audience in cagoules. You have three minutes.",
+    "description": "'And finally,' says a voice in the dark, 'the town.'\n\nTwo lights come on. One is pointing at the sea. The wind machine is blowing a gale, because it is one.\n\nSomewhere out there is an audience in raincoats. You have three minutes.",
     "followup_only": True,
     "faction": None,
     "after": [
@@ -54,7 +54,7 @@ EVENT = {
                             "song_ballad",
                         ],
                     },
-                    "success": "By the last chorus the cagoules are holding each other. Somebody holds up a lit phone. Somebody else holds up a lit kettle.",
+                    "success": "By the last chorus the people in raincoats are holding each other. Somebody holds up a lit phone. Somebody else holds up a lit kettle.",
                     "critical_success": "The ballad stops the pier. Grown men ring their mothers. When it ends, nobody wants to be the first to clap, and then everybody is.",
                 },
                 {
@@ -72,16 +72,16 @@ EVENT = {
                             "song_protest",
                         ],
                     },
-                    "success": "'Whose pothole is it anyway?' you sing, and three hundred cagoules sing back that it's theirs. Mayor {mayor} looks at his shoes.",
-                    "critical_success": "The pothole song brings the house down. Mayor {mayor} stands up, takes off his chain and joins in with the verse about himself.",
+                    "success": "'Whose pothole is it anyway?' you sing, and three hundred people in raincoats sing back that it's theirs. Mayor {mayor} looks at his shoes.",
+                    "critical_success": "Everyone goes wild for the pothole song. Mayor {mayor} stands up, takes off his chain and joins in with the verse about himself.",
                 },
             ],
-            "critical_success": "The last note hangs over the water and a ship answers it, in key. Nobody moves for a long time.",
-            "success": "By the last chorus the cagoules are swaying. Some of that is the wind, but not all.",
-            "mild_success": "It wobbles in the middle and lands on its feet.",
-            "mild_failure": "It's a good song. The wind has most of it. Somebody in France is having a lovely evening.",
-            "failure": "You start a line early and spend three minutes being chased by your own tune.",
-            "critical_failure": "You trust the song. You forget the song. You sing the shipping forecast, with feeling.",
+            "critical_success": "The last note hangs over the water and a ship answers it with the same note. Nobody moves for a long time.",
+            "success": "By the last chorus the people in raincoats are swaying. Some of that is the wind, but not all.",
+            "mild_success": "It wobbles in the middle, but it ends well.",
+            "mild_failure": "It's a good song. The wind carries most of it away. Somebody in France is having a lovely evening.",
+            "failure": "You start a line too early and spend three minutes with your own tune chasing you.",
+            "critical_failure": "You trust the song. You forget the song. You sing the weather report for ships, with feeling.",
             "checks": {
                 "happiness": 1,
             },
@@ -130,7 +130,8 @@ EVENT = {
             },
         },
         {
-            "label": "Whip off the coat at the key change",
+            "label": "Pull off the coat at the key change",
+            "key": "whip_off_the_coat_at_the_key_change",
             "description": "You've practised this in the hall.",
             "conditions": {
                 "flags": [
@@ -140,9 +141,9 @@ EVENT = {
             "critical_success": "The coat sails out over the sea, catching both lights. A gull salutes. They'll be showing that clip for years.",
             "success": "The coat goes, the key goes up and somebody in the third row has to be fanned with a programme.",
             "mild_success": "It takes two goes. The audience is behind you by the second.",
-            "mild_failure": "You whip it off and hit the bass player from Flumpania. It's a nice moment, but not that sort.",
+            "mild_failure": "You pull it off and hit the bass player from Flumpania. It's a nice moment, but not that sort.",
             "failure": "It snags. You sing the last chorus as a sort of tent.",
-            "critical_failure": "The wind whips it off first, and then takes you a little way with it. You finish the song from the shingle.",
+            "critical_failure": "The wind pulls it off first, and then takes you a little way with it. You finish the song from the stony beach.",
             "checks": {
                 "fitness": 1,
             },
@@ -161,7 +162,8 @@ EVENT = {
             },
         },
         {
-            "label": "Come in out of the silence",
+            "label": "Start after the silence",
+            "key": "come_in_out_of_the_silence",
             "description": "Nine minutes of nothing, and then you.",
             "conditions": {
                 "flags": [
@@ -225,7 +227,7 @@ EVENT = {
             "label": "Just sing",
             "description": "Eyes shut. Mouth open.",
             "critical_success": "You shut your eyes. When you open them the wind has stopped to listen. It's never done that for anybody.",
-            "success": "You shut your eyes and sing it like the bath. When you open them, people are standing up.",
+            "success": "You shut your eyes and sing it like you're in the bath. When you open them, people are standing up.",
             "mild_success": "It isn't pretty, but it's loud and it finishes when it should.",
             "mild_failure": "You sing it all, correctly, to the wrong side of the pier.",
             "failure": "You sing it in a key only you can see.",
@@ -254,7 +256,7 @@ EVENT = {
             "success": "'I can't hear you!' you shout, and then you can. So can Flumpania, at home.",
             "mild_success": "The front row is with you, and the front row has flasks to bang.",
             "mild_failure": "Half of them join in with a different song. It's better than yours.",
-            "failure": "They clap on the one and the three. You can't get them to stop. It goes on into the interval.",
+            "failure": "They clap in all the wrong places. You can't get them to stop. It goes on into the interval.",
             "critical_failure": "You hold the microphone out to the crowd for a full minute. One man says 'no'.",
             "checks": {
                 "social": 1,

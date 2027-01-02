@@ -29,15 +29,15 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["ascent_blabbed"]},
-                    "success": "It's the least you can do, having let it out. The cups go round and both sides decide you're a steady sort.",
+                    "success": "It's the least you can do, having let it out. The cups go round and both sides decide you're a sensible sort.",
                 },
                 {
                     "conditions": {"flags": ["ascent_sore"]},
-                    "success": "Even Sister Ottoline takes a cup, eventually. Both sides decide you're a steady sort.",
+                    "success": "Even Sister Ottoline takes a cup, eventually. Both sides decide you're a sensible sort.",
                 },
             ],
             "critical_success": "Forty cups, all exactly lukewarm. Both sides agree they haven't been looked after like this in years.",
-            "success": "The cups go round and tempers cool. Both sides decide you're a steady sort.",
+            "success": "The cups go round and everyone calms down. Both sides decide you're a sensible sort.",
             "mild_success": "It helps, until the cups run out. Most of them still think well of you.",
             "mild_failure": "You serve one side first. That side's lovely about it.",
             "failure": "You make it too hot. The argument carries on, with blowing.",
@@ -73,8 +73,8 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
-            "critical_success": "You lead the chant with such restraint that the Ringers make you a small placard.",
-            "success": "A rousing, muted afternoon. The other side looks at you with sorrow.",
+            "critical_success": "You lead the chant so calmly that the Ringers make you a small placard.",
+            "success": "An exciting but very quiet afternoon. The other side looks at you with sadness.",
             "mild_success": "You hold a placard, at a modest height.",
             "mild_failure": "Your placard has no writing on it, so both sides claim it.",
             "failure": "A cushion meant for someone else catches you in the ear.",
@@ -89,7 +89,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["ascent_friend"]},
-                    "success": "He comes like a lamb, remembering your night together. The hall is so touched that it forgets to argue.",
+                    "success": "He comes very gently, remembering your night together. The hall is so touched that it forgets to argue.",
                 },
                 {
                     "conditions": {"flags": ["ascent_grudge"]},

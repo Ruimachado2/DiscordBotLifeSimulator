@@ -20,9 +20,9 @@ EVENT = {
         {
             "label": "Lead them through town",
             "description": "A parade. Why not.",
-            "critical_success": "You walk through town with fourteen cats in formation behind you. Children cheer, Mayor {mayor} salutes and somebody makes it a yearly festival.",
-            "success": "Your cat parade stops traffic in the best way. Strangers film it, and the ginger one rides on your shoulder like a general.",
-            "mild_success": "The parade goes well for three streets, then the cats spot a pigeon and the formation dissolves. Still, people loved it.",
+            "critical_success": "You walk through town with fourteen cats marching behind you. Children cheer, Mayor {mayor} salutes and somebody makes it a festival every year.",
+            "success": "Your cat parade stops the traffic, and everyone loves it. Strangers film it, and the ginger one rides on your shoulder like a general.",
+            "mild_success": "The parade goes well for three streets, then the cats see a pigeon and all run off. Still, people loved it.",
             "mild_failure": "The cats follow you, but so does the dog from number four. It's chaos, and you are blamed for it.",
             "failure": "The cats lead you, not the other way round, straight into the fishmonger's. You are asked to pay for a lot of salmon.",
             "critical_failure": "The cats turn on you the moment they realise you don't actually have any fish. You are chased into a hedge by a furious ginger general.",

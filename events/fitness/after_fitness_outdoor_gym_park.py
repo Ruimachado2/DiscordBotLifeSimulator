@@ -22,7 +22,8 @@ EVENT = {
     "description": "That chat with the **pensioner at the outdoor gym** went badly for you. She has remembered every detail and is now waiting by the green machines with a whistle.",
     "options": [
         {
-            "label": "Submit to her training",
+            "label": "Do her training",
+            "key": "submit_to_her_training",
             "description": "Do as you are told.",
             "critical_success": "She declares you her finest pupil in thirty years and gives you a flask of tea.",
             "success": "A hard morning, and you feel marvellous afterwards.",
@@ -41,7 +42,7 @@ EVENT = {
             "success": "Cake and gossip. No exercise at all. Perfect.",
             "mild_success": "She eats the cake and only makes you do one machine.",
             "mild_failure": "She says cake calls for extra laps.",
-            "failure": "She has opinions on your sponge and shares them with the park.",
+            "failure": "She has complaints about your cake and shares them with the park.",
             "critical_failure": "She inspects the cake, finds shop packaging and will not speak to you until you have done fifty squats.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

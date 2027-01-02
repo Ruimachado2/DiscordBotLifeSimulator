@@ -21,7 +21,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Prompter's Chair",
-    "description": "Your reign in the director's chair did not go smoothly. The company has kindly offered you a **smaller job: prompter**, on a stool behind the curtain with the script.",
+    "description": "Your time in the director's chair did not go well. The company has kindly offered you a **smaller job: prompter**. You sit behind the curtain with the script and remind people of their lines.",
     "options": [
         {
             "label": "Accept it humbly",
@@ -57,7 +57,7 @@ EVENT = {
             "mild_success": "The tea's fine. There's a brief biscuit dispute.",
             "mild_failure": "You run out of milk before the second act.",
             "failure": "The urn blows the fuses mid-scene.",
-            "critical_failure": "You tip the urn over the costume rail and have to make good.",
+            "critical_failure": "You tip the urn over the costumes and have to put it right.",
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"stress": 15},
             "conduct": "kind",

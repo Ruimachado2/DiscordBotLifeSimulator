@@ -27,7 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Meet its demands",
-            "description": "Cheese on tap.",
+            "description": "Give it all the cheese it wants.",
             "critical_success": "The toastie maker is delighted and repays you with the finest breakfasts in the county.",
             "success": "A truce. It hums while it works.",
             "mild_success": "It accepts, with a small amendment about pickle.",
@@ -57,7 +57,7 @@ EVENT = {
             "description": "It is an appliance.",
             "critical_success": "It sulks, then respects you. From now on it only says THANKS.",
             "success": "It gives up demanding and settles for the odd sandwich.",
-            "mild_success": "A standoff. Nobody gets toast.",
+            "mild_success": "Neither side gives in. Nobody gets toast.",
             "mild_failure": "It burns IGNORE ME AT YOUR PERIL into every slice.",
             "failure": "It toasts your post.",
             "critical_failure": "It follows you to the shops and shouts crumbs at strangers.",

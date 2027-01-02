@@ -9,7 +9,7 @@ EVENT = {
     "id": "faction_high_acolyte",
     "title": "Duties of a High Acolyte",
     "faction": "cult",
-    "description": "Being made High Acolyte on the Night of Modest Wonders turns out to come with a rota. This week it is your turn to choose the Modest Wonder.\n\nThirty beige robes wait on your lawn. Bartholomew the sacred llama waits too, and he has seen a lot of wonders.",
+    "description": "Being made High Acolyte on the Night of Modest Wonders turns out to come with a list of weekly jobs. This week it is your turn to choose the Modest Wonder.\n\nThirty beige robes wait on your lawn. Bartholomew the sacred llama waits too, and he has seen a lot of wonders.",
     "after": {
         "event": "faction_cult_ritual",
         "option": "volunteer",

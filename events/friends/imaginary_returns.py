@@ -43,9 +43,9 @@ EVENT = {
             "description": "Maybe they can see him if they squint.",
             "critical_success": "Your friends play along so well that Captain Wobbles becomes part of the group. He's the funniest one, somehow.",
             "success": "Your mates are confused but warm. They pour an extra drink for the empty chair. It's oddly lovely.",
-            "mild_success": "Your friends think it's a bit, and laugh. Captain Wobbles thinks they're laughing at him and sulks.",
+            "mild_success": "Your friends think it's a joke, and laugh. Captain Wobbles thinks they're laughing at him and sulks.",
             "mild_failure": "Your friends exchange worried looks and start texting each other about you in front of you.",
-            "failure": "Your friends stage a gentle intervention. Captain Wobbles sits in on it and takes notes.",
+            "failure": "Your friends sit you down for a serious, gentle talk about your health. Captain Wobbles joins in and takes notes.",
             "critical_failure": "Your friends can't see him. Your nan can't either, but she's very upset you never told her about him.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
@@ -60,7 +60,7 @@ EVENT = {
             "mild_success": "He leaves, but keeps popping up in the corner of photos.",
             "mild_failure": "You blink at the wrong moment. He knows you can see him, and he's hurt.",
             "failure": "He follows you to work and whispers spoilers for everything you're watching.",
-            "critical_failure": "He moves in, hires an imaginary lawyer and claims your bedroom under squatters' rights.",
+            "critical_failure": "He moves in, hires an imaginary lawyer and claims that your bedroom is his by law.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},

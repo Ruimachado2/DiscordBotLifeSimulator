@@ -13,25 +13,20 @@ EVENT = {
     "id": "war_hostage",
     "title": "The Exchange",
     "description": (
-        "The street has taken a hostage. It's Pip, Znarf's small grey cousin, who was "
-        "found in a hedge with a map. Pip is being held in Mr Pemberton's shed, where "
-        "he's been given a deckchair, a flask and a copy of the Radio Times.\n\n"
-        "In return, the aliens have taken Doreen from number 14. She's in orbit, in the "
-        "saucer, with a complimentary blanket. She phoned to say she's 'having a lovely "
-        "time, thank you', in a voice that sounds like it's being held very close to a "
-        "gun."
+        "The street has taken a hostage. It's Pip, Znarf's small grey cousin, who was found in a hedge with a map. Pip is being held in Mr Pemberton's shed, where he's been given a deckchair, a flask and a copy of the Radio Times.\n\nIn return, the aliens have taken Doreen from number 14. She's in orbit, in the saucer, with a free blanket. She phoned to say she's 'having a lovely time, thank you', in a voice that sounds like someone is pointing a gun at her."
     ),
     "followup_only": True,
     "options": [
         {
-            "label": "Mount a daring rescue",
+            "label": "Try a brave rescue",
+            "key": "mount_a_daring_rescue",
             "description": "In and out. A bin lid on your head. What could go wrong?",
             "difficulty": "hard",
             "critical_success": "You free both Pip and Doreen in one go, using a shed key, a spare beam and a very fast trolley. They're both home by tea. The street and the saucer cheer.",
             "success": "You get Pip out, then Doreen back, with a lot of crawling and some luck. You're the hero of Cherry Close.",
             "mild_success": "You free Doreen, and Pip frees himself. It's good enough, and the two of them walk home together.",
             "mild_failure": "You get stuck in the shed's cat flap. Pip helps you out. It's very embarrassing.",
-            "failure": "The shed has a motion-sensor gnome. You trigger it, and the whole street comes running.",
+            "failure": "The shed has a gnome that notices when anything moves. You set it off, and the whole street comes running.",
             "critical_failure": "The rescue triggers every alarm in the close. You're caught on the saucer's roof, in a bin lid, holding a hostage that isn't yours.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
@@ -62,7 +57,7 @@ EVENT = {
             "conditions": {"flags": ["war_side_street"]},
             "critical_success": "You guard the shed so well that nobody dares come near, not even a beam. Pip asks if he can stay. He's learned to play bridge.",
             "success": "You guard the shed all night, with a cricket bat and a flask. Pip does the crossword. The street is proud.",
-            "mild_success": "You guard the shed until two. Then you doze, and Pip tucks you in. The street never has to know.",
+            "mild_success": "You guard the shed until two. Then you fall asleep, and Pip tucks you in. The street never has to know.",
             "mild_failure": "You guard the shed, and Pip eats all your sandwiches. They're good sandwiches.",
             "failure": "Pip talks you into a game of draughts. You lose, and then you lose the key.",
             "critical_failure": "Pip persuades you to let him call home. The call is a ten-minute recording of the Radio Times theme.",
@@ -80,7 +75,7 @@ EVENT = {
             "critical_success": "You guard the airlock so well that Doreen asks if she can stay. She's learned to levitate, and she's thrilled.",
             "success": "You guard the airlock, with a flask and a nice blanket. Doreen does the crossword, which is in several languages.",
             "mild_success": "You guard the airlock for a while. Doreen makes tea. It's a very good tea.",
-            "mild_failure": "Doreen charms the aliens into giving her a tour. You're left at the door, holding a blanket.",
+            "mild_failure": "Doreen is so friendly that the aliens give her a tour. You're left at the door, holding a blanket.",
             "failure": "Doreen persuades you to let her phone her sister. The call is two hours long and mostly about knees.",
             "critical_failure": "Doreen persuades you to let her go. Within the hour, she's on the street, with a megaphone and a very strong set of opinions about you.",
             "checks": {"social": 1},

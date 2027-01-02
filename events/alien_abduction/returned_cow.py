@@ -31,7 +31,7 @@ EVENT = {
             "description": "Free cow. Free milk.",
             "critical_success": "Daisy is a wonderful cow. Her milk glows slightly and makes you feel ten years younger.",
             "success": "Daisy settles in, eats the hedge and gives excellent milk.",
-            "mild_success": "Daisy settles in but only moos in Morse code. The messages are quite rude.",
+            "mild_success": "Daisy settles in but only moos in a code of short and long sounds. The messages are quite rude.",
             "mild_failure": "Daisy eats the whole garden, then the shed, then wanders off through the gap. You're not sure cows eat sheds.",
             "failure": "Daisy kicks you in the shin, then looks at the sky as if asking for a lift home. She gets one.",
             "critical_failure": "The aliens come back for Daisy, scan your house for anything of equal weight and take the least valuable thing you own by mistake, if you own anything worth taking. Daisy stays. She looks smug.",

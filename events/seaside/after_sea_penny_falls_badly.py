@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "You get a token for a free go in the spring.",
             "mild_failure": "He says it doesn't work like that, and shows you the sign that says so.",
             "failure": "He laughs so much that the other stallholders come to see.",
-            "critical_failure": "You're barred from the arcade until the clocks go forward.",
+            "critical_failure": "You're not allowed back in the arcade until the spring.",
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
             "checks": {"social": 1},

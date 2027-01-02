@@ -4,7 +4,7 @@ EVENT = {
     "id": "thrift_first_shift",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Your First Shift Behind the Till",
-    "description": "You've offered to volunteer at the charity shop for the afternoon. Your training is a biscuit and the sentence 'the till sticks'.",
+    "description": "You've offered to help at the charity shop for the afternoon. Your whole training is a biscuit and the words 'the till sticks'.",
     "options": [
         {
             "label": "Master the till",
@@ -24,7 +24,7 @@ EVENT = {
         {
             "label": "Charm the customers",
             "description": "Every mug has a story. Make one up.",
-            "critical_success": "You sell a single egg cup to a collector for a fortune, and he insists on tipping you a great wad of notes too.",
+            "critical_success": "You sell one egg cup to a collector for a fortune, and he insists on giving you a big pile of money as a tip too.",
             "success": "Your stories are so good people buy things they donated themselves.",
             "mild_success": "You sell a few bits, mostly to people who wanted you to stop.",
             "mild_failure": "You tell the donor her own vase belonged to a pirate.",
@@ -43,7 +43,7 @@ EVENT = {
             "success": "Warm, peaceful and useful. You could live like this.",
             "mild_success": "Most things come out crisp; one comes out smaller.",
             "mild_failure": "You steam your own hand.",
-            "failure": "The steamer spits and every hat in the room wilts.",
+            "failure": "The steamer spits and every hat in the room goes limp.",
             "critical_failure": "You flood the stockroom. The paperbacks will never be flat again.",
             "effects": {"stress": "-M"},
             "failure_effects": {"health": -15},

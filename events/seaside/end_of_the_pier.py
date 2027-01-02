@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "One joke lands, and it's enough.",
             "mild_failure": "A man explains your punchline back to you.",
             "failure": "Silence, then a gull, which gets the laugh.",
-            "critical_failure": "You tell the one about the manager's toupee. He's right beside you.",
+            "critical_failure": "You tell the one about the manager's wig. He's right beside you.",
             "effects": {
                 "happiness": "+L",
                 "social": "+M",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_success": "Five sticks, behind the back, and you catch the last in your teeth to roars.",
             "success": "You keep them going for a full minute.",
             "mild_success": "Two are juggled and one is eaten.",
-            "mild_failure": "You bonk yourself on the nose.",
+            "mild_failure": "You hit yourself on the nose.",
             "failure": "One goes through the manager's window.",
             "critical_failure": "All three go in the sea and you nearly follow.",
             "effects": {

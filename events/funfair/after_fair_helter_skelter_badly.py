@@ -21,7 +21,7 @@ EVENT = {
         "senior",
     ],
     "title": "Souvenir Mug",
-    "description": "Your head-first trip down the helter-skelter ended badly, and somebody took a photo at the worst moment. The stall by the gate is now selling **mugs with your face on**, mouth open, at a very brisk rate.",
+    "description": "Your head-first trip down the helter-skelter ended badly, and somebody took a photo at the worst moment. The stall by the gate is now selling **mugs with your face on**, mouth open, and they are selling very fast.",
     "options": [
         {
             "label": "Ask for a cut",
@@ -40,8 +40,8 @@ EVENT = {
         },
         {
             "label": "Buy every last one",
-            "description": "Remove them from circulation.",
-            "critical_success": "The stallholder gives you the lot for next to nothing, and you find one is a rare misprint a collector wants.",
+            "description": "Get them off the streets.",
+            "critical_success": "The stallholder gives you the lot for next to nothing, and you find one has a rare printing mistake that a collector wants.",
             "success": "The mugs are yours and the shame is over.",
             "mild_success": "You get most of them.",
             "mild_failure": "They print more while you watch.",
@@ -60,7 +60,7 @@ EVENT = {
         },
         {
             "label": "Sign them",
-            "description": "Embrace your new fame.",
+            "description": "Enjoy being famous.",
             "critical_success": "Fans queue round the carousel and the brass band plays you a fanfare.",
             "success": "People love a good sport.",
             "mild_success": "A few sign-ups and a sore wrist.",

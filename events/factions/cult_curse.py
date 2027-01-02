@@ -44,8 +44,8 @@ EVENT = {
         },
         {
             "label": "Embrace the curse",
-            "description": "Damp socks build character.",
-            "critical_success": "You lean into it so hard that the curse gets bored and leaves. The cult is strangely impressed.",
+            "description": "Damp socks make you stronger.",
+            "critical_success": "You enjoy it so much that the curse gets bored and leaves. The cult is strangely impressed.",
             "success": "You stop caring. The curse loses its power over you.",
             "mild_success": "It's annoying, but you learn to live with it. Damp socks are just socks.",
             "mild_failure": "The curse spreads to your umbrella. It now opens indoors only.",
@@ -64,7 +64,7 @@ EVENT = {
         },
         {
             "label": "Ask Bartholomew to put in a word",
-            "description": "You and the llama go back.",
+            "description": "You and the llama are old friends.",
             "conditions": {
                 "happened": [
                     {
@@ -74,7 +74,7 @@ EVENT = {
                     }
                 ]
             },
-            "critical_success": "You scratch the spot. Bartholomew hums, the sky clears and the cult declares the curse a clerical error.",
+            "critical_success": "You scratch the spot. Bartholomew hums, the sky clears and the cult says the curse was a mistake.",
             "success": "A scratch, a hum, and your toast lands the right way up.",
             "mild_success": "Bartholomew lifts most of it. Your socks stay damp.",
             "mild_failure": "He wants a second scratch, and a third, and a carrot.",

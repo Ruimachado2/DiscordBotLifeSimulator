@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "You tighten one bolt and drink a lot of tea.",
             "mild_failure": "You lose your glasses inside the drum.",
             "failure": "A spring goes off and takes the afternoon with it.",
-            "critical_failure": "You cross two wires and the purple flames go round you. You age very quickly, pass through distinguished, and end as a small heap with a surprised expression.",
+            "critical_failure": "You cross two wires and purple flames surround you. You grow old very quickly, look wise for a moment, and end up as a small pile with a surprised face.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+M", "social": "+M"},
             "failure_effects": {"stress": "+M"},

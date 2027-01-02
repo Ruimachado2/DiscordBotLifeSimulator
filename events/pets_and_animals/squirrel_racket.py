@@ -4,10 +4,7 @@ EVENT = {
     "id": "pet_squirrel_racket",
     "title": "Nice Bird Feeder You've Got There",
     "description": (
-        "A grey squirrel in a tiny flat cap is sitting on your garden fence. "
-        "It points at your bird feeder, then at you, then makes a slow "
-        "cutting motion across its throat with one claw.\n\n"
-        "A note on the doormat says 'Two bags of nuts a week. Or else.'"
+        "A grey squirrel in a tiny flat cap is sitting on your garden fence. It points at your bird feeder, then at you, then draws one claw slowly across its throat.\n\nA note on the doormat says 'Two bags of nuts a week. Or else.'"
     ),
     "stages": ["young_adult", "adult", "senior"],
     "options": [
@@ -17,14 +14,15 @@ EVENT = {
             "critical_success": "The squirrels are so pleased with your prompt payment that they protect your garden from every other animal in town. Your roses have never been better.",
             "success": "You pay the nuts. The squirrels leave your bird feeder alone. Peaceful, if a little expensive.",
             "mild_success": "You pay, and things are calm, though the price goes up every bank holiday.",
-            "mild_failure": "You pay, but the squirrels still knock over your bin. 'Admin fee.'",
+            "mild_failure": "You pay, but the squirrels still knock over your bin. They call it an extra charge.",
             "failure": "The nuts aren't the right kind. The squirrels take the bird feeder as a warning.",
             "critical_failure": "They take the nuts, the bird feeder and your garden gnome. The gnome is sent back in pieces.",
             "checks": {"money": 1},
             "effects": {"stress": "-M", "money": "-S"},
         },
         {
-            "label": "Go to the pigeons for protection",
+            "label": "Ask the pigeons to protect you",
+            "key": "go_to_the_pigeons_for_protection",
             "text_variants": [
                 {
                     "conditions": {
@@ -35,9 +33,9 @@ EVENT = {
                 }
             ],
             "description": "Fight fire with feathers.",
-            "critical_success": "The pigeons drive out the squirrel gang and appoint you their honorary godparent. Every bird in town now bows when you pass.",
+            "critical_success": "The pigeons drive out the squirrel gang and make you their special friend and protector. Every bird in town now bows when you pass.",
             "success": "The pigeons take your side. The squirrels back down. You owe the pigeons a favour, but it's worth it.",
-            "mild_success": "The pigeons help, but now they want bread every day. One racket for another.",
+            "mild_success": "The pigeons help, but now they want bread every day. You've swapped one gang for another.",
             "mild_failure": "The pigeons and squirrels go to war in your garden. Your lawn is the battlefield.",
             "failure": "The pigeons sell you out to the squirrels. Both gangs now want paying.",
             "critical_failure_effects": {"stress": 30},
@@ -79,7 +77,7 @@ EVENT = {
             "label": "Take down the bird feeder",
             "description": "Nothing to protect, nothing to pay.",
             "critical_success": "The squirrels shrug and move on. The birds start using your hedge instead and sing at your window every morning.",
-            "success": "No feeder, no racket. The squirrels go next door. Not your problem.",
+            "success": "No feeder, no more demands. The squirrels go next door. Not your problem.",
             "mild_success": "The squirrels leave, but you miss the birds a bit.",
             "mild_failure": "The squirrels see it as an insult and steal your washing.",
             "failure": "The squirrels start charging you for the hedge instead.",

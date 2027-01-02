@@ -5,21 +5,19 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Ride-On Lawnmower Derby",
     "description": (
-        "The Grand Mowing Derby is twelve laps round a muddy field on "
-        "souped-up ride-on lawnmowers. A neighbour has lent you his mower, "
-        "Doris. She has flames painted on the side and no brakes.\n\n"
-        "The marshals are wearing helmets. The marshals have never worn helmets before."
+        "The Grand Mowing Derby is twelve laps round a muddy field on extra-fast ride-on lawnmowers. A neighbour has lent you his mower, Doris. She has flames painted on the side and no brakes.\n\nThe marshals are wearing helmets. The marshals have never worn helmets before."
     ),
     "options": [
         {
-            "label": "Floor it from the start",
-            "description": "Doris only has one setting: yes.",
+            "label": "Go flat out from the start",
+            "key": "floor_it_from_the_start",
+            "description": "Doris only knows one speed: fast.",
             "critical_success": "You take the lead on lap one and never lose it. Doris does a victory wheelie. The crowd throws grass cuttings like confetti.",
             "success": "You win by half a lap after an overtake round the hay bales that people will talk about for years.",
             "mild_success": "Third place, despite a lap and a half spent mowing the spectators' picnic area by mistake.",
             "mild_failure": "Doris overheats on lap seven and you finish by pushing her. Slowly. In front of everyone.",
             "failure": "You take the hay-bale corner too fast and Doris throws you into the beer tent. Doris finishes the race without you.",
-            "critical_failure": "Doris's throttle sticks and she drags you through three hedges and a duck pond. She isn't seen again for months. You are seen daily, in traction.",
+            "critical_failure": "Doris's pedal sticks and she drags you through three hedges and a duck pond. She isn't seen again for months. You are seen daily, in a hospital bed.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
@@ -33,8 +31,8 @@ EVENT = {
             "critical_success": "Everyone else crashes into each other on lap ten. You putter past at four miles an hour and win.",
             "success": "Steady laps, no crashes, a respectable fifth. The marshals thank you personally.",
             "mild_success": "You finish eighth out of nine. The ninth was a man who fell asleep.",
-            "mild_failure": "You're lapped four times and the crowd starts cheering ironically. Doris seems embarrassed.",
-            "failure": "Driving slowly makes you a target. You get rear-ended by a man in a Viking helmet.",
+            "mild_failure": "You're lapped four times and the crowd starts cheering as a joke. Doris seems embarrassed.",
+            "failure": "Driving slowly makes you a target. A man in a Viking helmet crashes into you from behind.",
             "critical_failure": "You're so slow the race ends and the field is reopened for a car-boot sale around you. You're still on lap three.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
@@ -72,7 +70,7 @@ EVENT = {
             "label": "Drive it like you passed your test",
             "description": "Mirror, signal, mow.",
             "critical_success": "Perfect lines, perfect signals, first place. The marshals ask to see your licence, admiringly.",
-            "success": "Your driving lessons pay off. You slip through the carnage into second.",
+            "success": "Your driving lessons pay off. You slip past all the crashes into second.",
             "mild_success": "You stop to give way twice and still finish fourth.",
             "mild_failure": "You indicate. Nobody else knows what it means, and you're clipped.",
             "failure": "Doris is not a car. You learn this at the water trough.",

@@ -19,12 +19,7 @@ EVENT = {
     "weight": 0.6,
     "title": "The Rescue Centre",
     "description": (
-        "You pop into the animal rescue centre 'just to look'. This is a "
-        "lie, and everyone in the building knows it.\n\n"
-        "A three-legged dog is wagging so hard it keeps falling over. A "
-        "cat is staring at you with open contempt. In the corner, a "
-        "tortoise called Professor Shellington is eating a strawberry "
-        "very slowly."
+        "You pop into the animal rescue centre 'just to look'. This is a lie, and everyone in the building knows it.\n\nA three-legged dog is wagging so hard it keeps falling over. A cat is staring at you as if it thinks very little of you. In the corner, a tortoise called Professor Shellington is eating a strawberry very slowly."
     ),
     "options": [
         {
@@ -41,10 +36,10 @@ EVENT = {
             ],
             "description": "Three legs. Infinite enthusiasm.",
             "critical_success": "Tripod moves in and changes your life. You take long walks, sleep better and are greeted every evening like an astronaut back from space.",
-            "success": "The dog, Tripod, follows you everywhere and greets you every morning like you've been away at war.",
+            "success": "The dog, Tripod, follows you everywhere and greets you every morning as if you've been away for years.",
             "mild_success": "Tripod moves in and loves you desperately, but also loves the sofa, which is now Tripod's sofa. You sit on the floor, happily.",
             "mild_failure": "Tripod comes home with you and promptly eats a slipper, a cushion and the adoption papers. Still a very good dog.",
-            "failure": "Tripod is lovely but has opinions about postmen. You now know every postman in the area by name. They know you.",
+            "failure": "Tripod is lovely but does not like postmen. You now know every postman in the area by name. They know you.",
             "critical_failure": "On day one Tripod chases a cat up a tree and somehow gets stuck up there too. The fire brigade rescues the dog. The cat stays up out of spite.",
             "checks": {"happiness": 1, "health": 1},
             "effects": {"happiness": "+L", "money": "-S", "stress": "-S"},
@@ -54,8 +49,8 @@ EVENT = {
         {
             "label": "Win over the hostile cat",
             "description": "It doesn't want you. That's why you want it.",
-            "critical_success": "On day two the cat curls up purring on your lap. The rescue staff are stunned. The cat makes clear it's a one-time offer, renewed daily.",
-            "success": "After a week of silent judgement, the cat falls asleep on your chest. You may never move again.",
+            "critical_success": "On day two the cat curls up purring on your lap. The rescue staff are amazed. The cat makes it clear this is a special offer, which it may take back any day.",
+            "success": "After a week of looking down on you in silence, the cat falls asleep on your chest. You may never move again.",
             "mild_success": "The cat comes home and accepts you as a source of food. You may pet it once a day. On the head. Briefly.",
             "mild_failure": "The cat moves in and claims your bed, your chair and your favourite jumper. You sleep on the sofa, oddly pleased.",
             "failure": "The cat moves in and treats you as staff. Your hand is covered in tiny scratches. You're very happy.",
@@ -73,7 +68,7 @@ EVENT = {
             "critical_success": "Professor Shellington settles in and shares a strawberry with you every evening. Your heart rate slows to a gentle stroll. Life has never been calmer.",
             "success": "The Professor settles in beautifully. Life slows down in the best possible way.",
             "mild_success": "The Professor settles in, but demands a strawberry at exactly the same time every day. You set an alarm. It's weirdly soothing.",
-            "mild_failure": "The Professor hides under the sofa for a week and only comes out to judge you. You leave strawberries out like offerings.",
+            "mild_failure": "The Professor hides under the sofa for a week and only comes out to judge you. You leave strawberries out, like gifts for a god.",
             "failure": "The Professor escapes on day one. You find him four days later, eleven metres away, looking smug.",
             "critical_failure": "The Professor escapes next door and lives in the neighbour's shed for a month. You have to book appointments to visit your own tortoise.",
             "checks": {"stress": -1},
@@ -90,7 +85,7 @@ EVENT = {
                         "flags": ["offered_a_pet"],
                     },
                     "success": "You walk a dozen dogs every Saturday. It feels like making up for something, and it works, a bit.",
-                    "failure": "Twelve dogs drag you towards the woods, straight at a certain altar. They know.",
+                    "failure": "Twelve dogs drag you towards the woods, straight at a certain altar. They know what you did.",
                 },
             ],
             "description": "Walk the dogs, keep your house fur-free.",

@@ -51,7 +51,7 @@ EVENT = {
                         ]
                     },
                     "success": "You've done this before, with a dog. Fake steps, real praise, no witnesses.",
-                    "mild_success": "The watch counts it, but asks who Gavin is and why he says you have form.",
+                    "mild_success": "The watch counts it, but asks who Gavin is and why he says you've done this before.",
                     "failure": "The watch has been talking to Gavin's pedometer. It posts CHEAT, AGAIN to the whole street.",
                 }
             ],
@@ -94,7 +94,7 @@ EVENT = {
             "mild_success": "It enjoyed the walk, though it wants to do it again in an hour.",
             "mild_failure": "It spends the whole walk talking about your resting heart rate. It's a lot.",
             "failure": "You come home and it says 'that was a 2 out of 10 walk'.",
-            "critical_failure": "It falls in love with a lamp post and you have to drag yourself home without it.",
+            "critical_failure": "It falls in love with a lamp post, won't move, and you have to drag yourself home without it.",
             "checks": {"social": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},
         },

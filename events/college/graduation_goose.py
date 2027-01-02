@@ -55,8 +55,8 @@ EVENT = {
         {
             "label": "Make a speech about it",
             "description": "Seize the microphone. This is a moment.",
-            "critical_success": "Your speech about 'chasing your goals, and geese' is so moving it goes viral and you're asked to give it at other universities.",
-            "success": "The audience laughs and claps. The vice-chancellor wipes away a tear.",
+            "critical_success": "Your speech about 'chasing your goals, and geese' is so moving that everyone online shares it and you're asked to give it at other universities.",
+            "success": "The audience laughs and claps. The head of the university wipes away a tear.",
             "mild_success": "Some laughs. Some confused coughing. It's over quickly.",
             "mild_failure": "The microphone squeals so loudly the goose drops the scroll. Then so does everyone else.",
             "failure": "You're dragged off stage by the ushers mid-sentence.",
@@ -76,9 +76,9 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The school play voice comes back. The audience laughs and claps, and the vice-chancellor wipes away a tear.",
-                    "mild_success": "You project to the back row, as taught. The goose listens and is unmoved.",
-                    "failure": "You slip into your lines from the school play and are led off mid-soliloquy.",
+                    "success": "Your school play voice comes back. The audience laughs and claps, and the head of the university wipes away a tear.",
+                    "mild_success": "You speak loudly to the back row, as you were taught. The goose listens and doesn't care.",
+                    "failure": "You start saying your lines from the school play and are led off halfway through a long speech.",
                 }
             ],
         },
@@ -117,7 +117,7 @@ EVENT = {
             "critical_success": "{friend} takes the goose from the left while you take it from the right. Scroll recovered, unmarked, to a standing ovation.",
             "success": "{friend} distracts it with an interpretive dance and you get the scroll back.",
             "mild_success": "You get most of the scroll. {friend} gets most of the pecks.",
-            "mild_failure": "{friend} hides behind the vice-chancellor.",
+            "mild_failure": "{friend} hides behind the head of the university.",
             "failure": "The goose takes {friend}'s hat as well.",
             "critical_failure": "The goose chases you both into the lake, in your gowns, in front of your families.",
             "checks": {

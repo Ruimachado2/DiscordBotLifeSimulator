@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "They weren't coming to this door. They jog past. You're still holding it.",
             "failure": "They drop their eggs, and blame you.",
             "mild_failure": "They arrive out of breath and don't say thanks.",
-            "mild_success": "A wheezy 'ta' as they pass.",
+            "mild_success": "A breathless 'thanks' as they pass.",
             "success": "They're delighted. You feel like a saint.",
             "critical_success": "It's someone very grateful with a spare cake.",
             "effects": {
@@ -57,8 +57,8 @@ EVENT = {
             "failure": "You trip. It's now your shopping on the floor too.",
             "mild_failure": "You carry the heavy one, a long way, the wrong way.",
             "mild_success": "Delivered, with sore arms.",
-            "success": "A warm thank you and a new nodding acquaintance.",
-            "critical_success": "They insist on paying you in biscuits and a tenner.",
+            "success": "A warm thank you, and someone new to say hello to.",
+            "critical_success": "They insist on paying you in biscuits and ten pounds.",
             "effects": {
                 "fitness": "+S",
                 "social": "+M",

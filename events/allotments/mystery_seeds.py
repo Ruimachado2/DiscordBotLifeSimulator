@@ -41,7 +41,7 @@ EVENT = {
                         ]
                     },
                     "success": "You've waited for a Wednesday before and you know it pays. The best beans of your life.",
-                    "critical_failure": "On Wednesday the packet says 'Not Wednesdays either', which after last time feels personal.",
+                    "critical_failure": "On Wednesday the packet says 'Not Wednesdays either', which after last time feels like it's aimed at you.",
                 },
             ],
             "description": "Patience, for once.",
@@ -56,11 +56,11 @@ EVENT = {
         {
             "label": "Look them up",
             "description": "There must be a book about this.",
-            "critical_success": "You identify a lost heritage pea and a collector gladly takes a few for a handsome sum.",
+            "critical_success": "You find it is a very old kind of pea that was thought lost, and a collector gladly pays you well for a few.",
             "success": "You learn an enormous amount about seeds and nothing about these ones.",
             "mild_success": "You narrow it down to 'plant'.",
             "mild_failure": "The only page on the subject has been torn out.",
-            "failure": "You read all night about blight and now cannot stop seeing it.",
+            "failure": "You read all night about a plant disease and now you see it everywhere.",
             "critical_failure": "While you read, the packet leaves. There are little tracks.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},

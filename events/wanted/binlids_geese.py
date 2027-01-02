@@ -18,7 +18,7 @@ EVENT = {
             "failure": "Half the street thought it was bin day.",
             "mild_failure": "A lot of clanging and not much moving.",
             "mild_success": "They back off.",
-            "success": "A glorious rout. Nobody will be back.",
+            "success": "A glorious win. Nobody will be back.",
             "critical_success": "Songs are written. Your pursuers send a written surrender.",
             "checks": {
                 "health": 1,
@@ -37,13 +37,13 @@ EVENT = {
         },
         {
             "label": "Let the neighbours handle it",
-            "description": "You've done your bit.",
+            "description": "You've done enough.",
             "critical_failure": "They handle it by handing you over.",
             "failure": "They get distracted by gossip.",
             "mild_failure": "A long stand-off over a hedge.",
-            "mild_success": "A stern word does it.",
+            "mild_success": "One strict word is enough.",
             "success": "They see them off without spilling their tea.",
-            "critical_success": "They form a permanent watch in your honour.",
+            "critical_success": "They form a group to guard you for ever.",
             "checks": {
                 "social": 1,
             },

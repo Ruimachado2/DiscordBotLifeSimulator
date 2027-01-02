@@ -23,11 +23,11 @@ EVENT = {
         "senior",
     ],
     "title": "The Soup Person",
-    "description": "You pressed the SOUP button and soup came out, and the pool has not stopped talking about it. The manager has found **another unpressed button** on the hot drinks machine in reception.\n\nIt says OTHER. She'd like you to do the honours.",
+    "description": "You pressed the SOUP button and soup came out, and the pool has not stopped talking about it. The manager has found **another unpressed button** on the hot drinks machine in reception.\n\nIt says OTHER. She'd like you to be the one to press it.",
     "options": [
         {
             "label": "Press OTHER",
-            "description": "You have the finger for it.",
+            "description": "You're good at buttons.",
             "critical_success": "Out comes a perfect hot chocolate with everything on, and a shower of everyone's forgotten change.",
             "success": "A very nice cocoa. Your reputation is secure.",
             "mild_success": "A warm liquid of some description.",
@@ -54,9 +54,9 @@ EVENT = {
         },
         {
             "label": "Retire undefeated",
-            "description": "Never press your luck.",
+            "description": "Don't risk it.",
             "critical_success": "Your refusal becomes a legend too. Someone buys you a soup out of pure respect.",
-            "success": "You bow out with dignity and have a nice swim.",
+            "success": "You stop while you're winning and have a nice swim.",
             "mild_success": "You manage to walk past it, barely.",
             "mild_failure": "You lie awake wondering what OTHER is.",
             "failure": "A child presses it, gets a teddy bear and takes all your glory.",

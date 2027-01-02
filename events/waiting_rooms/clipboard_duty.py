@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [5, 14],
     },
     "title": "Clipboard Duty",
-    "description": "Ever since your rise in the surgery queue, you've been expected to help run it. It's raining, it isn't yet seven, and two stools are claiming to be first.",
+    "description": "Ever since you moved up the queue at the doctor's, you've been expected to help run it. It's raining, it isn't yet seven, and two people with folding stools both say they were first.",
     "options": [
         {
             "label": "Settle it with a ruling",
@@ -32,13 +32,13 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You use your bingo voice. Both stools sit down at once.",
-                    "failure": "You slip into bingo calls, and someone snatches the clipboard at 'two fat ladies'.",
+                    "success": "You use your bingo voice. Both of them sit down at once.",
+                    "failure": "You start calling numbers like at bingo, and someone grabs the clipboard halfway through.",
                 }
             ],
             "description": "Be firm and fair.",
             "critical_success": "Your ruling is so wise that people bring you disputes about hedges.",
-            "success": "Both stools accept it. Order is restored.",
+            "success": "Both of them accept it. Order is restored.",
             "mild_success": "One accepts it. The other accepts it loudly.",
             "mild_failure": "Both now think you're on the other one's side.",
             "failure": "The clipboard is snatched from you.",
@@ -51,7 +51,7 @@ EVENT = {
         {
             "label": "Hand round your flask",
             "description": "Tea ends wars.",
-            "critical_success": "The two stools are planning a holiday together by eight.",
+            "critical_success": "By eight, the two of them are planning a holiday together.",
             "success": "Tea all round and nobody remembers the quarrel.",
             "mild_success": "There's enough for one of them. Negotiations continue.",
             "mild_failure": "You've sugared it, and one of them can't have sugar.",
@@ -64,7 +64,7 @@ EVENT = {
             "label": "Hand in your clipboard",
             "description": "Let someone else have power.",
             "critical_success": "They present you with a cushion for your service.",
-            "success": "You go back to the ranks with a light heart.",
+            "success": "You happily go back to just being in the queue.",
             "mild_success": "They let you go, after a short and rambling speech.",
             "mild_failure": "Nobody will take it, so you still have it.",
             "failure": "Your successor sends you to the back.",

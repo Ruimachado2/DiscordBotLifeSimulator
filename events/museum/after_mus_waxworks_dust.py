@@ -25,7 +25,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Leaf Blower Method",
-    "description": "Cleaning the waxworks with a **leaf blower** somehow counted as a success, and the story has got about. The town hall would like its statues, chandeliers and Mayor's portrait done next.",
+    "description": "Somehow, cleaning the wax models with a **leaf blower** counted as a success, and people have heard about it. The town hall would like you to clean its statues, big hanging lights and Mayor's portrait next.",
     "options": [
         {
             "label": "Take the job",
@@ -33,8 +33,8 @@ EVENT = {
             "critical_success": "The town hall has not sparkled like this in a century, and they pay you extra on the spot.",
             "success": "A clean hall and a fair fee.",
             "mild_success": "Clean enough. They pay most of it.",
-            "mild_failure": "A year of paperwork takes to the air.",
-            "failure": "A chandelier swings and drops a piece at your feet.",
+            "mild_failure": "A year of paperwork flies into the air.",
+            "failure": "A hanging light swings and drops a piece at your feet.",
             "critical_failure": "The portrait goes out of the window, and you pay for the frame.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -52,7 +52,7 @@ EVENT = {
             "success": "Your pupils leave delighted.",
             "mild_success": "Two turn up and one brings a hairdryer.",
             "mild_failure": "Somebody blows your notes into the canal.",
-            "failure": "The class turns on you as one.",
+            "failure": "The whole class turns their leaf blowers on you.",
             "critical_failure": "All six start at once and the windows come out. You're paying for the glass.",
             "effects": {"social": "+M"},
             "failure_effects": {"happiness": "-S"},

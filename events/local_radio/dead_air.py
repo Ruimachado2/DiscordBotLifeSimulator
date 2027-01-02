@@ -18,7 +18,7 @@ EVENT = {
             "success": "You're a natural. He stands in the doorway, too impressed to interrupt.",
             "mild_success": "You manage four minutes, mostly on the weather you can see.",
             "mild_failure": "You read out the fire notice twice.",
-            "failure": "You freeze and breathe into the microphone like a bellows.",
+            "failure": "You freeze and breathe very loudly into the microphone.",
             "critical_failure": "You say what you think of the town, at length, believing the light means off.",
             "checks": {
                 "social": 1,
@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Press the nearest button",
             "description": "One of them must play music.",
-            "critical_success": "You hit the jackpot button: a perfect song, in time for the news. The station pays you for the save.",
+            "critical_success": "You press the lucky button: a perfect song, in time for the news. The station pays you for saving the show.",
             "success": "A record starts. Crisis over.",
             "mild_success": "It's the jingle for a closed garden centre, on a loop.",
             "mild_failure": "It's the sound of a cow. Just the one, repeatedly.",
@@ -67,7 +67,7 @@ EVENT = {
             "mild_success": "He gets out, eventually, without his dignity.",
             "mild_failure": "You break the handle off. He now lives there.",
             "failure": "You lock yourself in with him.",
-            "critical_failure": "The crowbar goes through the wall into the carpet shop, and there's damage to settle.",
+            "critical_failure": "The crowbar goes through the wall into the carpet shop, and you have to pay for the damage.",
             "checks": {
                 "fitness": 1,
             },

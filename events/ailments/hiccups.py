@@ -7,7 +7,7 @@ EVENT = {
     "options": [
         {
             "label": "Drink from the wrong side of the glass",
-            "description": "Old wisdom.",
+            "description": "An old trick.",
             "critical_success": "They stop at once and you find you've developed a lovely party trick.",
             "success": "One careful sip and they're gone.",
             "mild_success": "They slow to one every few minutes.",
@@ -73,7 +73,7 @@ EVENT = {
             "mild_success": "They're gone by bedtime.",
             "mild_failure": "You hiccup through a whole telephone call.",
             "failure": "You hiccup all night and get no sleep.",
-            "critical_failure": "You hiccup during somebody's minute of silence, repeatedly.",
+            "critical_failure": "You hiccup again and again while everyone is quiet to remember someone.",
             "effects": {
                 "happiness": "+S",
             },

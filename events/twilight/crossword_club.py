@@ -11,10 +11,10 @@ EVENT = {
     "options": [
         {
             "label": "Say the first word that comes to mind",
-            "description": "Trust your gut.",
+            "description": "Trust your first idea.",
             "critical_success": "The word is 'silence'. It fits, it is correct, and the room erupts. You are given the last biscuit.",
             "success": "You say a word that fits. The club cheers and a small prize is ordered.",
-            "mild_success": "It fits, but only if you squint. The headmaster accepts it.",
+            "mild_success": "It fits, but only if you don't look too closely. The headmaster accepts it.",
             "mild_failure": "It is one letter short. The club sighs.",
             "failure": "You say a word that is not even a word. A retired doctor gives you a look.",
             "critical_failure": "You say a rude word by mistake. The librarian shushes you for ten minutes.",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Suggest a break and a cup of tea",
             "description": "No clue is solved on an empty stomach.",
-            "critical_success": "Over tea, someone mentions a clue about the vicar and the answer comes to all of you at once. You are a hero, with a Hobnob.",
+            "critical_success": "Over tea, someone mentions a clue about the vicar and the answer comes to all of you at once. You are a hero, with a chocolate biscuit.",
             "success": "The tea helps, and so does the biscuit. Spirits are lifted.",
             "mild_success": "It is a pleasant break, even if no answer arrives.",
             "mild_failure": "The tea urn is broken. You drink warm squash.",
@@ -55,7 +55,7 @@ EVENT = {
             "label": "Admit you have no idea",
             "conduct": "honest",
             "description": "Honesty is the best policy.",
-            "critical_success": "Everyone is so relieved that they confess they have no idea either. The club bonds over its collective failure.",
+            "critical_success": "Everyone is so relieved that they admit they have no idea either. The club becomes closer through all not knowing.",
             "success": "The club laughs and moves on to the next clue. You feel lighter.",
             "mild_success": "A pause, a shrug, a few kind nods. Fine.",
             "mild_failure": "The headmaster sighs. You feel you have let him down.",

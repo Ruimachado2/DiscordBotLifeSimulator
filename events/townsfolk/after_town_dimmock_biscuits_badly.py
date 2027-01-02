@@ -26,7 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Read it all first",
-            "description": "Never sign blind.",
+            "description": "Never sign without reading.",
             "critical_success": "You spot that he's recorded owing you for the milk, and several other things. He settles up on the spot.",
             "success": "You fix two errors and he's genuinely impressed.",
             "mild_success": "You get to page six and take his word for the rest.",

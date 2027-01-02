@@ -3,7 +3,7 @@
 EVENT = {
     "id": "money_cancellation_maze",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The Cancellation Maze",
+    "title": "Trying to Cancel",
     "description": (
         "You have been paying for a streaming service called 'Wobbleflix' for fourteen months. You have never once watched it, and you do not know how you signed up.\n\n"
         "To cancel, the website asks you to 'Call, write or present yourself in person at the Wobbleflix Lighthouse'."
@@ -11,7 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Call the number",
-            "description": "Brace for the hold music. It is a single flute.",
+            "description": "Get ready to wait. The hold music is a single flute.",
             "critical_success": "After two hours the flute stops and a real person answers. They cancel everything and refund six months out of pity.",
             "success": "You get through, say the magic words 'cancel please' four times, and the charge stops.",
             "mild_success": "They cancel it, but at the end of the quarter, which is only slightly sooner than never.",
@@ -38,7 +38,7 @@ EVENT = {
         },
         {
             "label": "Present yourself at the Lighthouse",
-            "description": "It is three hours away, and on a cliff.",
+            "description": "It is three hours away, on a cliff.",
             "critical_success": "The keeper is delighted to see you. He cancels everything, serves tea and shows you a view that changes your outlook.",
             "success": "You make it to the Lighthouse, and the keeper cancels the subscription on a very old typewriter. He gives you a mint.",
             "mild_success": "You arrive after closing. A seagull reads you the terms and conditions, which counts.",
@@ -50,9 +50,9 @@ EVENT = {
         },
         {
             "label": "Cancel the card instead",
-            "description": "Cut off the money at source.",
+            "description": "Stop the money from leaving your account.",
             "critical_success": "The bank cancels the card and also catches three other sneaky charges. You save a small fortune and a fair bit of dignity.",
-            "success": "The payment stops and Wobbleflix sends three angry emails. You mark them as read in a calm, sweeping way.",
+            "success": "The payment stops and Wobbleflix sends three angry emails. You calmly mark them all as read.",
             "mild_success": "The card is cancelled, but a new one is needed. It takes a week to arrive.",
             "mild_failure": "The bank warns of a fee for the new card. You pay it with a heavy sigh.",
             "failure": "Wobbleflix chases you with a debt collector. The collector turns out to be a very polite flute player.",

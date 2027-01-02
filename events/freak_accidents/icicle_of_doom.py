@@ -21,7 +21,7 @@ EVENT = {
             "critical_success": "One swipe and it shatters into a thousand harmless sparkles. It's beautiful. The neighbours clap.",
             "success": "You whack it down and leap clear. It smashes on the step. You did it.",
             "mild_success": "It comes down in chunks. One bounces off your shoulder, but it's done.",
-            "mild_failure": "The broom snaps and half the icicle drops. It misses you by an eyebrow.",
+            "mild_failure": "The broom snaps and half the icicle drops. It only just misses your face.",
             "failure": "It comes down in one piece, right where you're standing.",
             "critical_failure": "It drops straight down, the way icicles do.",
             "checks": {"fitness": 1, "intelligence": 1},
@@ -66,7 +66,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "season_winter_icy_pavement"}]},
                     "success": "You've done ice before. Small steps, arms out, out of the back door. Easy.",
-                    "failure": "You've done ice before, and it has done you. You slip on the back step, under a second icicle.",
+                    "failure": "You've done ice before, and ice has beaten you before. You slip on the back step, under a second icicle.",
                 }
             ],
             "description": "Let it melt in its own time.",

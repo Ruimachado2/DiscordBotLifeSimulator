@@ -2,15 +2,15 @@
 
 EVENT = {
     "id": "ail_chilblains",
-    "title": "Chilblains",
-    "description": "Your toes have turned red, fat and furious. Each one has its own opinion about slippers.",
+    "title": "Itchy Cold Toes",
+    "description": "Your toes have turned red, fat, itchy and sore from the cold. Slippers only make some of them angrier.",
     "options": [
         {
             "label": "Soak them in mustard",
-            "description": "A foot bath with bite.",
+            "description": "A hot foot bath with a kick.",
             "critical_success": "Your toes are restored so splendidly that you take up tiptoeing for pleasure.",
             "success": "Warm, pink and calm by bedtime.",
-            "mild_success": "Most toes are satisfied.",
+            "mild_success": "Most toes are happy.",
             "mild_failure": "The water goes cold at once.",
             "failure": "You use far too much mustard and your feet glow for days.",
             "critical_failure": "You scald every toe and can't get a shoe on for a week.",
@@ -75,7 +75,7 @@ EVENT = {
             "label": "Toast them by the fire",
             "description": "Very near.",
             "critical_success": "You doze in glorious warmth and wake cured, with a coin in your slipper.",
-            "success": "Toasty and content.",
+            "success": "Warm and happy.",
             "mild_success": "They itch a bit more, then less.",
             "mild_failure": "They itch a great deal more.",
             "failure": "Your slipper starts to smoke.",

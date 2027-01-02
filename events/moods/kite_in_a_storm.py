@@ -10,20 +10,18 @@ EVENT = {
     "id": "moods_kite_in_a_storm",
     "title": "A Kite in a Thunderstorm",
     "description": (
-        "A storm is rolling in over the park. The sky is purple, the air smells of "
-        "pennies, and you have just found a kite, a key and a very long piece of string.\n\n"
-        "A man in a tricorn hat on the next bench gives you an encouraging nod."
+        "A storm is coming over the park. The sky is purple, the air smells of metal, and you have just found a kite, a key and a very long piece of string.\n\nA man in an old three-cornered hat on the next bench nods to encourage you."
     ),
     "options": [
         {
             "label": "Fly the kite, key and all",
             "description": "For science. Mostly for science.",
-            "critical_success": "Lightning hits the kite and runs down the string into you. Your hair stands straight up, your thoughts go at the speed of light, and the man in the tricorn hat applauds and vanishes.",
-            "success": "A small bolt kisses the key and fizzes down to your fingers. You walk home crackling, with your hair in a perfect sphere and three new ideas.",
+            "critical_success": "Lightning hits the kite and runs down the string into you. Your hair stands straight up, your thoughts race very fast, and the man in the three-cornered hat claps and disappears.",
+            "success": "A small bit of lightning touches the key and fizzes down to your fingers. You walk home crackling, with your hair in a perfect ball and three new ideas.",
             "mild_success": "A spark jumps off the key and into your nose. You feel buzzy and brilliant all evening and your hair won't lie down.",
             "mild_failure": "The rain arrives before the lightning does. The kite drowns, the key gets a static spark into your thumb and you squelch home fizzing faintly.",
             "failure": "Lightning hits the kite just as the heavens open. You are drenched and electrified at once. Smoke comes out of your ears and your phone starts receiving radio.",
-            "critical_failure": "Lightning hits, the rain pours and you light up like a lamp in a puddle. An ambulance takes you home. The man in the tricorn hat writes something down.",
+            "critical_failure": "Lightning hits, the rain pours and you light up like a lamp in a puddle. An ambulance takes you home. The man in the three-cornered hat writes something down.",
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L"},
@@ -36,7 +34,7 @@ EVENT = {
             "label": "Dance in the rain",
             "description": "Nobody's watching. Probably.",
             "critical_success": "You dance like nobody is watching, and a film crew is. It's the best scene in their indie film, and you are drenched and glowing.",
-            "success": "You spin, splash and sing. You get soaked to the bone and don't care at all.",
+            "success": "You spin, splash and sing. You get completely wet and do not care at all.",
             "mild_success": "You dance for a whole song before your socks fill up. Soggy, but happy.",
             "mild_failure": "You slip on the first twirl and sit in a puddle. You stay there a while, since you couldn't get any wetter.",
             "failure": "A bus drives through the puddle next to you, perfectly on cue. Everyone on board claps.",

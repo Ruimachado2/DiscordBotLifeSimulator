@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Apologise first",
             "description": "Get in before she does.",
-            "critical_success": "She's so disarmed that she apologises back, and slips you two tickets and a note from her purse.",
+            "critical_success": "She's so surprised that she says sorry too, and gives you two tickets and a note from her purse.",
             "success": "She sniffs, then nods. Peace in the post office.",
             "mild_success": "She accepts, on condition that you switch your phone off for ever.",
             "mild_failure": "She says 'shh'.",
@@ -43,7 +43,7 @@ EVENT = {
             "label": "Let her go first",
             "description": "Give her the place, say nothing.",
             "critical_success": "She buys the winning scratch card, decides you're lucky and splits it with you.",
-            "success": "She takes it as her due. Honour is satisfied.",
+            "success": "She thinks she deserves it. Now you're even.",
             "mild_success": "She takes the place and nineteen minutes.",
             "mild_failure": "Her friend slips in too.",
             "failure": "You let through an entire coach trip.",
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Shush her",
-            "description": "Revenge is a dish served in a queue.",
+            "description": "Get your revenge in the queue.",
             "critical_success": "It's perfectly timed. The whole post office applauds, and she herself admits it was good.",
             "success": "She closes her mouth. You've never felt so powerful.",
             "mild_success": "She shushes your shush.",

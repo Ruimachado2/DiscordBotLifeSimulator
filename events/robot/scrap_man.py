@@ -6,7 +6,7 @@ EVENT = {
     "forms": ["robot"],
     "weight": 0.6,
     "weight_grows": 1,
-    "description": "A cart is coming down the road with a bell, a sleepy horse and a man who shouts 'ANY OLD IRON'. He stops at your gate. He looks at you the way people look at a sofa.\n\n'You throwing that out?' he asks the house.",
+    "description": "A cart is coming down the road with a bell, a sleepy horse and a man who shouts 'ANY OLD IRON'. He stops at your gate. He looks at you like you're an old sofa that somebody has put out for collection.\n\n'Are you throwing that away?' he asks the house.",
     "options": [
         {
             "label": "Insist that you live here",
@@ -20,13 +20,13 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"health": "+S", "happiness": "+M"},
             "failure_effects": {"health": "-M"},
-            "deadly": "Sold for scrap by the kilo, and it was a good price",
+            "deadly": "Sold as old metal by weight, and it was a good price",
         },
         {
             "label": "Give him the old lawnmower",
             "description": "It never worked anyway.",
             "critical_success": "It turns out to be a rare one. He insists on paying you properly.",
-            "success": "He loads it up, tips his hat and tells the other carts that this house is done.",
+            "success": "He loads it up, tips his hat and tells the other scrap men there's nothing left to take at this house.",
             "mild_success": "He takes it and goes. The lawn will have to look after itself.",
             "mild_failure": "He takes it, and leaves you a goldfish. Nobody can explain the goldfish, which is plastic.",
             "failure": "He says it isn't iron, and looks at you again.",
@@ -42,7 +42,7 @@ EVENT = {
             "label": "Talk to the horse",
             "description": "It looks like the one in charge.",
             "critical_success": "It lies down in the road until he promises. You bring it an apple every week after that.",
-            "success": "It gives you a long look, one worker to another, and walks away with him still shouting.",
+            "success": "It gives you a long look, one hard worker to another, and walks away with him still shouting.",
             "mild_success": "It blinks twice and shuffles on a bit, taking the cart along.",
             "mild_failure": "It listens carefully and falls asleep.",
             "failure": "It eats your aerial.",

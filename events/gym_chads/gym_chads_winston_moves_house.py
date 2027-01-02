@@ -32,7 +32,7 @@ EVENT = {
         },
     ],
     "title": "Winston Has a Sofa Too",
-    "description": "Big Winston shuffles up, twisting the hem of his vest. He's moving. He has one sofa, one armchair and forty-six framed photographs of the gym.\n\n'You don't have to,' he says, already welling up. 'Only you did have a sofa once.'",
+    "description": "Big Winston walks up shyly, playing with the bottom of his vest. He's moving. He has one sofa, one armchair and forty-six framed photographs of the gym.\n\n'You don't have to,' he says, already starting to cry. 'Only you did have a sofa once.'",
     "options": [
         {
             "label": "Take one end of the sofa",
@@ -68,7 +68,7 @@ EVENT = {
             "success": "He understands completely and saves you a photograph.",
             "mild_success": "He says it's fine in a very small voice.",
             "mild_failure": "The flapjacks don't arrive until he has unpacked.",
-            "failure": "He reads your note aloud and the whole convoy has a little cry.",
+            "failure": "He reads your note aloud and everyone in the vans has a little cry.",
             "critical_failure": "The flapjacks have nuts. Bernadette again.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},

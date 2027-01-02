@@ -9,7 +9,7 @@ EVENT = {
     "id": "affair_open_invitation",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"partner": ["dating", "married"], "flags": ["open_relationship"]},
-    "title": "Hall Pass",
+    "title": "Free to Flirt",
     "description": (
         "Thanks to your open relationship with {partner}, you're allowed to "
         "go on dates. Someone at a friend's party has been looking at you "
@@ -22,7 +22,7 @@ EVENT = {
             "description": "Just the one. Keep it manageable.",
             "critical_success": "The date goes so well they bring {partner} flowers to say thanks. You have a new lover and everyone is getting along.",
             "success": "They say yes. A week later you're seeing them every Thursday, and {partner} has Thursdays off.",
-            "mild_success": "They say yes, if you're happy with alternate Tuesdays. You now have a lover with a very busy diary.",
+            "mild_success": "They say yes, if you're happy with every other Tuesday. You now have a lover with a very full diary.",
             "mild_failure": "They say they're 'not really into the whole open thing'. You return to the snacks.",
             "failure": "They say no, and their friends say no on their behalf too, just to be sure.",
             "critical_failure": "They say no, loudly, and ask {partner} if they're blinking for help. The party goes quiet.",
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Ask all of them out",
             "description": "Go big. Your diary can cope. Can it?",
-            "critical_success": "They all say yes, though the third only wants to run the rota. A whole group chat is made in your honour. You have two new lovers and a laminated rota.",
+            "critical_success": "They all say yes, though the third only wants to organise the timetable. A whole group chat is made in your honour. You have two new lovers and a timetable in a plastic cover.",
             "success": "Somehow, two of them say yes. You buy a bigger calendar on the way home.",
             "mild_success": "Two say yes, though one of them insists on Wednesdays, which were {partner}'s. Delicate negotiations begin.",
             "mild_failure": "They confer in the kitchen and decide, as a group, no.",
@@ -54,7 +54,7 @@ EVENT = {
             "success": "You and {partner} share the leftover sausage rolls on the way home. Perfect.",
             "mild_success": "You go home together. {partner} falls asleep on the sofa, but it's nice anyway.",
             "mild_failure": "You go home together, and spend the evening wondering what might have been.",
-            "failure": "You go home together and argue about why you didn't use the hall pass.",
+            "failure": "You go home together and argue about why you didn't go on a date when you could.",
             "critical_failure": "On the way home {partner} admits they were rather hoping for a night to themselves.",
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},

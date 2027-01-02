@@ -23,7 +23,7 @@ EVENT = {
             "mild_failure": "A long voyage round the sofa.",
             "mild_success": "They show you which bit to plug.",
             "success": "Gerald finds the leak and you stop it together.",
-            "critical_success": "A voyage of legend. The water flees before them.",
+            "critical_success": "A legendary voyage. The water runs away from them.",
             "checks": {
                 "intelligence": 1,
             },

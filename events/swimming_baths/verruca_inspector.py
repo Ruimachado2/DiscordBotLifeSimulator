@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "You argue so well that the rule is scrapped and strangers buy you crisps.",
             "success": "He concedes the point and switches off his torch.",
             "mild_success": "You're let in with one foot checked. A compromise.",
-            "mild_failure": "He has a binder. You lose on page six.",
+            "mild_failure": "He has a thick folder of rules. You lose on page six.",
             "failure": "You show your feet anyway, after twenty minutes, with no dignity left.",
             "critical_failure": "You're barred from the pool and the café and, somehow, the car park.",
             "checks": {

@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Reorganise her shelves",
             "description": "A surprise for her",
-            "critical_success": "It's a triumph of order, she weeps with joy and you're given the freedom of the kettle.",
+            "critical_success": "Everything is perfectly in order, she weeps with joy and you may use her kettle whenever you like.",
             "success": "She likes it, after a moment.",
             "mild_success": "She moves half of it back.",
             "mild_failure": "She can't find a thing.",

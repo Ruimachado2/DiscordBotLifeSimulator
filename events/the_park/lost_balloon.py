@@ -12,7 +12,7 @@ EVENT = {
             "critical_success": "You fetch the crab, a frisbee and a purse from 1976, and you're a legend of the park.",
             "success": "Down you come, crab in hand.",
             "mild_success": "You get it, though it's lost some air.",
-            "mild_failure": "You get halfway and have a think.",
+            "mild_failure": "You get halfway and stop to think.",
             "failure": "The crab pops as you touch it.",
             "critical_failure": "The branch gives way, a very long way up. The crab is fine.",
             "checks": {"fitness": 1},

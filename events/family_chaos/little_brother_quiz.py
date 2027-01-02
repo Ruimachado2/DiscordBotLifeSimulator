@@ -77,7 +77,7 @@ EVENT = {
             "description": "Who needs cars.",
             "critical_success": "A glorious tie and ice creams all round.",
             "success": "You win, just.",
-            "mild_success": "He wins and is unbearable.",
+            "mild_success": "He wins and is very annoying about it.",
             "mild_failure": "Your chain comes off.",
             "failure": "You fall in the nettles.",
             "critical_failure": "You fall in the nettles and he sells tickets.",

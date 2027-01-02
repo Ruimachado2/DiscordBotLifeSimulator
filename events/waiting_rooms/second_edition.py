@@ -48,7 +48,7 @@ EVENT = {
             "description": "Artists need rest.",
             "critical_success": "She respects that so much she frames your first one.",
             "success": "She puts the dentures leaflet in the gap and life goes on.",
-            "mild_success": "She looks a little let down and offers you a mint anyway.",
+            "mild_success": "She looks a little sad and offers you a mint anyway.",
             "mild_failure": "She keeps asking, every single visit.",
             "failure": "Your next appointment is mysteriously at seven in the morning.",
             "critical_failure": "She writes one herself and signs your name.",

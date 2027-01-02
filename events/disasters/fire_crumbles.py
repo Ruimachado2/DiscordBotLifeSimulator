@@ -14,9 +14,9 @@ EVENT = {
             "label": "Unplug it",
             "description": "If you can reach the plug.",
             "critical_failure": "It's plugged into nothing. It dings, and the fire doubles.",
-            "failure": "It bites the flex away from you. The fire spreads.",
+            "failure": "It bites the cable and pulls it away from you. The fire spreads.",
             "mild_failure": "You unplug the lamp. The fire spreads.",
-            "mild_success": "You pull the plug, and the fire loses heart.",
+            "mild_success": "You pull the plug, and the fire gives up.",
             "success": "Out comes the plug and, oddly, out goes the fire.",
             "critical_success": "Crumbles is so surprised that it puts the fire out itself, to prove it can.",
             "checks": {

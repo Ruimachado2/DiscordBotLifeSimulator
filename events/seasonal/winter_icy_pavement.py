@@ -8,18 +8,18 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Icy Pavement",
     "description": (
-        "The pavement outside your house has become a perfect sheet of ice. Three people have already gone past on their backs and one gentleman is now travelling horizontally with great dignity.\n\n"
-        "The council gritter has not been seen since Tuesday. You have a bag of cat litter, a kettle and a plan."
+        "The pavement outside your house has become a perfect sheet of ice. Three people have already gone past on their backs and one gentleman is now sliding by, lying flat, with great dignity.\n\nThe council's salt lorry has not been seen since Tuesday. You have a bag of cat litter, a kettle and a plan."
     ),
     "options": [
         {
-            "label": "Grit it yourself",
-            "description": "Cat litter, salt and elbow grease.",
+            "label": "Put grit down yourself",
+            "key": "grit_it_yourself",
+            "description": "Cat litter, salt and hard work.",
             "critical_success": "Your pavement is the safest in town. The street holds a small ceremony and a milkman salutes you.",
             "success": "You clear a neat path. Neighbours thank you with biscuits and a very firm handshake.",
             "mild_success": "You clear most of it. One patch remains, which is now known as 'the rink'.",
             "mild_failure": "You run out of grit halfway and are left with a half-safe pavement and a sore back.",
-            "failure": "You slip, drop the bag and cover yourself in salt. You are now a pretzel.",
+            "failure": "You slip, drop the bag and cover yourself in salt. You are now as salty as a pretzel.",
             "critical_failure": "You slip so spectacularly that you slide the full length of the street and into a hedge. The hedge is fine.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"social": "+M", "happiness": "+S", "fitness": "+XS"},
@@ -70,9 +70,9 @@ EVENT = {
             "difficulty": "easy",
             "critical_success": "The pebble rolls along the pavement, leaving a ribbon of dry, warm stone behind it. Every neighbour follows it, safe and sound, like a very slow parade.",
             "success": "The pebble melts a neat, dry path all the way to the shops. You skip along it, and a child asks if you're a wizard.",
-            "mild_success": "The pebble melts the ice a little. You get to the shops, only slightly slippy, and a bit proud.",
+            "mild_success": "The pebble melts the ice a little. You get to the shops, only slightly slippery, and a bit proud.",
             "mild_failure": "The pebble rolls into a drain, and you have to fish it out. The path is clear, if a little late.",
-            "failure": "The pebble rolls off in the wrong direction, melting the ice in front of the wrong house. They're not best pleased.",
+            "failure": "The pebble rolls off in the wrong direction, melting the ice in front of the wrong house. They're not very happy.",
             "critical_failure": "The pebble melts a hole in the pavement, and a very small steam cloud rises. The council hears about it.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "social": "+S"},

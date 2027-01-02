@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Tell the true story",
             "description": "Every silly bit.",
-            "critical_success": "{child} is enchanted, and you and {partner} go quite soppy remembering.",
+            "critical_success": "{child} is delighted, and you and {partner} get very romantic remembering.",
             "success": "A lovely half hour. {child} writes it all down.",
             "mild_success": "You disagree about who spoke first.",
             "mild_failure": "{child} says it's boring.",
@@ -102,7 +102,7 @@ EVENT = {
             "description": "Their turn.",
             "critical_success": "{partner} tells it so kindly about you that you have to leave the room.",
             "success": "{partner} does a fine job.",
-            "mild_success": "{partner} takes some liberties.",
+            "mild_success": "{partner} changes a few facts.",
             "mild_failure": "{partner} mentions your trousers.",
             "failure": "{partner} tells the one where you were sick on their shoes.",
             "critical_failure": "The project is titled 'My Family: Nobody Is Quite Sure'.",

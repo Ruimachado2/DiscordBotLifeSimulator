@@ -27,10 +27,10 @@ EVENT = {
     "options": [
         {
             "label": "Sort the whole cupboard",
-            "description": "Strike while you're winning",
+            "description": "Keep going while you're winning",
             "critical_success": "Every item folds like a dream, and in the back you find some money put away and forgotten.",
             "success": "A neat cupboard with labels. You keep opening it just to look.",
-            "mild_success": "Most of it is folded. The pillowcases are still in talks.",
+            "mild_success": "Most of it is folded. The pillowcases are still refusing.",
             "mild_failure": "You end up with one very large pile and no floor.",
             "failure": "A duvet cover swallows you up to the knees.",
             "critical_failure": "The shelf gives way and takes your best mug with it.",
@@ -42,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Donate the spare bedding",
-            "description": "Fewer troops, fewer battles",
+            "description": "Less bedding, less trouble",
             "critical_success": "The charity shop is delighted, the cupboard shuts with one finger and you feel wonderfully light.",
             "success": "A full bag goes off to a good home, and there's room to breathe.",
             "mild_success": "You part with one pillowcase. It's a beginning.",

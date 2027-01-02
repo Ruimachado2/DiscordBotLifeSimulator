@@ -17,7 +17,7 @@ EVENT = {
             "critical_success": "You get full marks, the teacher writes 'genius?' on your paper, and your crush asks if you'll help them revise next time.",
             "success": "You study hard and ace the mathematics exam!",
             "mild_success": "You do well in the exam, but you can't stop wondering what happened at the party. Alex sends you forty photos.",
-            "mild_failure": "You know most of the answers but muddle the last page. A middling grade, followed by a long list of party stories from Alex.",
+            "mild_failure": "You know most of the answers but get mixed up on the last page. An average grade, followed by a long list of party stories from Alex.",
             "failure": "You study all week, but the exam is much harder than expected.",
             "critical_failure": "You get the date wrong and turn up to the exam a day early. On Friday you sleep through your alarm and miss the real one.",
             "checks": {"intelligence": 1, "stress": -1},
@@ -28,7 +28,7 @@ EVENT = {
                         "happened": [{"event": "answer_key", "option": "use_the_answer_key"}]
                     },
                     "success": "No answer key this time, just you and the books. It turns out you can do it, and it feels better.",
-                    "mild_success": "You pass honestly, which after last time feels like a new sport.",
+                    "mild_success": "You pass honestly, which after last time feels brand new.",
                     "failure": "It's much harder without an answer key. You find yourself looking at the teacher's desk, and stop.",
                 }
             ],
@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Go to the party",
             "description": "You only live once!",
-            "critical_success": "You dance, laugh and talk to your crush until the party ends. You swap numbers the next day and somehow scrape through the exam too.",
+            "critical_success": "You dance, laugh and talk to your crush until the party ends. You swap numbers the next day and somehow just pass the exam too.",
             "success": "You have an amazing night and get closer to your crush!",
             "mild_success": "You have a good time and talk to your crush, but spill a drink on their shoes. They laugh, mostly kindly.",
             "mild_failure": "You spend most of the party trapped in a conversation about bus timetables. You glimpse your crush across the room, just as they leave.",
@@ -62,8 +62,8 @@ EVENT = {
         {
             "label": "Stay home playing games",
             "description": "Exams and romance can wait.",
-            "critical_success": "You find a game so good you finish it in one evening, sleep like a log and wake up oddly ready for the exam. Bliss.",
-            "success": "You have a relaxing evening and discover a new favorite game.",
+            "critical_success": "You find a game so good you finish it in one evening, sleep very deeply and wake up oddly ready for the exam. Bliss.",
+            "success": "You have a relaxing evening and discover a new favourite game.",
             "mild_success": "A lovely evening of games, though you lose every match to a ten-year-old online. Relaxing, but humbling.",
             "mild_failure": "You play until 3 a.m. and sleep through breakfast. The game was great. The exam, less so.",
             "failure": "You spend the entire week gaming and feel guilty about ignoring your responsibilities.",

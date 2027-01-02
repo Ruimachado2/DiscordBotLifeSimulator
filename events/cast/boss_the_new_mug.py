@@ -26,7 +26,7 @@ EVENT = {
         ],
     },
     "once": True,
-    "description": "Since you had it out, {boss} has been trying very hard. This morning there's a brand new mug on your desk with your name on it, spelled nearly right.",
+    "description": "Since you talked about your problems, {boss} has been trying very hard. This morning there's a brand new mug on your desk with your name on it, spelled nearly right.",
     "options": [
         {
             "label": "Use it proudly",

@@ -38,7 +38,7 @@ EVENT = {
             "label": "Slip out the back",
             "description": "There's a fence. You have legs.",
             "critical_success": "You vault the fence like an athlete and have a splendid day somewhere else.",
-            "success": "Over you go, and nobody is any the wiser.",
+            "success": "Over you go, and nobody finds out.",
             "mild_success": "You get over, leaving a bit of trouser behind.",
             "mild_failure": "The fence wobbles and you land in the compost.",
             "failure": "You drop down right beside the back half of the procession.",

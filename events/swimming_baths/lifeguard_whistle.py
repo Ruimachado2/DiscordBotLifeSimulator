@@ -11,7 +11,7 @@ EVENT = {
             "description": "For whatever it is.",
             "critical_success": "She's so moved that she lets you have a go on the whistle.",
             "success": "It was about running. You say sorry, she nods, and you're friends now.",
-            "mild_success": "It was someone behind you, but the apology is noted and banked.",
+            "mild_success": "It was someone behind you, but she will remember that you said sorry.",
             "mild_failure": "You apologise for the wrong thing and now she knows about that too.",
             "failure": "Your apology goes on so long that she blows again to stop it.",
             "critical_failure": "You confess to something from years ago. The whole pool hears.",
@@ -87,7 +87,7 @@ EVENT = {
             "mild_success": "You get away with it, but must now do the whole aqua aerobics class.",
             "mild_failure": "Your goggles are on upside down and she isn't fooled.",
             "failure": "She follows you round the side, whistling in time with your strokes.",
-            "critical_failure": "She announces your full description over the tannoy, unflatteringly.",
+            "critical_failure": "She describes you to everyone over the loudspeakers, and not kindly.",
             "conditions": {
                 "personality": {
                     "daring": {
@@ -104,7 +104,7 @@ EVENT = {
         },
         {
             "label": "Offer to count lengths for her",
-            "description": "Peace, through arithmetic.",
+            "description": "Make peace by counting.",
             "critical_success": "She has heard of your counting. She lowers the whistle, climbs down and gives you the chair for ten whole minutes.",
             "success": "'The sponsored swim counter!' Whatever you did is forgotten and you count together until closing.",
             "mild_success": "She accepts, though it was about running, and mentions it anyway.",

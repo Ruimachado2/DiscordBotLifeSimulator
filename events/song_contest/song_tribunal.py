@@ -30,7 +30,7 @@ EVENT = {
             "mild_success": "He nods for a long time. You may sing, and you may not touch any paper.",
             "mild_failure": "He accepts the apology and keeps your cough sweets as evidence. You may sing.",
             "failure": "He says he isn't cross, and writes 'cross' on a form. You may sing.",
-            "critical_failure": "You own up to this, and in the flow of it to several things he hadn't asked about. He lets you sing so that he can stop listening.",
+            "critical_failure": "You own up to this, and once you've started, to several things he hadn't asked about. He lets you sing so that he can stop listening.",
             "checks": {
                 "social": 1,
             },
@@ -69,7 +69,7 @@ EVENT = {
             "description": "There's a lot of glitter in those mugs.",
             "critical_success": "You find last year's trophy at the bottom of the sink. He says it's worth ten running orders. You're back on.",
             "success": "He's never seen a draining board like it. You're back on, with a biscuit.",
-            "mild_success": "Justice is done, and so are most of the mugs. You're back on.",
+            "mild_success": "Justice is done, and most of the mugs are clean. You're back on.",
             "mild_failure": "You miss a mug. He finds it. You may sing, with a sigh.",
             "failure": "Forty-one mugs later your fingers are too wrinkled to hold a microphone. You may sing without one.",
             "critical_failure": "You drop the contest's one good teapot. It came second in 1974. You may sing, if you must.",

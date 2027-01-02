@@ -53,8 +53,6 @@ class EMOJI:
     CLOSE_SHAVE: Final = "🕯️"  # a near miss that will come back
     REASONS: Final = "⚖️"  # what sways a roll
     OPENED: Final = "🔓"  # an option only there because of the past
-    STICKS: Final = "📌"  # an option that counts whatever the roll
-    MATTERS_LATER: Final = "🐘"  # an option (or a result) that may come back
     CASE_FILE: Final = "🔍"  # the town mystery: its clues and suspects
     ODD_MOMENT: Final = "👁️"  # somebody in town isn't quite themselves
     MAP: Final = "🗺️"
@@ -74,7 +72,6 @@ class EMOJI:
     LUCKY: Final = "🍀"  # the lucky-token button and reroll
     MODIFIERS: Final = "🎯"
     DECIDED_BY: Final = "⚖️"  # the modifier that made the difference
-    REMEMBERED: Final = "🐘"  # this result will matter later
     EFFECTS: Final = "📊"
     STANDING: Final = "🤝"
     STANDING_AFTER_MENU: Final = "🏛️"  # the same idea as STANDING, shown after a shop or activity

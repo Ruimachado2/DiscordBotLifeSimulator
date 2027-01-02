@@ -23,13 +23,13 @@ EVENT = {
     ],
     "conditions": {"partner": ["dating", "married"]},
     "title": "The Apology Coffee",
-    "description": "You told your partner about the foam heart, and it went down badly. Now a flask of coffee has appeared on your step with a note from the café: **'Heard there was bother. It was only foam.'**",
+    "description": "You told your partner about the heart drawn in your coffee foam, and it went down badly. Now a flask of coffee has appeared on your step with a note from the café: **'Heard there was trouble. It was only foam.'**",
     "options": [
         {
             "label": "Take the flask back",
             "description": "In person, with a straight face.",
             "critical_success": "The barista draws foam hearts for everyone, always has, and shows you the photos. It's the funniest thing you've heard all year.",
-            "success": "You hand it back and clear the air. No hard feelings on either side.",
+            "success": "You hand it back and talk things through. No hard feelings on either side.",
             "mild_success": "You leave it outside the door and run, which counts.",
             "mild_failure": "The queue recognises you and goes very quiet.",
             "failure": "The barista thought you were the one flirting, and says so loudly.",

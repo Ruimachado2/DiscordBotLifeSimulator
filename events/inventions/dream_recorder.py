@@ -21,7 +21,7 @@ EVENT = {
             "label": "Show it at the parish meeting",
             "description": "They did ask for something interesting.",
             "critical_success": "Your dream is a beautiful film about a flying bicycle and a cheese moon. Everyone weeps. It's shown at a film festival.",
-            "success": "The parish is spellbound. Your dream about the giant talking swan becomes the talk of the village.",
+            "success": "The parish is amazed. Your dream about the giant talking swan is all the village talks about.",
             "mild_success": "It's mostly you looking for your keys in a big empty house. People nod politely.",
             "mild_failure": "Your dream features the vicar. In a tutu. He leaves early.",
             "failure": "The tape shows exactly what you think of each member of the parish council. They take notes.",
@@ -71,7 +71,7 @@ EVENT = {
         },
         {
             "label": "Sell the helmet to a film studio",
-            "description": "Your dreams, their box office.",
+            "description": "Your dreams, their films.",
             "critical_success": "The studio makes your dreams into a blockbuster. You're credited as 'Dreamer' and paid handsomely.",
             "success": "They buy the helmet for a good price and promise you a small part in the film.",
             "mild_success": "They buy it, but only use your dream about the bus for a short advert.",

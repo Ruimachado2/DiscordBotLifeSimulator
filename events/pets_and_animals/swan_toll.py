@@ -9,10 +9,7 @@ EVENT = {
     "id": "pet_swan_toll",
     "title": "The Swan Toll",
     "description": (
-        "A swan is standing in the middle of the footbridge you cross every "
-        "day. It has a small wooden booth, a striped barrier and a sign "
-        "that says 'TOLL: ONE CRUST'.\n\n"
-        "You don't have a crust. The swan does not accept cards."
+        "A swan is standing in the middle of the footbridge you cross every day. It has a small wooden booth, a striped barrier and a sign that says 'TOLL: ONE CRUST'. A toll is money you pay to cross.\n\nYou don't have a crust. The swan does not accept cards."
     ),
     "stages": ["teen", "young_adult", "adult"],
     # No toll once the booth has gone or the character has a free pass.
@@ -68,11 +65,11 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You have buttered for this swan before. A plain crust goes down as an old customer's right.",
+                    "success": "You have given this swan butter before. It knows you, so a plain crust is fine.",
                     "failure": "The swan remembers you as a butter customer and rejects the dry crust with contempt.",
                 },
             ],
-            "description": "It's a fair price for a short cut.",
+            "description": "It's a fair price for a quicker way.",
             "critical_success": "The swan accepts your crust and gives you a lifetime pass, a tiny receipt and a respectful bow.",
             "success": "You pay the crust. The barrier lifts. The swan nods you through. Civilised.",
             "mild_success": "You pay, but the swan says it's gone up to two crusts. You owe it one.",
@@ -122,8 +119,8 @@ EVENT = {
                             }
                         ],
                     },
-                    "success": "The swan sees the council letter, then your name, and goes pale, which for a swan is something. Reginald the lawyer is a cousin. The booth goes.",
-                    "failure": "The swan is a cousin of Reginald, your old lawyer. The family gets the booth listed.",
+                    "success": "The swan sees the council letter, then your name, and goes pale, which for a swan is something. Reginald the lawyer is the swan's cousin. The booth is taken away.",
+                    "failure": "The swan is a cousin of Reginald, your old lawyer. The family gets the booth protected by law.",
                 },
                 {
                     "conditions": {
@@ -142,7 +139,7 @@ EVENT = {
             "critical_success": "The council investigate and find the swan has a valid licence. But they give you a free bridge pass for reporting it. Everybody wins.",
             "success": "The council remove the booth. The swan sulks but moves to the pond.",
             "mild_success": "The council agree to 'look into it'. The toll is halved in the meantime.",
-            "mild_failure": "The council say swans belong to the Crown and they can't touch it.",
+            "mild_failure": "The council say swans belong to the King and they can't touch it.",
             "failure": "The council give the swan a grant to build a bigger booth.",
             "critical_failure": "The council fine YOU for 'disrespecting a toll official'. The swan testifies.",
             "checks": {"intelligence": 1},
@@ -153,8 +150,8 @@ EVENT = {
         },
         {
             "label": "Blow the duck pond whistle",
-            "description": "You are honorary something.",
-            "critical_success": "Ducks arrive in formation. The swan folds up its booth and hands you the takings.",
+            "description": "You're sort of a duck yourself now.",
+            "critical_success": "Ducks arrive in neat rows. The swan folds up its booth and gives you the money it has collected.",
             "success": "Forty ducks turn up. The swan lifts the barrier in silence.",
             "mild_success": "Two ducks come. It's enough to get you through sideways.",
             "mild_failure": "The ducks come and pay the toll.",

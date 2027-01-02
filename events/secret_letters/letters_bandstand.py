@@ -15,7 +15,7 @@
 EVENT = {
     "id": "letters_bandstand",
     "title": "Four O'Clock at the Bandstand",
-    "description": "{baker} is on one side of the bandstand in her good coat. {neighbour} is on the other, with a carnation, taking its temperature.\n\nThey've each asked you to come along, as a friend, in case it's awful. Neither knows that the other has asked. Neither has moved for six minutes.\n\nA goose is watching from the path.",
+    "description": "{baker} is on one side of the bandstand in her good coat. {neighbour} is on the other, with a carnation that he keeps checking.\n\nThey've each asked you to come along, as a friend, in case it's awful. Neither knows that the other has asked. Neither has moved for six minutes.\n\nA goose is watching from the path.",
     "followup_only": True,
     "faction": "neighbours",
     "conditions": {
@@ -50,7 +50,7 @@ EVENT = {
             "description": "It isn't your turn any more.",
             "critical_success": "You say nothing, and {baker} says, 'I'd have known you anywhere.' 'Number 14,' he says. 'I've got it written down.' You go and feed the goose.",
             "success": "You take a step back, and another. By the time you're at the gate they're both talking at once.",
-            "mild_success": "There's a very long pause. 'Your trellis,' he says at last, 'is within the permitted height.' She sits down next to him.",
+            "mild_success": "There's a very long pause. 'Your trellis,' he says at last, 'is not taller than the rules allow.' She sits down next to him.",
             "mild_failure": "You say nothing, and sneeze. They each think that it was the other one laughing.",
             "failure": "You say nothing for an hour. It starts to look as if you're guarding the bandstand. They go home by different paths.",
             "critical_failure": "You say nothing. They say nothing. The goose says something. It's unforgivable, and they both go home.",
@@ -67,15 +67,16 @@ EVENT = {
             },
         },
         {
-            "label": "Feed them their lines from the hedge",
+            "label": "Whisper their words from the hedge",
+            "key": "feed_them_their_lines_from_the_hedge",
             "description": "You know how it goes. You wrote it.",
             "conduct": "shifty",
             "critical_success": "You whisper the first line, and he shakes his head and says his own. It's much worse than yours. She takes his arm.",
             "success": "You whisper, he speaks, she blushes. By the second page he isn't waiting for you any more.",
             "mild_success": "It goes well enough until you both say 'my dear' at once.",
-            "mild_failure": "The hedge isn't to standard. He says so, and then sees that you're in it.",
-            "failure": "You hiss 'Madam!' from the hedge, and they both turn round. It's a small hedge. That's that.",
-            "critical_failure": "You read out the wrong page. {neighbour} tells {baker}, loudly, that he'll be wearing the pink. They both leave.",
+            "mild_failure": "The hedge isn't properly cut. He says so, and then sees that you're in it.",
+            "failure": "You hiss 'Madam!' from the hedge, and they both turn round. It's a small hedge. And that's the end of that.",
+            "critical_failure": "You read out the wrong page. {neighbour} tells {baker}, loudly, that he'll be the one wearing the pink. They both leave.",
             "checks": {
                 "intelligence": 1,
             },
@@ -140,7 +141,8 @@ EVENT = {
             },
         },
         {
-            "label": "Give them the milk question",
+            "label": "Ask about the milk",
+            "key": "give_them_the_milk_question",
             "description": "First or last. You need to know now.",
             "critical_success": "'I have it black,' they say, together. Neither of them has ever told anybody. {baker} has to hold on to the railing.",
             "success": "They argue for an hour, and they've never had such a nice time. They're still at it when the park shuts.",

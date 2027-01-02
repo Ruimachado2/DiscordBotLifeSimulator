@@ -17,7 +17,7 @@ EVENT = {
     },
     "conditions": {"flags": ["new_vicar"]},
     "title": "Brother Tansley",
-    "description": "**Brother Tansley**, formerly of the vestry, is at your door in four scarves. Behind, at a distance, stands Reverend Okafor with a clipboard. Both want you to say which of them you're with.",
+    "description": "**Brother Tansley**, who used to be your vicar, is at your door in four scarves. Further back stands Reverend Okafor with a clipboard. Both want you to say whose side you're on.",
     "options": [
         {
             "label": "Stand with the scarves",
@@ -26,7 +26,7 @@ EVENT = {
             "success": "A good scarf and a grateful hug.",
             "mild_success": "A small scarf.",
             "mild_failure": "A scarf that itches.",
-            "failure": "Okafor writes you down.",
+            "failure": "Okafor writes your name down.",
             "critical_failure": "You're wound into all four scarves and left.",
             "sets": {"rep": {"cult": "+1"}},
             "effects": {"happiness": "+M"},
@@ -47,7 +47,7 @@ EVENT = {
         },
         {
             "label": "Make them both tea",
-            "description": "Referee.",
+            "description": "Keep the peace.",
             "critical_success": "By the second pot they're planning a joint fete, with you in charge of the takings.",
             "success": "They part friends.",
             "mild_success": "They part.",

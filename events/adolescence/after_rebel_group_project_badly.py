@@ -24,10 +24,10 @@ EVENT = {
     "options": [
         {
             "label": "Wing the whole thing",
-            "description": "Talk until the bell goes",
+            "description": "Make it up, and talk until the bell goes",
             "critical_success": "You talk about steam with such feeling that the teacher forgets to ask who did what. Top marks.",
-            "success": "You bluff about mills until the bell. It goes surprisingly well.",
-            "mild_success": "You get through it, though you do call a spinning jenny 'a sort of horse'.",
+            "success": "You pretend to know all about mills until the bell. It goes surprisingly well.",
+            "mild_success": "You get through it, though you call a spinning machine 'a sort of horse'.",
             "mild_failure": "You last three minutes and then describe the same chimney twice.",
             "failure": "Your mind goes blank at 'Industrial'. It stays blank through 'Revolution'.",
             "critical_failure": "You invent a king of steam. The teacher asks for dates, and you invent those too.",
@@ -55,7 +55,7 @@ EVENT = {
             "success": "The teacher thanks you for being straight and takes it into account.",
             "mild_success": "The teacher sighs and says group work is like that, which is half a win.",
             "mild_failure": "The teacher says learning to work together was the point, and writes something down.",
-            "failure": "Your group hears every word. Lunch is frosty.",
+            "failure": "Your group hears every word. Nobody is friendly to you at lunch.",
             "critical_failure": "The teacher holds a long circle discussion about feelings. You are in the middle.",
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},

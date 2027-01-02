@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Step on it confidently",
             "description": "It's a stair. Use it.",
-            "critical_success": "It is the best stair you've ever stepped on. For the rest of the day you move with sudden, unearned elegance.",
+            "critical_success": "It is the best stair you've ever stepped on. For the rest of the day you suddenly move very gracefully, for no good reason.",
             "success": "It holds your weight and creaks a polite 'hello'. You feel unusually well-rested.",
             "mild_success": "It holds, but it feels a bit too eager. You go up the stairs quickly.",
             "mild_failure": "You skip over it out of habit and trip. It does not apologise.",
@@ -49,7 +49,7 @@ EVENT = {
             "description": "Just for tonight.",
             "critical_success": "You sleep on the sofa and sleep better than you have in months. The stair is never mentioned again.",
             "success": "You sleep soundly on the sofa. The stair is not there in the morning.",
-            "mild_success": "You sleep okay but the sofa is lumpy. You wake with a crick in your neck.",
+            "mild_success": "You sleep okay but the sofa is lumpy. You wake with a stiff neck.",
             "mild_failure": "You can hear someone counting the stairs all night. Quietly. In a low voice.",
             "failure": "You hear the stair creak all night. You sleep in two-minute bursts.",
             "critical_failure": "Every stair creaks at once at 3am. You spend the rest of the night sitting up with a cushion.",

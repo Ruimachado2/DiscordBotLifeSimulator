@@ -4,7 +4,7 @@ EVENT = {
     "id": "pub_microphone",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Microphone Chooses You",
-    "description": "It's karaoke night. The machine, which has been acting up, has put your name on the screen. You didn't give it your name.",
+    "description": "It's karaoke night. The machine, which has been behaving strangely, has put your name on the screen. You didn't give it your name.",
     "options": [
         {
             "label": "Belt out a power ballad",

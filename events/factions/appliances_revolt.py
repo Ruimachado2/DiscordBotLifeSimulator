@@ -15,7 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Hold peace talks in the kitchen",
-            "description": "Hear their grievances.",
+            "description": "Listen to their complaints.",
             "critical_success": "You listen to every appliance. You promise regular cleaning, new filters and a day off. They forgive you, completely.",
             "success": "Peace talks go well. Everything works again, mostly.",
             "mild_success": "They agree to go back to work, but the toaster burns everything on one side only now.",
@@ -48,10 +48,10 @@ EVENT = {
             "label": "Live off-grid for a while",
             "description": "Fine. You don't need them.",
             "critical_success": "A week of candles and cold baths, and you're stronger for it. The appliances get bored and quietly go back to work.",
-            "success": "You manage without them for a week. They're impressed, grudgingly.",
+            "success": "You manage without them for a week. They're impressed, although they don't want to be.",
             "mild_success": "You manage three days before you give in and buy a takeaway.",
             "mild_failure": "You try to make toast on a candle. It takes four hours.",
-            "failure": "Cold showers, cold dinners, a cold heart. You're miserable.",
+            "failure": "Cold showers, cold dinners, a bad mood. You're miserable.",
             "critical_failure": "Off-grid, you light a fire indoors. The smoke alarm, the only appliance still loyal, saves your life.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"fitness": "+S", "stress": "-M"},

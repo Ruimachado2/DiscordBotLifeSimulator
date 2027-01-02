@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Guest of the Panel",
-    "description": "The geese **accepted your vegetables** at your hearing, and they remember a good grower. A summons written in neat mud invites you to sit on the panel and judge somebody else's cabbage.",
+    "description": "The geese **accepted your vegetables** at your hearing, and they remember a good grower. An official letter, written neatly in mud, asks you to sit on the panel and judge somebody else's cabbage.",
     "options": [
         {
             "label": "Judge it strictly",
@@ -43,7 +43,7 @@ EVENT = {
             "description": "You've stood where they're standing.",
             "critical_success": "You argue so well that the cabbage is pardoned and its grower brings you a great basket of veg.",
             "success": "Mercy is granted. The grower is very grateful.",
-            "mild_success": "The sentence is halved to one basket.",
+            "mild_success": "The punishment is cut in half, to one basket.",
             "mild_failure": "The panel asks whose side you're on.",
             "failure": "Your speech is drowned by honking.",
             "critical_failure": "The accused changes their plea and blames you.",
@@ -54,8 +54,9 @@ EVENT = {
             "standing": {"critical_failure": {"geese": "-1"}},
         },
         {
-            "label": "Send your excuses",
-            "description": "One summons was plenty.",
+            "label": "Say you can't come",
+            "key": "send_your_excuses",
+            "description": "One official letter was enough.",
             "critical_success": "They accept so graciously that they send a fine feather for your hat.",
             "success": "A honk at the gate and that's the end of it.",
             "mild_success": "They accept, and pencil you in for next time.",

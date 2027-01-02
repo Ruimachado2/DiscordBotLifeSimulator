@@ -18,10 +18,11 @@ EVENT = {
     },
     "conditions": {"pets": {"min": 1}},
     "title": "The Cone Counsellor",
-    "description": "You once sat in a vet's cone out of pure solidarity, and people have heard. A neighbour's cat has come home wearing one, very upset, and the neighbour asks **if you'd mind doing it again**.",
+    "description": "You once sat in a vet's cone to keep your pet company, and people have heard. A neighbour's cat has come home wearing one, very upset, and the neighbour asks **if you'd mind doing it again**.",
     "options": [
         {
-            "label": "Cone up",
+            "label": "Put on a cone",
+            "key": "cone_up",
             "description": "For the cat",
             "critical_success": "The cat climbs into your lap and purrs. The neighbour is so grateful that she presses a note into your hand.",
             "success": "You sit together, two cones, at peace.",
@@ -47,7 +48,7 @@ EVENT = {
             "success": "The cat loves it. So does the neighbour.",
             "mild_success": "It's comfy, and the cat takes it off only twice.",
             "mild_failure": "It looks like a sausage with a bow.",
-            "failure": "You stitch it to your own trousers.",
+            "failure": "You sew it to your own trousers by mistake.",
             "critical_failure": "The cat wears it for one second, then shreds your curtains.",
             "effects": {"intelligence": "+S", "money": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -56,7 +57,8 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
         },
         {
-            "label": "Say you've hung up the cone",
+            "label": "Say you've stopped doing cones",
+            "key": "say_you_ve_hung_up_the_cone",
             "description": "Once was enough",
             "critical_success": "She understands, and bakes you something anyway.",
             "success": "No hard feelings.",

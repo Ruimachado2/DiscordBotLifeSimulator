@@ -38,11 +38,11 @@ EVENT = {
         {
             "label": "Pretend you haven't seen",
             "description": "It's usually safest.",
-            "critical_success": "They approve of discretion. A blanket is left beside you.",
+            "critical_success": "They like that you can keep quiet. A blanket is left beside you.",
             "success": "They pass without incident.",
             "mild_success": "One looks back twice.",
             "mild_failure": "You pretend so hard that you walk into the table.",
-            "failure": "Being ignored is not something they care for.",
+            "failure": "They do not like being ignored.",
             "critical_failure": "They set the table on top of where you're sitting and have the whole picnic.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},

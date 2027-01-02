@@ -19,7 +19,7 @@ EVENT = {
     "stages": [
         "teen",
     ],
-    "title": "The Apprentice Foreman",
+    "title": "The Apprentice Boss",
     "description": "You **taught the volcano builder your methods**, and they have got the hang of being in charge. Now they've taken over the queue for the drinking fountain and would like your professional opinion.",
     "options": [
         {
@@ -56,7 +56,7 @@ EVENT = {
             "mild_success": "They let you go, after one more question about clipboards.",
             "mild_failure": "They say a good leader never leaves, and follow you about.",
             "failure": "They take it as you giving up on them, and look very small.",
-            "critical_failure": "They hand your name to three other groups on the way out.",
+            "critical_failure": "They give your name to three other groups on the way out.",
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },

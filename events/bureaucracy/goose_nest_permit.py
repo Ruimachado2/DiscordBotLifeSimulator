@@ -14,7 +14,7 @@ EVENT = {
             "description": "It's only a nest.",
             "critical_failure": "The nest is on the front page, and so are you.",
             "failure": "The goose adds a third storey without asking.",
-            "mild_failure": "Objections pour in.",
+            "mild_failure": "Lots of people complain.",
             "mild_success": "A quiet approval.",
             "success": "The goose is delighted and keeps out of your room.",
             "critical_success": "The nest wins a design award. You take the credit.",

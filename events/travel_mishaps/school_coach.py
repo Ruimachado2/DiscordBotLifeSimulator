@@ -25,9 +25,10 @@ EVENT = {
             "effects": {"social": "+M", "intelligence": "+S"},
         },
         {
-            "label": "Start a sing-song",
-            "description": "Keep morale up. It's going to be a long day.",
-            "critical_success": "Your sing-song is so good that Clive stops the coach to film it. It becomes the school's official song.",
+            "label": "Get everyone singing",
+            "key": "start_a_sing_song",
+            "description": "Keep everyone cheerful. It's going to be a long day.",
+            "critical_success": "Your singing is so good that Clive stops the coach to film it. It becomes the school's official song.",
             "success": "The whole coach joins in. Even the teacher wakes up and sings. Best school trip ever.",
             "mild_success": "Some people join in. The rest put their headphones on.",
             "mild_failure": "Nobody joins in. You sing the whole of a pop song alone. It's a long song.",
@@ -46,9 +47,9 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
+                    "success": "You sing the ferry song. The whole coach joins in, and even the teacher wakes up to do the high part.",
                     "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
-                    "failure": "The key change sends Clive into a hedge. It went better at sea.",
+                    "failure": "The big high note sends Clive into a hedge. It went better at sea.",
                 },
                 {
                     "conditions": {
@@ -60,9 +61,9 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
+                    "success": "You sing the ferry song. The whole coach joins in, and even the teacher wakes up to do the high part.",
                     "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
-                    "failure": "The key change sends Clive into a hedge. It went better at sea.",
+                    "failure": "The big high note sends Clive into a hedge. It went better at sea.",
                 },
                 {
                     "conditions": {
@@ -74,9 +75,9 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
+                    "success": "You sing the ferry song. The whole coach joins in, and even the teacher wakes up to do the high part.",
                     "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
-                    "failure": "The key change sends Clive into a hedge. It went better at sea.",
+                    "failure": "The big high note sends Clive into a hedge. It went better at sea.",
                 },
             ],
         },
@@ -109,13 +110,13 @@ EVENT = {
         },
         {
             "label": "Offer Clive your dad's short cut",
-            "description": "You heard it argued over all the way to your cousin's.",
+            "description": "Your family argued about it all the way to your cousin's.",
             "critical_success": "The short cut is real. You arrive before you set off, roughly, and Clive asks for your dad's autograph.",
             "success": "It mostly works. You reach the museum and tell everyone about it for a month.",
             "mild_success": "It works in the end, with a detour past a very small boy on a bike.",
             "mild_failure": "It is the same dead end. The same boy is there.",
             "failure": "The sat nav from home was right all along. You are in a quarry.",
-            "critical_failure": "Clive takes the short cut with such feeling that the coach is now part of a hedge.",
+            "critical_failure": "Clive takes the short cut with so much passion that the coach is now part of a hedge.",
             "conditions": {"happened": [{"event": "family_sat_nav_row"}]},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},

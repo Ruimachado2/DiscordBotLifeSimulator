@@ -6,19 +6,16 @@ EVENT = {
     "conditions": {"partner": "single"},
     "title": "The Heat Level",
     "description": (
-        "Your date wants to share a curry. At the counter, the waiter asks how "
-        "spicy you would like it, on a scale of one to 'ask the chef'.\n\n"
-        "Your date says 'medium' very quickly, and glances at you. You have a "
-        "sense this is a test, and that you have not been given the syllabus."
+        "Your date wants to share a curry. At the counter, the waiter asks how spicy you would like it, on a scale of one to 'ask the chef'.\n\nYour date says 'medium' very quickly, and glances at you. You have a feeling this is a test, and nobody has told you the answers."
     ),
     "options": [
         {
             "label": "Say 'medium' with confidence",
-            "description": "Match them. Look chilled.",
+            "description": "Match them. Look relaxed.",
             "critical_success": "It is exactly right. You both go back for seconds and agree this is a sign.",
             "success": "A pleasant glow and a good conversation, with only a little sweat.",
             "mild_success": "It's a bit hotter than expected, but you smile through it.",
-            "mild_failure": "It is not medium. Whoever decided that was an optimist.",
+            "mild_failure": "It is not medium. Whoever decided that was being very hopeful.",
             "failure": "Your nose runs, your eyes stream and you say 'lovely' in a very high voice.",
             "critical_failure": "You choke so hard on a chilli that the waiter brings a jug of milk and a cushion.",
             "checks": {"health": 1, "social": 1},
@@ -31,17 +28,17 @@ EVENT = {
                             {"event": "ail_dodgy_prawns", "option": "eat_the_lot", "outcome": "win"}
                         ]
                     },
-                    "success": "A stomach that saw off that prawn ring barely notices. A pleasant glow and a good conversation.",
+                    "success": "A stomach that survived that prawn ring barely notices. A pleasant glow and a good conversation.",
                 },
             ],
         },
         {
             "label": "Go for the hottest on the menu",
             "description": "Show them who you are.",
-            "critical_success": "You finish it without a flinch. Your date is stunned, and so are you.",
-            "success": "You sweat through it heroically, and your date slow-claps.",
+            "critical_success": "You finish it without even blinking. Your date is stunned, and so are you.",
+            "success": "You sweat through it like a hero, and your date claps slowly.",
             "mild_success": "You finish about half, and call that a draw.",
-            "mild_failure": "You tap out after four forkfuls, and make a face you will remember.",
+            "mild_failure": "You give up after four forkfuls, and make a face you will remember.",
             "failure": "You weep openly, and the waiter pats your shoulder.",
             "deadly": "Ordered the hottest curry on the menu to impress a date",
             "critical_failure": "You take one mouthful, turn the colour of the napkin holder and go off like a kettle. The chef comes out, removes his hat and says it has happened only twice before.",
@@ -52,7 +49,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["travelled"]},
-                    "success": "You've eaten hotter things from a cart at a bus station abroad. You barely blink, and your date slow-claps.",
+                    "success": "You've eaten hotter things from a cart at a bus station abroad. You barely blink, and your date claps slowly.",
                     "mild_success": "You say it's 'not as hot as the one abroad' twice. It's true, and slightly annoying.",
                     "failure": "You tell your date this is nothing compared to abroad, and then you weep openly into the rice.",
                 }
@@ -78,7 +75,7 @@ EVENT = {
             "critical_success": "The table groans, everyone loves everything and your date says it's the nicest meal in months.",
             "success": "It is a feast. You each find a favourite, and you split the leftovers.",
             "mild_success": "Too much food, but a lovely mess.",
-            "mild_failure": "Two of the dishes arrive nuclear, and the table smells of a battle.",
+            "mild_failure": "Two of the dishes arrive extremely hot, and the table smells of a battle.",
             "failure": "The bill is longer than the menu, and the conversation is shorter.",
             "critical_failure": "You order a fifth dish by pointing at a stranger's plate, and a stranger is angry.",
             "checks": {"social": 1, "money": 1},

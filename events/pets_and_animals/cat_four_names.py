@@ -8,9 +8,9 @@ EVENT = {
     "options": [
         {
             "label": "Join the cat's household",
-            "description": "Become a fifth home.",
+            "description": "Be his fifth home.",
             "critical_success": "You become his favourite stop and he sleeps on your lap every evening. The other owners send you a friendly note and a rota.",
-            "success": "He shows up every day at six. You have a regular guest and the others have a pleasant rival.",
+            "success": "He shows up every day at six. You have a regular guest, and the other homes have some friendly competition.",
             "mild_success": "He visits twice a week and eats your tuna. You decide that is fair.",
             "mild_failure": "He sits on your doorstep and looks at you, then walks off to the chip shop.",
             "failure": "You buy him the wrong food and he gives you a look of great disappointment.",
@@ -24,7 +24,7 @@ EVENT = {
             "critical_success": "The meeting ends with a shared timetable and a street party for the cat. Everyone makes friends and the cat is not impressed.",
             "success": "You find out that he has a very busy schedule. You also find five new neighbours to chat to.",
             "mild_success": "Nobody can agree who owns him but everyone is quite happy. There are biscuits.",
-            "mild_failure": "The meeting becomes a row about whose name is best. Colin wins by default.",
+            "mild_failure": "The meeting becomes a row about whose name is best. Colin wins because nobody can agree.",
             "failure": "Half the street feel their cat has been stolen and the other half are sure they are right.",
             "critical_failure": "The cat sits through the whole meeting, then leaves with a sausage roll from the buffet and never returns.",
             "checks": {"social": 1, "intelligence": 1},
@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Give him the best sausage in town",
-            "description": "Out-bribe the competition.",
+            "description": "Offer a better treat than the others.",
             "critical_success": "He eats it, purrs, and moves in for a day. Everyone is deeply jealous and you feel like a champion.",
             "success": "He eats it and licks his paws as if you have earned a medal. He returns twice more that week.",
             "mild_success": "He likes the sausage but not the company. He takes the sausage with him.",

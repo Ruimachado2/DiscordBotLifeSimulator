@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
     "title": "The Second-Hand Textbook",
-    "description": "Your textbook cost almost nothing. Every page is annotated in purple ink by a former owner who seems to know exactly what will be on the exam, and also what you had for breakfast.",
+    "description": "Your textbook cost almost nothing. Every page has notes in purple ink by a past owner who seems to know exactly what will be in the exam, and also what you had for breakfast.",
     "options": [
         {
             "label": "Trust the notes",
@@ -37,9 +37,9 @@ EVENT = {
             "critical_success": "It's a retired professor who invites you to tea and writes you a glowing reference.",
             "success": "She's delighted and tells you stories.",
             "mild_success": "You exchange two polite messages.",
-            "mild_failure": "The name is Purple.",
+            "mild_failure": "The name just says 'Purple'.",
             "failure": "The address is a car park.",
-            "critical_failure": "The owner wants it back, with interest.",
+            "critical_failure": "The owner wants it back, with extra payment.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M"},
             "money_lost": {"critical_failure": "-S"},

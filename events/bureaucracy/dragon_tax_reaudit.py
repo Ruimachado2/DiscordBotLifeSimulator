@@ -41,7 +41,7 @@ EVENT = {
             "label": "Point out that he ate the evidence",
             "description": "Politely. From across the room.",
             "critical_success": "He is so ashamed that he closes your file for good and pays for the briefcase himself.",
-            "success": "He goes a bit pink for a green inspector and agrees to call it settled.",
+            "success": "His green face goes a bit pink, and he agrees to call it settled.",
             "mild_success": "He admits to eating some of it, and only audits the rest.",
             "mild_failure": "He says it was a tax-deductible snack and carries on, crossly.",
             "failure": "He calls that 'obstructing an inspector with his own lunch' and writes you a fine.",
@@ -67,7 +67,7 @@ EVENT = {
         {
             "label": "Offer him something for his stomach",
             "description": "A very large packet of indigestion tablets.",
-            "critical_success": "It's the first relief he's had in three hundred years. He tears up your file and calls you a friend of the Revenue.",
+            "critical_success": "It's the first relief he's had in three hundred years. He tears up your file and calls you a friend of the tax office.",
             "success": "He feels much better and signs off your accounts without reading them.",
             "mild_success": "He feels a bit better and only reads every other page.",
             "mild_failure": "The tablets fizz. So does he. The audit carries on through the bubbles.",

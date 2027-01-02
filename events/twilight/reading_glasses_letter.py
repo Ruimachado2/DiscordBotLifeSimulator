@@ -9,7 +9,8 @@ EVENT = {
     "description": "The local paper has printed that nobody over sixty-five can parallel park, whistle properly or stay up past nine. You have found the good pen.",
     "options": [
         {
-            "label": "Write a stinging reply",
+            "label": "Write an angry reply",
+            "key": "write_a_stinging_reply",
             "description": "Underline things.",
             "critical_success": "Your letter fills the front page and strangers shake your hand in the street.",
             "success": "It's printed in full, and the editor apologises underneath.",
@@ -77,7 +78,7 @@ EVENT = {
         },
         {
             "label": "Line the bin with it",
-            "description": "Rise above.",
+            "description": "Don't let it bother you.",
             "critical_success": "You feel wonderfully calm, and find a money-off voucher on the back page.",
             "success": "The paper makes an excellent bin liner. Justice is done.",
             "mild_success": "You bin it, though you fish it out once to read it again.",

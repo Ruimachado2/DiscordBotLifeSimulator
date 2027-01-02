@@ -48,7 +48,7 @@ EVENT = {
             "success": "Jolly hats for everyone, and the message gets out, on heads.",
             "mild_success": "They're good hats until it drizzles.",
             "mild_failure": "Your hats all fold into a shape the elders find suggestive of a llama.",
-            "failure": "A robe sees one with a chip in it.",
+            "failure": "A robe sees that one hat has a chip in it.",
             "critical_failure": "Bartholomew finds the hats and eats the lot, ink and all.",
             "effects": {"happiness": "+M", "intelligence": "+XS"},
             "failure_effects": {"stress": "+S"},

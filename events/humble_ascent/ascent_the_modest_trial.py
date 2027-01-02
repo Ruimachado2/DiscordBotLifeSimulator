@@ -35,7 +35,7 @@ EVENT = {
     "options": [
         {
             "label": "Make a perfectly ordinary sandwich",
-            "description": "No relish. No triangles.",
+            "description": "No sauce. No cutting into triangles.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S"},
@@ -62,7 +62,7 @@ EVENT = {
             "mild_success": "There's one slightly interesting bit about a bus, but you hurry past it. You pass.",
             "mild_failure": "An elder leans in at Wednesday, wanting to know what happens. That's a fault.",
             "failure": "Your week turns out to be rather exciting. You hadn't noticed. They had.",
-            "critical_failure": "You end on a cliffhanger. All three demand the rest, and hate you for it.",
+            "critical_failure": "You stop at the most exciting part. All three demand the rest, and hate you for it.",
         },
         {
             "label": "Juggle, badly, on purpose",

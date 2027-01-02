@@ -32,7 +32,7 @@ EVENT = {
         },
         {
             "label": "Croak back",
-            "description": "When in Rome.",
+            "description": "Do as the frogs do.",
             "critical_success": "Your croak is perfect. The frogs go wild. You are made an honorary frog, which you didn't know was possible.",
             "success": "Your croak gets a lot of croaks back. You think you've made friends. You definitely made friends.",
             "mild_success": "Your croak is a bit off, but they appreciate the effort.",
@@ -62,10 +62,10 @@ EVENT = {
             "label": "Show them the pond's ring",
             "description": "Hold it up where they can all see.",
             "critical_success": "Every frog rises. You are seated at the head of the meeting, and given the bottle-top crown to try on.",
-            "success": "A hush, then a chorus. You are plainly a friend of the pond.",
+            "success": "Silence, then lots of croaking. You are clearly a friend of the pond.",
             "mild_success": "They admire it and let you sit at the back.",
             "mild_failure": "They think you're handing it back and queue up to take it.",
-            "failure": "It slips off into the pond. The meeting is adjourned while you fish.",
+            "failure": "It slips off into the pond. The meeting stops while you fish for it.",
             "critical_failure": "The one with the crown thinks you're claiming his job.",
             "checks": {
                 "social": 1,

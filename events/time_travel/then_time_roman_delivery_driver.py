@@ -30,7 +30,7 @@ EVENT = {
             "description": "Straight roads only",
             "critical_success": "Your new map is so straight that he sheds a tear and pays you a purse of coins a dealer is thrilled to buy.",
             "success": "He approves it with a small grunt.",
-            "mild_success": "He approves all but the bends, which are all of it.",
+            "mild_success": "He likes everything except the bends. It is all bends.",
             "mild_failure": "He measures for two hours.",
             "failure": "He snaps your pencil and hands you a chisel.",
             "critical_failure": "Your straight road goes through your neighbour's fence, and the legion follows it.",
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Walk them there yourself",
             "description": "Follow the umbrella",
-            "critical_success": "You march them there in fine voice, arrive glowing and are saluted by all.",
+            "critical_success": "You march them there, singing loudly, arrive glowing and are saluted by all.",
             "success": "A brisk walk and every parcel delivered.",
             "mild_success": "You get most of them there.",
             "mild_failure": "He makes you march in step.",

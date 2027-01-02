@@ -10,7 +10,7 @@ EVENT = {
             "label": "Go for the record",
             "description": "The board says 41 seconds.",
             "critical_success": "Thirty seconds flat. They wipe the board and write your name in permanent pen.",
-            "success": "A new record by a whisker. Glory is yours.",
+            "success": "A new record, by a tiny bit. Glory is yours.",
             "mild_success": "Just short of the record, but you beat the octopus.",
             "mild_failure": "You slide off the first log six times.",
             "failure": "You're stuck in the gap between two inflatables, legs waving.",
@@ -38,7 +38,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "All those sponsored lengths pay off. A new record by a whisker, and the clipboard woman nods as if she planned it.",
+                    "success": "All those sponsored lengths pay off. A new record, by a tiny bit, and the clipboard woman nods as if she planned it.",
                     "failure": "Your arms are still on the sponsored swim. You're stuck in the gap between two inflatables, legs waving.",
                 },
             ],
@@ -47,12 +47,12 @@ EVENT = {
         {
             "label": "Lie on the octopus",
             "description": "And stay there.",
-            "critical_success": "The best nap of your life. You wake refreshed, wiser and lightly crowned with weed.",
+            "critical_success": "The best nap of your life. You wake refreshed, wiser and with a little crown of pond weed on your head.",
             "success": "Bliss. The octopus and you understand each other.",
             "mild_success": "Lovely until a small child lands on you.",
             "mild_failure": "The octopus slowly deflates under you.",
             "failure": "You drift off and wake to the adult lane swim, still aboard.",
-            "critical_failure": "You're stuck to the octopus with a bare back and the peeling is public.",
+            "critical_failure": "You're stuck to the octopus by your bare back, and everyone watches as you peel yourself off.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-M",

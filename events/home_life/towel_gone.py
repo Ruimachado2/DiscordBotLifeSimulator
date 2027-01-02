@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Let them keep it",
             "description": "It's only a towel.",
-            "critical_success": "They're so ashamed that they send a whole bale of new ones and a cheque.",
+            "critical_success": "They're so ashamed that they send a big pile of new ones and a cheque.",
             "success": "They send a lovely card.",
             "mild_success": "They never mention it.",
             "mild_failure": "They ask for the matching flannel.",

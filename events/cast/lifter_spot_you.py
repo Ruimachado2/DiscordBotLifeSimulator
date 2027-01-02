@@ -4,7 +4,7 @@ EVENT = {
     "id": "cast_lifter_spot_you",
     "title": "Need a Spot, Pet?",
     "conditions": {"flags": ["item_gym"], "cast": {"lifter": "unmet"}},
-    "description": "You are trapped, politely, under a barbell. It lifts off you with one hand. The other hand is holding a cup of tea.\n\n'{lifter},' says the owner of both. 'Seventy-one. You want a spot, pet. You also want a biscuit.'",
+    "description": "You are stuck under a heavy bar of weights. Someone lifts it off you with one hand. The other hand is holding a cup of tea.\n\n'{lifter},' says the owner of both. 'Seventy-one. You want someone to help you lift, pet. You also want a biscuit.'",
     "options": [
         {
             "label": "Train with her",
@@ -26,7 +26,7 @@ EVENT = {
             "description": "Surely it isn't just biscuits.",
             "critical_success": "She whispers it. It's sleep, porridge and never skipping a friend's birthday. It changes everything.",
             "success": "She talks you through her routine and you learn a lot about backs.",
-            "mild_success": "She says 'eat your greens' and then something about hinges.",
+            "mild_success": "She suggests you eat your greens and then says something about hinges.",
             "mild_failure": "The secret involves a man called Ron and takes an hour.",
             "failure": "You ask if it's something in a bottle. Her face falls.",
             "critical_failure": "You suggest she's too old to have secrets. The whole gym goes quiet on her behalf.",
@@ -40,7 +40,7 @@ EVENT = {
             "label": "Share her biscuits",
             "conduct": "kind",
             "description": "It would be rude not to.",
-            "critical_success": "You dunk so expertly that {lifter} declares you family of the tin and lets you have the last one.",
+            "critical_success": "You dip your biscuit so well that {lifter} says you're one of the family and lets you have the last one.",
             "success": "A lovely sit down. You hear all about her knees and tell her about your week.",
             "mild_success": "One biscuit, a short chat.",
             "mild_failure": "Your biscuit falls in her tea. She forgives you, eventually.",

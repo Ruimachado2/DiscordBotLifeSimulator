@@ -9,7 +9,7 @@ EVENT = {
         {
             "label": "Debate it",
             "description": "It's wrong about marmalade.",
-            "critical_success": "You win so decisively that it concedes and plays your favourite songs from then on.",
+            "critical_success": "You win so easily that it admits it was wrong and plays your favourite songs from then on.",
             "success": "A lively, fair exchange. You part as friends.",
             "mild_success": "A draw. It gets the last word.",
             "mild_failure": "It has facts. You have toast.",
@@ -59,7 +59,7 @@ EVENT = {
             "description": "That's enough.",
             "critical_success": "Silence. You find the batteries were worth keeping: a coin is taped inside.",
             "success": "Peace and quiet.",
-            "mild_success": "It winds down very slowly, complaining.",
+            "mild_success": "It slows down and stops very slowly, complaining.",
             "mild_failure": "It carries on for an hour without them.",
             "failure": "It carries on, louder.",
             "critical_failure": "It has no batteries. It never had any.",

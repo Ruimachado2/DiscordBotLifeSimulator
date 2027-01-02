@@ -5,12 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "Grandad's Jetpack",
     "description": (
-        "Grandad has spent his retirement in the shed building a jetpack "
-        "out of two fire extinguishers, a deckchair and a kettle. He says "
-        "it's 'nearly ready'.\n\n"
-        "He'd like a volunteer for the first flight. He'd do it himself, "
-        "but his knees. You're the only one who didn't step backwards fast "
-        "enough."
+        "Grandad has spent his retirement in the shed building a jetpack out of two fire extinguishers, a deckchair and a kettle. He says it's 'nearly ready'.\n\nHe'd like a volunteer for the first flight. He'd do it himself, but his knees are bad. You're the only one who didn't step backwards fast enough."
     ),
     "options": [
         {

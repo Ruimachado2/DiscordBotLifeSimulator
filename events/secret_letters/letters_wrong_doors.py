@@ -34,13 +34,14 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Come clean in the middle of the road",
+            "label": "Tell the truth in the road",
+            "key": "come_clean_in_the_middle_of_the_road",
             "description": "You're standing there anyway.",
             "conduct": "honest",
             "critical_success": "You tell them, and there's a long silence, and then {baker} laughs. Nobody's ever seen {neighbour} laugh before. It's like a gate. Four o'clock, they say, at the bandstand.",
             "success": "'So it was *her*,' he says. 'So it was *him*,' she says. Nobody's really listening to you any more. Four o'clock, at the bandstand.",
-            "mild_success": "You tell them. They're cross with you, which gives them something to share. They'll have it out at the bandstand. At four.",
-            "mild_failure": "You come clean, but the number 9's behind you and nobody can hear. Both doors shut.",
+            "mild_success": "You tell them. They're cross with you, which gives them something to share. They'll talk it all over at the bandstand. At four.",
+            "mild_failure": "You tell the truth, but the number 9's behind you and nobody can hear. Both doors shut.",
             "failure": "You get as far as 'you see, I'm both of you'. Both doors slam.",
             "critical_failure": "You explain it all, in the road, in the wrong order. By the end, each of them thinks that *you're* in love with them. Both doors slam.",
             "checks": {
@@ -61,7 +62,7 @@ EVENT = {
         },
         {
             "label": "Say it's a school project",
-            "description": "'Penmanship. In the community.'",
+            "description": "'Handwriting. For the community.'",
             "conduct": "shifty",
             "critical_success": "They're so taken with the idea that they ask to do the next bit themselves. It's set for four, at the bandstand. You get a B.",
             "success": "'Then it doesn't mean anything,' says {neighbour}. 'No,' says {baker}. They both look so sorry that they've fixed a meeting at the bandstand by teatime.",

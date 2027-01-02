@@ -4,21 +4,18 @@ EVENT = {
     "id": "dare_high_street_parkour",
     "title": "The Parkour Phase",
     "description": (
-        "{name} has watched a lot of videos and is now 'into parkour'. The high street is "
-        "the obstacle course: bus shelter, bike rack, the bank's very shiny railings, and a "
-        "big gap between the chippy roof and the post office roof.\n\n"
-        "A small audience has formed. One of them is the chippy owner, who looks worried."
+        "{name}, you've watched a lot of videos and now you're 'into parkour'. The high street is the obstacle course: bus shelter, bike rack, the bank's very shiny railings, and a big gap between the chip shop roof and the post office roof.\n\nA small audience has formed. One of them is the chip shop owner, who looks worried."
     ),
     "stages": ["teen", "young_adult"],
     "options": [
         {
             "label": "Leap the roof gap",
-            "description": "Chippy to post office. The big one.",
+            "description": "Chip shop to post office. The big one.",
             "critical_success": "You fly the gap with a forward roll and land on the post office roof to a standing ovation. You're the talk of the town.",
             "success": "You clear the gap with room to spare. The audience screams. Your knees will recover.",
             "mild_success": "You make it, just, hanging off the gutter by your fingertips. They pull you up.",
             "mild_failure": "You make it halfway and grab a drainpipe. It holds, briefly.",
-            "failure": "You fall into the gap and bounce off the chippy's bins on the way down.",
+            "failure": "You fall into the gap and bounce off the chip shop's bins on the way down.",
             "critical_failure": "The gap was bigger than it looked from the ground.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
@@ -35,7 +32,7 @@ EVENT = {
             "mild_success": "You get up it, then climb down carefully. Still counts.",
             "mild_failure": "You run straight into the bus shelter. It wobbles. You wobble more.",
             "failure": "You go up, then down, then through the glass.",
-            "critical_failure": "You flip off the bus shelter into the path of the number 12.",
+            "critical_failure": "You flip off the bus shelter into the path of the number 12 bus.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+M", "fitness": "+S"},
             "failure_effects": {"health": -25},
@@ -46,14 +43,14 @@ EVENT = {
             "description": "Start small. Bike racks are friendly.",
             "critical_success": "A flawless vault. A local dance group asks you to join them.",
             "success": "A nice clean vault. Your first proper move.",
-            "mild_success": "A bit scrappy, but you're over and upright.",
+            "mild_success": "A bit messy, but you're over and upright.",
             "mild_failure": "You catch a pedal and land in a bin.",
             "failure": "You get stuck in the bike rack and the fire brigade has to cut you out.",
             "critical_failure": "The fire brigade posts the photo online. It's their most popular post ever.",
             "text_variants": [
                 {
                     "conditions": {"experiences": ["ran_a_10k"]},
-                    "success": "Those 10K legs do the work. A nice clean vault, and you're not even out of breath.",
+                    "success": "Those legs that ran 10K do the work. A nice clean vault, and you're not even out of breath.",
                     "critical_success": "You vault the rack, the bollard and the bus queue. Someone recognises your finishing sprint from the charity run.",
                     "failure": "Ten kilometres on the flat did not prepare you for this. The fire brigade has to cut you out.",
                 },
@@ -64,11 +61,11 @@ EVENT = {
         },
         {
             "label": "Buy chips instead",
-            "description": "The chippy owner looks relieved.",
-            "critical_success": "The chippy owner is so relieved he gives you free chips for a month.",
+            "description": "The chip shop owner looks relieved.",
+            "critical_success": "The chip shop owner is so relieved he gives you free chips for a month.",
             "success": "Lovely chips. The audience drifts off. Nobody falls off anything.",
             "mild_success": "Decent chips. Slightly soggy.",
-            "mild_failure": "Your mates call it 'the chip-out'. It sticks.",
+            "mild_failure": "Your mates call it 'the chip-out'. The name stays.",
             "failure": "The chips are cold. And so is your reputation.",
             "critical_failure": "A seagull steals your chips. Your mates film it.",
             "effects": {"stress": "-S", "happiness": "+S"},

@@ -22,7 +22,7 @@ EVENT = {
             "description": "Speed beats technique.",
             "critical_success": "You cross the line first with the pancake still in the pan. Mayor {mayor} presents you with a lemon on a ribbon.",
             "success": "A fast run and a clean flip. You finish in the top three and your name goes on the chalkboard.",
-            "mild_success": "You finish mid-pack with a slightly crumpled pancake. Respectable.",
+            "mild_success": "You finish in the middle with a slightly crumpled pancake. Not bad.",
             "mild_failure": "The pancake lands on the road. You pick it up and carry on, and nobody says a word.",
             "failure": "Your pancake sticks to the ceiling of a bus shelter. You are disqualified for style.",
             "critical_failure": "You slip on someone else's pancake and slide the last ten yards on your front. The photograph is in the local paper.",
@@ -37,10 +37,10 @@ EVENT = {
             "label": "Jog and flip with care",
             "description": "Slow, steady and edible.",
             "critical_success": "Your gentle jog and perfect flips win the Style Award. It does not exist, but the crowd invents it for you.",
-            "success": "You finish with an immaculate pancake and eat it at the end. It is delicious.",
+            "success": "You finish with a perfect pancake and eat it at the end. It is delicious.",
             "mild_success": "You finish near the back, but your pancake is lovely.",
             "mild_failure": "You are so careful that you finish behind a man in a gorilla suit.",
-            "failure": "Your pancake sticks to the pan and will not flip. You carry it, folded, like a small tragedy.",
+            "failure": "Your pancake sticks to the pan and will not flip. You carry it, folded. It is very sad.",
             "critical_failure": "The pancake lands inside your own sleeve. You finish the race with a warm arm.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Bring your own sugar and lemon",
             "description": "Eat the evidence at the finish.",
-            "critical_success": "You eat it fresh and hot at the finish line. A stranger offers you theirs as well and you are crowned the Pancake Champion by acclaim.",
+            "critical_success": "You eat it fresh and hot at the finish line. A stranger offers you theirs as well and everyone calls you the Pancake Champion.",
             "success": "Lemon, sugar, finish. You are the only one who looks satisfied.",
             "mild_success": "The sugar gets everywhere, but the pancake gets eaten.",
             "mild_failure": "The lemon squirts into your eye halfway down the road.",
@@ -62,7 +62,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"children": {"min": 1}},
-                    "success": "You and {child} cheer every apron in the street. {child} backs the man from January and is very pleased with the choice.",
+                    "success": "You and {child} cheer every apron in the street. {child} cheers for the man from January and is very pleased with the choice.",
                     "mild_success": "{child} asks why you aren't in it. You say knees.",
                     "failure": "A flying pancake misses {child} by an inch and gets you instead. {child} has never been happier.",
                 }
@@ -72,7 +72,7 @@ EVENT = {
             "success": "Cheering is easy and the weather is nice. A lovely afternoon.",
             "mild_success": "You hold a stranger's coat for forty minutes and are not thanked.",
             "mild_failure": "It starts to rain and you have no hat.",
-            "failure": "A flying pancake hits you on the shoulder. A child apologises, sticky and unrepentant.",
+            "failure": "A flying pancake hits you on the shoulder. A child says sorry, sticky and not very sorry at all.",
             "critical_failure": "A pancake lands on your head. The photographer, of course, is looking right at you.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},

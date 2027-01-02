@@ -8,7 +8,7 @@
 EVENT = {
     "id": "tech_locker_night_off",
     "title": "The Locker's Night Off",
-    "description": "The parcel locker that talks like a bouncer has sent word. It's never had an evening off, and you're the only one who's been kind to it. Would you mind the doors?",
+    "description": "The parcel locker that talks like a nightclub doorman has sent word. It's never had an evening off, and you're the only one who's been kind to it. Would you mind looking after its doors?",
     "after": {
         "event": "tech_parcel_locker",
         "option": "sweet_talk_the_locker",
@@ -23,7 +23,7 @@ EVENT = {
     "options": [
         {
             "label": "Work the doors",
-            "description": "Firm but fair.",
+            "description": "Strict but fair.",
             "critical_success": "You're so good that people queue just to be turned away. The delivery firm pays you handsomely.",
             "success": "A smooth shift, and a little envelope for your trouble.",
             "mild_success": "You only let one wrong person have one wrong parcel.",
@@ -77,7 +77,7 @@ EVENT = {
             "label": "Say you're busy",
             "description": "You have a sofa to attend to.",
             "critical_success": "It understands completely, and has a parcel you forgot about brought to your door.",
-            "success": "It says 'fair dos' and finds someone else.",
+            "success": "It says 'fair enough' and finds someone else.",
             "mild_success": "A short, stiff pause, then 'right'.",
             "mild_failure": "Your next parcel takes an extra day.",
             "failure": "You're off the list.",

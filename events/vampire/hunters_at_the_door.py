@@ -34,10 +34,10 @@ EVENT = {
             "description": "Flap for your life.",
             "critical_success": "You flap off in a perfect arc, loop the church spire and land on the hunters' van, which you follow home. Now you know where they live.",
             "success": "You flap off into the night. The hunter with the crossbow misses, then hits the clipboard guy in the hat.",
-            "mild_success": "You get away, but you misjudge a washing line and spend the night tangled in a stranger's pyjamas, waiting for the coast to clear.",
+            "mild_success": "You get away, but you fly into a washing line and spend the night tangled in a stranger's pyjamas, waiting until it's safe.",
             "mild_failure": "You fly, but low and wobbly. A crossbow bolt clips your wing and you limp into a hedge until they give up.",
             "failure": "You turn into a bat but forget how to fly. You hop away very slowly. They follow at a walking pace.",
-            "critical_failure": "You fly straight into the bag of garlic. You escape by a whisker, singed, bald on one wing and smelling like a pizzeria.",
+            "critical_failure": "You fly straight into the bag of garlic. You only just escape, a bit burnt, bald on one wing and smelling like a pizza shop.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"health": "-S", "happiness": "+M", "stress": "-M"},
@@ -64,7 +64,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"health": "-S", "social": "+M", "stress": "-S"},
             "failure_effects": {"health": -30, "happiness": "-M"},
-            "deadly": "Invited the vampire hunters in for tea. They brought the stake",
+            "deadly": "Killed with a wooden stake on their own doorstep by vampire hunters, while trying to fly away",
         },
         {
             "label": "Move to another country",
@@ -82,7 +82,7 @@ EVENT = {
         },
         {
             "label": "Say you're seeing Morwenna",
-            "description": "Name-drop. Carefully.",
+            "description": "Say her name. Carefully.",
             "conditions": {
                 "happened": [
                     {
@@ -93,7 +93,7 @@ EVENT = {
                 ]
             },
             "critical_success": "The crossbow man goes pale, apologises and leaves the garlic with the neighbour. Nobody crosses Morwenna.",
-            "success": "'Morwenna's one?' They put you down as 'spoken for' and go.",
+            "success": "'Morwenna's one?' They put you down as 'already taken' and go.",
             "mild_success": "They ring her to check. She takes a long time to answer, on purpose.",
             "mild_failure": "Morwenna turns out to owe the clipboard man a fiver. He wants it from you.",
             "failure": "'She said that about the last one,' says the clipboard, and shows you the last one's entry.",

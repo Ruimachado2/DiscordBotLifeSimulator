@@ -5,34 +5,30 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "title": "The Karaoke Slot",
     "description": (
-        "Your friends have booked you a karaoke slot at the pub without "
-        "asking. Your name is on the screen, in bright letters, and the "
-        "song is a power ballad with a key change in the last chorus.\n\n"
-        "The whole room is clapping politely. Somebody has already started "
-        "filming."
+        "Your friends have booked you a turn to sing karaoke at the pub without asking. Your name is on the screen, in bright letters, and the song is a big love song that suddenly goes much higher at the end.\n\nThe whole room is clapping politely. Somebody has already started filming."
     ),
     "options": [
         {
             "label": "Give it everything",
             "description": "Hand on heart. Eyes closed.",
-            "critical_success": "The key change lands like a rocket. The pub is on its feet, a stranger cries and the landlord offers you a free drink for life.",
+            "critical_success": "You hit the high part like a rocket. The pub is on its feet, a stranger cries and the landlord offers you a free drink for life.",
             "success": "You nail the big note, mostly. The room cheers and your friends are quietly proud.",
-            "mild_success": "Some of it's lovely, some is a cat in a bag. The applause is warm.",
+            "mild_success": "Some of it's lovely, some sounds like a cat in a bag. The applause is warm.",
             "mild_failure": "You start too high and run out of air. The room is kind and slightly baffled.",
-            "failure": "The key change breaks you. A dog outside starts howling in harmony.",
+            "failure": "The high part breaks you. A dog outside starts howling along.",
             "critical_failure": "You hit the high note and a glass shatters at the bar. Someone starts a petition.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Turn it into a comedy bit",
-            "description": "Talk through the lyrics. Do voices.",
+            "description": "Speak the words instead. Do voices.",
             "critical_success": "You turn it into stand-up. The room roars, and the host asks you to come back every week.",
             "success": "The room laughs in the right places. You take a deep bow.",
             "mild_success": "A few groans and a few laughs. You finish with a flourish and an empty glass.",
             "mild_failure": "The bit is funnier in your head. A man at the back coughs.",
-            "failure": "Nobody laughs and the backing track plays on, merciless.",
-            "critical_failure": "A heckler joins in, and he's better. You are upstaged in your own karaoke slot.",
+            "failure": "Nobody laughs and the music plays on, with no mercy.",
+            "critical_failure": "Someone in the crowd starts shouting jokes, and he's better than you. He steals your show.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "stress": "+XS"},
         },
@@ -41,7 +37,7 @@ EVENT = {
             "description": "A duet is a shared embarrassment.",
             "critical_success": "The duet is lovely. You harmonise by accident and the pub joins in. It's an actual moment.",
             "success": "You belt it out together, laughing. The crowd cheers for the two of you.",
-            "mild_success": "You mostly keep time. Your friend carries the tune and you carry the tambourine.",
+            "mild_success": "You mostly keep time. Your friend does the singing and you shake the tambourine.",
             "mild_failure": "Your friend forgets the words. You both mumble 'la la la'.",
             "failure": "The duet falls apart in the second verse. You each blame the other.",
             "critical_failure": "You pick the wrong song and it's a rap. Neither of you knows a rap. The pub holds a minute's silence.",
@@ -50,8 +46,8 @@ EVENT = {
         },
         {
             "label": "Slip out of the toilet window",
-            "description": "A strategic retreat.",
-            "critical_success": "You escape, and next door's chippy gives you free chips for the story. Your friends are impressed at your commitment.",
+            "description": "Run away while you can.",
+            "critical_success": "You escape, and the chip shop next door gives you free chips for the story. Your friends are impressed that you went so far.",
             "success": "You're out and away, with only a mild scrape. The chips are a comfort.",
             "mild_success": "You get out, though a bin helps. A cat watches from the wall.",
             "mild_failure": "You get stuck with your head out and your feet in. A friend rescues you, laughing.",
@@ -61,10 +57,11 @@ EVENT = {
             "effects": {"stress": "-S", "social": "-S"},
         },
         {
-            "label": "Juggle through the instrumental",
+            "label": "Juggle through the music break",
+            "key": "juggle_through_the_instrumental",
             "description": "Cover the hard bit with beer mats.",
             "critical_success": "Five beer mats and a key change at once. The pub gives you a standing ovation and a bar tab.",
-            "success": "Nobody notices the high note because of the beer mats. Triumph.",
+            "success": "Nobody notices that you miss the high note because of the beer mats. Triumph.",
             "mild_success": "You drop one, pick it up on the beat and get a cheer.",
             "mild_failure": "You can juggle or sing. The room watches you find this out.",
             "failure": "A beer mat takes out somebody's pint on the big note.",

@@ -32,7 +32,7 @@ EVENT = {
         },
         {
             "label": "Sentence them to washing up",
-            "description": "Restorative justice.",
+            "description": "Make up for it by helping.",
             "critical_success": "The whole branch pitches in and your kitchen has never been so clean.",
             "success": "One plate, very thoroughly. Justice is done.",
             "mild_success": "The wasp does a teaspoon and calls it a day.",
@@ -44,7 +44,8 @@ EVENT = {
             "failure_effects": {"stress": 15},
         },
         {
-            "label": "Say you're off the bench",
+            "label": "Say you have stopped being a judge",
+            "key": "say_you_re_off_the_bench",
             "description": "Jam is a personal matter.",
             "critical_success": "They accept your retirement with a guard of honour and a very small clock.",
             "success": "The court rises, and then flies away.",

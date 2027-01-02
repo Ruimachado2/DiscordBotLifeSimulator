@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Say you're more of a film person",
             "description": "Get out of it.",
-            "critical_success": "It's so inspired that it prints you a flick book, and it's charming.",
+            "critical_success": "It's so inspired that it prints you a flip book (a tiny cartoon), and it's charming.",
             "success": "It takes it well and starts on a second book for itself.",
             "mild_success": "It sulks briefly, then whirrs on.",
             "mild_failure": "It prints a film script.",

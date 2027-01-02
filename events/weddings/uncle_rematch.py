@@ -25,7 +25,7 @@ EVENT = {
             "critical_success": "The whole road comes out to watch. The uncle hands you his tie, which in his family is for life.",
             "success": "You take it clearly this time. He is magnificent about losing.",
             "mild_success": "A draw. He seems secretly delighted.",
-            "mild_failure": "A kerb gets involved.",
+            "mild_failure": "You trip over the kerb.",
             "failure": "He's been taking lessons. It shows.",
             "critical_failure": "You spin into a parked car and have to leave a note and some money.",
             "effects": {
@@ -45,9 +45,9 @@ EVENT = {
         {
             "label": "Concede gracefully",
             "description": "He's clearly needed this.",
-            "critical_success": "He is so moved that he teaches you the family's secret hip. Use it wisely.",
+            "critical_success": "He is so moved that he teaches you the family's secret hip move. Use it wisely.",
             "success": "He accepts the title, weeps briefly and takes you all for chips.",
-            "mild_success": "He accepts, but looks a bit let down.",
+            "mild_success": "He accepts, but looks a bit disappointed.",
             "mild_failure": "He refuses to accept a win he hasn't danced for, and dances anyway, for ages.",
             "failure": "He takes it as an insult to the family, again.",
             "critical_failure": "He moves into your front garden until you dance.",

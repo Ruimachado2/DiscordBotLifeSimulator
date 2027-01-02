@@ -59,9 +59,10 @@ EVENT = {
             ],
         },
         {
-            "label": "Lie there and seethe",
+            "label": "Lie there and get angry",
+            "key": "lie_there_and_seethe",
             "description": "Count them. Hate each one.",
-            "critical_success": "Somewhere around snore nine hundred you reach total peace, and a brilliant idea for a silent tent.",
+            "critical_success": "Somewhere around snore nine hundred you feel totally calm, and have a brilliant idea for a silent tent.",
             "success": "You find the rhythm soothing in the end and drift off.",
             "mild_success": "You get an hour, just before the birds.",
             "mild_failure": "You're awake to see the sun rise, and resent it too.",

@@ -48,7 +48,7 @@ EVENT = {
             "description": "You're the policy holder, after all.",
             "critical_success": "The insurers pay out for emotional upset at once, without reading a word.",
             "success": "A small cheque arrives for 'inconvenience by waterfowl'.",
-            "mild_success": "They send a calendar.",
+            "mild_success": "They send you a calendar and nothing else.",
             "mild_failure": "The form asks for the parcel's opinion.",
             "failure": "They ring the geese to check your story.",
             "critical_failure": "You're billed for a fraudulent claim, and the geese are copied in.",

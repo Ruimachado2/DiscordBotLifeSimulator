@@ -9,19 +9,14 @@
 EVENT = {
     "id": "neighbour_wind_chime_arms_race",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The Wind Chime Arms Race",
+    "title": "The Wind Chime War",
     "description": (
-        "The neighbours on your left have hung a wind chime. It's pretty. "
-        "A day later the neighbours on your right hang a bigger one, "
-        "pitched slightly flat. By Friday there are nine chimes, a gong and "
-        "something that sounds like a cowbell in a bucket.\n\n"
-        "Both sides are looking at your porch. It is, they've noticed, "
-        "conspicuously bare."
+        "The neighbours on your left have hung a wind chime. It's pretty. A day later the neighbours on your right hang a bigger one, a little out of tune. By Friday there are nine chimes, a gong and something that sounds like a cowbell in a bucket.\n\nBoth sides are looking at your porch. They have noticed that it is very empty."
     ),
     "options": [
         {
             "label": "Hang the biggest chime of all",
-            "description": "If you can't beat them, out-clang them.",
+            "description": "If you can't beat them, be even louder.",
             "critical_success": "Your chime is a deep, golden note that settles the whole street. Both neighbours bow their heads and take theirs down. A local choir asks to use it.",
             "success": "Your chime is lovely and, somehow, in tune with the wind. The street goes quiet with respect.",
             "mild_success": "It's loud, a bit tuneless, but at least it drowns out the cowbell.",
@@ -46,16 +41,16 @@ EVENT = {
                     },
                     "mild_success": "Your opera singer warms up over the top of the chimes. It's something.",
                     "success": "You still manage that opera singer. With them in front and nine chimes behind, it's the gig of the year.",
-                    "critical_success": "Your opera singer and nine wind chimes get on local radio, and you take your manager's cut with a grin.",
+                    "critical_success": "Your opera singer and nine wind chimes get on local radio, and you happily take your manager's share of the money.",
                 },
             ],
             "description": "If it's music, let's make it music.",
             "critical_success": "The chimes are tuned, the street plays along and a surprisingly good tune emerges. A local radio person hears it and asks for a recording.",
-            "success": "A tipsy afternoon of chiming and clapping. It's almost a tune, and everyone claims it was their idea.",
+            "success": "A silly afternoon of chiming and clapping. It's almost a tune, and everyone says it was their idea.",
             "mild_success": "It's more noise than music, but everyone has a nice time and a sausage roll.",
             "mild_failure": "Half the street turns up with kazoos. This helps nobody.",
             "failure": "The concert has no tune, only a long argument about who started it.",
-            "critical_failure": "Two neighbours come to blows over a triangle. The concert ends with a hosepipe.",
+            "critical_failure": "Two neighbours start fighting over a triangle, the musical kind. The concert ends with a hosepipe.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "+S"},
         },
@@ -72,19 +67,20 @@ EVENT = {
             "effects": {"money": "-XS", "stress": "-M"},
         },
         {
-            "label": "Stay neutral and hang a spoon",
+            "label": "Take no side and hang a spoon",
+            "key": "stay_neutral_and_hang_a_spoon",
             "description": "One small spoon on a string. Nobody can complain.",
             "critical_success": "The spoon has a perfect little 'tink'. Both neighbours say it's the only good chime on the street. Peace breaks out.",
             "success": "The spoon chimes gently. Nobody feels outdone and everyone feels a bit calmer.",
             "mild_success": "It makes a modest tink. Nobody notices, which is the point.",
             "mild_failure": "The spoon is taken by a magpie. You are back to a bare porch.",
-            "failure": "Both neighbours call the spoon a 'statement'. They each hang a spoon the next day.",
+            "failure": "Both neighbours say the spoon is sending a message. They each hang a spoon the next day.",
             "critical_failure": "The spoon whacks you in the head every time you go out. You start to think it's the chime's revenge.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {
-            "label": "Order a chime ceasefire",
+            "label": "Order the chimes to stop",
             "description": "All chimes down by sunset. Chief's orders.",
             "critical_success": "They're so relieved somebody said it that they hand you the gong as a present.",
             "success": "By sunset there's nothing but birdsong.",

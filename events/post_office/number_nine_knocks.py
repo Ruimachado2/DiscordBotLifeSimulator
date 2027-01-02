@@ -47,7 +47,7 @@ EVENT = {
             "label": "Walk her to the clock",
             "description": "Some things can't be posted.",
             "critical_success": "He's there. He has been there quite often. You cry more than either of them.",
-            "success": "A stroll, a bench, a shy old man and a very good afternoon.",
+            "success": "A walk, a bench, a shy old man and a very good afternoon.",
             "mild_success": "He's late. Ten minutes, on top of forty years.",
             "mild_failure": "It rains on both hats.",
             "failure": "She loses her nerve halfway and you walk home the long way.",

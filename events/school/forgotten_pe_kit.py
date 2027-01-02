@@ -34,17 +34,17 @@ EVENT = {
             "label": "Face the Lost Box",
             "description": "Rummage. Be brave. Don't smell anything.",
             "critical_success": "At the very bottom you find an immaculate vintage kit with a school crest. You look like a retro champion.",
-            "success": "You find a decent pair of shorts and a shirt only a little crusty. It could be worse, and it was.",
+            "success": "You find a decent pair of shorts and a shirt only a little crusty. It could have been much worse.",
             "mild_success": "You find mismatched kit that is mostly clean. Mr Hobbs gives you a nod that says 'brave'.",
             "mild_failure": "You wear a single, very long sock and one shoe. You hop through the warm-up to some applause.",
             "failure": "The Lost Box kit has a mysterious stain. It is, thankfully, jam. Probably.",
-            "critical_failure": "You find a name tape inside: 'D. HOBBS, 1989'. It's Mr Hobbs's old kit. He asks for it back.",
+            "critical_failure": "You find a name label inside: 'D. HOBBS, 1989'. It's Mr Hobbs's old kit. He asks for it back.",
             "checks": {"health": 1},
             "effects": {"stress": "+S", "happiness": "-XS"},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "school_lost_property"}]},
-                    "success": "After the lost property cupboard, a box holds no fears. You find a decent kit on the first dip.",
+                    "success": "After the lost property cupboard, a box holds no fears. You find a decent kit on the first try.",
                     "mild_success": "A lost sock in there seems to recognise you from the cupboard. You take the shorts and leave.",
                     "failure": "The socks in the box have heard about you from the ones in the cupboard. You get the stained kit.",
                 }
@@ -78,7 +78,7 @@ EVENT = {
         {
             "label": "Do PE in your uniform",
             "description": "Blazer and all. Maximum commitment.",
-            "critical_success": "You run so well in a blazer that a passing scout notes your name, and the class gives you a slow clap on every lap.",
+            "critical_success": "You run so well in a blazer that a sports coach passing by writes down your name, and the class gives you a slow clap on every lap.",
             "success": "You do the whole lesson in a blazer, sweaty and proud. Mr Hobbs calls it 'a statement'.",
             "mild_success": "It is hot and a bit uncomfortable, but you get through it, mostly in the shade.",
             "mild_failure": "Your tie gets caught in the hurdle. You spend three minutes untangling and pretend it was a plan.",

@@ -45,7 +45,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You do a trick he taught you over the bedroom business. 'My own apprentice,' he whispers, and has to sit down.",
+                    "success": "You do a trick he taught you back when you argued about the bedroom. 'My own pupil,' he whispers, and has to sit down.",
                     "mild_success": "You do one of his own old tricks, a bit rustily. He recognises it and is thrilled.",
                 }
             ],

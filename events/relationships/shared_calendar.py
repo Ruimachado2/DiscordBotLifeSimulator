@@ -34,7 +34,7 @@ EVENT = {
             "critical_success": "{partner} laughs, says yes, and swaps nights with a friend, who does not mind at all.",
             "success": "{partner} agrees with only a small sigh, and you owe them a favour.",
             "mild_success": "{partner} moves it but writes 'COMPROMISE' in red pen.",
-            "mild_failure": "{partner} says it cannot be moved because of the kiln. You do not know what that means.",
+            "mild_failure": "{partner} says it cannot be moved because the pots have to go in the big oven. You do not know why that matters.",
             "failure": "A long conversation about what the word 'sacred' means. You lose.",
             "critical_failure": "{partner} deletes the dentist entry. The calendar now says you have never had teeth.",
             "checks": {"social": 1, "intelligence": 1},

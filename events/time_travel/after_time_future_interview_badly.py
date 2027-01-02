@@ -28,7 +28,7 @@ EVENT = {
             "description": "No more bluffing.",
             "critical_success": "You pass with distinction. The cloud pays a completion bonus and you feel you understand grass at last.",
             "success": "You pass. The manual stops crying.",
-            "mild_success": "You scrape through, with a note about your tone.",
+            "mild_success": "You only just pass, with a note about your tone.",
             "mild_failure": "You get as far as chapter two, 'Why the Blade Is Sad'.",
             "failure": "You fail, and the lawnmower takes it personally.",
             "critical_failure": "You upset the manual so badly that it floods the table.",
@@ -39,7 +39,7 @@ EVENT = {
         },
         {
             "label": "Comfort the manual",
-            "description": "It's clearly had a day.",
+            "description": "It's clearly had a bad day.",
             "critical_success": "It cheers up so much that it gives you all the answers and a long hug between the pages.",
             "success": "It sniffs, smiles and falls open at the useful bits.",
             "mild_success": "It calms down, slightly damp.",

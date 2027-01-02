@@ -50,7 +50,7 @@ EVENT = {
             "critical_success": "A tiny leak, and behind it a tin of old coins.",
             "success": "A tiny leak, found and fixed.",
             "mild_success": "A leaking pipe, mended with a lot of muttering.",
-            "mild_failure": "He can't come until it's worse. It obliges.",
+            "mild_failure": "He can't come until it's worse. So it gets worse.",
             "failure": "He says 'ooh' and leaves. The patch spreads.",
             "critical_failure": "He knocks a hole to see, and finds much, much more.",
             "effects": {

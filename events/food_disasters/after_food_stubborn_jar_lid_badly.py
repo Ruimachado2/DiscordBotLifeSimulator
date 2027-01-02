@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "Never Ask Again",
-    "description": "Asking someone else to open that jar did your pride no favours. Now a new jar, holding your very favourite thing, is sitting there with its lid on tight, and you have sworn **you will open this one alone**.",
+    "description": "When someone else opened that jar for you, it hurt your pride. Now a new jar, holding your very favourite thing, is sitting there with its lid on tight, and you have sworn **you will open this one alone**.",
     "options": [
         {
             "label": "Train your grip",

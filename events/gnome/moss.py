@@ -9,12 +9,12 @@ EVENT = {
         {
             "label": "Let it grow",
             "description": "It's the only coat you're going to get.",
-            "critical_success": "It grows into a proper little jacket, with lapels. You're the smartest thing on the lawn.",
+            "critical_success": "It grows into a proper little jacket, with a collar. You're the smartest thing on the lawn.",
             "success": "You're warm all night for the first time since the hat.",
             "mild_success": "It's damp, but it's company.",
             "mild_failure": "Something moves into it, with luggage.",
             "failure": "It itches. You can't scratch.",
-            "critical_failure": "It gets into your cracks and makes them bigger. It's a coat with ambitions.",
+            "critical_failure": "It gets into your cracks and makes them bigger. It's a coat with big plans.",
             "checks": {"health": 1},
             "effects": {"health": "+M", "happiness": "+S"},
             "failure_effects": {"health": -15},
@@ -22,7 +22,7 @@ EVENT = {
         },
         {
             "label": "Hope for a scrub",
-            "description": "Look neglected. Look at the house.",
+            "description": "Look uncared for. Stare at the house.",
             "critical_success": "They do the whole job, ears and all, and touch up your cheeks. You look seventeen.",
             "success": "Warm water and a soft brush. You'd purr, if you had the parts.",
             "mild_success": "They have a go at your front with a wet cloth.",

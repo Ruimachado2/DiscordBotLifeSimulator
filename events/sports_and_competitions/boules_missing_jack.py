@@ -10,8 +10,7 @@ EVENT = {
     "stages": ["adult", "senior"],
     "title": "The Missing Jack",
     "description": (
-        "The village boules tournament is in its final end. The small wooden jack, the one everyone aims at, has rolled into the duck pond and is slowly floating towards the middle.\n\n"
-        "Both teams are staring at it. Nobody has brought a net, and a duck has already given the jack a look."
+        "The village boules tournament is in its last round. The small wooden jack, the one everyone aims at, has rolled into the duck pond and is slowly floating towards the middle.\n\nBoth teams are staring at it. Nobody has brought a net, and a duck already looks very interested in the jack."
     ),
     "options": [
         {
@@ -37,7 +36,7 @@ EVENT = {
             "mild_success": "You get the jack, but also a boot full of pond. It's a fair price for glory.",
             "mild_failure": "You sink to the knees and get the jack and a quarter of the pond weed.",
             "failure": "You sink in up to your waist. The ducks have never been so interested in you.",
-            "critical_failure": "You fall in completely and come up with a swan on your head. The swan wants to be sorted out by a vet.",
+            "critical_failure": "You fall in completely and come up with a swan on your head. The swan now needs a vet.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "social": "+S", "health": "-XS"},
             "critical_failure_effects": {"health": -20},
@@ -45,11 +44,11 @@ EVENT = {
         {
             "label": "Propose a replacement jack",
             "description": "Anything small and round will do.",
-            "critical_success": "You produce a satsuma from your coat. It is accepted by acclaim and the tournament is saved, though never again will anyone eat citrus there.",
+            "critical_success": "You take a satsuma out of your coat. Everyone agrees to use it and the tournament is saved, though never again will anyone eat citrus there.",
             "success": "A pickled onion is volunteered. It is the best jack the club has ever seen.",
-            "mild_success": "An old golf ball does the job, though purists mutter about the rules.",
+            "mild_success": "An old golf ball does the job, though some serious players complain about the rules.",
             "mild_failure": "The replacement is a Brussels sprout. It rolls in a way no one can predict.",
-            "failure": "The sprout gets stuck in the pond's edge. A discussion begins about the nature of 'near'.",
+            "failure": "The sprout gets stuck at the edge of the pond. Everyone starts arguing about what 'near' means.",
             "critical_failure": "The satsuma is squashed, the golf ball is lost and the final is called off while the committee argues.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "stress": "-S"},
@@ -70,7 +69,7 @@ EVENT = {
         {
             "label": "Stand and look wise",
             "description": "Nodding thoughtfully is free.",
-            "critical_success": "The jack drifts back to shore all on its own. You are credited with a miracle and not asked to explain.",
+            "critical_success": "The jack drifts back to shore all on its own. Everyone thinks you did a miracle, and nobody asks how.",
             "success": "A child with a fishing net turns up and the problem is solved. You nod as if you'd planned it.",
             "mild_success": "Nothing happens for a quarter of an hour, but everyone seems to think you're doing something clever.",
             "mild_failure": "Someone asks you directly what the plan is. You say 'wait and see'.",

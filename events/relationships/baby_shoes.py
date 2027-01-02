@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Put them on the cat next door",
             "description": "Missing the point on purpose.",
-            "critical_success": "The cat walks in them for a full minute. The footage is priceless.",
+            "critical_success": "The cat walks in them for a full minute. The video is wonderful.",
             "success": "A very silly afternoon.",
             "mild_success": "One shoe goes on.",
             "mild_failure": "The cat declines.",

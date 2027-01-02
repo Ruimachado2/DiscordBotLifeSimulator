@@ -22,14 +22,14 @@ EVENT = {
     "followup_only": True,
     "weight": 1,
     "title": "The Mechanic's Verdict",
-    "description": "The mechanic walks round your car, then round it again. He sucks air through his teeth for almost a minute. 'Who's been looking after this?' he asks.",
+    "description": "The mechanic walks round your car, then round it again. He makes a long, worried hissing noise through his teeth for almost a minute. 'Who's been looking after this?' he asks.",
     "options": [
         {
             "label": "Pay for the proper repair",
             "description": "New parts, real ones.",
             "critical_success": "Fixed, washed and vacuumed, and he found your lost glove.",
-            "success": "Fixed. It purrs.",
-            "mild_success": "He fixes it, mostly. There's a new, smaller noise he calls 'character'.",
+            "success": "Fixed. It sounds as happy as a cat.",
+            "mild_success": "He fixes it, mostly. There's a new, smaller noise, and he says that just gives the car 'character'.",
             "mild_failure": "The part is on a boat. The car waits, and worsens.",
             "failure": "He fits the part. It's the wrong part. It's getting worse.",
             "critical_failure": "Halfway through he finds there's no part for this anywhere on earth. The car is written off, and you still pay for his time.",
@@ -57,7 +57,8 @@ EVENT = {
             },
         },
         {
-            "label": "Ask your cousin's mate",
+            "label": "Ask your cousin's friend",
+            "key": "ask_your_cousin_s_mate",
             "description": "He has a driveway and a spanner.",
             "critical_success": "He's secretly brilliant. It runs better than the day it was built.",
             "success": "Sorted, cheaply, in an afternoon.",
@@ -94,7 +95,7 @@ EVENT = {
             "critical_success": "A collector wants exactly that model, noise and all.",
             "success": "A good price. He didn't hear the noise.",
             "mild_success": "A fair price for a tired car. You watch it leave.",
-            "mild_failure": "It goes for less than the petrol left in it.",
+            "mild_failure": "It sells for less than the petrol left in it.",
             "failure": "He offers so little you have to ask him to repeat it. It goes.",
             "critical_failure": "The scrap man charges you to take it away.",
             "effects": {

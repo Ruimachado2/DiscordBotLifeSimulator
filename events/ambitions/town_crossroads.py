@@ -18,7 +18,7 @@ EVENT = {
             "description": "With the street and the frogs, against the council.",
             "critical_success": "You speak for four minutes without notes. The pond is saved, the ducks are given a small plaque, and the council's representative leaves by the back.",
             "success": "The pond stays. You're carried round it, once, by people who then have to put you down for a rest.",
-            "mild_success": "The pond stays, with one parking space in the middle. The street calls it a win. The council calls it a precedent.",
+            "mild_success": "The pond stays, with one parking space in the middle. The street calls it a win. The council worries that everyone will want this now.",
             "mild_failure": "The council postpones the decision until everyone's gone home. The street and the frogs remember who stood up.",
             "failure": "The microphone dies halfway through. You finish in mime. The council isn't amused, but the street and the frogs are moved.",
             "critical_failure": "You fall in the pond while pointing at it. It's a powerful image, and the council uses it in a leaflet about safety. The frogs think it was a gesture of respect.",

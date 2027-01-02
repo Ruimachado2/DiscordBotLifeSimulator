@@ -9,7 +9,7 @@ EVENT = {
     "id": "thrift_milk_every_morning",
     "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "The Order Still Stands",
+    "title": "The Milk Keeps Coming",
     "description": "You told a goose to fetch the milk. Nobody has told the geese to stop. There are now thirty-one bottles on your path and one more on the way.",
     "after": {
         "event": "thrift_outranked_goose",
@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Give the order to stop",
             "description": "Clearly, and with a straight back.",
-            "critical_success": "You bark it so well that the geese stop, salute and take back every bottle, washed.",
+            "critical_success": "You shout the order so well that the geese stop, salute and take back every bottle, washed.",
             "success": "The milk stops. A smart salute all round.",
             "mild_success": "The milk stops, mostly. One pint a day keeps arriving.",
             "mild_failure": "They take it as an order to fetch yoghurt.",
@@ -33,7 +33,8 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
         },
         {
-            "label": "Run a milk round",
+            "label": "Deliver the milk to people",
+            "key": "run_a_milk_round",
             "text_variants": [
                 {
                     "conditions": {
@@ -45,16 +46,16 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You already know how to run a round. Every bottle finds a home, and a few coins find you.",
-                    "mild_failure": "You muddle the milk diary with the vacuum diary, and the dairy would like a word.",
+                    "success": "You already know how to do a delivery round. Every bottle finds a home, and you get a few coins.",
+                    "mild_failure": "You mix up your milk notes with your vacuum cleaner notes, and the milk company wants to talk to you.",
                 }
             ],
-            "description": "Waste not.",
+            "description": "Don't waste it.",
             "critical_success": "The street can't get enough of goose-fetched milk. You take a tidy sum before lunch.",
-            "success": "Every bottle finds a home, and a few coins find you.",
+            "success": "Every bottle finds a home, and you get a few coins.",
             "mild_success": "You shift half and make porridge with the rest.",
-            "mild_failure": "The dairy would like a word about whose milk this is.",
-            "failure": "It was a warm morning. You have invented cheese.",
+            "mild_failure": "The milk company wants to know whose milk this is.",
+            "failure": "It was a warm morning. The milk has turned into cheese.",
             "critical_failure": "It was the whole street's milk. You pay them all back.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS"},
@@ -67,8 +68,8 @@ EVENT = {
             "critical_success": "You've never had stronger bones. The geese are visibly impressed.",
             "success": "A very milky, very contented day.",
             "mild_success": "You manage four bottles and a long lie down.",
-            "mild_failure": "By the sixth glass you can hear yourself slosh.",
-            "failure": "The last bottle had been there since the start.",
+            "mild_failure": "By the sixth glass you can hear it splashing about inside you.",
+            "failure": "The last bottle had been there since the first day.",
             "critical_failure": "You can't look at anything white for a week.",
             "checks": {"health": 1},
             "effects": {"health": "+M"},

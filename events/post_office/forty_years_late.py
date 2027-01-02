@@ -39,7 +39,7 @@ EVENT = {
             "label": "Go to the clock",
             "description": "Just to see.",
             "critical_success": "A patient figure waits there with flowers. You explain, he laughs, and somehow you're both happier than in years.",
-            "success": "You find a bench with initials scratched in it. It's rather lovely.",
+            "success": "You find a bench with two sets of initials scratched into it. It's rather lovely.",
             "mild_success": "The clock is there. It's ten minutes slow.",
             "mild_failure": "You wait an hour in drizzle for nobody at all.",
             "failure": "A stranger thinks you're their blind date and is disappointed.",
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Read it to {partner}",
             "description": "It's too good not to share.",
-            "critical_success": "{partner} cries, then writes you one back that's far better. You're hopelessly smitten all over again.",
+            "critical_success": "{partner} cries, then writes you one back that's far better. You're madly in love all over again.",
             "success": "You and {partner} read it in bed and hold hands.",
             "mild_success": "{partner} says the spelling is poor.",
             "mild_failure": "{partner} asks why you never write like that.",
@@ -85,7 +85,7 @@ EVENT = {
             "mild_success": "It goes back, though you did read it twice.",
             "mild_failure": "You wonder about it for weeks.",
             "failure": "It's delivered back to you, again and again.",
-            "critical_failure": "You're accused of tampering with forty-year-old mail and pay a penalty.",
+            "critical_failure": "You're accused of interfering with forty-year-old post and have to pay a fine.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-XS",

@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Climb out through the hatch",
             "description": "There's always a hatch.",
-            "critical_success": "You go up the cable hand over hand and step out at the third floor, where there's a leaving do. You get a slice of cake.",
+            "critical_success": "You go up the cable hand over hand and step out at the third floor, where there's a goodbye party. You get a slice of cake.",
             "success": "You climb two floors and come out in the stationery cupboard, a bit oily.",
             "mild_success": "You get out at the car park with somebody's hat.",
             "mild_failure": "The hatch opens on another lift, and it's going down as well. Sub-Basement 9.",

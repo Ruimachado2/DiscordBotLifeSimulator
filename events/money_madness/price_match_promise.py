@@ -9,11 +9,9 @@
 EVENT = {
     "id": "money_price_match_promise",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The Price Match Promise",
+    "title": "The Same Price Promise",
     "description": (
-        "You bought a toaster for forty pounds. Ten minutes later, on your phone, the same toaster is thirty-four pounds "
-        "in a shop two streets away. The first shop has a big sign saying WE WILL MATCH ANY PRICE.\n\n"
-        "You are now standing at their counter with the receipt in one hand and your pride in the other."
+        "You bought a toaster for forty pounds. Ten minutes later, on your phone, you see the same toaster for thirty-four pounds in a shop two streets away. The first shop has a big sign saying WE WILL MATCH ANY PRICE.\n\nNow you are standing at their counter, holding your receipt and feeling a bit shy."
     ),
     "options": [
         {
@@ -22,7 +20,7 @@ EVENT = {
             "critical_success": "The assistant gives you the six pounds, a ten per cent coupon and a respectful nod.",
             "success": "A short form, a stamp and six pounds come back to you. It feels brilliant.",
             "mild_success": "They match the price but take a pound off for 'processing'.",
-            "mild_failure": "They agree, but only as store credit, which is six pounds of regret.",
+            "mild_failure": "They agree, but only give you six pounds to spend in that shop, which you don't want.",
             "failure": "The other shop's price is 'online only' and does not count, which is not on the sign.",
             "critical_failure": "The other price was a misprint and you are now known to the staff as 'Toaster'.",
             "checks": {"social": 1, "intelligence": 1},
@@ -40,7 +38,7 @@ EVENT = {
             "description": "A promise is a promise.",
             "critical_success": "A crowd forms, a manager panics and you leave with the money, the toaster and a free bread bin.",
             "success": "The noise works. You are given the six pounds just to stop the shouting.",
-            "mild_success": "They match the price, and your ears are still ringing from your own voice.",
+            "mild_success": "They match the price, and your ears are still ringing from your own shouting.",
             "mild_failure": "You get the money, but a child stares at you for the whole queue.",
             "failure": "Security is called, and a man twice your size tells you to calm down.",
             "critical_failure": "You are banned from the shop, which is a bit extreme over a toaster.",
@@ -54,7 +52,8 @@ EVENT = {
             },
         },
         {
-            "label": "Return it and buy it cheaper",
+            "label": "Take it back and buy it cheaper",
+            "key": "return_it_and_buy_it_cheaper",
             "description": "Do it the long way round.",
             "critical_success": "You get a full refund, buy the cheaper toaster and spot a voucher on the way out.",
             "success": "A walk, a refund and a cheaper toaster. A very tidy afternoon.",
@@ -75,7 +74,7 @@ EVENT = {
         {
             "label": "Let it go",
             "description": "Six pounds is not worth the fuss.",
-            "critical_success": "You feel serene, and the first toast from the new toaster is perfect.",
+            "critical_success": "You feel very calm, and the first toast from the new toaster is perfect.",
             "success": "You walk home with the toaster and a sense of peace, and the toast is fine.",
             "mild_success": "You do not feel great about it, but the toaster does work.",
             "mild_failure": "Every time you use it, you remember the six pounds.",

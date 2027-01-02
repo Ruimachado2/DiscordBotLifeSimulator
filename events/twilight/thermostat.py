@@ -8,7 +8,7 @@
 EVENT = {
     "id": "twilight_thermostat",
     "title": "The Thermostat",
-    "description": "The children have come round, grown, worried and agreed on nothing. One has turned the heating up to 'greenhouse'. Another is turning it down.",
+    "description": "Your grown-up children have come round. They are worried and can't agree on anything. One has turned the heating right up to 'greenhouse'. Another is turning it down.",
     "stages": ["senior"],
     "weight": 3,
     "conditions": {

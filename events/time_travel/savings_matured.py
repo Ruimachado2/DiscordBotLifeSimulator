@@ -21,10 +21,10 @@ EVENT = {
         {
             "label": "Cash it all in",
             "description": "Twelve per cent. Yes, really.",
-            "critical_success": "She counts it out twice, then a third time because she enjoyed it. The squirrel poster is thrown in.",
+            "critical_success": "She counts it out twice, then a third time because she enjoyed it. She gives you the squirrel poster too.",
             "success": "It's a proper sum. She stamps the book CLOSED and looks quite moved.",
             "mild_success": "There were some fees. There were quite a few fees. You still come out ahead.",
-            "mild_failure": "It was twelve per cent until 1988. You get your money back, and a mint.",
+            "mild_failure": "It was twelve per cent until 1988. You get your money back, and a mint sweet.",
             "failure": "The rubber plant has eaten the ledger. She's able to offer you a leaf and a few coins.",
             "critical_failure": "It was all moved into a fax machine company. You owe her for the stamp.",
             "checks": {"intelligence": 1},

@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Make it rain soup on the town",
             "description": "Free lunch for everyone.",
-            "critical_success": "It rains the finest leek and potato soup for an hour. The whole town comes out with bowls. You're given the freedom of the borough.",
+            "critical_success": "It rains the finest leek and potato soup for an hour. The whole town comes out with bowls. You're given the town's highest honour.",
             "success": "A light soup drizzle falls. People are confused, then delighted. You get a lot of thank-you cards.",
             "mild_success": "It rains soup, but only lukewarm and only on your street. The neighbours are polite about it.",
             "mild_failure": "It rains cold soup. On washing day.",
@@ -36,7 +36,7 @@ EVENT = {
             "description": "Everyone loves a sunny day.",
             "critical_success": "A perfect summer's day, just for your town. Everyone has a barbecue and invites you to all of them.",
             "success": "The sun comes out. You sit in the garden with a book and feel like a minor god.",
-            "mild_success": "It's sunny, but only in your back garden. The rest of the street has drizzle and resentment.",
+            "mild_success": "It's sunny, but only in your back garden. The rest of the street has drizzle and is cross about it.",
             "mild_failure": "It's sunny, but at 3am. Nobody sleeps.",
             "failure": "Too much sun. Your shed melts. Your gnomes have a bad time.",
             "critical_failure": "The machine overheats and you get the worst sunburn of your life, at night, through a duvet.",
@@ -81,8 +81,8 @@ EVENT = {
             "success": "The cloud drifts away. Normal weather returns. You have a nice bowl of soup to celebrate.",
             "mild_success": "The cloud leaves, though it smells of leeks for a few days.",
             "mild_failure": "The cloud stays. It follows you to work. It drizzles on you in meetings.",
-            "failure": "The machine keeps going after you unplug it. It's now powered by spite.",
-            "critical_failure": "The cloud takes offence and moves in permanently over your bed.",
+            "failure": "The machine keeps going after you unplug it. It now runs on pure anger.",
+            "critical_failure": "The cloud gets upset and moves in for good over your bed.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
@@ -91,7 +91,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "super_wishing_well_returns"}]},
                     "success": "The cloud drifts off towards the village well. Not your problem. You have a nice bowl of soup.",
-                    "failure": "The cloud lodges a form at the wishing well's returns desk, and is sent back to you.",
+                    "failure": "The cloud hands in a form at the wishing well's returns desk, and is sent back to you.",
                 },
             ],
             "checks": {"stress": -1},

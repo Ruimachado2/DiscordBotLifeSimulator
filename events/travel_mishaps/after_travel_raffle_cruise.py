@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "Wish You Were Here",
-    "description": "A postcard of a buffet lands on your mat. It's from **the person who got your raffle ticket**, aboard the SS Second Helping. They're very happy. They'd love to know if you could post them a pickled onion.",
+    "description": "A postcard of a buffet lands on your doormat. It's from **the person who got your raffle ticket**, aboard the SS Second Helping. They're very happy. They'd love to know if you could post them a pickled onion.",
     "options": [
         {
             "label": "Send a whole jar",
@@ -32,7 +32,7 @@ EVENT = {
             "mild_success": "The jar arrives. The lid, they say, was tricky.",
             "mild_failure": "The postage is astonishing.",
             "failure": "The jar leaks all over the post office counter.",
-            "critical_failure": "The parcel comes back stamped 'NO SUCH SHORE', much larger, and full of trifle you must pay duty on.",
+            "critical_failure": "The parcel comes back stamped 'NO SUCH SHORE', much larger, and full of trifle you must pay tax on.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "conduct": "kind",
@@ -62,8 +62,8 @@ EVENT = {
             "label": "Pin it up and enjoy it",
             "description": "A holiday by post.",
             "critical_success": "You gaze at it daily and feel as rested as if you'd been.",
-            "success": "It brightens the kitchen no end.",
-            "mild_success": "It's nice, though it makes you peckish.",
+            "success": "It makes the kitchen much brighter.",
+            "mild_success": "It's nice, though it makes you a bit hungry.",
             "mild_failure": "You eat far too many biscuits looking at it.",
             "failure": "The picture seems to get closer. You take it down, hungry.",
             "critical_failure": "You raid the cupboards at midnight and eat a week's food in front of it.",

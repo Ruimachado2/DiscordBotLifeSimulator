@@ -27,7 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Stand for election",
-            "description": "Someone has to. The goat has had its turn.",
+            "description": "Someone has to. The goat has had long enough.",
             "critical_success": "You hand in your nomination form and the clerk bursts into tears of joy. 'A real candidate,' she whispers. The campaign starts tomorrow.",
             "success": "Your form is accepted. Your name goes on the ballot under the goat's. The campaign starts tomorrow.",
             "mild_success": "Your form is accepted after the clerk checks three times that you aren't also a goat. You're standing.",

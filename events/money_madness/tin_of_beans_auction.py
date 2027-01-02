@@ -10,21 +10,19 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Rare Tin of Beans",
     "description": (
-        "At the back of your cupboard you find a tin of baked beans with a label from 1987 and "
-        "a mascot you don't recognise. A man on a collectors' forum says it is 'extremely "
-        "sought after' and could be worth hundreds.\n\n"
-        "Six people have already messaged you. Two of them are very polite and one is not."
+        "At the back of your cupboard you find a tin of baked beans with a label from 1987 and a cartoon character you don't know. A man on a website for collectors says lots of people want it and it could be worth hundreds.\n\nSix people have already sent you messages. Two of them are very polite and one is not."
     ),
     "options": [
         {
-            "label": "List it at auction",
-            "description": "Let the market decide.",
-            "critical_success": "A bidding war breaks out and the tin sells for the price of a very large sofa. The winner sends you a thank-you card with a bean on it.",
+            "label": "Sell it at auction",
+            "key": "list_it_at_auction",
+            "description": "Let people bid for it.",
+            "critical_success": "People fight to bid, and the tin sells for the price of a very large sofa. The winner sends you a thank-you card with a bean on it.",
             "success": "The tin sells for a solid sum. You celebrate with a toast, and no beans.",
             "mild_success": "It sells for a bit more than a normal tin. A bit.",
             "mild_failure": "Nobody bids until the last second, when a man offers three pounds.",
-            "failure": "The listing is removed for 'suspicious beans'. You get a warning email.",
-            "critical_failure": "The tin is declared a fake and you are banned from the forum. Somebody posts a picture of you with the caption 'Bean Merchant'.",
+            "failure": "The advert is removed because of 'suspicious beans'. You get a warning email.",
+            "critical_failure": "The tin is declared a fake and you are banned from the website. Somebody posts a picture of you with the words 'Bean Seller'.",
             "checks": {"intelligence": 1, "money": 1},
             "critical_success_effects": {"money": 900},
             "effects": {"money": "+M", "stress": "+XS"},
@@ -33,7 +31,7 @@ EVENT = {
             "label": "Eat the beans",
             "description": "They're beans. They're for eating.",
             "critical_success": "The beans taste exactly like a perfect memory of being seven. You cry a little and eat the whole thing.",
-            "success": "They are surprisingly good, slightly sweet and firmly in tune with nostalgia.",
+            "success": "They are surprisingly good, a bit sweet, and they taste like the old days.",
             "mild_success": "They are edible. Barely, but edible.",
             "mild_failure": "The beans are a strange colour and you decide to stop at two forkfuls.",
             "failure": "You feel peculiar for a day. You blame the beans and you are correct.",
@@ -43,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Keep it on the mantelpiece",
-            "description": "A family heirloom now.",
+            "description": "Something to pass down the family now.",
             "critical_success": "Visitors admire the tin and it becomes the centrepiece of every dinner. A friend gives you a velvet cushion to put it on.",
             "success": "It looks lovely on the shelf. You feel like the owner of something precious.",
             "mild_success": "The tin sits there and gently watches you.",
@@ -55,7 +53,8 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
         },
         {
-            "label": "Sell it to the rude one",
+            "label": "Sell it to the rude man",
+            "key": "sell_it_to_the_rude_one",
             "conduct": "selfish",
             "description": "He's offering cash and he's very insistent.",
             "critical_success": "The rude man turns out to be extremely rich and extremely rude. He pays double and leaves without a word.",

@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Admit you only rolled",
             "description": "Set them free",
-            "critical_success": "Your confession starts an amnesty. People own up to all sorts and it's the best talk of the year.",
+            "critical_success": "After your confession, everybody starts owning up. People admit all sorts and it's the best talk of the year.",
             "success": "Everyone laughs, and they're let off.",
             "mild_success": "They're grateful. A few people feel cheated.",
             "mild_failure": "Someone calls you a fraud.",

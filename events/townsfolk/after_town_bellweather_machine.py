@@ -26,7 +26,7 @@ EVENT = {
             "description": "Upwards.",
             "critical_success": "It does the whole street's washing and folds it. The neighbours raise a glass to you both.",
             "success": "It waters every window box at once. A triumph.",
-            "mild_success": "It works on one side and sulks on the other.",
+            "mild_success": "It works on one side and refuses on the other.",
             "mild_failure": "You spend the afternoon hunting for a single wheel.",
             "failure": "It hoovers up Mr Pemberton's gravel and won't give it back.",
             "critical_failure": "It takes a little walk, through two fences.",
@@ -41,8 +41,8 @@ EVENT = {
         },
         {
             "label": "Draw up proper plans",
-            "description": "Measure twice, pram once.",
-            "critical_success": "Your plans are so good that the council prints them and pays you for the privilege.",
+            "description": "Plan it carefully first.",
+            "critical_success": "Your plans are so good that the council prints them and pays you for them.",
             "success": "The plans make sense, which rather surprises her.",
             "mild_success": "She uses them as far as page one.",
             "mild_failure": "You can't work out what it's for, and nor can she.",
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Resign as chief engineer",
             "description": "A dignified exit.",
-            "critical_success": "She understands, and gives you a jar of her best jam as severance.",
+            "critical_success": "She understands, and gives you a jar of her best jam as a leaving present.",
             "success": "She shakes your hand and takes the spanner.",
             "mild_success": "She accepts, but keeps your title open.",
             "mild_failure": "She looks so crushed that you carry one pram in.",

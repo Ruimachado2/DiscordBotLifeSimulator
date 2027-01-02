@@ -10,12 +10,12 @@ EVENT = {
     "stages": ["teen"],
     "weight": 0.5,
     "title": "The Exchange Student From Very Far Away",
-    "description": 'Your school has a new exchange student, and your family has been chosen to host them. Their name is Glorp. They\'re seven foot tall, slightly translucent, and "from Belgium".\n\nGlorp has just eaten the TV remote and is asking what "homework" is for.',
+    "description": "Your school has a new exchange student, and your family has been chosen to have them stay. Their name is Glorp. They're seven foot tall, a bit see-through, and 'from Belgium'.\n\nGlorp has just eaten the TV remote and is asking what 'homework' is for.",
     "options": [
         {
             "label": "Show Glorp around school",
             "description": "Be a good host.",
-            "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, you're their best friend, and they give you a strange little device to press when you're older.",
+            "critical_success": "Glorp is the most popular student in history. They win the talent show by lifting the headteacher into the air with their mind, you're their best friend, and they give you a strange little device to press when you're older.",
             "success": "Glorp loves school. Everyone wants to sit with you two at lunch. At the end of term, Glorp gives you a strange little device and says, 'Press it when you're older.'",
             "mild_success": "Glorp enjoys school but eats the class hamster. It's fine, it comes out again, a bit puzzled. At the end of term, Glorp gives you a strange little device and says, 'Press it when you're older.'",
             "mild_failure": "Glorp tries PE and accidentally throws the netball into orbit. You get blamed.",
@@ -25,7 +25,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, and dedicate it to you, their tour guide. They also give you a strange little device to press when you're older.",
+                    "critical_success": "Glorp is the most popular student in history. They win the talent show by lifting the headteacher into the air with their mind, and say the win is for you, their guide. They also give you a strange little device to press when you're older.",
                 }
             ],
             "checks": {"social": 1},
@@ -36,8 +36,8 @@ EVENT = {
             "label": "Help with their homework",
             "conduct": "kind",
             "description": "Glorp is struggling with long division.",
-            "critical_success": "Glorp explains maths from eleven dimensions. You both get top marks and you now understand the universe a bit.",
-            "success": "You teach Glorp long division and Glorp teaches you a much faster method. Win-win.",
+            "critical_success": "Glorp explains maths from a world with eleven directions. You both get top marks and you now understand the universe a bit.",
+            "success": "You teach Glorp long division and Glorp teaches you a much faster method. You both win.",
             "mild_success": "Glorp's homework is great but written in glowing green symbols. Half marks.",
             "mild_failure": "You help, but Glorp helps more, and now your homework is also in glowing green symbols.",
             "failure": "Glorp eats both sets of homework. The teacher does not believe you.",
@@ -58,7 +58,7 @@ EVENT = {
             "description": "Belgium, they said. With antennae.",
             "critical_success": "Glorp admits everything and shows you their home planet through the bathroom mirror. It's beautiful. You're sworn to secrecy.",
             "success": "Glorp tells you the truth and you keep their secret. You've never had a better friend.",
-            "mild_success": "Glorp says \"near Belgium\" and won't say any more. It's a start.",
+            "mild_success": "Glorp says 'near Belgium' and won't say any more. It's a start.",
             "mild_failure": "Glorp panics and wipes your memory a little. You've forgotten your PIN number.",
             "failure": "Glorp's parents arrive to collect them, in a saucer, in the middle of PE.",
             "critical_failure": "Glorp tells you, then tells you that now they have to take you home with them. The saucer stops for fuel halfway, at a service station the size of a small moon. Glorp's parents go in for 'one quick coffee' and don't come out. You're left with a packed lunch.",
@@ -69,7 +69,7 @@ EVENT = {
         {
             "label": "Keep out of Glorp's way",
             "description": "Hide in your room until the exchange is over.",
-            "critical_success": "Glorp respects your privacy and leaves you a farewell gift: a pebble that's always warm.",
+            "critical_success": "Glorp understands you want to be alone and leaves you a goodbye present: a small stone that's always warm.",
             "success": "Glorp keeps to themselves. The house is quiet, apart from the humming.",
             "mild_success": "Glorp keeps out of your way, but you can hear them eating the furniture.",
             "mild_failure": "Glorp thinks you're shy and keeps sliding notes under your door. Glowing notes.",

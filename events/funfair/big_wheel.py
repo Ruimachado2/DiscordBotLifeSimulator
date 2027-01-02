@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Climb down",
             "description": "It's just a big ladder, really.",
-            "critical_success": "You shin down like a sailor to wild applause and the fair gives you a lifetime of free rides to never do it again.",
+            "critical_success": "You climb down like a sailor to wild applause and the fair gives you a lifetime of free rides to never do it again.",
             "success": "You reach the ground with oily hands and a new reputation.",
             "mild_success": "You get two spokes down, think better of it and are rescued halfway.",
             "mild_failure": "You climb out, climb back in and pretend you were stretching.",
@@ -76,7 +76,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After that business with the cone and the crane, a big wheel is a stepladder. You're down in no time.",
+                    "success": "After that business with the cone and the crane, a big wheel is as easy as a small ladder. You're down in no time.",
                     "failure": "You slip and hang by your coat. To think you've been up a crane.",
                 },
             ],

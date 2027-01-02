@@ -7,7 +7,7 @@
 
 EVENT = {
     "id": "pet_pigeon_post",
-    "title": "You've Got Pigeon",
+    "title": "Letter by Pigeon",
     "description": (
         "A pigeon has started turning up at your window every morning with "
         "a tiny letter tied to its leg. The letters are addressed to you, "
@@ -20,9 +20,9 @@ EVENT = {
         {
             "label": "Write back",
             "description": "Ask politely who they are and what spoons.",
-            "critical_success": "Your pen pal turns out to be a retired spy who leaves you a small fortune for 'keeping the spoons safe'. You still don't know what spoons.",
-            "success": "A lovely correspondence begins. Your pen pal is witty and kind, and sends you a recipe for scones.",
-            "mild_success": "The reply is friendly but very cryptic. At least the pigeon seems happy.",
+            "critical_success": "Your letter friend turns out to be an old spy who gives you a small fortune for 'keeping the spoons safe'. You still don't know what spoons.",
+            "success": "You start writing to each other. Your new friend is funny and kind, and sends you a recipe for scones.",
+            "mild_success": "The reply is friendly but very mysterious. At least the pigeon seems happy.",
             "mild_failure": "The reply just says 'wrong answer' and the pigeon gives you a disappointed coo.",
             "failure": "Your reply gets you added to a mysterious list. People in long coats start following you.",
             "critical_failure": "Your letter reaches the wrong people. Three men in sunglasses search your kitchen and take all your spoons.",
@@ -49,7 +49,7 @@ EVENT = {
         {
             "label": "Ignore it",
             "description": "Close the curtains. Spoons aren't your business.",
-            "critical_success": "The letters stop. A month later you read that a spoon conspiracy has been foiled. You feel oddly proud.",
+            "critical_success": "The letters stop. A month later you read that a secret plot about spoons has been stopped. You feel oddly proud.",
             "success": "The pigeon gives up after a few days. Life goes back to normal.",
             "mild_success": "The letters slow down, though the pigeon still taps on the window at Christmas.",
             "mild_failure": "The pigeon starts leaving the letters on your pillow instead. How is it getting in?",

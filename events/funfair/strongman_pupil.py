@@ -31,7 +31,7 @@ EVENT = {
             "mild_success": "He half gets it, and writes 'wrist??' in the notebook.",
             "mild_failure": "He breaks your mallet, which was your broom.",
             "failure": "He swings in your kitchen. You need a new table.",
-            "critical_failure": "He decides you're having him on and sulks on your step until it's dark.",
+            "critical_failure": "He thinks you're tricking him and sulks on your doorstep until it's dark.",
             "money_gained": {
                 "critical_success": "+M",
                 "success": "+S",
@@ -75,7 +75,7 @@ EVENT = {
             "success": "He nods wisely, as though luck were the secret, and leaves happy.",
             "mild_success": "He writes 'luck' and underlines it, puzzled.",
             "mild_failure": "He doesn't believe you and hangs about for an hour.",
-            "failure": "He goes round telling everyone you're stingy with your knack.",
+            "failure": "He goes round telling everyone you won't share your secret.",
             "critical_failure": "He makes you prove it was luck, over and over, in front of the neighbours.",
             "difficulty": "easy",
             "effects": {

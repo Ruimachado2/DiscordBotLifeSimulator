@@ -11,10 +11,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Fan-Made Theme Tune",
     "description": (
-        "A stranger has been filming you at the bus stop, mostly by accident, and has scored it with "
-        "a dramatic orchestral theme tune. You walk across the screen in slow motion carrying a "
-        "sausage roll. It is called 'Main Character: The Series'.\n\n"
-        "It has half a million views and the comments want a second season."
+        "A stranger has been filming you at the bus stop, mostly by accident, and has added dramatic orchestra music to it. You walk across the screen in slow motion carrying a sausage roll. It is called 'Main Character: The Series'.\n\nIt has half a million views and the comments want a second season."
     ),
     "options": [
         {
@@ -58,11 +55,11 @@ EVENT = {
         {
             "label": "Ask them to take it down",
             "description": "Privacy matters.",
-            "critical_success": "They apologise, take it down and send you a kind note. You feel strangely a little wistful.",
-            "success": "The video is gone within the hour. Life returns to being ungraded and unscored.",
+            "critical_success": "They apologise, take it down and send you a kind note. Strangely, you miss it a little.",
+            "success": "The video is gone within the hour. Life goes back to normal, with no music and no marks out of ten.",
             "mild_success": "They remove the video but upload a 'tribute' to its absence.",
             "mild_failure": "They agree but add a second video explaining why. It is more popular.",
-            "failure": "They refuse and score your request as a tense courtroom scene.",
+            "failure": "They refuse, and put dramatic courtroom music on your request.",
             "critical_failure": "The request itself is set to music and goes viral as 'Main Character: The Complaint'.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},

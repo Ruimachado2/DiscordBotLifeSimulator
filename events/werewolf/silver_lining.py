@@ -10,9 +10,7 @@ EVENT = {
     "forms": ["werewolf"],
     "title": "A Silver Lining",
     "description": (
-        "A leaflet comes through your door: 'LYCANTHROPY? Ask Madame "
-        "Zelda about our 100% guaranteed* cure.'\n\n"
-        "The asterisk leads to very small print that just says 'mostly'."
+        "A leaflet comes through your door: 'WEREWOLF? Ask Madame Zelda about our 100% guaranteed* cure.'\n\nThe asterisk leads to very small print that just says 'mostly'."
     ),
     "options": [
         {
@@ -41,7 +39,7 @@ EVENT = {
             "critical_success": "The cure works perfectly. You never sprout fur again, and Zelda throws in a palm reading that promises a long, hairless life.",
             "success": "Zelda waves some sage, sings something in Latin and charges you a fortune. You never sprout fur again.",
             "mild_success": "The cure works and you're human again, but the midnight dance leaves you with a sneezing fit every time anyone says 'moon'.",
-            "mild_failure": "The cure half works: your fur falls out, then grows back by the next full moon. Still a werewolf. Still out of pocket.",
+            "mild_failure": "The cure half works: your fur falls out, then grows back by the next full moon. Still a werewolf. And you've lost your money.",
             "failure": "Zelda's cure gives you a lovely glossy coat. You are still a werewolf, but a very shiny one.",
             "money_lost": {"critical_failure": -200},
             "critical_failure": "Zelda's cure makes you a werewolf in the daytime too. It wears off, eventually, by which point Zelda and your money have moved to Spain.",
@@ -54,7 +52,7 @@ EVENT = {
             "description": "Lab coats. Test tubes. Hope.",
             "critical_success": "Your serum cures you and any werewolf who asks nicely. You win a major science prize and a grateful fruit basket from the full moon community.",
             "success": "You develop a serum that cures you, and publish it. You win a minor science prize and lose a lot of hair.",
-            "mild_success": "The serum works and you're human again, but you're bald as an egg for six months and the paper comes out under your lab partner's name.",
+            "mild_success": "The serum works and you're human again, but you're completely bald for six months and the paper comes out under your lab partner's name.",
             "mild_failure": "The serum makes you itch for a week and changes nothing else. Still a werewolf. Your lab partner now refuses to share a bench.",
             "failure": "The serum turns you purple for a week. Still a werewolf. Now a purple one.",
             "critical_failure_effects": {"health": -30, "social": -25},
@@ -87,7 +85,7 @@ EVENT = {
             "critical_success": "The vet cures you with one jab, adds a lollipop and a sticker that says 'Brave'. You're human again and your teeth have never looked better.",
             "success": "The vet gives you a jab and a lollipop. The wolf never comes back. The bill is very reasonable.",
             "mild_success": "The jab works and you're human again, but you have to wear a cone round your neck for a week, just in case.",
-            "mild_failure": "The vet takes your temperature the way vets do with dogs. It cures nothing. You leave a werewolf, with your dignity in tatters.",
+            "mild_failure": "The vet takes your temperature the way vets do with dogs. It cures nothing. You leave a werewolf, feeling very embarrassed.",
             "failure": "The vet microchips you and sends a reminder for your booster every year.",
             "critical_failure": "The vet gives you a flea treatment, a worming tablet and a new name, 'Rex'. You're still a werewolf, and now you have a kennel booking.",
             "checks": {"social": 1, "health": 1},

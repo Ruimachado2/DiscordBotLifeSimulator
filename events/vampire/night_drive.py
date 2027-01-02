@@ -34,7 +34,8 @@ EVENT = {
             },
         },
         {
-            "label": "Offer lifts to night owls",
+            "label": "Offer late-night lifts",
+            "key": "offer_lifts_to_night_owls",
             "description": "Cash, no biting.",
             "critical_failure": "You bite. It's in all the reviews.",
             "failure": "Your passenger notices the empty mirror.",

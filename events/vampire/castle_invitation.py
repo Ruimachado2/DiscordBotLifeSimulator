@@ -23,9 +23,9 @@ EVENT = {
         {
             "label": "Accept the Count's offer of eternal life",
             "description": "Never age. Never get ill. Never see the sun.",
-            "critical_success": "The Count bites you with impeccable manners and throws in a cape, a castle wing and a coffin with memory foam. You are immortal and extremely well dressed.",
+            "critical_success": "The Count bites you with perfect manners and also gives you a cape, part of the castle and a very soft coffin. You are immortal and extremely well dressed.",
             "success": "The Count bites you, very politely. You wake in a coffin feeling fabulous and immortal. You'll never die of old age, but people will come looking for you.",
-            "mild_success": "The Count bites you, then nods off mid-sip. You are a vampire now, but only half-briefed, and you spend the first week learning the bat thing from a leaflet.",
+            "mild_success": "The Count bites you, then falls asleep halfway through. You are a vampire now, but nobody finished explaining it, and you spend the first week learning the bat thing from a leaflet.",
             "mild_failure": "The Count hesitates, checks your blood type against a list and declines. You go home human, with a plaster and a complimentary breadstick.",
             "failure": "The Count changes his mind halfway through and you just get a hickey. It doesn't fade for weeks.",
             "critical_failure": "The Count lunges, trips over the cape and bites the coat stand instead. You are blamed for the coat stand. You are not invited back.",
@@ -64,7 +64,7 @@ EVENT = {
         },
         {
             "label": "Decline politely",
-            "description": "RSVP: no thank you, I have a thing.",
+            "description": "Reply: no thank you, I'm busy.",
             "critical_success": "The Count replies with a beautiful card, the wine and a standing promise never to invite you again. You sleep soundly for weeks.",
             "success": "The Count sends a gracious card back and a bottle of very old, very red wine. You don't drink it.",
             "mild_success": "The Count accepts your regrets graciously, but adds you to a mailing list. Black envelopes arrive every Tuesday.",
@@ -86,7 +86,7 @@ EVENT = {
         {
             "label": "Show your Household key",
             "key": "member_show_household_key",
-            "description": "Professional courtesy. You're not on the menu.",
+            "description": "You work for a vampire house. You're not on the menu.",
             "conditions": {"flags": ["member_vampires"]},
             "critical_success": "The Count recognises Lady Sallow's key, seats you beside him and sends you home with a case of something expensive.",
             "success": "'Of the Household!' says the Count. You have a lovely dinner and nobody so much as looks at your neck.",

@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Don't eat anything ever again",
             "description": "Safety first.",
-            "critical_success": "You skip one snack, nothing bad happens, and you feel very virtuous. Future-you texts a thumbs up.",
+            "critical_success": "You skip one snack, nothing bad happens, and you feel very good about yourself. Future-you texts a thumbs up.",
             "success": "You go carefully for a day and nothing terrible happens. Maybe that was it.",
             "mild_success": "You last until lunch and eat a biscuit in a panic. Nothing happens. Probably.",
             "mild_failure": "You get very hungry and very grumpy. Your friends ask what's wrong. You can't explain.",

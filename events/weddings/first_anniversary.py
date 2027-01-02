@@ -8,7 +8,7 @@
 EVENT = {
     "id": "wed_first_anniversary",
     "title": "Paper Anniversary",
-    "description": "The newlyweds' first anniversary has come round, somehow already. They are on your doorstep in matching jumpers, asking after their top tier.",
+    "description": "The newlyweds' first anniversary has come round, somehow already. They are on your doorstep in matching jumpers, asking after the top part of their wedding cake.",
     "after": [
         {
             "event": "wed_top_tier",
@@ -50,12 +50,12 @@ EVENT = {
         {
             "label": "Bake a matching one",
             "description": "To go alongside, just in case.",
-            "critical_success": "Yours is better. They ask you to do their fifth, tenth and golden.",
+            "critical_success": "Yours is better. They ask you to do their fifth, tenth and fiftieth.",
             "success": "Two cakes are better than one. Everybody goes home sticky and pleased.",
-            "mild_success": "It's a bit flat, but the thought goes down well.",
+            "mild_success": "It's a bit flat, but they like that you tried.",
             "mild_failure": "It's the wrong flavour, and they mention which was the right one twice.",
             "failure": "Your cake sinks, and takes the mood with it.",
-            "critical_failure": "You ice it with the wrong tube. It was bathroom sealant.",
+            "critical_failure": "You ice it with the wrong tube. It was the glue for sealing round the bath.",
             "effects": {
                 "social": "+M",
                 "happiness": "+S",
@@ -71,7 +71,7 @@ EVENT = {
             "label": "Pretend you've moved",
             "conduct": "shifty",
             "description": "Hide behind the sofa.",
-            "critical_success": "They leave a card saying keep it, it's yours. A whole tier, guilt free.",
+            "critical_success": "They leave a card saying keep it, it's yours. A whole cake top, and no need to feel bad.",
             "success": "They go away happy enough to try again next year.",
             "mild_success": "They leave, but they've definitely seen your feet.",
             "mild_failure": "They wait on the step for an hour, singing.",

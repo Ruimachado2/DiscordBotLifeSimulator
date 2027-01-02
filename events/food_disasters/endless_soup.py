@@ -4,11 +4,7 @@ EVENT = {
     "id": "food_endless_soup",
     "title": "The Soup That Won't Stop",
     "description": (
-        "You made a big pot of leek and potato soup. That was four days ago. "
-        "However much you eat, the pot is always full. This morning it was "
-        "fuller. It's now spilling down the hall and next door's cat has "
-        "stopped popping round.\n\n"
-        "The soup is delicious, which somehow makes it worse."
+        "You made a big pot of leek and potato soup. That was four days ago. However much you eat, the pot is always full. This morning it was fuller. It's now spilling down the hall and next door's cat has stopped visiting.\n\nThe soup is delicious, which somehow makes it worse."
     ),
     "stages": ["adult", "senior"],
     "options": [
@@ -43,13 +39,13 @@ EVENT = {
             "mild_success": "You slow the soup down to a polite trickle, which is manageable.",
             "mild_failure": "You read the recipe out loud and the soup doubles. Apparently it likes being talked about.",
             "failure": "The cookbook is in a language you can't read and appears to be sweating.",
-            "critical_failure": "You find out the cookbook is a lost grimoire. The soup gains the ability to speak and it's very rude.",
+            "critical_failure": "You find out the cookbook is an old book of magic spells. The soup gains the ability to speak and it's very rude.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "-M"},
         },
         {
             "label": "Eat it all in one sitting",
-            "description": "A spoon. A bib. Destiny.",
+            "description": "A spoon. A bib. This is your moment.",
             "critical_success": "You finish the pot in one heroic go. The soup stops, defeated. You are named Spoon Champion at the county fair.",
             "success": "You eat until the pot is empty. You're very full and very proud. The soup doesn't come back.",
             "mild_success": "You eat most of it and the soup slows down out of respect.",

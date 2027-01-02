@@ -18,11 +18,11 @@ EVENT = {
     },
     "conditions": {"children": {"min": 1}, "flags": ["mut_quills"]},
     "title": "The Jumper Incident",
-    "description": "Your **quill-proof knitting** did not go to plan. The unfinished garment is still in the basket, bristling slightly, and there's a family photo booked at the weekend.",
+    "description": "Your **quill-proof knitting** did not go to plan. The unfinished jumper is still in the basket, with quills sticking out of it, and there's a family photo booked at the weekend.",
     "options": [
         {
             "label": "Buy something padded",
-            "description": "Retreat to the shops.",
+            "description": "Give up and go to the shops.",
             "critical_success": "You find quilted jackets in the sale, and the photo is the best one you've ever had.",
             "success": "Everyone's cosy and nobody gets poked.",
             "mild_success": "The jackets are orange, but they work.",

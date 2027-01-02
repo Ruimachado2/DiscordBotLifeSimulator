@@ -26,11 +26,12 @@ EVENT = {
     "description": "You **volunteered to stamp books** at the mobile library and the librarian hasn't forgotten. She has a dentist's appointment and would like you to mind the whole van for an afternoon.",
     "options": [
         {
-            "label": "Run it by the book",
+            "label": "Follow the rules",
+            "key": "run_it_by_the_book",
             "description": "Dates, queues, whispers.",
-            "critical_success": "Every book is stamped, shelved and loved. She comes back to a spotless van and slips you a little wage.",
+            "critical_success": "Every book is stamped, put away and looked after. She comes back to a spotless van and gives you a little pay.",
             "success": "A calm, orderly afternoon. She's pleased.",
-            "mild_success": "One or two books end up under the wrong letter.",
+            "mild_success": "One or two books end up in the wrong place.",
             "mild_failure": "You whisper so quietly that nobody knows they can leave.",
             "failure": "The stamp jams on a date in the last century.",
             "critical_failure": "The van door locks with a whole queue inside.",
@@ -46,7 +47,7 @@ EVENT = {
             "success": "A packed, happy van.",
             "mild_success": "It goes well until the last page is found to be missing.",
             "mild_failure": "One child has heard it and tells everyone the ending.",
-            "failure": "The van rocks and the large print falls down.",
+            "failure": "The van rocks and the large print books fall down.",
             "critical_failure": "It gets so loud that she hears it from the dentist's chair.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -55,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Curl up with a good one",
-            "description": "It's a quiet round. Probably.",
+            "description": "It's a quiet day. Probably.",
             "critical_success": "The finest afternoon of reading of your life, and not a soul disturbs you.",
             "success": "Several chapters and one polite customer.",
             "mild_success": "You read between interruptions.",

@@ -16,7 +16,7 @@ EVENT = {
             "description": "The board is frosted over.",
             "critical_success": "You choose 'First Day of the Summer Holidays' and it all comes back: the grass, the freedom, the lot. {vendor} says you've a fine palate.",
             "success": "'Wet Bank Holiday' tastes of board games and crisps. It's surprisingly lovely. {vendor} beams.",
-            "mild_success": "'Tuesday' tastes of very little, pleasantly. {vendor} says it's an acquired one.",
+            "mild_success": "'Tuesday' tastes of very little, which is nice. {vendor} says you learn to like it.",
             "mild_failure": "You get 'Lost Glove'. It's faintly sad. {vendor} sees you pull a face.",
             "failure": "'That Thing You Said' tastes exactly of it. You complain, and {vendor} slides the hatch shut.",
             "critical_failure": "'Every Embarrassing Moment' comes in a large tub. {vendor} watches you wince and drives off offended.",

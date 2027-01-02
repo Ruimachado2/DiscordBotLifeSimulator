@@ -6,11 +6,7 @@ EVENT = {
     "conditions": {"flags": ["ambition_adventure"]},
     "title": "The Boat With Room for One",
     "description": (
-        "There's a boat at the bottom of the canal steps that wasn't there yesterday. The "
-        "captain is eating a sandwich. She has one berth left, she sails on the tide, and she "
-        "doesn't seem to mind that canals don't have one.\n\n"
-        "She asks what sort of person you are. She sounds as if she'd really like to know. "
-        "**Whatever you pick will stick, however the dice fall.**"
+        "There's a boat at the bottom of the canal steps that wasn't there yesterday. The captain is eating a sandwich. She has space for one more, she leaves when the tide comes in, and she doesn't seem to mind that canals don't have tides.\n\nShe asks what sort of person you are. She sounds as if she'd really like to know. **Whatever you pick will stick, however the dice fall.**"
     ),
     "options": [
         {
@@ -32,7 +28,7 @@ EVENT = {
         {
             "label": "The sort who packs first",
             "description": "Socks. Maps. A spare for the spare.",
-            "critical_success": "You pack so well that she makes you quartermaster of the whole boat. You learn knots, tides and how to stay alive, and you're home for tea on Friday.",
+            "critical_success": "You pack so well that she puts you in charge of all the boat's supplies. You learn knots, tides and how to stay alive, and you're home for tea on Friday.",
             "success": "She waits while you pack, and by the second storm she's glad of every sock. You come back fitter and very organised.",
             "mild_success": "You pack too much, and leave half of it on the towpath. What's left is exactly right.",
             "mild_failure": "You're still packing when she sails. All that lifting was good for you, at least. You're a planner, and you always will be.",

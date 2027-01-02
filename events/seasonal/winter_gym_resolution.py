@@ -7,11 +7,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Resolution",
     "description": (
-        "It's the dark, frosty end of winter and your New Year's "
-        "resolution is still technically alive, wheezing in a corner. "
-        "You promised yourself you'd get fit this year.\n\n"
-        "The gym is full of people in brand-new January leggings, all "
-        "staring at the one working treadmill."
+        "It's the dark, frosty end of winter and your New Year's resolution is only just still alive, wheezing in a corner. You promised yourself you'd get fit this year.\n\nThe gym is full of people in brand-new January leggings, all staring at the one working treadmill."
     ),
     "options": [
         {
@@ -20,9 +16,9 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["gym_regular"]},
-                    "success": "You're a regular, so the January crowd parts for you. You show a stranger how the treadmill works and leave glowing.",
+                    "success": "You're a regular, so the January crowd makes way for you. You show a stranger how the treadmill works and leave glowing.",
                     "critical_success": "The newcomers think you work there. You run an accidental class and get a round of sweaty applause.",
-                    "failure": "You're a regular, so you show off in front of the January lot. The machine launches you gently onto the floor.",
+                    "failure": "You're a regular, so you show off in front of the January beginners. The machine launches you gently onto the floor.",
                 },
             ],
             "difficulty": "hard",
@@ -30,7 +26,7 @@ EVENT = {
             "success": "You sweat through a full session and walk out glowing. Something deep inside you has decided it likes moving.",
             "mild_success": "You manage the warm-up and half a class, then lie on a mat 'stretching' for forty minutes. Still, it's a start, and you'll be back.",
             "mild_failure": "You do one squat, see yourself in the mirror and quietly go to the vending machine instead.",
-            "failure": "You try a machine you don't understand and it launches you gently onto the floor. Your pride and your hamstring both hurt.",
+            "failure": "You try a machine you don't understand and it launches you gently onto the floor. Your pride and the back of your leg both hurt.",
             "critical_failure_effects": {"health": -30},
             "critical_failure": "You fall off the treadmill, take out a stack of yoga balls and bounce, rather beautifully, into the pool. The gym bans you 'for the season'.",
             "checks": {"health": 1, "stress": -1},
@@ -62,7 +58,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After Little Bracing, a lake holds no terrors. You leave tingling and very smug.",
+                    "success": "After Little Bracing, a lake doesn't scare you. You leave tingling and very smug.",
                 }
             ],
         },
@@ -90,7 +86,7 @@ EVENT = {
                     "mild_failure": "You try to cancel the membership and are passed between six departments. They charge you for the call, and you're still a member.",
                 },
             ],
-            "critical_success": "You hold a tiny, dignified funeral for the resolution, eat cake in its honour and feel completely free. The relief is better than abs.",
+            "critical_success": "You hold a tiny, dignified funeral for the resolution, eat cake in its honour and feel completely free. The relief is better than a flat stomach.",
             "success": "You recycle the gym leaflet and feel a wonderful weight lift. Not literally. But wonderfully.",
             "mild_success": "You give up, mostly, but keep the gym bag by the door to feel slightly better about yourself.",
             "mild_failure": "You ring the gym to say you won't be joining and are passed between six departments. There's a fee for not joining, payable now.",

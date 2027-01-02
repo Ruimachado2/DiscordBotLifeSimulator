@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Ask him for something for you",
             "description": "You did the work.",
-            "critical_success": "You're made Honorary Inspector of Ribbons, with a stipend and no duties.",
+            "critical_success": "You're made Honorary Inspector of Ribbons, with a small wage and no work.",
             "success": "A tidy grant arrives, for 'services to openness'.",
             "mild_success": "A voucher, and a pen.",
             "mild_failure": "A tote bag.",

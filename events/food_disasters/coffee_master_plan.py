@@ -8,12 +8,12 @@
 EVENT = {
     "id": "food_coffee_master_plan",
     "title": "The Plan on the Wall",
-    "description": "You find your coffee napkins taped across the kitchen wall in perfect order. Calm again, you can read most of it. Step one is circled three times: BEGIN AT ONCE.",
+    "description": "You find the paper napkins you wrote on while full of coffee, taped across the kitchen wall in perfect order. Calm again, you can read most of it. Step one is circled three times: BEGIN AT ONCE.",
     "followup_only": True,
     "options": [
         {
             "label": "Follow step one",
-            "description": "Trust the you of yesterday.",
+            "description": "Trust yesterday's you.",
             "critical_success": "Step one is brilliant. So is step two. By lunch your life has visibly improved and you feel like a genius.",
             "success": "It's good advice: eat breakfast, ring a friend, stand up straight. You feel great.",
             "mild_success": "Step one works. Step two is unreadable.",
@@ -30,7 +30,7 @@ EVENT = {
             "description": "It does look like it means something.",
             "critical_success": "A gallery buys the whole wall and asks what you were going through. 'Refills,' you say. They weep.",
             "success": "A man in a scarf pays good money for it.",
-            "mild_success": "You sell three napkins to a collector of nearly things.",
+            "mild_success": "You sell three napkins to a collector of things that are almost finished.",
             "mild_failure": "A critic calls it 'a bit much'.",
             "failure": "Nobody buys it, and you've paid for the frames.",
             "critical_failure": "The critic reads it closely, finds the bit about them and writes a very long reply in the local paper.",

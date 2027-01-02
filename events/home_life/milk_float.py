@@ -12,11 +12,11 @@ EVENT = {
     "options": [
         {
             "label": "Learn on the float",
-            "description": "Top speed: brisk walk.",
+            "description": "Top speed: a fast walk.",
             "critical_success": "Every bottle arrives intact. The milkman pays for your test and you pass with ease.",
             "success": "You learn on the round, pass your test and get a few pounds for your trouble.",
             "mild_success": "You pass your test eventually, and only the semi-skimmed suffers.",
-            "mild_failure": "The float and you do not agree. The round is finished on foot.",
+            "mild_failure": "You and the float do not get on. You finish the round on foot.",
             "failure": "You drop two crates.",
             "critical_failure": "The float rolls downhill on its own with you running after it. At the bottom it reverses. It has never reversed before.",
             "deadly": "Run over by a runaway milk float they were trying to learn on",
@@ -64,7 +64,7 @@ EVENT = {
         },
         {
             "label": "Recruit your little brother",
-            "description": "Many hands.",
+            "description": "More hands to help.",
             "critical_success": "He's brilliant at it and asks for nothing but a chocolate milk.",
             "success": "You get it done in half the time.",
             "mild_success": "He drinks some of the stock.",
@@ -81,8 +81,9 @@ EVENT = {
             "difficulty": "easy",
         },
         {
-            "label": "Turn the note over",
-            "description": "Not your round.",
+            "label": "Ignore the note",
+            "key": "turn_the_note_over",
+            "description": "Not your job.",
             "critical_success": "A spare pint appears on your step as thanks for minding your own business.",
             "success": "A restful morning.",
             "mild_success": "Black tea.",

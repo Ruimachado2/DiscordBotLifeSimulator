@@ -13,11 +13,7 @@ EVENT = {
     "id": "manor_unfinished_business",
     "title": "Spindle's Confession",
     "description": (
-        "Spindle finally tells you. In 1823, the Mallow family's priceless ruby gravy "
-        "boat vanished during a dinner for a duke. Spindle was blamed, sacked without "
-        "a reference, and died of shame (and a nasty cold) that winter.\n\n"
-        "He can't rest until his name is cleared. It's the sixth night. Tomorrow the "
-        "week is up, and the house will decide what it thinks of you."
+        "Spindle finally tells you. In 1823, the Mallow family's priceless ruby gravy boat disappeared during a dinner for a duke. Spindle was blamed and lost his job, and died of shame (and a nasty cold) that winter.\n\nHe can't rest until his name is cleared. It's the sixth night. Tomorrow the week is up, and the house will decide what it thinks of you."
     ),
     "followup_only": True,
     "options": [
@@ -25,7 +21,7 @@ EVENT = {
             "label": "Read him Lady Agatha's diary",
             "description": "The answer must be in here somewhere.",
             "critical_success": "'Hid the gravy boat to spite the Duke. Blamed the butler. Ha!' Spindle weeps silver tears. His name is cleared, in her own hand.",
-            "success": "Page 41: Lady Agatha pinched the gravy boat herself and blamed Spindle. He sits down very suddenly. His name is cleared.",
+            "success": "Page 41: Lady Agatha took the gravy boat herself and blamed Spindle. He sits down very suddenly. His name is cleared.",
             "mild_success": "Agatha's handwriting is awful, but you make out 'gravy', 'moat' and 'poor Spindle'. It's enough. His name is cleared.",
             "mild_failure": "The important page turns out to be a pressed flower and a shopping list. Spindle tries to hide how disappointed he is.",
             "failure": "You drop the diary in the bath. The ink runs. Spindle watches two hundred years of hope dissolve.",
@@ -61,10 +57,10 @@ EVENT = {
             "description": "Gently. Time to move on, Spindle.",
             "critical_success": "Spindle stares, then laughs for the first time since 1823. 'Two hundred years of sulking,' he says. 'How very silly of me.'",
             "success": "Spindle thinks about it for a long time, then nods. He seems lighter. Slightly more see-through, even.",
-            "mild_success": "Spindle sniffs that young people have no respect for grudges, but he does stop rattling the cutlery.",
+            "mild_success": "Spindle says that young people don't respect a good grudge, but he does stop rattling the cutlery.",
             "mild_failure": "Spindle goes cold, literally. Every radiator in the house freezes. You've hurt his feelings.",
             "failure": "'Move ON?' Spindle howls through every keyhole in the house until dawn. He's not your friend any more.",
-            "critical_failure": "Spindle swells to the size of the ballroom and calls you a 'jumped-up scullery maid'. The war is on.",
+            "critical_failure": "Spindle swells to the size of the ballroom and calls you a 'silly little kitchen maid'. The war is on.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
@@ -74,7 +70,7 @@ EVENT = {
         },
         {
             "label": "Pack your bags: six nights is plenty",
-            "description": "Lose the house, keep your nerves.",
+            "description": "Lose the house, stay calm.",
             "critical_success": "You leave at dawn. Spindle waves you off and slips a silver teaspoon into your pocket as a keepsake. You'll miss him, a bit.",
             "success": "You hand the key back to Gristle & Gristle. No manor, but you sleep in your own bed tonight, and it's bliss.",
             "mild_success": "You leave, a little sad. The house sulks as you go, but lets you.",

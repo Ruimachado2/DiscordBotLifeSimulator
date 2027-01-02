@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "Now There Are Two",
-    "description": "Your cushion went down very badly with the cold spot, and it seems to have **sent for moral support**. There's now a second, smaller cold patch on the right side of the sofa.\n\nThe middle seat is all that's left, and it's draughty from both sides.",
+    "description": "The cold spot did not like your cushion at all, and it seems to have **called in a friend**. There's now a second, smaller cold patch on the right side of the sofa.\n\nThe middle seat is all that's left, and it's cold from both sides.",
     "options": [
         {
             "label": "Sit between them",
@@ -32,7 +32,7 @@ EVENT = {
             "success": "They edge apart and give you room.",
             "mild_success": "You manage one programme with your coat on.",
             "mild_failure": "They close in. You lose feeling in both elbows.",
-            "failure": "You catch a shocking cold.",
+            "failure": "You catch a very bad cold.",
             "critical_failure": "You wake at dawn frozen in the shape of someone sitting very firmly.",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S", "stress": 15},
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Put the kettle on for them",
             "description": "Nobody can stay cross with a cup of tea.",
-            "critical_success": "Two cups steam, then empty. The sofa is warm for good, and somebody has plumped the cushions.",
+            "critical_success": "Two cups steam, then empty. The sofa is warm for good, and somebody has made the cushions nice and fluffy.",
             "success": "The tea goes cold at once, but in a friendly way.",
             "mild_success": "One of them accepts. The other is thinking about it.",
             "mild_failure": "You've used the wrong mugs, judging by the chill.",

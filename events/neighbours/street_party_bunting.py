@@ -10,16 +10,16 @@ EVENT = {
     "id": "neighbour_street_party_bunting",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Bunting Disagreement",
-    "description": "The street has decided to hold a party for no reason at all, and someone has to put up the bunting. Two neighbours both think they are in charge of it. One wants red and white. The other wants every colour. Both are holding a ladder.\n\nThe street looks to you. A small child holds up a flag and whispers 'pick one'.",
+    "description": "The street has decided to hold a party for no reason at all, and someone has to put up the bunting, the string of little flags. Two neighbours both think they are in charge of it. One wants red and white. The other wants every colour. Both are holding a ladder.\n\nThe street looks to you. A small child holds up a flag and whispers 'pick one'.",
     "options": [
         {
             "label": "Back red and white",
             "description": "Tasteful. Classic. Slightly boring.",
             "critical_failure": "The red-and-white fan stands up to cheer and falls off a ladder into a hedge. The rainbow side sees everything and does not forget.",
-            "failure": "The rainbow neighbour sulks and hangs their own bunting upside down on your fence out of spite.",
-            "mild_failure": "The bunting goes up to a lukewarm reception. People say it looks 'fine'.",
+            "failure": "The rainbow neighbour is upset and hangs their own bunting upside down on your fence to annoy you.",
+            "mild_failure": "People are not very excited about the bunting. They say it looks 'fine'.",
             "mild_success": "The red-and-white bunting looks smart and the party goes ahead. A few people sigh about the lack of fun.",
-            "success": "Your side wins and the street looks lovely. Compliments are paid in the form of sausage rolls.",
+            "success": "Your side wins and the street looks lovely. People thank you with sausage rolls.",
             "critical_success": "The street looks so smart that a local paper takes a photo. You are named as 'the brains behind the bunting'.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
@@ -28,8 +28,8 @@ EVENT = {
             "label": "Back the rainbow",
             "description": "Loud. Joyful. Slightly alarming.",
             "critical_failure": "The rainbow bunting snags a passing lorry and takes a whole fence with it, and you're paying for the fence. The street party now has a lorry guest.",
-            "failure": "The colours clash so badly with the houses that a pensioner asks if there has been an accident.",
-            "mild_failure": "The rainbow bunting goes up crooked. It is bright, but also a bit of a laundry line.",
+            "failure": "The colours look so bad against the houses that an old lady asks if there has been an accident.",
+            "mild_failure": "The rainbow bunting goes up crooked. It is bright, but it also looks like washing on a line.",
             "mild_success": "The rainbow bunting goes up and the street looks cheerful, if a little like a circus that has lost its tent.",
             "success": "The street glows with colour. Children dance under it and a dog wears a flag as a cape.",
             "critical_success": "The rainbow bunting is such a hit that the whole neighbourhood posts pictures of it. Tourists stop to stare.",
@@ -38,7 +38,8 @@ EVENT = {
             "money_lost": {"critical_failure": -140},
         },
         {
-            "label": "Suggest a compromise",
+            "label": "Suggest a deal",
+            "key": "suggest_a_compromise",
             "text_variants": [
                 {
                     "conditions": {
@@ -48,7 +49,7 @@ EVENT = {
                     },
                     "mild_success": "You remind them you once got a saucer and a street to share bunting. They grumble and share.",
                     "success": "The person who made peace with the planet Grzlx can manage two people with ladders. Done in five minutes.",
-                    "critical_success": "You suggest the alien method: perfect triangles, to the second. Both neighbours are awed into friendship.",
+                    "critical_success": "You suggest the alien method: perfect triangles, exactly on time. Both neighbours are so amazed that they become friends.",
                 },
                 {
                     "conditions": {
@@ -65,10 +66,10 @@ EVENT = {
             ],
             "description": "Every second flag red, the rest rainbow.",
             "critical_failure": "The compromise pleases nobody. Both sides unite against you and hang the bunting around your front door like a tangle.",
-            "failure": "You spend two hours on a chart of flag patterns and the party is cancelled for rain. The chart is laminated, at least.",
+            "failure": "You spend two hours on a chart of flag patterns and the party is cancelled for rain. At least the chart is waterproof.",
             "mild_failure": "The compromise bunting looks a bit odd, but everyone is too tired to argue.",
-            "mild_success": "The mixed bunting goes up. Both sides grumble, which is the sign of a fair deal.",
-            "success": "The mixed bunting is a triumph and the two neighbours shake hands for the first time in ten years.",
+            "mild_success": "The mixed bunting goes up. Both sides grumble, which means it's a fair deal.",
+            "success": "Everyone loves the mixed bunting and the two neighbours shake hands for the first time in ten years.",
             "critical_success": "The mixed bunting is called 'the best thing this street has ever done'. Both neighbours name a flag after you.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S", "social": "+M"},
@@ -76,7 +77,7 @@ EVENT = {
         {
             "label": "Pretend to be busy",
             "conduct": "shifty",
-            "description": "The oldest escape in the book.",
+            "description": "The oldest trick there is.",
             "critical_failure": "You pretend to be on the phone and the phone rings. It's one of them, ringing from six feet away, to ask why you're ignoring the bunting.",
             "failure": "You hide behind a pot plant and are found by the small child, who tells everyone loudly. 'They're in the plant!'",
             "mild_failure": "You get away, but you can hear the arguing from your living room. It is quite loud and rather petty.",
@@ -102,12 +103,12 @@ EVENT = {
         },
         {
             "label": "Make a Chief's ruling on bunting",
-            "description": "Both ladders wait.",
+            "description": "Both people on ladders wait.",
             "critical_success": "You rule so wisely that the two of them hug, on their ladders, which is quite dangerous and very moving.",
-            "success": "Your ruling's obeyed to the inch. The child with the flag salutes.",
+            "success": "Your ruling is followed exactly. The child with the flag salutes.",
             "mild_success": "You rule, they grumble, up it goes.",
             "mild_failure": "Red and white on even days. Somebody draws up a chart.",
-            "failure": "Your ruling is appealed before it's finished.",
+            "failure": "Someone says your ruling is wrong before you've finished.",
             "critical_failure": "You rule for beige. The street unites, against you.",
             "key": "member_bunting_ruling",
             "conditions": {

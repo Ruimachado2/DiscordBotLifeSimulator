@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Say yes, let's",
             "description": "A family.",
-            "critical_success": "A downy baby who purrs, and time waits politely while you admire them.",
+            "critical_success": "A soft, furry baby who purrs, and time waits politely while you admire them.",
             "success": "A soft, sleepy, lovely child.",
             "mild_success": "A baby who eats one jumper.",
             "mild_failure": "A baby who eats three jumpers.",

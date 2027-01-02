@@ -10,7 +10,7 @@
 EVENT = {
     "id": "toaster_burglar_apprentice",
     "title": "The Reformed Burglar",
-    "description": "The burglar you gave breakfast to is back, in a clean shirt, by the front door this time. They've gone straight. They would like Crumbles to teach them catering.",
+    "description": "The burglar you gave breakfast to is back, in a clean shirt, by the front door this time. They've stopped stealing. They would like Crumbles to teach them catering.",
     "after": {
         "event": "toaster_night_watch",
         "option": "make_the_burglar_breakfast",
@@ -57,13 +57,13 @@ EVENT = {
         },
         {
             "label": "Have them check your locks",
-            "description": "Set a thief to catch a thief.",
+            "description": "A thief knows how thieves get in.",
             "critical_success": "They find six weak spots and a purse you lost down the back of the dresser.",
             "success": "Your house has never been safer.",
             "mild_success": "They mend one window and admire another.",
             "mild_failure": "They lock you out to prove a point.",
             "failure": "They test the back door until it comes off.",
-            "critical_failure": "Old habits. Your best spoons leave with them.",
+            "critical_failure": "Bad habits are hard to stop. Your best spoons leave with them.",
             "money_gained": {
                 "critical_success": "+S",
             },

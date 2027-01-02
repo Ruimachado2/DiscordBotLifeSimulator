@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Unsold Table",
-    "description": "Your Sunday at the car boot sale was a washout. The leftovers are back indoors, and this morning you hear something **ticking inside the box**.",
+    "description": "Your Sunday at the car boot sale went badly. The things you didn't sell are back indoors, and this morning you hear something **ticking inside the box**.",
     "options": [
         {
             "label": "Open the box",
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Try again online",
             "description": "No wind, no rain.",
-            "critical_success": "A bidding war breaks out over a mug with a chip in it. You're astonished and solvent.",
+            "critical_success": "People fight to buy a mug with a chip in it. You're amazed, and your money troubles ease.",
             "success": "A few sales and a few pounds, all from the sofa.",
             "mild_success": "One sale. The postage eats most of it.",
             "mild_failure": "A man offers to swap you a lamp.",
@@ -48,9 +48,9 @@ EVENT = {
         },
         {
             "label": "Give it to the charity shop",
-            "description": "Clear the decks and breathe.",
+            "description": "Get rid of it all and relax.",
             "critical_success": "In gratitude they make you a cup of tea and point out a benefit you never knew you could claim. It's paid at once.",
-            "success": "A tidy home and a lighter heart.",
+            "success": "A tidy home, and you feel much happier.",
             "mild_success": "They take half and hand back a lamp.",
             "mild_failure": "It won't all go through the door.",
             "failure": "They say no, politely, three shops in a row.",

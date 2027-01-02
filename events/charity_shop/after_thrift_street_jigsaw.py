@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "Somebody Else's Jigsaw",
-    "description": "You left the jigsaw of your own street in the charity shop. Now Mr Pemberton has bought it, and he's at your door, deeply upset: **'I've done the edges. Why is your light on in it?'**",
+    "description": "You left the jigsaw of your own street in the charity shop. Now Mr Pemberton has bought it, and he's at your door, very upset: **'I've done the edges. Why is your light on in the picture?'**",
     "options": [
         {
             "label": "Help him finish it",
@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "The last piece shows the two of you sharing a biscuit, so you do. Best evening either of you has had in weeks.",
             "success": "It's a perfectly nice picture in the end. He's much relieved.",
             "mild_success": "You finish all but one piece, and agree to leave it.",
-            "mild_failure": "He disputes your method for three hours.",
+            "mild_failure": "He argues about how you're doing it for three hours.",
             "failure": "The picture shows his hedge badly trimmed, and he blames you.",
             "critical_failure": "The pieces rearrange themselves every time he blinks.",
             "effects": {"social": "+M", "happiness": "+S"},
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Buy it off him",
             "description": "Put it somewhere safe.",
-            "critical_success": "He gets a bargain, you get it in the loft, and inside the box is an old savings note.",
+            "critical_success": "He gets a good price, you get the jigsaw in your loft, and inside the box is an old savings note.",
             "success": "You pay him and put it away. Out of sight at last.",
             "mild_success": "He charges extra for the edges, already done.",
             "mild_failure": "He sells you the box and keeps a few pieces.",

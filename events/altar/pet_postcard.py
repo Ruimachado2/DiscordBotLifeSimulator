@@ -24,7 +24,7 @@ EVENT = {
         {
             "label": "Write back",
             "description": "Ask after their tummy.",
-            "critical_success": "She replies by return with a tuft of fur and, between the lines, something like friendship. You sleep properly for the first time since.",
+            "critical_success": "She writes back at once with a bit of fur and something that feels like friendship. You sleep well for the first time since.",
             "success": "A short reply: 'Tummy fine. You may visit in dreams.' You do, that night.",
             "mild_success": "She answers with one word: 'Fine.' It's enough.",
             "mild_failure": "Your letter comes back marked 'too soppy'.",
@@ -46,7 +46,7 @@ EVENT = {
             "label": "Send a parcel of treats",
             "description": "The good ones.",
             "critical_success": "A thank-you arrives: a single golden apple that tastes of every good afternoon you had together.",
-            "success": "The parcel is accepted. You feel you've done right by them.",
+            "success": "The parcel is accepted. You feel you've been good to them.",
             "mild_success": "Grizelda eats half the treats. The rest arrive.",
             "mild_failure": "Sent to the wrong altar. A very minor god of drains is thrilled.",
             "failure": "She returns it: 'They're on a diet.'",

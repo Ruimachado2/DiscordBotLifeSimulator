@@ -50,7 +50,7 @@ EVENT = {
         {
             "label": "Sit down and pour",
             "description": "Two cups. You can count.",
-            "critical_success": "You shut your eyes for a moment. When you open them, the other cup's empty, and there's a second deckchair. Folded, but still.",
+            "critical_success": "You shut your eyes for a moment. When you open them, the other cup's empty, and there's a second deckchair. It's folded, but it wasn't there before.",
             "success": "You sit in the sun and hear the traffic going round you, far away, like the sea. You've never been so exactly in the middle of anything.",
             "mild_success": "It's good tea, a bit strong. Nobody comes. The other cup steams.",
             "mild_failure": "You sit, and feel very strongly that it's somebody's seat. You drink standing up.",
@@ -153,7 +153,7 @@ EVENT = {
             "critical_success": "A week later there's an envelope on your mat with no stamp. It says 'Any time.' There's a single blade of grass in it, cut perfectly straight.",
             "success": "You wash up in the birdbath and leave your note. As you go, you're sure you hear somebody say 'oh, that's nice'.",
             "mild_success": "You leave everything as you found it, with a note under the pot.",
-            "mild_failure": "The pencil goes through the paper. It says 'Thank you for having'. That'll have to stand.",
+            "mild_failure": "The pencil goes through the paper. It says 'Thank you for having'. It will have to do.",
             "failure": "There's nowhere to wash up. You dry the cups on your shirt, and they were cleaner before.",
             "critical_failure": "You break a cup. There's a shelf behind the tree with several hundred more. You leave the note and don't look back.",
             "checks": {

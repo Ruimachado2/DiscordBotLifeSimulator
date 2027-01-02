@@ -41,7 +41,7 @@ EVENT = {
             "description": "No plans, no prophecies, just go.",
             "critical_success": "You say yes to everything and have the best weekend of your life.",
             "success": "A free and easy week, full of small surprises.",
-            "mild_success": "Pleasant, if a little shapeless.",
+            "mild_success": "Nice, but without much of a plan.",
             "mild_failure": "You can't decide what to have for tea for three days.",
             "failure": "You miss something you didn't know was happening.",
             "critical_failure": "With nothing foretold, you walk into every lamp post in town.",

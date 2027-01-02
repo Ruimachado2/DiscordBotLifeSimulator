@@ -9,7 +9,7 @@ EVENT = {
     "id": "swim_diving_board",
     "stages": ["teen", "young_adult", "adult"],
     "title": "The High Board",
-    "description": "The high board is open for one afternoon only. From up here the pool looks like a postage stamp with opinions.",
+    "description": "The high board is open for one afternoon only. From up here the pool looks tiny, and it seems to be judging you.",
     "options": [
         {
             "label": "Dive",
@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "Half dive, half fall, but you come up smiling.",
             "mild_failure": "A belly flop that stings from knees to chin.",
             "failure": "A belly flop so loud that the café thinks the roof has gone.",
-            "critical_failure": "You hit the water so flat that the lifeguard holds up a card saying nought, and the whole café copies her.",
+            "critical_failure": "You hit the water so flat that the lifeguard holds up a card saying zero, and the whole café copies her.",
             "checks": {
                 "fitness": 1,
             },

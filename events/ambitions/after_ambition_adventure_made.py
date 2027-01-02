@@ -18,7 +18,7 @@ EVENT = {
     },
     "conditions": {"flags": ["fulfilled_adventure"]},
     "title": "The Shark Question",
-    "description": "You added a shark to your tales at the library, and it got you into bother. Now the poster has a sticker across it: **'DOUBTS HAVE BEEN RAISED ABOUT THE SHARK.'**",
+    "description": "You added a shark to your stories at the library, and it got you into trouble. Now the poster has a sticker across it: **'DOUBTS HAVE BEEN RAISED ABOUT THE SHARK.'**",
     "options": [
         {
             "label": "Own up",
@@ -36,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Produce a tooth",
-            "description": "The back of the kitchen drawer will provide.",
+            "description": "Look in the back of the kitchen drawer.",
             "critical_success": "The tooth is examined and declared 'from something', which is all anyone needs. You're paid for a second talk.",
             "success": "They pass it round in silence. Doubts withdrawn.",
             "mild_success": "Most are convinced. One man keeps the tooth.",
@@ -54,7 +54,7 @@ EVENT = {
             "description": "A day trip with a purpose.",
             "critical_success": "You see a fin off the end of the pier, get a photo and are never doubted again.",
             "success": "You find a very small dogfish, which is a shark, and you have the paperwork.",
-            "mild_success": "A bracing day out. You see something that could be a shark, or a carrier bag.",
+            "mild_success": "A cold, fresh day out. You see something that could be a shark, or a carrier bag.",
             "mild_failure": "You see nothing and buy a lot of chips.",
             "failure": "You're sick over the side of a pedalo.",
             "critical_failure": "The pedalo drifts off and the coastguard wants a word, and a payment.",

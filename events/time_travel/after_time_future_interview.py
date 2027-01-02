@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "The class takes notes in awe, and you're paid a speaker's fee in perfectly good present-day money.",
             "success": "They applaud. One says it changed her view of lawnmowers.",
             "mild_success": "It goes well until a child asks what a filing is.",
-            "mild_failure": "You lose your thread and talk about your lunch.",
+            "mild_failure": "You forget what you were saying and talk about your lunch.",
             "failure": "A student has actually read about you, and disagrees.",
             "critical_failure": "Your talk becomes the standard textbook, and the future is filed wrongly for ever.",
             "effects": {"happiness": "+M", "social": "+S"},
@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Send your apologies",
-            "description": "You're washing your hair.",
+            "description": "Say you're busy washing your hair.",
             "critical_success": "She leaves a thank-you anyway, a seed from the future that grows into an excellent tomato.",
             "success": "The cloud drifts off with no hard feelings.",
             "mild_success": "She waits an hour before giving up.",

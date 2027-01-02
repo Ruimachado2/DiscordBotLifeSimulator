@@ -10,10 +10,7 @@ EVENT = {
     "conditions": {"flags": ["has_job"]},
     "title": "The Friday Plank-Off",
     "description": (
-        "Someone in the office has started a plank challenge, and it has spread through the "
-        "building like a rumour. The leaderboard is on the fridge. First place is Dave from "
-        "accounts, with six minutes, which is clearly impossible and clearly happening.\n\n"
-        "The carpet is slightly damp. A crowd has gathered around the photocopier."
+        "Someone in the office has started a plank challenge, and it has spread through the building very fast. The leaderboard is on the fridge. First place is Dave from accounts, with six minutes, which is clearly impossible and clearly happening.\n\nThe carpet is slightly damp. A crowd has gathered around the photocopier."
     ),
     "options": [
         {
@@ -44,7 +41,7 @@ EVENT = {
             "success": "You hold for three minutes and feel strong and smart.",
             "mild_success": "A decent effort. You don't beat anyone but you look good doing it.",
             "mild_failure": "You focus so hard on breathing that you forget the plank.",
-            "failure": "You think too much, your back sags and your core quietly leaves.",
+            "failure": "You think too much, your back sags and your stomach muscles quietly give up.",
             "critical_failure": "You count in your head, lose count and fall asleep mid-plank.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"fitness": "+S", "stress": "-S"},
@@ -56,9 +53,9 @@ EVENT = {
             "critical_success": "You referee with such fairness that the whole office thanks you, and the boss gives you the afternoon off.",
             "success": "A smooth contest, a fair result and a free biscuit for the referee.",
             "mild_success": "You miss a few cheats but nobody makes a fuss.",
-            "mild_failure": "A dispute about knee positions leaves you in a corner with a clipboard shield.",
+            "mild_failure": "A fight about knee positions leaves you in a corner, hiding behind your clipboard.",
             "failure": "Two colleagues disagree about a rule and you get blamed for both.",
-            "critical_failure": "The contest becomes an argument, the argument becomes a meeting and the meeting is minuted.",
+            "critical_failure": "The contest becomes an argument, the argument becomes a meeting and someone takes notes on the whole meeting.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
             "failure_effects": {"stress": "+M"},

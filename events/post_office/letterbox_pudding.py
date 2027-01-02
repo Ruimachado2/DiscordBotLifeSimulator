@@ -20,7 +20,7 @@ EVENT = {
         {
             "label": "Collect junk mail from the neighbours",
             "description": "They've got plenty.",
-            "critical_success": "The street is so grateful to be rid of it that they give you a whip-round.",
+            "critical_success": "The street is so glad to be rid of it that they collect some money for you.",
             "success": "A good sackful. The letterbox purrs all evening.",
             "mild_success": "Enough for two days.",
             "mild_failure": "A neighbour's bank statement gets in with the menus.",
@@ -48,7 +48,7 @@ EVENT = {
             "label": "Put it on a diet",
             "description": "One leaflet a day.",
             "critical_success": "Slim and lively, it starts fetching your parcels in from the rain.",
-            "success": "It grumbles, then settles. Very trim.",
+            "success": "It grumbles, then calms down. It's very slim now.",
             "mild_success": "It cheats with a charity envelope.",
             "mild_failure": "It sulks and spits out the gas bill, torn.",
             "failure": "It goes on strike and nothing gets in.",
@@ -75,7 +75,7 @@ EVENT = {
             "mild_success": "It returns the note with one corner missing.",
             "mild_failure": "It returns the note with your spelling chewed out.",
             "failure": "It eats the note and waits for more.",
-            "critical_failure": "It takes the note, the pen and the sleeve.",
+            "critical_failure": "It takes the note, the pen and your sleeve.",
             "checks": {
                 "intelligence": 1,
             },

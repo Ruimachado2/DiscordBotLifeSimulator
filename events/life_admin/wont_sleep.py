@@ -20,7 +20,7 @@ EVENT = {
             "critical_success": "You'll remember this night for ever, fondly.",
             "success": "A quiet, lovely chat, and sleep for both.",
             "mild_success": "An hour of ducks, then peace.",
-            "mild_failure": "{child} drops off at five. You don't.",
+            "mild_failure": "{child} falls asleep at five. You don't.",
             "failure": "There are more kinds of duck than you knew. Far more.",
             "critical_failure": "Dawn finds you both crying about ducks.",
             "effects": {
@@ -35,9 +35,9 @@ EVENT = {
         {
             "label": "Sing until it stops",
             "description": "You know one song.",
-            "critical_success": "Out like a light, and the neighbour records it because it's beautiful.",
-            "success": "Out like a light.",
-            "mild_success": "Verse nineteen does it.",
+            "critical_success": "Asleep at once, and the neighbour records your song because it's beautiful.",
+            "success": "Asleep at once.",
+            "mild_success": "The nineteenth verse works.",
             "mild_failure": "You fall asleep first.",
             "failure": "{child} asks you to stop, then stays up to make sure.",
             "critical_failure": "You wake the whole street, who have requests.",
@@ -63,7 +63,7 @@ EVENT = {
             "success": "Utterly convincing. {child} gives up.",
             "mild_success": "It half works.",
             "mild_failure": "You get twenty minutes.",
-            "failure": "An eyelid is lifted. You're rumbled.",
+            "failure": "An eyelid is lifted. You've been found out.",
             "critical_failure": "You're woken with a felt-tip moustache already in place.",
             "effects": {
                 "health": "+S",

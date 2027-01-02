@@ -4,10 +4,7 @@ EVENT = {
     "id": "ambush_shopkeeper",
     "title": "The Shopkeeper Is Waiting",
     "description": (
-        "AMBUSH. You open your front door and the shopkeeper is standing on the step, "
-        "holding a very large stick and an itemised receipt. His dog is with him. "
-        "The dog is also holding a stick.\n\n"
-        "'You,' he says, 'owe me for one trolley.'"
+        "AMBUSH. You open your front door and the shopkeeper is standing on the step, holding a very large stick and a long receipt that lists everything. His dog is with him. The dog is also holding a stick.\n\n'You,' he says, 'owe me for one trolley.'"
     ),
     "ambush": "shopkeeper",
     "no_tokens": True,
@@ -20,7 +17,7 @@ EVENT = {
             "mild_success": "You pay. He grumbles, but you're no longer wanted.",
             "mild_failure": "You pay, but he makes you say sorry to the dog. Out loud. You're no longer wanted, at least.",
             "failure": "You pay, and he tells everyone in the queue what you did. You're no longer wanted, just famous.",
-            "critical_failure": "You pay, he takes extra for 'emotional damages', and the dog takes your shoe. But you're no longer wanted.",
+            "critical_failure": "You pay, he takes extra for 'hurt feelings', and the dog takes your shoe. But you're no longer wanted.",
             "difficulty": "easy",
             "checks": {"social": 1},
             "effects": {"money": "-L", "stress": "-M"},
@@ -32,10 +29,10 @@ EVENT = {
             "label": "Run out the back door",
             "description": "He's old. You're fast. Probably.",
             "critical_success": "You vault the fence, cut through three gardens and are gone. He'll be back, but you look magnificent.",
-            "success": "You get away clean. He's still out there somewhere, with his stick.",
+            "success": "You get away safely. He's still out there somewhere, with his stick.",
             "mild_success": "You escape, losing a slipper. He keeps the slipper as a trophy.",
             "mild_failure": "The dog is faster than you. It takes a bite of your trousers, then of you.",
-            "failure": "You run into the shopkeeper's van. He gives you a whack with the stick for good measure.",
+            "failure": "You run into the shopkeeper's van. He whacks you with the stick as well.",
             "critical_failure": "You trip over the dog, the dog trips over the stick, and the shopkeeper falls on you both. You don't walk right for a week.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
@@ -74,12 +71,13 @@ EVENT = {
             "sets": {"flags": ["-wanted_shopkeeper"]},
         },
         {
-            "label": "Outrun him like an old hand",
+            "label": "Outrun him like an expert",
+            "key": "outrun_him_like_an_old_hand",
             "description": "You've been chased by better.",
             "critical_success": "You're over two fences and on a bus before the dog has put its stick down. The shopkeeper watches you go, slowly removes his hat and gives up for good.",
-            "success": "You pace it like a professional. He runs out of puff at the post box and calls the whole thing off.",
-            "mild_success": "You get away, just, and he shouts that it's not worth his knees. Done.",
-            "mild_failure": "You take a short cut that isn't one. A whack on the way past, and he'll be back.",
+            "success": "You run like a professional. He gets out of breath at the post box and calls the whole thing off.",
+            "mild_success": "You only just get away, and he shouts that it's not worth hurting his knees over. Done.",
+            "mild_failure": "You take a short cut that turns out to be longer. A whack on the way past, and he'll be back.",
             "failure": "His dog has also been in chases. It wins. A whack, and they'll be back.",
             "critical_failure": "You run straight into his van, then into his stick, then into the dog's.",
             "conditions": {"flags": ["escaped_a_chase"]},
@@ -90,13 +88,13 @@ EVENT = {
         },
         {
             "label": "Let Pib get the door",
-            "description": "He's been longing for visitors.",
+            "description": "He's been really wanting visitors.",
             "critical_failure": "Pib tells the shopkeeper where you keep everything, then offers to hold the dog while they look.",
             "failure": "Pib invites the shopkeeper in for tea and shows them your bedroom. They'll be back, and they know the way.",
             "mild_failure": "Pib puts the kettle on. The shopkeeper stays for three hours and leaves a note of what's still owing.",
             "mild_success": "Pib talks so long about his mum that the shopkeeper gives up, just to get away. You're no longer wanted.",
             "success": "Pib serves tea so dreadful that the shopkeeper signs anything to be excused from a second cup. You're no longer wanted.",
-            "critical_success": "Pib and the shopkeeper get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "critical_success": "Pib and the shopkeeper get on very well and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
             "conditions": {
                 "flags": ["demon_haunting"],
             },

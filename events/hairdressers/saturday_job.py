@@ -26,11 +26,11 @@ EVENT = {
         {
             "label": "Master the tea round",
             "description": "Six customers, six oddly specific orders.",
-            "critical_success": "You remember every order, including the man who takes it 'pale but angry'. Legends are born.",
+            "critical_success": "You remember every order, including the man who takes it 'pale but angry'. People will talk about it for years.",
             "success": "Every mug reaches the right person. The tips jar rattles.",
             "mild_success": "Mostly right. One sugarless customer has a lovely surprise.",
             "mild_failure": "You give the strong one to the lady with the nerves. She hasn't stopped talking.",
-            "failure": "You trip over the dryer cable and baptise a handbag.",
+            "failure": "You trip over the dryer cable and soak a handbag.",
             "critical_failure": "The whole tray goes over the till. The till says 'ERROR' for the rest of the week.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "social": "+S"},

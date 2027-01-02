@@ -21,7 +21,7 @@ EVENT = {
             "description": "Chanting and all. Respect tradition.",
             "critical_success": "The trifle glows, hums along with you and makes everyone who eats it remember their happiest day. Great-Aunt Mildred's portrait on the stairs is seen to wink.",
             "success": "The trifle glows faintly and tastes like a warm hug from someone who loves you. The whole family cries. Aunt Pam asks for the recipe. You say no.",
-            "mild_success": "The family love the trifle, but your voice is stuck in the chanting key for a week. You order coffee in plainsong.",
+            "mild_success": "The family love the trifle, but your voice is stuck in the chanting tune for a week. You order coffee by singing like a monk.",
             "mild_failure": "The custard sets with a faint face in it that frowns at everyone. The trifle tastes lovely, but nobody can bring themselves to eat it.",
             "failure": "The moment the custard goes in, it starts raining frogs. Only indoors. Only on you. The frogs seem as confused as everyone else.",
             "critical_failure": "You mispronounce one word of the chant. It rains frogs, then toads, then a single confused newt that now follows you everywhere. The trifle is gone.",

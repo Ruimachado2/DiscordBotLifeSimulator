@@ -9,7 +9,7 @@ EVENT = {
         {
             "label": "Make a brilliant move",
             "description": "Stroke your chin.",
-            "critical_success": "You find a move so fine that the next note just says 'I yield', with a banknote pinned to it.",
+            "critical_success": "You find a move so good that the next note just says 'I give up', with a banknote pinned to it.",
             "success": "A clever move, praised in the reply.",
             "mild_success": "A decent move.",
             "mild_failure": "You move a piece that was holding the whole thing up.",

@@ -22,8 +22,8 @@ EVENT = {
         {
             "label": "Host a supper in his honour",
             "description": "All vegetables, lots of them.",
-            "critical_success": "It's so good that the restaurant asks to borrow your recipes and pays for them. A second postcard: a claw print, underlined.",
-            "success": "A fine supper. You feel square with Lionel.",
+            "critical_success": "It's so good that the restaurant asks to use your recipes and pays for them. A second postcard: a claw print, underlined.",
+            "success": "A fine supper. You feel you and Lionel are even now.",
             "mild_success": "The guests enjoy it, apart from the turnip course.",
             "mild_failure": "You burn the leeks.",
             "failure": "A guest asks if there's any prawn.",
@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Walk down to the shore",
             "description": "Say sorry to the sea.",
-            "critical_success": "A wave deposits a perfect pearly shell at your feet. You're forgiven, handsomely.",
+            "critical_success": "A wave drops a perfect shiny shell at your feet. You're truly forgiven.",
             "success": "You say your piece and feel much better.",
             "mild_success": "The sea takes it without comment.",
             "mild_failure": "A gull thinks you're talking to it.",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Keep the postcard and move on",
-            "description": "You can't please every crustacean.",
+            "description": "You can't please every lobster.",
             "critical_success": "It looks lovely on the mantelpiece, and a visitor offers a surprising sum for it. You turn them down and feel rich anyway.",
             "success": "You sleep perfectly well.",
             "mild_success": "You only think of claws at bedtime.",

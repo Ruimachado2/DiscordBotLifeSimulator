@@ -10,10 +10,7 @@ EVENT = {
     "weight": 0.15,
     "title": "Volunteers Wanted",
     "description": (
-        "A leaflet on a lamp post: 'PAID CLINICAL TRIAL. Easy money. Some side effects.' "
-        "The lab is in a portakabin behind the garden centre. The scientist is "
-        "wearing two lab coats, one on top of the other.\n\n"
-        "There are three pills on the tray: a blue one, a red one and a striped one."
+        "A leaflet on a lamp post says: 'PAID MEDICAL TEST. Easy money. Some side effects.' The lab is in a small cabin behind the garden centre. The scientist is wearing two lab coats, one on top of the other.\n\nThere are three pills on the tray: a blue one, a red one and a striped one."
     ),
     "stages": ["young_adult", "adult"],
     "options": [
@@ -23,9 +20,9 @@ EVENT = {
             "critical_success": "You can hear what the scientist is thinking. They're thinking 'it worked!'. You're paid double and you can hear everyone's thoughts now. Everyone's.",
             "success": "A day later, you start hearing people's thoughts. The trial pays well, and the voices are mostly about lunch.",
             "mild_success": "You get paid, and on the bus home you hear the driver think about crisps. It doesn't stop.",
-            "mild_failure": "The blue pill makes you hiccup in Morse code for a week. You still get paid, a bit.",
+            "mild_failure": "The blue pill makes you hiccup in secret code for a week. You still get paid, a bit.",
             "failure": "You turn blue. Just for a fortnight. The trial pays you in vouchers.",
-            "critical_failure": "The blue pill sends you to sleep for three days. You wake up in a different portakabin, and nobody will say why.",
+            "critical_failure": "The blue pill sends you to sleep for three days. You wake up in a different cabin, and nobody will say why.",
             "checks": {"health": 1},
             "effects": {"money": "+M"},
             "failure_effects": {"health": -20},
@@ -81,19 +78,19 @@ EVENT = {
         {
             "label": "Ask what the side effects are",
             "description": "Read the small print.",
-            "critical_success": "The scientist hands you the small print. You spot three mistakes, correct them, and are named honorary consultant on the spot.",
-            "success": "The small print is terrifying. You leave with your body unchanged and a free biro.",
+            "critical_success": "The scientist gives you the list. You find three mistakes, correct them, and are made a special adviser on the spot.",
+            "success": "The list is terrifying. You leave with your body unchanged and a free pen.",
             "mild_success": "The scientist explains for an hour. You understand nothing, but you get a cup of tea.",
-            "mild_failure": "The list of side effects is so long it comes on a roll. You read the first metre and go home worried.",
+            "mild_failure": "The list of side effects is so long it comes on a roll. You read the first part and go home worried.",
             "failure": "The scientist is offended you asked and puts you on a list. You don't know what list.",
-            "critical_failure": "You read 'may cause sudden gills' and faint. You wake up in the portakabin's car park.",
+            "critical_failure": "You read 'may cause sudden gills' and faint. You wake up in the car park.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "text_variants": [
                 {
                     "conditions": {"mutations": {"min": 1}},
-                    "success": "The scientist looks at your current arrangement and says 'clearly you know'. You leave unchanged with a free biro.",
+                    "success": "The scientist looks at your body as it is now and says 'clearly you know'. You leave unchanged with a free pen.",
                     "failure": "'Bit late for questions, by the look of you,' says the scientist, and adds you to a list.",
                 }
             ],

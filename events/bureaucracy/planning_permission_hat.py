@@ -77,7 +77,7 @@ EVENT = {
         },
         {
             "label": "Wear a normal hat",
-            "description": "A sensible flat cap. Defeated, but warm.",
+            "description": "A sensible flat cap. You give up, but your head is warm.",
             "critical_success": "The flat cap suits you so well that people stop you to compliment it. You feel like a new person.",
             "success": "The flat cap is comfy and no paperwork is needed. You feel oddly at peace.",
             "mild_success": "The cap's fine. A bit sad, but fine.",

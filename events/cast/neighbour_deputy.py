@@ -9,7 +9,7 @@ EVENT = {
     "id": "cast_neighbour_deputy",
     "faction": "neighbours",
     "title": "Deputy Watcher",
-    "description": "{neighbour} has read your log from the day with the telescope. Twice. They are on your doorstep holding a small badge made from a bottle top, and they look very solemn. 'There is an opening,' they say, 'for a deputy.'",
+    "description": "{neighbour} has read your notes from the day with the telescope. Twice. They are on your doorstep holding a small badge made from a bottle top, and they look very serious. 'We need a helper,' they say, 'a deputy watcher.'",
     "once": True,
     "conditions": {"cast": {"neighbour": {"min": 1}}},
     "after": {
@@ -23,7 +23,7 @@ EVENT = {
             "label": "Accept the badge",
             "description": "Pin it on with pride.",
             "critical_success": "On your first shift you spot a lost tortoise and reunite it with a family who cry. The street talks of little else.",
-            "success": "You're sworn in on a copy of the bin calendar. People start waving.",
+            "success": "You make your promise on a copy of the bin day calendar. People start waving.",
             "mild_success": "You do one shift, mostly about a cat.",
             "mild_failure": "You report yourself by mistake.",
             "failure": "You watch the wrong street all evening.",

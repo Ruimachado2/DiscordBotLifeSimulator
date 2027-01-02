@@ -26,7 +26,7 @@ EVENT = {
         {
             "label": "Press it",
             "description": "It did ask nicely.",
-            "critical_success": "A drawer opens full of old coins and a perfectly fresh sandwich. You're even now, apparently.",
+            "critical_success": "A drawer opens full of old coins and a perfectly fresh sandwich. It seems you're even now.",
             "success": "It plays four notes and you remember exactly where you left your happiest day.",
             "mild_success": "It says 'thank you' and the button goes away.",
             "mild_failure": "Every clock in the house goes forward an hour.",
@@ -68,7 +68,7 @@ EVENT = {
         {
             "label": "Put a cosy over it",
             "description": "Out of sight.",
-            "critical_success": "It's so touched by the cosy that it hums lullabies, and you sleep like a stone.",
+            "critical_success": "It's so touched by the cosy that it hums lullabies, and you sleep very deeply.",
             "success": "Peace. The cosy rises and falls.",
             "mild_success": "It hums through the wool.",
             "mild_failure": "It grows a second button, on the cosy.",

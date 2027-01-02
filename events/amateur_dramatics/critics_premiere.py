@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Hold his hand backstage",
             "description": "He needs somebody.",
-            "critical_success": "He takes his bow dragging you with him, and they stand up for you both.",
+            "critical_success": "He goes on stage to bow, pulls you with him, and the crowd stands up to clap you both.",
             "success": "He makes it to the interval, then to the end.",
             "mild_success": "He watches from inside a curtain.",
             "mild_failure": "He rewrites act two during act one.",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_success": "He thinks you went for flowers, and you come back with some just in time.",
             "success": "Nobody notices. The chips are lovely.",
             "mild_success": "You miss the best joke.",
-            "mild_failure": "He saw you from the wings.",
+            "mild_failure": "He saw you from the side of the stage.",
             "failure": "You're locked out and watch through a window.",
             "critical_failure": "You bump into the other critic, who quotes you as leaving in disgust.",
             "difficulty": "easy",

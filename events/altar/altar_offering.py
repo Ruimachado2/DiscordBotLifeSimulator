@@ -14,11 +14,7 @@ EVENT = {
     "id": "altar_offering",
     "title": "The Altar of Grizelda",
     "description": (
-        "Deep in the woods, past the sign that says 'NO', there's a mossy stone altar. "
-        "Carved on top is a goddess with folded arms and a face like someone who's "
-        "been kept waiting. A little plaque reads: GRIZELDA, GODDESS OF SMALL GRUDGES. "
-        "OFFERINGS WELCOME. COMPLAINTS NOT.\n\n"
-        "The eyes of the statue are made of real gems. They seem to follow you."
+        "Deep in the woods, past the sign that says 'NO', there's a mossy stone altar. Carved on top is a goddess with folded arms and a face like someone who's been kept waiting. A little plaque reads: GRIZELDA, GODDESS OF SMALL GRUDGES. OFFERINGS WELCOME. NO COMPLAINTS.\n\nThe eyes of the statue are made of real gems. They seem to follow you."
     ),
     "faction": None,
     # Rarer than most cards: /activity can also lead here.
@@ -31,7 +27,7 @@ EVENT = {
                     "conditions": {
                         "flags": ["goddess_darkness"],
                     },
-                    "success": "The coins vanish. She's had the altar put back together out of spite, and she doesn't forgive the rubble, but the flickering eases for almost an hour.",
+                    "success": "The coins vanish. She put her altar back together just to make a point, and she has not forgiven you for breaking it, but the flickering stops for almost an hour.",
                     "failure": "The coins come straight back, one at a time, at your forehead. You did smash her altar. Three times.",
                 },
             ],
@@ -40,7 +36,7 @@ EVENT = {
             "success": "The money disappears in a puff of sulky smoke. You feel watched, but kindly. Grizelda is pleased.",
             "mild_success": "The coins vanish. A faint voice says 'is that it?' Grizelda is a little pleased anyway.",
             "mild_failure": "The money vanishes and a voice says 'we'll see'. Grizelda is barely pleased.",
-            "failure": "Half the coins bounce back out and hit you in the face. She took the rest, grudgingly.",
+            "failure": "Half the coins bounce back out and hit you in the face. She takes the rest, but she isn't happy about it.",
             "critical_failure": "The coins vanish, then your wallet, then your left shoe. She is only slightly pleased.",
             "checks": {"happiness": 1},
             "effects": {"money": "-M", "stress": "-S"},
@@ -53,7 +49,7 @@ EVENT = {
             "description": "A pinprick. She's old-fashioned.",
             "critical_success": "One drop, and the whole altar glows warm. A voice whispers 'oh, you shouldn't have'. Grizelda is delighted.",
             "success": "A drop of blood hisses on the stone. The woods go quiet with approval. Grizelda is pleased.",
-            "mild_success": "It takes a few goes to find the nerve, but she accepts it. Grizelda is pleased.",
+            "mild_success": "You need a few tries to be brave enough, but she accepts it. Grizelda is pleased.",
             "mild_failure": "You faint at the sight of it. She takes the offering anyway, a bit embarrassed for you.",
             "failure": "The pin slips and it's rather more than a drop. Grizelda accepts it while you look for a plaster.",
             "critical_failure": "You pass out face-first on the altar. You wake at dusk, pale, with a crick in your neck. She took what she wanted.",
@@ -93,7 +89,7 @@ EVENT = {
             "label": "Smash the altar for the gems",
             "description": "Those eyes are worth a fortune. She's only a statue.",
             "critical_success": "One swing and the gems pop right out. You're rich! Then the statue's head swings open and six enormous spiders climb out, looking for you.",
-            "success": "The altar cracks, the gems are yours, and something inside the statue starts to skitter. Grizelda will remember this.",
+            "success": "The altar cracks, the gems are yours, and something with lots of little legs starts to move inside the statue. Grizelda will remember this.",
             "mild_success": "You get one gem out before the statue's head starts to open. You run. Something with lots of legs follows.",
             "mild_failure": "The stone is harder than your hammer. You bend the hammer. The statue looks smug.",
             "failure": "The hammer bounces off and hits you in the knee. Grizelda has seen. She's not impressed.",
@@ -124,7 +120,7 @@ EVENT = {
         },
         {
             "label": "Smash the altar one last time",
-            "description": "Third time lucky. For someone.",
+            "description": "The third time is lucky. For somebody.",
             "critical_success": "You smash the altar to rubble and take every gem. You're very rich. The sun goes behind a cloud and, as far as you're concerned, never quite comes back out.",
             "success": "The altar breaks. The money's yours. Every light in town flickers, and from now on they always flicker when you're near.",
             "mild_success": "You get a handful of gems. The sky goes dark for a second, and part of it stays dark, just over you.",

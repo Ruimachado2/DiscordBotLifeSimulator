@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "The widow fixes you up with her great-great-grandchild. It's going well, though she haunts every date and comments on your posture.",
             "mild_failure": "You make the widow laugh so hard she drops her head. You spend the rest of the round finding it under the radiator.",
             "failure": "You ask how she died. That's the one thing you don't ask. She wails until the pub's lights explode.",
-            "critical_failure": "You accidentally propose to the widow in 18th-century etiquette. She starts planning a wedding. You run. She floats after you.",
+            "critical_failure": "You accidentally propose to the widow in the old way, as people did in the 1700s. She starts planning a wedding. You run. She floats after you.",
             "text_variants": [
                 {
                     "conditions": {
@@ -52,7 +52,7 @@ EVENT = {
                         ],
                         "cast": {"vampire": "met"},
                     },
-                    "success": "{vampire} has given you plenty of practice with old-fashioned company. The widow is enchanted and sets you up with a living descendant of hers. You start dating, with a see-through chaperone.",
+                    "success": "{vampire} has given you plenty of practice with old-fashioned company. The widow is delighted and sets you up with a living descendant of hers. You start dating, with a see-through chaperone.",
                     "failure": "You try the little bow that goes down so well with {vampire}. She was once jilted by a man who bowed like that. She wails until the lights explode.",
                 },
             ],
@@ -63,9 +63,9 @@ EVENT = {
         {
             "label": "Follow the dreamy one into the light",
             "description": "They say it's just through here. It's very bright.",
-            "critical_success": "The light turns out to be the pub's beer garden fairy lights. The ghost is a laugh, and the living barman who rescues you asks for your number. You start dating.",
+            "critical_success": "The light turns out to be the pub's beer garden fairy lights. The ghost is great fun, and the living barman who rescues you asks for your number. You start dating.",
             "success": "You follow the ghost into the light, which is the fire exit. The barman who brings you back in is very handsome. You start dating.",
-            "mild_success": "You only follow the ghost halfway in, and come back tingly and slightly translucent. The barman is impressed and asks you out anyway.",
+            "mild_success": "You only follow the ghost halfway in, and come back tingly and slightly see-through. The barman is impressed and asks you out anyway.",
             "mild_failure": "You trip over a mop bucket on the way into the light. The ghost floats on without you, and you go home cold all over.",
             "failure": "The light is very cold. You come back three hours later with white hair and a ghost's phone number.",
             "critical_failure": "You go into the light. It's lovely in there. You don't come back.",
@@ -94,7 +94,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "Bedsheet from the coat rack. Moan a bit.",
             "conditions": {"form": ["human", "werewolf", "vampire", "zombie", "robot"]},
-            "critical_success": "You're so convincing that you're voted Most Eligible Spectre and given a lovely little trophy made of ectoplasm.",
+            "critical_success": "You're so convincing that you're voted Best Single Ghost and given a lovely little trophy made of ghost slime.",
             "success": "Nobody suspects a thing. You have five pleasant chats and leave before anyone checks if you're solid.",
             "mild_success": "Your disguise mostly works, though a ghost notices you eating crisps and gets very suspicious.",
             "mild_failure": "Your bedsheet is a tablecloth. It still has a gravy stain. The ghosts are not fooled and are quite hurt.",
@@ -103,10 +103,10 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["declared_dead"]},
-                    "critical_success": "You show them the certificate saying you were officially dead. You're treated as an old hand, voted chair of the night and bought a drink that goes straight through you.",
+                    "critical_success": "You show them the certificate saying you were officially dead. You're treated as one of them, voted chair of the night and bought a drink that goes straight through you.",
                     "success": "You talk about your time being legally dead. It all checks out. Five pleasant chats, and nobody thinks to poke you.",
                     "mild_success": "Your paperwork gets you in, though one ghost says that's 'not proper dead'.",
-                    "failure": "A ghost asks to see your death certificate. It's been cancelled. A walk-through inspection follows, and everyone screams, including you.",
+                    "failure": "A ghost asks to see your death certificate. It's been cancelled. A ghost walks through you to check, and everyone screams, including you.",
                 }
             ],
             "checks": {"happiness": 1, "social": 1},

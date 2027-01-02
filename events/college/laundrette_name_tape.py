@@ -16,7 +16,7 @@ EVENT = {
         "in_days": [4, 14],
     },
     "title": "Do Not Resell",
-    "description": "A small, fierce woman stops you outside the laundrette. She is pointing at the jumper from the charity shop.\n\n'My husband lent that to the church jumble,' she says. 'Lent.' She has the other half of the name tape in her purse.",
+    "description": "A small, fierce woman stops you outside the laundrette. She is pointing at the jumper from the charity shop.\n\n'My husband only lent that to the church jumble sale,' she says. 'Lent.' The jumper has a name label in it, and she has the other half in her purse.",
     "options": [
         {
             "label": "Hand it over there and then",
@@ -36,11 +36,11 @@ EVENT = {
             "label": "Argue that you paid for it",
             "description": "A receipt is a receipt.",
             "critical_success": "She admires your nerve, lets you keep it and invites you to Sunday dinner.",
-            "success": "She concedes, on condition that you wear it respectfully.",
+            "success": "She agrees, as long as you wear it with respect.",
             "mild_success": "You agree to share it: you get weekdays.",
             "mild_failure": "She follows you to your lecture to keep an eye on it.",
-            "failure": "The laundrette attendant takes her side. You never get change there again.",
-            "critical_failure": "She takes the sleeve as a deposit.",
+            "failure": "The woman who runs the laundrette takes her side. You never get change there again.",
+            "critical_failure": "She takes one sleeve to hold until you give the rest back.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},

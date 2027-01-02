@@ -22,7 +22,7 @@ EVENT = {
             "description": "Starter, gig, main course. It's all about timing.",
             "critical_success": "You time it perfectly: soup, the whole gig, back before the mains. {partner} thinks you're attentive, {lover} thinks you're devoted. You are exhausted.",
             "success": "You sprint between the two all night. Nobody notices a thing, apart from your heart rate.",
-            "mild_success": "You make it to both, sort of. You miss the cake and the punchline, but everyone still likes you.",
+            "mild_success": "You make it to both, sort of. You miss the cake and the end of the jokes, but everyone still likes you.",
             "mild_failure": "You turn up at the gig with birthday cake on your shirt. {lover} works it out and ends things.",
             "failure": "You miss most of the gig. {lover} spots you leaving early and ends things in the car park.",
             "critical_failure": "The comedian, {lover}, does ten minutes about a partner who keeps leaving for 'phone calls'. You're in the front row. They end it on stage, to huge applause.",
@@ -73,7 +73,7 @@ EVENT = {
         {
             "label": "Fake a cold and stay home",
             "conduct": "shifty",
-            "description": "Coward's way out. Very comfy.",
+            "description": "The easy way out. Very comfy.",
             "critical_success": "Both of them bring you soup. At different times. Thankfully.",
             "success": "Both of them send get-well texts. You watch telly in a blanket.",
             "mild_success": "Both believe you, more or less. The blanket is lovely.",

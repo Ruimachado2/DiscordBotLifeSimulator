@@ -16,8 +16,8 @@ EVENT = {
         "in_days": [6, 14],
     },
     "conditions": {"flags": ["new_mayor"]},
-    "title": "One Ninety-Nine",
-    "description": "There's a new ice cream cart on the front. The man in the paper hat is **Odell, lately mayor**. He has seen you. He still has a small chain on, made of ring pulls.",
+    "title": "The Ice Cream Cart",
+    "description": "There's a new ice cream cart by the sea. The man in the paper hat is **Odell, who used to be mayor**. He has seen you. He still wears a small chain, made of ring pulls.",
     "options": [
         {
             "label": "Buy one and be nice",

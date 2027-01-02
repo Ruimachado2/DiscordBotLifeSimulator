@@ -9,10 +9,10 @@ EVENT = {
             "label": "Write back at length",
             "description": "Tell them everything.",
             "critical_success": "A reply arrives within the week, wrapped round a pearl.",
-            "success": "You strike up a splendid correspondence with a lighthouse cook.",
+            "success": "You start swapping splendid letters with a lighthouse cook.",
             "mild_success": "You get a postcard that says 'noted'.",
             "mild_failure": "Your bottle comes back unopened.",
-            "failure": "Your bottle comes back with postage due.",
+            "failure": "Your bottle comes back with a bill for the postage.",
             "critical_failure": "Someone replies with your own letter, corrected in red.",
             "effects": {
                 "intelligence": "+S",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Row out to the rock",
             "description": "Deliver it in person.",
-            "critical_success": "There's an old woman on the rock with tea, cake and a tin of sovereigns for anyone who bothered.",
+            "critical_success": "There's an old woman on the rock with tea, cake and a tin of gold coins for anyone who bothered.",
             "success": "You make it there and back, and she's delighted to see you.",
             "mild_success": "You shout your reply from halfway.",
             "mild_failure": "You row in a circle for an hour.",

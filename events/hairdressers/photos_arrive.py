@@ -17,7 +17,7 @@ EVENT = {
             "description": "Courage.",
             "critical_success": "You look magnificent. Your nan orders twelve.",
             "success": "A perfectly decent photo. It goes on the sideboard.",
-            "mild_success": "Passable, if you squint. Your mum frames the one with her thumb over the worst bit.",
+            "mild_success": "Not too bad, if you half close your eyes. Your mum frames the one with her thumb over the worst bit.",
             "mild_failure": "Your dad laughs, stops, then starts again.",
             "failure": "It goes on the fridge, at eye level, for visitors.",
             "critical_failure": "It's been printed poster size by mistake.",
@@ -34,7 +34,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The clipper damage is somehow out of shot. It goes on the sideboard.",
+                    "success": "The clipper damage somehow isn't in the picture. It goes on the sideboard.",
                     "failure": "The damage is in perfect focus. It goes on the fridge, at eye level, for visitors.",
                 },
                 {
@@ -70,7 +70,7 @@ EVENT = {
                             {"event": "hair_school_photo_cut", "option": "do_theirs_instead"}
                         ]
                     },
-                    "success": "You look lovely. Your mate, behind you in the group shot, looks like your handiwork.",
+                    "success": "You look lovely. Your mate, behind you in the group photo, looks like you cut their hair.",
                     "failure": "Everyone looks past your face to your mate's head and asks who did that.",
                 },
             ],
@@ -79,7 +79,7 @@ EVENT = {
             "label": "Intercept it",
             "description": "Get to the post first.",
             "critical_success": "You swap in a photo from when you were five and nobody notices for years.",
-            "success": "You spirit it away to the back of a drawer.",
+            "success": "You sneak it away to the back of a drawer.",
             "mild_success": "You hide it, but they've already seen the order form.",
             "mild_failure": "You're caught with the envelope up your jumper.",
             "failure": "You hide it in the bread bin. Breakfast is eventful.",

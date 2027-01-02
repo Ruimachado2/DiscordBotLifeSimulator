@@ -64,9 +64,7 @@ EVENT = {
                 "when they discover the sandwiches are all egg."
             ),
             "mild_failure": (
-                "Your cousin spots you at the buffet and screams. People are "
-                "polite after that, but nobody will pass you the vol-au-"
-                "vents."
+                "Your cousin spots you at the buffet and screams. People are polite after that, but nobody will pass you the little pastries."
             ),
             "failure": (
                 "Your aunt faints, your uncle calls an exorcist, and a man "
@@ -143,9 +141,7 @@ EVENT = {
             "label": "Enjoy being dead",
             "description": "No bills. No taxes. No emails.",
             "critical_success": (
-                "Being dead suits you. Your paintings sell brilliantly as "
-                "'late works' and the gallery doubles the prices. Anyone who "
-                "was after you gives up: you can't chase the dead."
+                "Being dead suits you. Your paintings sell brilliantly as the work of a dead artist, and the gallery doubles the prices. Anyone who was after you gives up: you can't chase the dead."
             ),
             "success": (
                 "Being dead is great. Nobody chases you for anything. You "
@@ -162,9 +158,7 @@ EVENT = {
                 "cancel. Some contracts outlive everyone."
             ),
             "failure": (
-                "You discover the dead still get junk mail, and on top of "
-                "that you're now charged a 'posthumous admin fee'. The "
-                "afterlife has paperwork too."
+                "You discover the dead still get junk mail, and now you have to pay an 'after-death office fee'. The afterlife has paperwork too."
             ),
             "critical_failure": (
                 "The council sends a hearse to collect you every Tuesday. You "

@@ -6,17 +6,13 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Student Discount Hunt",
     "description": (
-        "You have discovered that you can get ten per cent off almost anywhere "
-        "if you show your student card. You have been carrying it in your hand "
-        "for three days.\n\n"
-        "You asked for a discount at a funeral directors yesterday. It did not "
-        "go well."
+        "You have found out that you can get ten per cent off in lots of places if you show your student card. You have been carrying it in your hand for three days.\n\nYou asked for money off at a funeral home yesterday. It did not go well."
     ),
     "options": [
         {
             "label": "Ask for a discount everywhere",
             "description": "Ten per cent is ten per cent.",
-            "critical_success": "A baker gives you half off and a free bun. A cinema lets you in free. You come home with a full bag and a very smug face.",
+            "critical_success": "A baker gives you half off and a free bun. A cinema lets you in free. You come home with a full bag and a very pleased face.",
             "success": "Several shops oblige. By the end of the day you've saved a respectable amount.",
             "mild_success": "A couple of places say yes, and one says 'Sorry love, we are a bank.'",
             "mild_failure": "Most of the discounts are on things you do not need.",
@@ -27,8 +23,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["declared_dead"]},
-                    "success": "You try the funeral directors again, as a returning customer. They give you ten per cent off, for next time.",
-                    "failure": "The funeral directors check your records and ask what you're doing walking about. No discount.",
+                    "success": "You try the funeral home again, as someone who has been before. They give you ten per cent off, for next time.",
+                    "failure": "The funeral home checks their records and asks why you're walking about. No discount.",
                 },
             ],
         },
@@ -61,11 +57,11 @@ EVENT = {
             "conduct": "kind",
             "key": "share_the_trick_with_your_flatmates",
             "description": "Together, we save.",
-            "critical_success": "Your friends start a discount club and a shared kitty. Everyone eats well for a month.",
+            "critical_success": "Your friends start a discount club and put money together. Everyone eats well for a month.",
             "success": "Your friends are delighted. A few pizza nights are now much cheaper.",
             "mild_success": "Two friends try it and one is told off for asking in a church.",
             "mild_failure": "Your friends take it too far and ask a barber for a student discount on a single hair.",
-            "failure": "One friend uses your card as theirs and runs up a hefty tab of 'discounted' items.",
+            "failure": "One friend pretends your card is theirs and spends a lot of money in your name.",
             "critical_failure": "A friend is barred from the local chippy for arguing about ten per cent of a single chip.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "money": "+XS"},

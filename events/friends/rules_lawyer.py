@@ -9,7 +9,7 @@
 EVENT = {
     "id": "friend_rules_lawyer",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "The Rules Lawyer",
+    "title": "The Rules Expert",
     "description": (
         "Game night. One of your friends has read the rulebook. All of it. "
         "Including the appendix. They have stopped the game three times to "
@@ -22,7 +22,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["degree"]},
-                    "success": "Three years of footnotes were good for something. You cite page forty-one back at them. A nod of respect.",
+                    "success": "All those years of studying tiny notes were good for something. You quote page forty-one back at them. They nod with respect.",
                     "failure": "You begin 'at university we were taught'. You lose the argument, the game and the sheep.",
                 },
                 {
@@ -35,14 +35,14 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You have beaten a warden's laminate. A board game is nothing. They give you a nod of respect.",
+                    "success": "You have beaten a warden's printed rules. A board game is nothing. They give you a nod of respect.",
                     "failure": "You bring up your triumph at the rules review. They ask to see the minutes, and you lose the sheep.",
                 },
             ],
             "description": "Two can read a rulebook.",
-            "critical_success": "You find a footnote that overrules them. They shake your hand, and the group applauds the best debate ever held over a cardboard sheep.",
+            "critical_success": "You find a tiny note that proves them wrong. They shake your hand, and the group claps for the best argument ever held over a cardboard sheep.",
             "success": "You win the point with a clever reading. They give you a nod of respect and the game moves on.",
-            "mild_success": "You draw the argument. It is declared 'ambiguous' and the group settles it with a coin.",
+            "mild_success": "Nobody wins the argument. The rule is called 'unclear' and the group settles it with a coin.",
             "mild_failure": "You argue well but you have the wrong edition of the rules. A pause follows.",
             "failure": "You lose the argument and the game in the same minute. The sheep are not yours any more.",
             "critical_failure": "You quote a rule that doesn't exist. They find the page and read it out loud, slowly, in front of all.",
@@ -52,11 +52,11 @@ EVENT = {
         {
             "label": "Propose house rules",
             "description": "Simplify. Make it fun again.",
-            "critical_success": "Your house rules are so good that everyone insists on using them from now on. The Rules Lawyer writes them up in a binder.",
-            "success": "The group votes for your rules. The Rules Lawyer sighs, then enjoys it despite themselves.",
-            "mild_success": "A few of your rules pass. The rest go to a committee, which is the Rules Lawyer.",
+            "critical_success": "Your house rules are so good that everyone insists on using them from now on. The rules expert writes them up in a folder.",
+            "success": "The group votes for your rules. The rules expert sighs, then enjoys it anyway.",
+            "mild_success": "A few of your rules pass. The rest must be decided by a committee, which is the rules expert.",
             "mild_failure": "Your house rules are adopted but cause a bigger argument than the real ones did.",
-            "failure": "The Rules Lawyer says house rules are a 'slippery slope'. They leave to find the manual.",
+            "failure": "The rules expert says making your own rules leads to trouble. They leave to find the instructions.",
             "critical_failure": "Your rules turn out to give you a huge advantage. The group notices and the game ends in a fight over barley.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
@@ -83,11 +83,11 @@ EVENT = {
         {
             "label": "Suggest a different game",
             "description": "Something with fewer pages.",
-            "critical_success": "You bring out a game of charades. The Rules Lawyer is magnificent at it, and the night is the best in months.",
-            "success": "You pick a card game that has one page of rules. The whole group relaxes, even the lawyer.",
-            "mild_success": "Everyone agrees, but the Rules Lawyer has brought a rulebook for that one too. It is only four pages.",
-            "mild_failure": "The new game turns out to have a complicated variant. The Rules Lawyer is delighted.",
-            "failure": "The game you choose has missing pieces. The lawyer notices at once and makes a list.",
+            "critical_success": "You bring out a game of charades. The rules expert is brilliant at it, and the night is the best in months.",
+            "success": "You pick a card game that has one page of rules. The whole group relaxes, even the rules expert.",
+            "mild_success": "Everyone agrees, but the rules expert has brought a rulebook for that one too. It is only four pages.",
+            "mild_failure": "The new game turns out to have a difficult second way of playing. The rules expert is delighted.",
+            "failure": "The game you choose has missing pieces. The rules expert notices at once and makes a list.",
             "critical_failure": "You picked a game they wrote a long email about. They bring the email. They read it out.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "social": "+XS"},

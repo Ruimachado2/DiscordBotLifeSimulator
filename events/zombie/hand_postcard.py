@@ -61,7 +61,7 @@ EVENT = {
             "conduct": "selfish",
             "description": "Lights off, curtains shut.",
             "critical_success": "It leaves a box of fudge on the step with 'No hard feelings' written very neatly.",
-            "success": "It knocks, waits and scuttles back to the seaside. Peace.",
+            "success": "It knocks, waits and runs back to the seaside. Peace.",
             "mild_success": "It waits till Monday.",
             "mild_failure": "It comes in through the cat flap. It knows the way.",
             "failure": "It finds the spare key, having hidden it itself.",

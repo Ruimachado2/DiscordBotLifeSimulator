@@ -26,8 +26,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"rep": {"vampires": {"min": 3}}},
-                    "success": "He looks hurt. 'I thought we were friends,' he says, and cleans your teeth from a brave middle distance.",
-                    "failure": "Word will get round the crypt that you brought garlic. He does the whole check-up in silence, in a gas mask.",
+                    "success": "He looks hurt. 'I thought we were friends,' he says, and bravely cleans your teeth while standing as far away as he can.",
+                    "failure": "All the other vampires will hear that you brought garlic. He does the whole check-up in silence, in a gas mask.",
                 }
             ],
             "label": "Bring garlic bread",
@@ -46,7 +46,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["was_vampire"], "form": ["human"]},
                     "success": "'You've had the fangs yourself,' he says, peering in. 'I can see where they were.' A lovely, professional, clean.",
-                    "failure": "'And you gave them up,' he sniffs. 'We don't see quitters after midnight.'",
+                    "failure": "'And you gave them up,' he sniffs. 'We don't treat quitters after midnight.'",
                 }
             ],
             "label": "Ask if he's a vampire",
@@ -65,7 +65,7 @@ EVENT = {
         {
             "label": "Just brush more",
             "description": "Cancel the appointment. Buy a better toothbrush.",
-            "critical_success": "You brush so well that your next check-up, years later, is with an ordinary daytime dentist who weeps at your molars.",
+            "critical_success": "You brush so well that your next check-up, years later, is with an ordinary daytime dentist who cries with joy at your back teeth.",
             "success": "Your teeth are fine. You're fine. Everyone's fine.",
             "mild_success": "You brush harder and your gums get a bit sore. Still, no vampire.",
             "mild_failure": "You brush a lot but forget to floss. Small win, small loss.",
@@ -81,7 +81,7 @@ EVENT = {
             "critical_success": "He bows low. No blood test, no charge and a lifetime of polishing, by appointment after dusk.",
             "success": "'Any friend of the family,' he says, and does a perfect, bite-free check-up.",
             "mild_success": "He's polite, but keeps eyeing your neck out of habit.",
-            "mild_failure": "He asks which family. You guess. Nearly.",
+            "mild_failure": "He asks which family. You guess, and you're nearly right.",
             "failure": "You name a vampire he owes money to.",
             "critical_failure": "He rings them. They've never heard of you. You leave by the window.",
             "conditions": {
@@ -104,7 +104,7 @@ EVENT = {
             "description": "From the gentleman in the fog.",
             "critical_success": "He goes even paler. Free dentistry for life, a warm blanket and a lift home.",
             "success": "He reads it, bows and gives you the gentlest check-up of your life. No needles. No necks.",
-            "mild_success": "He honours it, grudgingly, and rushes the polish.",
+            "mild_success": "He accepts it, but not happily, and hurries the polish.",
             "mild_failure": "He says the card is for a different sort of favour.",
             "failure": "He says it expired in 1890.",
             "critical_failure": "The card was for one favour, and he says you've just asked to be drunk from. Politely, he obliges.",
@@ -123,13 +123,13 @@ EVENT = {
         {
             "label": "Say Lady Sallow sent you",
             "key": "member_say_lady_sallow_sent_you",
-            "description": "Household staff get seen to properly.",
+            "description": "People who work in her house get proper treatment.",
             "conditions": {"flags": ["member_vampires"]},
             "critical_success": "He leaps up, gives you the good chair and whitens your teeth for nothing, with a gift bag.",
             "success": "'Why didn't you say?' A gentle, thorough check-up, and both eyes kept firmly off your neck.",
-            "mild_success": "He's very correct, and asks you twice to remember him to her ladyship.",
+            "mild_success": "He's very formal, and asks you twice to remember him to her ladyship.",
             "mild_failure": "He asks you to take her bill back with you. It's from 1928.",
-            "failure": "Lady Sallow once bit him at a dinner. He takes it out on your molars.",
+            "failure": "Lady Sallow once bit him at a dinner. He takes his anger out on your back teeth.",
             "critical_failure": "He insists on sending her a sample of you, with his compliments.",
             "checks": {"social": 1},
             "difficulty": "easy",

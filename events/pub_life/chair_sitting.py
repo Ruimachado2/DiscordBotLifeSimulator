@@ -13,7 +13,7 @@ EVENT = {
         "senior",
     ],
     "title": "Keeping It Warm",
-    "description": "The old regular in the mustard cardigan is off to his sister's for a fortnight. He has looked round the whole pub and, after a long silence, asked you to keep his chair.",
+    "description": "The old regular in the mustard-yellow cardigan is off to his sister's for a fortnight. He has looked round the whole pub and, after a long silence, asked you to look after his chair.",
     "after": [
         {
             "event": "pub_chair_by_the_fire",
@@ -48,7 +48,7 @@ EVENT = {
             "label": "Guard it with your life",
             "description": "Nobody sits.",
             "critical_success": "He returns to find it warm and untouched, and gives you the cardigan off his own back.",
-            "success": "Not one bottom but yours. He nods, which is a medal.",
+            "success": "Nobody but you sits in it. He nods, which from him is like a medal.",
             "mild_success": "One stranger perched on the arm. You'll not mention it.",
             "mild_failure": "You nodded off and woke under a stag party.",
             "failure": "A visitor sat in it while you were at the bar. It's all round the village.",
@@ -70,8 +70,8 @@ EVENT = {
         {
             "label": "Rent it out by the half hour",
             "description": "He need never know.",
-            "critical_success": "A roaring trade, and he's none the wiser. Legend of small business.",
-            "success": "A tidy little earner from tourists.",
+            "critical_success": "You do great business, and he never finds out. You're a small business legend.",
+            "success": "You make nice extra money from tourists.",
             "mild_success": "A few coins, and one awkward question.",
             "mild_failure": "Your only customer spills gravy on the cushion.",
             "failure": "He has a friend who keeps notes.",

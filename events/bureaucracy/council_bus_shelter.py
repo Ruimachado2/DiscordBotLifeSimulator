@@ -10,7 +10,7 @@ EVENT = {
     "id": "council_bus_shelter",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Council Has Moved the Bus Shelter",
-    "description": "Overnight, the council has moved your bus shelter forty yards up the road. The bus stop sign has stayed where it was. It's raining on the difference.",
+    "description": "Overnight, the council has moved your bus shelter forty yards up the road. The bus stop sign has stayed where it was. It's raining on the bit in between.",
     "options": [
         {
             "label": "Wait at the shelter",
@@ -50,11 +50,11 @@ EVENT = {
         {
             "label": "Walk instead",
             "description": "It's only water.",
-            "critical_success": "The rain stops as you set off, and you arrive before the bus, glowing and smug.",
+            "critical_success": "The rain stops as you set off, and you arrive before the bus, glowing and very pleased with yourself.",
             "success": "A brisk, good walk. You overtake the bus twice.",
             "mild_success": "You get there, pink and puffing.",
             "mild_failure": "Halfway there the heavens open properly.",
-            "failure": "You take a shortcut through the town hall car park and are clamped, in a manner of speaking, by a very slow gate.",
+            "failure": "You take a short cut through the town hall car park and get stuck behind a very slow gate.",
             "critical_failure": "Your shoes give up in the middle of the high street and you finish in your socks.",
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-XS"},

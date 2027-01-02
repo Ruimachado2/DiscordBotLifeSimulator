@@ -12,7 +12,7 @@ EVENT = {
         {
             "label": "Fight them off",
             "description": "They're mothballs. How tough can they be?",
-            "critical_success": "You bowl the leader into the others like skittles. The whole gang rolls away down a hill, and the moths cheer you as a hero.",
+            "critical_success": "You roll the leader into the others like a bowling ball. The whole gang rolls away down a hill, and the moths cheer you as a hero.",
             "success": "You kick the leader into a lint drift and the rest scatter. Turns out mothballs are all smell and no punch.",
             "mild_success": "You fend them off, though you'll smell of mothballs for a week. Everyone will think you're very old.",
             "mild_failure": "There are more of them than you thought. You escape, but the fumes leave you dizzy and weepy.",
@@ -26,10 +26,10 @@ EVENT = {
         {
             "label": "Hand over your pocket fluff",
             "description": "In Lintwold, pocket fluff is worth a fortune.",
-            "critical_success": "Your fluff is premium tumble-dryer grade. The bandits are so impressed they give you a share of their loot and a mothball medal.",
+            "critical_success": "Your fluff is the very best tumble-dryer kind. The bandits are so impressed they give you some of what they've stolen and a mothball medal.",
             "success": "The bandits sniff your fluff, nod approvingly and let you go. One even tips his hat. Bandits have manners here.",
             "mild_success": "They take the fluff and a button, but leave you alone. Fair, by bandit standards.",
-            "mild_failure": "Your fluff is low quality. They take it anyway, plus your shoelaces, out of spite.",
+            "mild_failure": "Your fluff is low quality. They take it anyway, plus your shoelaces, just to be nasty.",
             "failure": "The bandits take your fluff, your coins and your dignity. You walk away with your trousers held up by hand.",
             "critical_failure": "They're insulted by your fluff and roll you down a hill. At the bottom, a second gang is waiting.",
             "checks": {"social": 1},
@@ -47,8 +47,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "'We heard about the button,' says the biggest, with real respect. 'A fellow professional!' They tip their hats and let you go.",
-                    "failure": "'You're the button pincher,' they say. They take your fluff, your coins and your dignity, to be fair to the market.",
+                    "success": "'We heard about the button,' says the biggest, with real respect. 'You're a thief like us!' They tip their hats and let you go.",
+                    "failure": "'You're the button thief,' they say. They take your fluff, your coins and your dignity, to pay back the market.",
                 }
             ],
         },

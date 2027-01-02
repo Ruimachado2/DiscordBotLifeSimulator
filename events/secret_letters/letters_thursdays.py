@@ -52,7 +52,7 @@ EVENT = {
     "options": [
         {
             "label": "Go over for supper",
-            "description": "'Seven sharp,' says his half. 'Whenever,' says hers.",
+            "description": "'Seven sharp,' says his part of the note. 'Whenever,' says hers.",
             "text_variants": [
                 {
                     "conditions": {
@@ -68,7 +68,7 @@ EVENT = {
             ],
             "critical_success": "They raise their glasses 'to the author'. {baker} has framed the first letter. She's hung it over the bread bin, trellis and all.",
             "success": "He's brought his binoculars, and they take turns, and tell you who's up to what. You haven't laughed so much for years.",
-            "mild_success": "There's pie. There's a rota for the pie. It's a nice evening.",
+            "mild_success": "There's pie. There's a timetable for the pie. It's a nice evening.",
             "mild_failure": "They bicker about the potatoes all evening and forget that you're there. It's lovely, but you're hungry.",
             "failure": "You knock over the gravy. It goes across the table in eleven places. He measures it.",
             "critical_failure": "You arrive at a quarter past, so as to please them both. You've pleased neither. You've united them again, though.",
@@ -96,7 +96,7 @@ EVENT = {
             "success": "{baker} gives it back wrapped in the last page of the last letter. You weren't meant to see that. You're glad you did.",
             "mild_success": "You get it back with a scone. That seems fair.",
             "mild_failure": "You get it back, and it's run out. You know exactly what it ran out on.",
-            "failure": "He'd logged it as his. There's an appeal process.",
+            "failure": "He's written it down as his. You can complain, but there are a lot of forms.",
             "critical_failure": "They've still got it. They're writing to the council with it, about you.",
             "checks": {
                 "stress": -1,

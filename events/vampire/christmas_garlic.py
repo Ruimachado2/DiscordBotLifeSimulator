@@ -16,7 +16,7 @@ EVENT = {
             "failure": "A dog under the table eats it and breathes on you.",
             "mild_failure": "Some gets on your lip and it swells.",
             "mild_success": "Nobody notices.",
-            "success": "A perfect sleight of hand.",
+            "success": "A perfect magic trick.",
             "critical_success": "You make the whole plateful vanish and are praised for your appetite.",
             "checks": {
                 "intelligence": 1,

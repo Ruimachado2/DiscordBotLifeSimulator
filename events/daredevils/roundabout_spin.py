@@ -5,18 +5,15 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Roundabout Record",
     "description": (
-        "The playground roundabout in the park has been oiled by someone with a grudge against "
-        "gravity. Three people on the bench say they'll give you a fiver if you lie in the middle "
-        "and last a full five minutes while they spin it.\n\n"
-        "A toddler is waiting for a turn and looking at you with open disapproval."
+        "The playground roundabout in the park has been oiled by someone who really hates gravity. Three people on the bench say they'll give you five pounds if you lie in the middle and last a full five minutes while they spin it.\n\nA toddler is waiting for a turn and looking at you with open disapproval."
     ),
     "options": [
         {
             "label": "Lie in the middle and take it",
             "description": "Look at the sky. Think of nothing.",
             "critical_success": "You survive eleven minutes and climb off perfectly steady. The bench people clap and the toddler asks for your autograph.",
-            "success": "Five minutes, not a wobble. You stand up, walk in a straight line and collect your fiver.",
-            "mild_success": "You last five minutes and then walk sideways into a bin. The fiver is still yours.",
+            "success": "Five minutes, not a wobble. You stand up, walk in a straight line and collect your five pounds.",
+            "mild_success": "You last five minutes and then walk sideways into a bin. The five pounds are still yours.",
             "mild_failure": "You give up at four minutes and lie on the grass, clutching it like a lifeboat.",
             "failure": "You are sick behind the swings and the toddler gets the next turn.",
             "critical_failure": "You are sick, then fall off, then the roundabout comes back round and bumps you. The toddler films it.",
@@ -26,7 +23,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "freak_revolving_door"}]},
-                    "success": "After the bank's revolving door, five minutes on a roundabout is a lie-down. You collect your fiver.",
+                    "success": "After the bank's revolving door, five minutes on a roundabout is easy. You collect your five pounds.",
                     "failure": "It's the bank door all over again. You are sick behind the swings and the toddler gets the next turn.",
                 },
             ],
@@ -36,9 +33,9 @@ EVENT = {
             "label": "Spin it yourself instead",
             "description": "Be the engine, not the passenger.",
             "critical_success": "You run so fast the roundabout hums. The whole bench joins in and you end up the park's unofficial starter.",
-            "success": "A good, steady push. People cheer and the dog walkers admire your calves.",
-            "mild_success": "You get it going nicely, then run out of puff. Still, it keeps turning without you.",
-            "mild_failure": "You trip on the first lap and the roundabout carries on, mocking you.",
+            "success": "A good, steady push. People cheer and the dog walkers admire your strong legs.",
+            "mild_success": "You get it going nicely, then run out of breath. Still, it keeps turning without you.",
+            "mild_failure": "You trip on the first lap and the roundabout carries on, laughing at you.",
             "failure": "You let go at the wrong moment and it clips your shin on the way past.",
             "critical_failure": "The roundabout hits your knee, then your other knee, then the bench. A pensioner offers you a plaster.",
             "checks": {"fitness": 1},
@@ -50,7 +47,7 @@ EVENT = {
             "description": "A sensible option, sort of.",
             "critical_success": "You swing so high you get a view of the whole town, and spot your keys on a roof you had been missing for a week.",
             "success": "A lovely swing. The wind in your hair, the stress falling off you.",
-            "mild_success": "It's peaceful until you realise the seat is a bit small. You carry on regardless.",
+            "mild_success": "It's peaceful until you realise the seat is a bit small. You carry on anyway.",
             "mild_failure": "The chain pinches your fingers. You sit there sulking at a swing.",
             "failure": "A child asks if you want to get off. You do not, but you do.",
             "critical_failure": "The swing makes a noise like a goose and every parent turns round. You leave quietly.",

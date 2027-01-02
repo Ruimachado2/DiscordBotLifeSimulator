@@ -11,21 +11,19 @@ EVENT = {
     "conditions": {"flags": ["student"]},
     "title": "The Reply-All",
     "description": (
-        "You have just written a long, honest email about Dr Pemberton's "
-        "lectures to your coursemate. It includes the phrase 'a sedative "
-        "with a lanyard'. You pressed Reply All.\n\n"
-        "The email has gone to four hundred students. And Dr Pemberton."
+        "You have just written a long, honest email about Dr Pemberton's lectures to a friend on your course. It calls him 'a sedative with a lanyard' (so dull he sends people to sleep). You pressed Reply All.\n\nThe email has gone to four hundred students. And Dr Pemberton."
     ),
     "options": [
         {
-            "label": "Send a recall",
+            "label": "Try to unsend it",
+            "key": "send_a_recall",
             "description": "There's a button for this.",
-            "critical_success": "The recall works on every account except Dr Pemberton's. He replies, 'A sedative with a lanyard? Fair.'",
-            "success": "The recall catches most of them, and only the keen ones saw it.",
-            "mild_success": "The recall removes it from half the inboxes. The other half already laughed.",
-            "mild_failure": "The recall email is read by everyone. It says 'Message recalled', in bold.",
-            "failure": "The recall fails, and you now get four hundred replies saying 'recall failed'.",
-            "critical_failure": "The recall goes to the wrong list. Now the whole university has seen it.",
+            "critical_success": "It unsends from every account except Dr Pemberton's. He replies, 'A sedative with a lanyard? Fair.'",
+            "success": "You unsend most of them, and only the keen students saw it.",
+            "mild_success": "Half of them are unsent. The other half already laughed.",
+            "mild_failure": "Everyone reads the next email. It says 'Message recalled', in bold.",
+            "failure": "It doesn't unsend, and you now get four hundred replies saying 'recall failed'.",
+            "critical_failure": "The unsend message goes to the wrong list. Now the whole university knows.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "+XS"},
             "critical_failure_effects": {"stress": 35},
@@ -45,12 +43,12 @@ EVENT = {
         },
         {
             "label": "Say it was deliberate",
-            "description": "Own the chaos.",
-            "critical_success": "The campus agrees. You are elected course rep by a landslide and hailed as a hero.",
+            "description": "Make the most of the mess.",
+            "critical_success": "The students agree. You are voted student leader for your course by a huge number and called a hero.",
             "success": "People respect the nerve. A few lecturers privately agree.",
             "mild_success": "People are impressed, but you get a stern meeting.",
             "mild_failure": "Dr Pemberton asks you to explain it. You can't.",
-            "failure": "The department asks for a 'reflective statement' of two thousand words.",
+            "failure": "The department asks you to write two thousand words about what you learned.",
             "critical_failure": "Dr Pemberton makes the whole class read the email aloud. You read it, with feeling.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "stress": "+M"},

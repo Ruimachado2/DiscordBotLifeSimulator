@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Open it with respect",
             "description": "Ask nicely, take one thing",
-            "critical_success": "The drawer offers exactly the right part, on top, gleaming. You thank it and close it gently.",
+            "critical_success": "The drawer offers exactly the right part, on top, shining. You thank it and close it gently.",
             "success": "You find what you need in under a minute. The drawer closes without complaint.",
             "mild_success": "You find something that will do, held on with an elastic band.",
             "mild_failure": "You find nine things that would fit a different house.",
@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Buy a new one",
             "description": "Leave the drawer in peace",
-            "critical_success": "The shopkeeper has one spare in the back and lets you have it for nothing, with a knowing nod about drawers.",
+            "critical_success": "The shopkeeper has one spare in the back and lets you have it for nothing. He nods, as if he knows all about drawers.",
             "success": "You buy the part, fit it and never disturb the drawer's peace.",
             "mild_success": "You buy a near match. It works if you don't breathe on it.",
             "mild_failure": "You buy the wrong size. The receipt goes in the drawer, naturally.",

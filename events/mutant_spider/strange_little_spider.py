@@ -8,10 +8,7 @@ EVENT = {
     "once": True,
     "title": "A Strange Little Spider",
     "description": (
-        "On a tour of a university genetics lab, you notice one of the "
-        "glass tanks has a crack in it. A moment later, something tiny "
-        "and glowing blue drops onto your hand and bites.\n\n"
-        "It stings. A lot. And the spider has vanished."
+        "On a tour of a university science lab, you notice that one of the glass tanks has a crack in it. A moment later, something tiny and glowing blue drops onto your hand and bites.\n\nIt stings. A lot. And the spider has disappeared."
     ),
     "options": [
         {
@@ -21,7 +18,7 @@ EVENT = {
             "success": "The doctors find nothing wrong. Your blood samples, however, keep glowing.",
             "mild_success": "The doctors say you're fine, mostly. They'd just like to keep a jar of your blood, a hair, and to know where you'll be next Tuesday.",
             "mild_failure": "A doctor glances at the bite, says 'huh' and leaves. Nobody comes back. You go home after four hours with a lollipop.",
-            "failure": "You wait six hours in A&E and they send you home with a plaster.",
+            "failure": "You wait six hours in the hospital emergency room and they send you home with a plaster.",
             "critical_failure": "The hospital mixes up your notes and you're nearly operated on for an ingrown toenail. You escape in a gown, still bitten, still faintly glowing.",
             "checks": {"money": 1},
             "effects": {"health": "+M", "stress": "-XS", "money": "-XS"},
@@ -44,7 +41,7 @@ EVENT = {
             "critical_success": "You catch the spider in a teacup in one smooth move. The lab names a research project after you and lets you wear the white coat.",
             "success": "You trap it in a cup and the lab staff are very interested in your story.",
             "mild_success": "You trap the spider, but it spins a web across the cup that clearly spells 'NO'. The lab staff are fascinated. You are mildly unnerved.",
-            "mild_failure": "You chase the spider round the lab for an hour and catch a very surprised intern instead. The spider watches from the ceiling.",
+            "mild_failure": "You chase the spider round the lab for an hour and catch a very surprised young trainee instead. The spider watches from the ceiling.",
             "failure": "It bites you again. Twice.",
             "critical_failure": "You knock over a whole shelf of tanks trying to catch it. Forty more glowing spiders are now loose, and they all seem to know your name.",
             "checks": {"intelligence": 1},

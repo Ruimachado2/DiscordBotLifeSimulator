@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Apology Trifle",
-    "description": "After that business in the chemist's queue, Dame Dolly Bunting is on your doorstep in full costume, holding **an apology the size of a washing-up bowl**.",
+    "description": "After what happened in the chemist's queue, Dame Dolly Bunting is on your doorstep in full stage costume. She is holding **a sorry trifle the size of a washing-up bowl**.",
     "options": [
         {
             "label": "Ask her in",
@@ -32,7 +32,7 @@ EVENT = {
             "success": "A splendid afternoon of trifle and gossip.",
             "mild_success": "Lovely, though she's very loud for indoors.",
             "mild_failure": "She stays for three meals.",
-            "failure": "Her hat takes out your lampshade.",
+            "failure": "Her hat knocks over your lampshade.",
             "critical_failure": "She rehearses the custard scene in your front room. The sofa will never recover.",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+S"},
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Ask for a part instead",
             "description": "Back half of the cow",
-            "critical_success": "Your back legs steal the show. There's a fee and a standing ovation.",
+            "critical_success": "Your back legs are the best part of the show. There's a fee and the crowd stands to clap.",
             "success": "A fine cow. The audience loves you.",
             "mild_success": "The cow goes mostly in one direction.",
             "mild_failure": "You can't see and you sit on a child's coat.",
@@ -55,11 +55,11 @@ EVENT = {
         {
             "label": "Accept it on the step",
             "description": "Kindly but briefly",
-            "critical_success": "She curtseys, moved by your restraint, and leaves the trifle, the bowl and a voucher.",
+            "critical_success": "She curtsies, touched that you are so calm about it, and leaves the trifle, the bowl and a voucher.",
             "success": "You swap thank-yous. The trifle is excellent.",
             "mild_success": "She performs the apology anyway, to the street.",
             "mild_failure": "The bowl slips and you wear the top layer.",
-            "failure": "She takes it as a snub and booms about it.",
+            "failure": "She feels you don't want her and complains very loudly.",
             "critical_failure": "She insists on an encore and wakes the whole road.",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},

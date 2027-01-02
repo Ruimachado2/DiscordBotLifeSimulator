@@ -65,7 +65,7 @@ EVENT = {
             "critical_success": "The tall figure writes back in person: 'THE BOY SHOWS PROMISE. TAKE YOUR TIME.' You feel wonderful for days.",
             "success": "He got a pass on his work experience. He's framed your letter.",
             "mild_success": "He sends a drawing of a scythe. It isn't very good, but it's kind.",
-            "mild_failure": "You get a form letter thanking you for dying with them.",
+            "mild_failure": "You get a printed letter, the same one everybody gets, thanking you for dying with them.",
             "failure": "It comes back marked 'NOT KNOWN AT THIS PLANE'.",
             "critical_failure": "Your letter gets him moved to the filing department.",
             "checks": {"social": 1},

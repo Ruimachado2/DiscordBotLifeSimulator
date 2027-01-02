@@ -14,11 +14,11 @@ EVENT = {
         {
             "label": "Follow every step",
             "description": "Gloves, timer, patch test.",
-            "critical_success": "You emerge glowing like a conker. Someone stops you in the street to ask your secret.",
+            "critical_success": "Your hair comes out shining like a chestnut. Someone stops you in the street to ask your secret.",
             "success": "A warm, even chestnut. The smiling woman on the box would be proud.",
             "mild_success": "Lovely colour, apart from one patch at the back you'll never see.",
             "mild_failure": "It comes out more 'damp cardboard' than chestnut.",
-            "failure": "The timer was the oven timer and it never went. You're a deep aubergine.",
+            "failure": "The timer was the oven timer and it never went. Your hair is a deep purple.",
             "critical_failure": "You're a bright traffic-cone orange, and so are the towels and the bath.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Put it back in the cupboard",
             "description": "Your own colour is fine.",
-            "critical_success": "Your natural colour catches the sun and gets a sincere compliment. You float all day.",
+            "critical_success": "Your natural colour catches the sun and someone really means it when they say it's nice. You're happy all day.",
             "success": "You feel sensible and unstained.",
             "mild_success": "You feel sensible, if slightly beige.",
             "mild_failure": "You spend the evening looking at the box and wondering.",
@@ -88,7 +88,7 @@ EVENT = {
             "critical_success": "The barber talks you through it for nothing and you emerge glowing.",
             "success": "Clear orders down the telephone. A warm, even chestnut.",
             "mild_success": "He says 'ten more minutes', then has to go. It's close enough.",
-            "mild_failure": "He gets the shade muddled with another customer's.",
+            "mild_failure": "He mixes up your colour with another customer's.",
             "failure": "He puts you on hold, and the hold music is long. So is the dye.",
             "critical_failure": "You drop the telephone in the bowl.",
             "conditions": {

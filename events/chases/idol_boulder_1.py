@@ -9,12 +9,9 @@
 
 EVENT = {
     "id": "chase_idol_boulder_1",
-    "title": "The Boulder Is Still Coming",
+    "title": "The Giant Rock Is Still Coming",
     "description": (
-        "CHASE. You've been running since yesterday. The boulder has followed you out of "
-        "the museum, down the high street, through the park and twice round the "
-        "roundabout. It does not get tired. It does not stop for traffic lights.\n\n"
-        "It's gaining."
+        "CHASE. You've been running since yesterday. A giant round rock has followed you out of the museum, down the high street, through the park and twice round the roundabout. It does not get tired. It does not stop for traffic lights.\n\nIt's getting closer."
     ),
     "followup_only": True,
     "no_tokens": True,
@@ -24,17 +21,17 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_a_chase"]},
-                    "success": "You've done a chase before: elbows in, don't look back. The boulder rolls off into a field and stops, defeated.",
+                    "success": "You've been chased before: elbows in, don't look back. The rock rolls off into a field and stops, beaten.",
                     "failure": "Your experience tells you to turn left. Your experience is wrong. You climb a fence with the boulder grinding at your heels.",
                 }
             ],
-            "description": "Faster. Uphill, if possible. Boulders hate uphill.",
+            "description": "Faster. Uphill, if possible. Giant rocks hate going uphill.",
             "critical_success": "You sprint up the steepest hill in town. The boulder slows, stops, and rolls gently back down into the duck pond. You're free!",
-            "success": "You outrun it at last. It rolls off into a field and stops, defeated. You collapse, gasping, alive.",
-            "mild_success": "You dodge down an alley too narrow for it. It wedges in, stuck. You get away, wheezing.",
-            "mild_failure": "You trip on a kerb. It's right behind you. You get up and keep running, limping. This isn't over.",
+            "success": "You outrun it at last. It rolls off into a field and stops, beaten. You fall down, out of breath but alive.",
+            "mild_success": "You run down a lane too narrow for it. It gets stuck. You get away, breathing hard.",
+            "mild_failure": "You trip on the edge of the pavement. It's right behind you. You get up and keep running, limping. This isn't over.",
             "failure": "You run straight into a dead end and have to climb a fence with the boulder grinding at your heels. It's still coming.",
-            "critical_failure": "You run into a lamp post. The boulder does not stop to ask if you're all right, and leaves you as flat as a leaflet.",
+            "critical_failure": "You run into a lamp post. The rock does not stop to ask if you're all right, and it squashes you completely flat.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-M", "stress": 20},
@@ -45,7 +42,7 @@ EVENT = {
             "label": "Hide in a phone box",
             "description": "It's round. You're clever. Wait for it to roll past.",
             "critical_success": "The boulder rolls straight past the phone box, round the corner and into the river. Splash. Gone. You ring your mum to tell her.",
-            "success": "It rolls past without seeing you. Boulders have terrible eyesight. You wait an hour and go home.",
+            "success": "It rolls past without seeing you. Giant rocks have terrible eyesight. You wait an hour and go home.",
             "mild_success": "It stops outside the phone box, thinks, and rolls on. You've lost it.",
             "mild_failure": "It parks outside the phone box and waits. You climb out of the top as it nods off.",
             "failure": "It knocks the phone box over with you inside. You crawl out and run. It follows.",
@@ -60,11 +57,11 @@ EVENT = {
             "key": "give_the_idol_back",
             "description": "Run to the museum, leave it all as you found it, and pay for the damage.",
             "critical_success": "You put everything back as it was and the boulder rolls quietly into its wall. The museum is so relieved they only charge you a little.",
-            "success": "You get the idol sitting just so on its stand, the boulder stops dead, and the museum sends you a bill. The chase is over.",
-            "mild_success": "The stand clicks back up. The boulder goes back in. The bill for the high street is enormous, but it's over.",
+            "success": "You put the idol (the little statue) neatly back on its stand, the rock stops at once, and the museum sends you a bill. The chase is over.",
+            "mild_success": "The stand clicks back up. The rock goes back in the wall. The bill for the damage to the high street is enormous, but it's over.",
             "mild_failure": "The boulder stops, but only after flattening your bike. You pay for that too. It's over, at least.",
             "failure": "The boulder stops, and so does your bank account. It's over.",
-            "critical_failure": "You leave the idol on its stand upside down. The boulder rolls one last lap of honour over your foot. Then it's over.",
+            "critical_failure": "You put the idol back upside down. The rock does one last proud roll over your foot. Then it's over.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "stress": "-M"},
             "failure_effects": {"health": -15},
@@ -99,7 +96,7 @@ EVENT = {
         },
         {
             "label": "Drop to all fours and run",
-            "description": "The wolf is very good at this.",
+            "description": "The wolf in you is very good at this.",
             "critical_failure": "You stop to chase a cat and the boulder catches you.",
             "failure": "You catch a smell of sausages and lose your head.",
             "mild_failure": "You run in a big circle out of habit.",

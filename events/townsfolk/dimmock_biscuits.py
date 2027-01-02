@@ -12,7 +12,7 @@ EVENT = {
     "once": True,
     "weight": 12,
     "title": "A Friendly Visit",
-    "description": "**Inspector Dimmock** is on your step with a tin of biscuits and no case at all. 'I just like to keep in,' says Dimmock, and looks past you at the kettle.",
+    "description": "**Inspector Dimmock** is on your step with a tin of biscuits and no case at all. 'I just like to stay in touch,' says Dimmock, and looks past you at the kettle.",
     "options": [
         {
             "label": "Put the kettle on",

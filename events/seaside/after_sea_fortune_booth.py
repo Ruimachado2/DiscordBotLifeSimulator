@@ -19,7 +19,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Out of Order",
-    "description": "You fed the clockwork clairvoyant a coin and **got nothing you could use**. Tonight, walking home by the pier, you hear her whirring.",
+    "description": "You fed the clockwork fortune teller a coin and **got nothing you could use**. Tonight, walking home by the pier, you hear her whirring.",
     "options": [
         {
             "label": "Go back and hear her out",
@@ -59,7 +59,7 @@ EVENT = {
             "mild_success": "You only look back once.",
             "mild_failure": "The whirring seems to follow you.",
             "failure": "You walk into a bollard while not looking.",
-            "critical_failure": "A gull takes your chips as a clear sign.",
+            "critical_failure": "A gull takes your chips. That seems to be your answer.",
             "effects": {"happiness": "+S", "fitness": "+XS"},
             "failure_effects": {"happiness": "-S"},
         },

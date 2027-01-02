@@ -22,7 +22,7 @@ EVENT = {
             "failure": "It takes the whole thing personally.",
             "mild_failure": "It stops listening at 'mothball'.",
             "mild_success": "It accepts that somewhere else exists.",
-            "success": "It grudgingly blesses one button.",
+            "success": "It blesses one button, though it doesn't really want to.",
             "critical_success": "It's so taken with the place that it claims it. The cult will hear you helped.",
             "checks": {
                 "intelligence": 1,
@@ -50,9 +50,9 @@ EVENT = {
             "critical_failure": "It follows you, humming, for a week of no time at all.",
             "failure": "It knows you can see it.",
             "mild_failure": "You admire the sleeve for too long.",
-            "mild_success": "It withdraws, huffily.",
+            "mild_success": "It pulls its head back, in a huff.",
             "success": "It decides it was never here either.",
-            "critical_success": "A perfect snub. Even the llama is impressed.",
+            "critical_success": "You ignore it perfectly. Even the llama is impressed.",
             "checks": {
                 "social": 1,
             },

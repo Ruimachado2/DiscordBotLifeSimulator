@@ -4,7 +4,7 @@ EVENT = {
     "id": "finals_week",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
-    "title": "Finals Week",
+    "title": "Final Exams",
     "description": (
         "Three exams in two days. You've been to about half the "
         "lectures, the library is packed, and the coffee machine is "
@@ -13,10 +13,11 @@ EVENT = {
     ),
     "options": [
         {
-            "label": "Pull all-nighters",
+            "label": "Study all night",
+            "key": "pull_all_nighters",
             "description": "Sleep is for after the exams.",
-            "critical_success": "You ace all three, spot a mistake in one of the papers and get a thank-you letter from the department.",
-            "success": "Fuelled by energy drinks, you somehow ace all three.",
+            "critical_success": "You get top marks in all three, spot a mistake in one of the exam papers and get a thank-you letter from the department.",
+            "success": "Full of energy drinks, you somehow get top marks in all three.",
             "mild_success": "You pass all three, but you wrote your name as 'Energy Drink' on the last one and have to explain.",
             "mild_failure": "You stay awake for two exams, then nod off in the third and wake up drooling on question four.",
             "failure": "You fall asleep in the middle of your second exam.",
@@ -33,8 +34,8 @@ EVENT = {
             "success": "Your schedule works perfectly. You walk into each exam calm and ready.",
             "mild_success": "The schedule works for two exams. For the third you're living in the 'emergency revision' column.",
             "mild_failure": "The schedule falls apart on day one when you realise you've booked two exams at the same time.",
-            "failure": "You spend so long colour-coding the schedule that there's no time left to study.",
-            "critical_failure": "You spend the whole week laminating the schedule and colour-coding the lamination. You revise for none of it.",
+            "failure": "You spend so long colouring the plan that there's no time left to study.",
+            "critical_failure": "You spend the whole week putting your plan in plastic and colouring the plastic. You study nothing.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "academics": "+M", "stress": "+XS"},
             "failure_effects": {"academics": "-M", "stress": "+S"},
@@ -63,10 +64,10 @@ EVENT = {
         },
         {
             "label": "Drop the hardest class",
-            "description": "Cut your losses.",
+            "description": "Give up on it before it gets worse.",
             "critical_success": "With the hardest class gone, you top the other two and finally sleep. Best decision you've made all term.",
             "success": "With one exam gone, you do well in the other two.",
-            "mild_success": "You do fine in the other two, but the dropped class turns out to be compulsory. That's next year's problem.",
+            "mild_success": "You do fine in the other two, but it turns out you must pass the class you left. That's next year's problem.",
             "mild_failure": "You lose the fees, and the other two exams are harder than expected. You scrape through one of them.",
             "failure": "You lose your fees for the class and still struggle with the rest.",
             "critical_failure": "You drop the wrong class by mistake. The hardest one is still on, and you've lost the fees for your easiest.",
@@ -93,8 +94,8 @@ EVENT = {
                 ],
             },
             "critical_success": "He hands over a century of papers and then, warmly, the answers to this year's. You're a legend. He is delighted to have company.",
-            "success": "He riffles through a chilly drawer. The questions haven't changed much since Victoria, and you sail through.",
-            "mild_success": "Some of the papers are about steam. The rest help.",
+            "success": "He looks through a cold drawer. The questions haven't changed much in over a hundred years, and you pass easily.",
+            "mild_success": "Some of the papers are about steam engines. The others help.",
             "mild_failure": "He talks about 1891 until dawn.",
             "failure": "You revise from the 1874 paper. Science has moved on.",
             "critical_failure": "The papers turn to mist in the exam hall, along with your notes.",

@@ -4,23 +4,20 @@ EVENT = {
     "id": "shop_big_purchase",
     # A shop shelf: never the day's event, its options are sold by /shop.
     "shop": True,
-    "title": "Burning a Hole",
+    "title": "Money to Spend",
     "description": (
-        "There is money in your account and it has started making noises. "
-        "Every advert seems to be speaking to you personally.\n\n"
-        "Big purchases are calling your name. Your bank balance is "
-        "hiding behind the sofa."
+        "There is money in your account and you really want to spend it. Every advert seems to be talking to you.\n\nBig, expensive things look very tempting. Your bank balance is hiding behind the sofa."
     ),
     "options": [
         {
             "label": "Buy a second-hand car",
             "description": "One careful owner. Allegedly.",
-            "critical_success": "You haggle so well the dealer throws in a full tank, new tyres and a tearful handshake. The car purrs. You now own a bargain on wheels.",
+            "critical_success": "You argue the price down so well that the dealer throws in a full tank, new tyres and a tearful handshake. The car purrs. You now own a bargain on wheels.",
             "success": "The car is clean, reliable and only smells faintly of someone else's crisps. It's yours, and it starts every time.",
             "mild_success": "The car runs beautifully, but the radio is stuck on a station that only plays brass bands. It's yours now, tubas and all.",
             "mild_failure": "The car is yours, but the passenger door only opens from the outside. Your friends now enter through the boot.",
-            "failure": "You drive your new car home and discover it's a lovely shade of beige you didn't choose. It also only reverses with enthusiasm. Still, it's yours.",
-            "critical_failure": "The car's previous owner was a clown. The horn honks a tune, the boot is full of tiny bicycles and the receipt is non-refundable. It's all yours.",
+            "failure": "You drive your new car home and discover it's a lovely shade of beige you didn't choose. It also goes backwards much too fast. Still, it's yours.",
+            "critical_failure": "The car's last owner was a clown. The horn honks a tune, the boot is full of tiny bicycles and you cannot return it. It's all yours.",
             "conditions": {"flags": ["-item_car"], "experiences": ["driving"]},
             "checks": {"money": 1},
             "effects": {"money": "-XL", "happiness": "+M"},
@@ -34,7 +31,7 @@ EVENT = {
                             {"event": "behind_the_wheel", "option": "teach_yourself_in_a_car_park"}
                         ]
                     },
-                    "success": "The car is clean, reliable and smells faintly of crisps. You take it round a supermarket car park first, for old times.",
+                    "success": "The car is clean, reliable and smells faintly of crisps. You drive it round a supermarket car park first, to remember the old days.",
                     "mild_success": "It's yours. The salesman asks who taught you to park like that. You say 'me'.",
                 }
             ],
@@ -53,7 +50,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "It fills perfectly, piped from a boiler that serenades it. You sit in the rain being sung at, feeling smug.",
+                    "success": "It fills perfectly, with water from a boiler that sings to it. You sit in the rain being sung at, feeling smug.",
                 },
             ],
             "critical_success": "You catch the end-of-season sale and the installer stays to fit mood lighting for free. Your garden hot tub is a small, steaming paradise.",

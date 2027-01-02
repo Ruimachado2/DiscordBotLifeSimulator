@@ -4,12 +4,12 @@ EVENT = {
     "id": "money_madness_generous_cashpoint",
     "stages": ["young_adult", "adult"],
     "title": "The Generous Cashpoint",
-    "description": "The cashpoint outside the newsagent is giving out twice what people ask for. The queue is long, silent and very pleased with itself.",
+    "description": "The cash machine outside the newsagent is giving people twice the money they ask for. The queue is long, silent and very happy.",
     "options": [
         {
             "label": "Join the queue",
             "description": "Just this once.",
-            "critical_success": "The bank says it was a promotion all along and you keep every penny with its blessing.",
+            "critical_success": "The bank says it was a special offer all along, and you may keep every penny.",
             "success": "You get your double and nobody ever asks.",
             "mild_success": "The machine runs low and you get a little extra.",
             "mild_failure": "It runs out just as you reach the front and eats your card.",
@@ -41,7 +41,7 @@ EVENT = {
             "label": "Sell places in the queue",
             "description": "The real money is here.",
             "critical_success": "You make more than the cashpoint ever gave anyone and retire from queues a legend.",
-            "success": "You do a brisk trade until teatime.",
+            "success": "You earn a lot of money very quickly until teatime.",
             "mild_success": "You sell one place to a kind old man.",
             "mild_failure": "Nobody will pay for what they can stand in for free.",
             "failure": "Your customers reach an empty machine and want refunds.",
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Buy a newspaper instead",
             "description": "Stay well out of it.",
-            "critical_success": "You win the rollover crossword prize in that very newspaper, which is a great deal of money.",
+            "critical_success": "You win the big crossword prize in that very newspaper, which is a great deal of money.",
             "success": "You read on a bench and feel very wise.",
             "mild_success": "You read the gardening page.",
             "mild_failure": "Your change is a foreign coin.",

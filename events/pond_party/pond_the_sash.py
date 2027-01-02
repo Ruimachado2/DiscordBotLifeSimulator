@@ -8,7 +8,7 @@
 EVENT = {
     "id": "pond_the_sash",
     "title": "The Sash",
-    "description": "The clerk is back, with a sash made of pondweed and an expression of great seriousness.\n\nThe new First Frog wishes the Pond to have an Ambassador among the dry people. There'd be receptions, a certain amount of expense in the matter of flies, and you'd have to croak properly. The king has woken up to watch.",
+    "description": "The clerk is back, with a sash made of pondweed and a very serious face.\n\nThe new First Frog wants the Pond to have an Ambassador among the dry people. There would be parties, some money to spend on flies, and you'd have to croak properly. The king has woken up to watch.",
     "faction": "frogs",
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
@@ -54,7 +54,7 @@ EVENT = {
         },
         {
             "label": "Ask what the job involves",
-            "description": "Read the lily pad before you sign it.",
+            "description": "Read all the rules before you say yes.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
@@ -75,7 +75,7 @@ EVENT = {
             "success": "The answers are mostly receptions. You can manage receptions. You're Ambassador to the Pond.",
             "mild_success": "You can't follow the answers, but you nod at the right place, and you're Ambassador to the Pond.",
             "mild_failure": "You ask so many questions that they give the sash to a toad with fewer.",
-            "failure": "You query the flies. Nobody has ever queried the flies. The offer is withdrawn.",
+            "failure": "You ask about the flies. Nobody has ever asked about the flies. The offer is taken back.",
             "critical_failure": "You ask if it's a real job. There is a very long silence, and then there is no job.",
         },
         {
@@ -103,8 +103,8 @@ EVENT = {
             "success": "Nobody can argue. You're Ambassador to the Pond.",
             "mild_success": "A short grumble, then the sash. You're Ambassador to the Pond.",
             "mild_failure": "The First Frog doesn't care to be reminded. The sash is put away for somebody humbler.",
-            "failure": "It comes out as boasting, and frogs can't abide competition in that line. No sash.",
-            "critical_failure": "You puff out your chest. It's taken as a challenge for the leadership. You're escorted off the bank.",
+            "failure": "It comes out as boasting, and frogs hate it when somebody else shows off. No sash.",
+            "critical_failure": "You puff out your chest. They think you want to take over as leader. You're marched off the bank.",
         },
         {
             "label": "Turn it down nicely",
@@ -129,8 +129,8 @@ EVENT = {
             "success": "They understand. You part as friends of a distant sort.",
             "mild_success": "The clerk looks a bit wilted, but takes the sash away.",
             "mild_failure": "You're too polite, and it takes three goes to get them to understand you mean no.",
-            "failure": "They take it as a slight, and the clerk doesn't say goodbye.",
-            "critical_failure": "Your 'no, thank you' is something dreadful in Frog. They leave in a body.",
+            "failure": "They feel insulted, and the clerk doesn't say goodbye.",
+            "critical_failure": "Your 'no, thank you' means something dreadful in Frog. They all leave at once.",
         },
     ],
 }

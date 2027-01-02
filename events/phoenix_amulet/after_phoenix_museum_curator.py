@@ -18,10 +18,11 @@ EVENT = {
     },
     "conditions": {"flags": ["item_phoenix_amulet"]},
     "title": "Wanted: A Stand-In",
-    "description": "You told the man from the City Museum you'd never heard of any amulet, and off he went. Now a letter asks a favour: could you help make **something convincing for the empty case**?",
+    "description": "You told the man from the City Museum you'd never heard of any amulet, and off he went. Now a letter asks a favour: could you help make **a good fake for the empty case**?",
     "options": [
         {
-            "label": "Craft a fine replica",
+            "label": "Make a fine copy",
+            "key": "craft_a_fine_replica",
             "description": "Foil, glue and a brooch",
             "critical_success": "It's magnificent. The museum pays a handsome fee and never mentions amulets to you again.",
             "success": "A very fair copy. They're delighted.",
@@ -38,7 +39,7 @@ EVENT = {
         {
             "label": "Send a potato in a sock",
             "description": "Art is about belief",
-            "critical_success": "Critics hail it as a comment on loss. Visitors double and you're invited to tea.",
+            "critical_success": "Critics love it and say it is about loss. Twice as many people visit and you're invited to tea.",
             "success": "They put it up, with a straight face.",
             "mild_success": "They put it up behind a plant.",
             "mild_failure": "He sends it back, unsprouted, with a note.",
@@ -54,7 +55,7 @@ EVENT = {
             "description": "Stay well out of it",
             "critical_success": "He replies with a voucher for the museum café and a promise to stop writing.",
             "success": "That's the last you hear.",
-            "mild_success": "He accepts, with a pointed little question mark at the end.",
+            "mild_success": "He accepts, but you can tell he has questions.",
             "mild_failure": "He writes again, to ask why not.",
             "failure": "He calls round to hear it in person.",
             "critical_failure": "He sets up a camp chair across the road to think it over.",

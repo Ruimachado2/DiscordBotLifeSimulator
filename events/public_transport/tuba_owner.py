@@ -70,7 +70,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "Deny everything.",
             "critical_success": "He believes you so completely that he apologises and buys you a bun. The tuba is yours.",
-            "success": "He leaves, puzzled. The tuba stays quiet in the hall like an accomplice.",
+            "success": "He leaves, puzzled. The tuba stays quiet in the hall, as if it's on your side.",
             "mild_success": "He leaves, but he writes down your door number.",
             "mild_failure": "The tuba slides over in the hall with an enormous clang. You give it back, red-faced.",
             "failure": "He points at the tuba behind you. There follows a long silence, after which he takes it.",

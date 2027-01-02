@@ -71,7 +71,7 @@ EVENT = {
             "critical_success": "{pet} and the chicks fall asleep in a heap. The video is the nicest thing on the internet all year.",
             "success": "{pet} is on best behaviour and is allowed to watch.",
             "mild_success": "{pet} and Kevin stare at each other until one of you gives up.",
-            "mild_failure": "{pet} sneezes on a chick. Pauline takes a dim view.",
+            "mild_failure": "{pet} sneezes on a chick. Pauline is not pleased.",
             "failure": "Kevin chases {pet} under the bed.",
             "critical_failure": "There are feathers everywhere, none of them serious, all of them filmed.",
             "effects": {"happiness": "+L"},

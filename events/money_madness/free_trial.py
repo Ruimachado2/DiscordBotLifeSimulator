@@ -3,14 +3,14 @@
 EVENT = {
     "id": "money_madness_free_trial",
     "stages": ["young_adult", "adult"],
-    "title": "The Free Trial That Would Not Die",
-    "description": "Months ago you took a free week of Sock of the Month. It is still arriving. The socks are now piling up to the window and the bill has noticed you.",
+    "title": "The Free Trial That Would Not Stop",
+    "description": "Months ago you signed up for one free week of Sock of the Month. The socks are still arriving. The pile now reaches the window, and they are charging you.",
     "options": [
         {
             "label": "Phone to cancel",
             "description": "Do not accept any offers.",
             "critical_success": "The person on the line is so moved by your firmness that they cancel it and refund every penny.",
-            "success": "You hold your nerve through three offers and get last month's money back.",
+            "success": "You say no to three offers and get last month's money back.",
             "mild_success": "You cancel, though one more parcel is already on the way.",
             "mild_failure": "You are offered a free month and somehow say yes.",
             "failure": "You upgrade to Sock of the Week.",
@@ -23,10 +23,10 @@ EVENT = {
         },
         {
             "label": "Sell the socks",
-            "description": "Turn the flood into a business.",
-            "critical_success": "A shop in the city takes the lot as collector's items and you wish you'd kept getting them longer.",
+            "description": "Turn all these socks into a business.",
+            "critical_success": "A shop in the city buys the lot because collectors want them, and you wish you had let them keep coming for longer.",
             "success": "Your stall by the bus stop sells out.",
-            "mild_success": "You shift a few pairs.",
+            "mild_success": "You sell a few pairs.",
             "mild_failure": "It turns out they are all left socks.",
             "failure": "You pay for a pitch and sit all day in the drizzle.",
             "critical_failure": "You are fined for trading without a licence, in front of your own pile of socks.",
@@ -39,8 +39,8 @@ EVENT = {
         {
             "label": "Just keep them",
             "description": "Warm feet for life.",
-            "critical_success": "The thousandth parcel contains a golden ticket and a cheque for being their most loyal customer.",
-            "success": "You have the snuggest winter anyone has ever had.",
+            "critical_success": "The thousandth parcel has a golden ticket inside, and a cheque because you are their most loyal customer.",
+            "success": "You have the warmest, cosiest winter anyone has ever had.",
             "mild_success": "Some pairs are very nice.",
             "mild_failure": "The patterns get worse each month and the bill creeps up.",
             "failure": "You can no longer open the front door and pay a man to dig you out.",
@@ -53,7 +53,7 @@ EVENT = {
         {
             "label": "Send them all back",
             "description": "Every single one, by post.",
-            "critical_success": "The company is so shaken by the sight of the lorry that they pay you to stop.",
+            "critical_success": "The company is so shocked to see a lorry full of socks that they pay you to stop.",
             "success": "They arrive safely and your account is closed.",
             "mild_success": "Most of them get there.",
             "mild_failure": "The postage costs more than the socks.",

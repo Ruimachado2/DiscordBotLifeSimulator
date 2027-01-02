@@ -11,7 +11,7 @@ EVENT = {
     "forms": ["robot"],
     "weight": 1,
     "weight_grows": 10,
-    "description": "There's a cardboard box on the step with your name on it. Inside, wrapped in newspaper, is everything that used to be you: elbows, ears, a perfectly good spleen.\n\nThe note says 'FOUND THESE. DIDN'T LIKE TO THROW THEM OUT.' There are no instructions.",
+    "description": "There's a cardboard box on the step with your name on it. Inside, wrapped in newspaper, is everything that used to be you: elbows, ears, a perfectly good spleen.\n\nThe note says 'FOUND THESE. DIDN'T WANT TO THROW THEM AWAY.' There are no instructions.",
     "options": [
         {
             "label": "Put yourself back together",
@@ -63,7 +63,7 @@ EVENT = {
             "description": "You're used to this now.",
             "critical_success": "Knowing you could go back makes staying feel like a choice. You hum all evening, on purpose.",
             "success": "It's nice to know they're there. You oil your knees and get on with things.",
-            "mild_success": "You write 'ME' on the lid, so nobody gives it to a jumble sale.",
+            "mild_success": "You write 'ME' on the lid, so nobody gives it to a charity sale.",
             "mild_failure": "You keep thinking about your elbows.",
             "failure": "You hear it moving about up there.",
             "critical_failure": "The loft is damp. You don't like to think about the ears.",

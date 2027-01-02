@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Study at the library",
             "sets": {"flags": ["mood_inspired"]},
-            "description": "Free books, quiet tables, a librarian who sees all.",
+            "description": "Free books, quiet tables, a librarian who sees everything.",
             "text_variants": [
                 {
                     "conditions": {
@@ -55,8 +55,8 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "The staff remember your trolley work and give you the good chair. You leave with a head full of facts.",
-                    "failure": "You read the same paragraph for three hours. A librarian you once shelved beside brings you a bookmark.",
+                    "success": "The staff remember your work with the book trolley and give you the good chair. You leave with a head full of facts.",
+                    "failure": "You read the same paragraph for three hours. A librarian you once worked beside brings you a bookmark.",
                 },
             ],
             "critical_success": "You find a book that changes how you think about everything. The librarian gives you a nod of deep respect.",

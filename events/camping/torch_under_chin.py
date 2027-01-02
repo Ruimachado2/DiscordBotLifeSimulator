@@ -3,11 +3,12 @@
 EVENT = {
     "id": "camp_torch_under_chin",
     "stages": ["teen", "young_adult", "adult"],
-    "title": "A Torch Under the Chin",
+    "title": "Ghost Story Time",
     "description": "Round the fire it's your turn for a ghost story. Everyone has toasted something and looks ready to be frightened.",
     "options": [
         {
-            "label": "Tell the one about the zip",
+            "label": "Tell the one about the tent zip",
+            "key": "tell_the_one_about_the_zip",
             "description": "Every camper's nightmare.",
             "critical_success": "Grown men weep. Nobody dares sleep, and you're asked back every year for ever.",
             "success": "A perfect shiver goes round the fire. Somebody drops a marshmallow.",
@@ -31,8 +32,8 @@ EVENT = {
             "label": "Make it up as you go",
             "description": "Start with a lighthouse and see.",
             "critical_success": "The story is so good that a man from a publisher, camping in a onesie, pays you for it on the spot.",
-            "success": "Somehow the lighthouse, the dentist and the ham all tie together. Applause.",
-            "mild_success": "The middle sags, but the ham saves it.",
+            "success": "Somehow the lighthouse, the dentist and the ham all fit together. Applause.",
+            "mild_success": "The middle is a bit dull, but the ham saves it.",
             "mild_failure": "You're twenty minutes in and there's still no ghost.",
             "failure": "Half of them go to bed. The other half are already asleep.",
             "critical_failure": "You accidentally describe the warden in detail, and he's standing right there.",
@@ -77,11 +78,11 @@ EVENT = {
         {
             "label": "Tell the one about Norman",
             "description": "Every word of it happened.",
-            "critical_success": "At the pension allowances a grown man screams. It's the finest ghost story the field has heard.",
-            "success": "The accountant who won't stop talking goes down a storm. Nobody wants the spirit board.",
+            "critical_success": "When you get to the pension payments, a grown man screams. It's the finest ghost story the field has heard.",
+            "success": "Everyone loves the accountant who won't stop talking. Nobody wants to use the spirit board.",
             "mild_success": "They like the glass sliding about. The tax part loses them.",
-            "mild_failure": "You do the pension allowances in full. Two campers leave.",
-            "failure": "Somebody says their uncle was Norman and they won't have him mocked.",
+            "mild_failure": "You explain all of the pension payments. Two campers leave.",
+            "failure": "Somebody says Norman was their uncle and they won't let you make fun of him.",
             "critical_failure": "The torch dies and a dry voice behind you asks for your receipts. You scream loudest.",
             "conditions": {
                 "happened": [

@@ -4,12 +4,7 @@ EVENT = {
     "id": "invent_pitch_show",
     "title": "Bright Sparks",
     "description": (
-        'You\'ve been invited onto "Bright Sparks", a TV show where '
-        "hopeful inventors pitch to five very rich, very stern investors. "
-        "Your invention is the Umbrella Hat Deluxe: an umbrella hat with "
-        "a built-in sandwich holder and a small fan.\n\n"
-        "The studio lights are hot, the cameras are rolling, and investor "
-        "Baroness Prudence Moneybags has already sighed once."
+        'You\'ve been invited onto "Bright Sparks", a TV show where hopeful inventors show their ideas to five very rich, very strict investors. Your invention is the Umbrella Hat Deluxe: an umbrella hat with a built-in sandwich holder and a small fan.\n\nThe studio lights are hot, the cameras are rolling, and investor Baroness Prudence Moneybags has already sighed once.'
     ),
     "options": [
         {
@@ -76,8 +71,8 @@ EVENT = {
         {
             "label": "Refuse all offers on principle",
             "description": "The Umbrella Hat Deluxe is not for sale.",
-            "critical_success": "Your speech is so stirring that the investors double their offers just to hear it again. You refuse again. The nation adores you.",
-            "success": "You turn down every offer with a dramatic speech about creative integrity. The audience gives you a standing ovation and you become a cult hero overnight.",
+            "critical_success": "Your speech is so moving that the investors double their offers just to hear it again. You refuse again. The nation adores you.",
+            "success": "You turn down every offer with a dramatic speech about staying true to your art. The audience gives you a standing ovation and you become a hero to your fans overnight.",
             "mild_success": "The audience claps, but only one person stands up. It's the lady from your corner shop, who is very proud of you.",
             "mild_failure": "You turn down every offer and the audience can't decide whether to clap. A small, confused applause follows you off the stage.",
             "failure": "You turn down every offer. Then the investors reveal they were only going to offer to pay for your bus fare home. You walk home in the rain. Your umbrella hat's fan is broken.",

@@ -13,11 +13,12 @@ EVENT = {
     "description": "The council has put up a sign on the little green: NO BALL GAMES. Underneath, in smaller letters, no hoops, no kites, no 'excessive strolling'.",
     "options": [
         {
-            "label": "Stroll excessively",
+            "label": "Stroll far too much",
+            "key": "stroll_excessively",
             "description": "Right in front of it.",
             "critical_success": "Half the town joins you. The sign is down by sunset and Mayor {mayor} strolls the last lap with you.",
             "success": "A long, shameless, delightful stroll. Nobody stops you.",
-            "mild_success": "You manage a moderate stroll with one excessive flourish.",
+            "mild_success": "You manage a medium stroll with one big, extra twirl.",
             "mild_failure": "A warden times you with a stopwatch and tuts.",
             "failure": "You're asked to walk with more purpose.",
             "critical_failure": "You overdo it and can't feel your feet. The warden has to give you a lift home on a trolley.",

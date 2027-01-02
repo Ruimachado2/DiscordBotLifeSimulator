@@ -6,12 +6,7 @@ EVENT = {
     "place": "galactic_services",
     "weight": 2,
     "description": (
-        "The lost property office is a whole floor. There are shoes, umbrellas, a tuba "
-        "and what you think is a small planet in a carrier bag. A very bored clerk sits "
-        "behind a counter with a sign: 'IF IT'S YOURS, IT'S HERE. IF IT'S NOT, IT'S "
-        "ALSO HERE.'\n\n"
-        "Behind them, on a shelf, there's a label that says 'EARTHLING (ONE)'. It's "
-        "empty. It looks like somebody's been taken out."
+        "The lost property office is a whole floor. There are shoes, umbrellas, a tuba and what you think is a small planet in a carrier bag. A very bored clerk sits behind a counter with a sign: 'IF IT'S YOURS, IT'S HERE. IF IT'S NOT, IT'S ALSO HERE.'\n\nBehind the clerk is a shelf with a label that says 'EARTHLING (ONE)'. It's empty. It looks like somebody has been taken off it."
     ),
     "options": [
         {
@@ -53,7 +48,7 @@ EVENT = {
             "description": "They're clearly overworked, and you're clearly not busy.",
             "critical_success": "You clear the backlog in an afternoon. The clerk is moved to tears and promotes you to Assistant Deputy Clerk. It comes with a lanyard and a very small badge.",
             "success": "You sort a mountain of umbrellas into piles. The clerk says it's the first time anyone's been useful since 1923.",
-            "mild_success": "You sort a few umbrellas. The clerk says 'thanks', and means about half of it.",
+            "mild_success": "You sort a few umbrellas. The clerk says 'thanks', but only half means it.",
             "mild_failure": "You mix up two shelves. The clerk says it's the worst thing that's happened all week.",
             "failure": "You file a tuba under 'Fruit'. The tuba is not happy.",
             "critical_failure": "You file the clerk under 'Lost'. It takes them an hour to get out.",

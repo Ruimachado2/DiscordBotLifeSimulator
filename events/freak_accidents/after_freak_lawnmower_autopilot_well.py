@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Be a statue on a chair",
             "description": "Stick with what you know.",
-            "critical_success": "'Person Versus Mower' is hailed as a modern masterpiece and takes the prize.",
+            "critical_success": "'Person Versus Mower' is called a great work of modern art and takes the prize.",
             "success": "The judges like its honesty. A small prize is yours.",
             "mild_success": "A polite mention.",
             "mild_failure": "The judges think you're just waiting for someone.",

@@ -21,8 +21,8 @@ EVENT = {
         "young_adult",
         "adult",
     ],
-    "title": "The Penny Correspondence",
-    "description": "You and Grandad have a penny-swapping habit going. He has now sent **a penny with a riddle** in the message box, and is clearly waiting.",
+    "title": "The Penny Letters",
+    "description": "You and Grandad keep sending each other pennies through the bank. This time he has sent **a penny with a riddle** in the message, and is clearly waiting for your answer.",
     "options": [
         {
             "label": "Solve the riddle",
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Send one back",
             "description": "Give as good as you get",
-            "critical_success": "Your riddle stumps him happily for days, and he says he hasn't had such fun in years.",
+            "critical_success": "Your riddle keeps him happily puzzled for days, and he says he hasn't had such fun in years.",
             "success": "He loves it.",
             "mild_success": "He solves it at once, but pretends not to.",
             "mild_failure": "He answers a different riddle.",
@@ -53,7 +53,7 @@ EVENT = {
         },
         {
             "label": "Suggest a puzzle book",
-            "description": "Take it offline",
+            "description": "Do it without the bank",
             "critical_success": "You do the puzzles together every week, and they are the best afternoons you've had.",
             "success": "He's delighted with it.",
             "mild_success": "He does the easy ones in pen.",

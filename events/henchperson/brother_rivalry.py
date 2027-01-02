@@ -17,7 +17,7 @@ EVENT = {
         {
             "label": "Give him a junior post",
             "description": "Unpaid. Snacks included.",
-            "critical_failure": "He stages a coup, and {hench} joins it.",
+            "critical_failure": "He takes over, and {hench} helps him.",
             "failure": "He sacks {hench}.",
             "mild_failure": "He won't accept anything below Chief.",
             "mild_success": "He accepts, sulkily, with a smaller badge.",

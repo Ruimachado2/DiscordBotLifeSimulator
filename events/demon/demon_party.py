@@ -52,8 +52,8 @@ EVENT = {
         {
             "label": "Turn the music off and the lights on",
             "description": "The universal end of every party.",
-            "critical_success": "The lights come on and the demons scatter like teenagers. Pib, mortified at being seen in a party hat, leaves with them.",
-            "success": "Lights on, music off. The party's over, and Pib goes off in a strop to find a better house.",
+            "critical_success": "The lights come on and the demons scatter like teenagers. Pib, very embarrassed at being seen in a party hat, leaves with them.",
+            "success": "Lights on, music off. The party's over, and Pib goes off in a sulk to find a better house.",
             "mild_success": "Everyone groans and leaves, Pib last, dragging his feet. He's gone.",
             "mild_failure": "They turn the music back on. They have more remotes than you.",
             "failure": "They're demons. They like the dark less than you'd think, but they like your sofa more.",

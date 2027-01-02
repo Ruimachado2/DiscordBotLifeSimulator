@@ -4,7 +4,7 @@ EVENT = {
     "id": "adolescence_the_big_spot",
     "stages": ["teen"],
     "title": "The Spot",
-    "description": "It arrived overnight, on the very end of your nose, on the day of the school disco. It has its own weather. Your little brother has already given it a name.",
+    "description": "A spot arrived overnight, on the very end of your nose, on the day of the school disco. It is huge. Your little brother has already given it a name.",
     "options": [
         {
             "label": "Cover it up",
@@ -19,10 +19,11 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "+S"},
         },
         {
-            "label": "Own it",
+            "label": "Show it off",
+            "key": "own_it",
             "description": "Give it a party hat.",
             "critical_success": "Your confidence is so dazzling that spots are fashionable by midnight.",
-            "success": "You dance as if nothing's there and nobody cares.",
+            "success": "You dance as if there's no spot and nobody cares.",
             "mild_success": "A few jokes, but good ones.",
             "mild_failure": "Somebody takes a close-up.",
             "failure": "The DJ dedicates a song to it.",
@@ -38,7 +39,7 @@ EVENT = {
             "mild_success": "It gets a bit smaller.",
             "mild_failure": "It gets much bigger.",
             "failure": "It's now two.",
-            "critical_failure": "Your whole nose swells up and you go to the disco looking like a strawberry.",
+            "critical_failure": "Your whole nose swells up and you go to the disco with a nose like a strawberry.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"health": -15, "happiness": "-S"},

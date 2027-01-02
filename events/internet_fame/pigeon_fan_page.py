@@ -21,8 +21,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_bread_take"}]},
-                    "success": "Kevin's posts, strongly pro-crust, become the best bit of everyone's morning. Followers double.",
-                    "failure": "Somebody links Kevin to your crust opinions. He is accused of being a mouthpiece and does nothing to help.",
+                    "success": "Kevin's posts, all about how great bread crusts are, become the best bit of everyone's morning. Followers double.",
+                    "failure": "Somebody connects Kevin to your opinions about crusts. People say he only says what you think, and he does nothing to help.",
                 }
             ],
             "description": "Short posts. Mostly 'coo'.",
@@ -65,7 +65,7 @@ EVENT = {
         {
             "label": "Sell the Kevin mugs",
             "description": "The fans have already printed them anyway.",
-            "critical_success": "You strike a deal with the mug people for a share of every sale. Kevin is an icon and you are rich-ish.",
+            "critical_success": "You agree with the mug people that you get part of every sale. Kevin is a star and you are quite rich.",
             "success": "Your own mug range sells out in an afternoon. You make a tidy profit.",
             "mild_success": "You sell about thirty mugs, which pays for a lot of seed.",
             "mild_failure": "The mugs arrive with Kevin looking like a potato. Fans demand refunds.",

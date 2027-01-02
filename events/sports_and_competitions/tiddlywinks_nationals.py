@@ -10,24 +10,24 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Tiddlywinks Nationals",
     "description": (
-        "You entered the village tiddlywinks tournament for a laugh. It turns out the village has been training since March. There are sports psychologists. A man in the front row is stretching his thumbs.\n\n"
-        "You are in the quarter-final against a retired vicar named Pamela, who has not blinked in four minutes."
+        "You entered the village tiddlywinks tournament for fun. It turns out the village has been training since March. There are sports psychologists. A man in the front row is stretching his thumbs.\n\nYou are in the quarter-final against a retired vicar named Pamela, who has not blinked in four minutes."
     ),
     "options": [
         {
             "label": "Flick with confidence",
             "description": "Wrist action. Pure instinct.",
-            "critical_success": "Your winker sails across the table, lands in the pot and bounces out into the vicar's tea. Pamela concedes with a small bow. You are crowned champion and given a very small trophy.",
+            "critical_success": "Your counter sails across the table, lands in the pot and bounces out into the vicar's tea. Pamela gives up with a small bow. You are crowned champion and given a very small trophy.",
             "success": "A flawless shot sinks three counters at once. The crowd gasps politely and you win the match.",
-            "mild_success": "You scrape through the quarter-final by one counter. Nobody cheers, but a man nods at you with great respect.",
-            "mild_failure": "Your winker flies off the table and into a trifle. You lose a point and a lot of dignity.",
+            "mild_success": "You only just win the quarter-final, by one counter. Nobody cheers, but a man nods at you with great respect.",
+            "mild_failure": "Your counter flies off the table and into a trifle. You lose a point and a lot of dignity.",
             "failure": "You flick too hard and the counter hits the vicar's glasses. She says nothing, but you are knocked out in the next round.",
-            "critical_failure": "Your winker launches across the hall and takes out the tombola. You are banned from the hall for the rest of the season.",
+            "critical_failure": "Your counter flies across the hall and knocks over the tombola. You are banned from the hall for the rest of the season.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S", "stress": "+XS"},
         },
         {
-            "label": "Psych out Pamela",
+            "label": "Try to scare Pamela",
+            "key": "psych_out_pamela",
             "text_variants": [
                 {
                     "conditions": {
@@ -40,7 +40,7 @@ EVENT = {
                         ]
                     },
                     "success": "You once stood in a cornfield from dawn to dusk without moving. Pamela lasts four minutes.",
-                    "mild_success": "You go full scarecrow. Pamela looks away first, possibly to check for crows.",
+                    "mild_success": "You act just like a scarecrow. Pamela looks away first, possibly to check for crows.",
                     "failure": "You go so still that the referee rules you've retired and gives Pamela the match.",
                 }
             ],
@@ -57,12 +57,12 @@ EVENT = {
         {
             "label": "Bribe the referee with cake",
             "description": "A Victoria sponge, delivered discreetly.",
-            "critical_success": "The referee loves the cake so much she declares you the winner by decree and asks for the recipe. Everyone claps and nobody asks questions.",
-            "success": "The referee is suddenly very generous with her rulings. You scrape the win and she goes home with a lunchbox.",
+            "critical_success": "The referee loves the cake so much she simply declares you the winner and asks for the recipe. Everyone claps and nobody asks questions.",
+            "success": "The referee is suddenly very generous with her rulings. You only just win and she goes home with a lunchbox.",
             "mild_success": "The cake helps a little. You win the point and the referee asks if there is a second slice.",
             "mild_failure": "The referee eats the cake, thanks you and rules against you anyway. At least it was a good cake.",
             "failure": "The referee reports you for bribery and you are disqualified. The cake is confiscated as evidence and eaten by the committee.",
-            "critical_failure": "The cake is a Dundee, not a Victoria. The referee is allergic to fruit and the match is abandoned in a flurry of apologies and cold compresses.",
+            "critical_failure": "The cake is a fruit cake, not a Victoria sponge. The referee is allergic to fruit and the match is stopped, with lots of apologies and cold cloths.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
         },

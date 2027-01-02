@@ -8,7 +8,7 @@
 EVENT = {
     "id": "fitness_relay_dinner",
     "title": "The Relay Team Dinner",
-    "description": "The front crawl woman has booked a table for the relay team, and you swam, so you're on it. She is wearing her cap. There will be a toast.",
+    "description": "The front crawl woman has booked a table for the relay team, and you swam, so you're on it. She is wearing her swimming cap. There will be a toast: a short speech before a drink.",
     "after": {
         "event": "fitness_relay_team",
         "option": "swim_the_last_leg",
@@ -35,7 +35,7 @@ EVENT = {
                     "failure": "You slip into your birthday speech and wish the relay many happy returns. It goes very quiet.",
                 }
             ],
-            "description": "To the fourth leg.",
+            "description": "To the fourth swimmer.",
             "critical_success": "She laughs. Nobody has heard it before, and the waiter brings a free pudding.",
             "success": "Short, wet-eyed and well received.",
             "mild_success": "They drink, eventually.",

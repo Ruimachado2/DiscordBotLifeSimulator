@@ -5,7 +5,7 @@ EVENT = {
     "title": "Visiting Day",
     "place": "open_prison",
     "weight": 2,
-    "description": "The dining hall has been laid with doilies. There's a visitor at your table. It's Biscuit the lawyer, a dog in a tie, with a file in his mouth.\n\nIt's the paper sort of file. You check, just in case.",
+    "description": "The dining hall has been laid with little lace mats. There's a visitor at your table. It's Biscuit the lawyer, a dog in a tie, with a file in his mouth.\n\nIt's the paper sort of file. You check, just in case.",
     "options": [
         {
             "label": "Go through the paperwork together",

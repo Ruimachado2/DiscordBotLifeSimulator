@@ -71,7 +71,7 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "sets": {"cast": {"rival": "-1"}},
             "failure_sets": {"cast": {"rival": "-2"}},
-            "deadly": "Fell out of a tree onto a rival's barbecue",
+            "deadly": "Fell out of a tree onto an enemy's barbecue",
         },
     ],
 }

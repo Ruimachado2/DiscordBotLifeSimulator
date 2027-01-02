@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "Yours, Definitely",
-    "description": "You came off badly haggling with the geese, and you've given their stall a wide berth. But today you spot something in the box marked THINGS WE FOUND: **your very own favourite mug**, chip and all.",
+    "description": "Arguing prices with the geese went badly for you, and you've stayed away from their stall. But today you spot something in the box marked THINGS WE FOUND: **your very own favourite mug**, with the same little chip.",
     "options": [
         {
             "label": "Pay the asking price",
@@ -42,12 +42,12 @@ EVENT = {
         {
             "label": "Prove it's yours",
             "description": "Describe the chip in detail.",
-            "critical_success": "Your evidence is flawless. They return it free, with a jar of chutney as apology.",
+            "critical_success": "Your proof is perfect. They give it back for free, with a jar of chutney to say sorry.",
             "success": "The chip matches and the mug is yours.",
-            "mild_success": "They agree it's probably yours, for a small finding fee.",
+            "mild_success": "They agree it's probably yours, but charge you a small fee for finding it.",
             "mild_failure": "They say all chips look alike.",
             "failure": "You describe the wrong mug.",
-            "critical_failure": "They rule you a mug rustler, and you pay a fine to leave.",
+            "critical_failure": "They decide you're a mug thief, and you pay a fine to leave.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Grab it and run",
             "description": "It's not stealing if it's yours.",
-            "critical_success": "You're away before the first honk, mug aloft, never once looking back.",
+            "critical_success": "You're gone before the first honk, holding your mug high, and you never look back.",
             "success": "A clean getaway and a lovely cup of tea.",
             "mild_success": "You escape, leaving a shoe.",
             "mild_failure": "A goose has your trouser leg.",

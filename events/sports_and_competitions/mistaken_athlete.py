@@ -37,7 +37,7 @@ EVENT = {
             "critical_success": "You save a penalty with your face, a free kick with your stomach and the final shot with pure terror. Player of the Match. Big Steve is now a legend.",
             "success": "You stand completely still and every shot somehow hits you. The papers call it 'the greatest goalkeeping display ever'. You were just frozen in fear.",
             "mild_success": "You let in two, but save a last-minute penalty by falling over at the right moment. The team wins and the fans chant 'BIG STEVE'.",
-            "mild_failure": "You let in seven, but one save is so dramatic it makes every highlights reel. Mostly the funny ones.",
+            "mild_failure": "You let in seven goals, but one save is so dramatic that it makes every highlight video. Mostly the funny ones.",
             "failure": "You spend the match sitting in the goal eating a sandwich someone threw at you. The final score is 14-0.",
             "critical_failure": "You swing on the crossbar, because Big Steve would. The whole goal comes down on your head. Forty thousand people hold a minute's silence for Big Steve.",
             "checks": {"stress": -1, "health": 1},
@@ -47,7 +47,7 @@ EVENT = {
         {
             "label": "Fake an injury immediately",
             "conduct": "shifty",
-            "description": "Roll around until they sub you off.",
+            "description": "Roll around until they take you off.",
             "critical_success": "Your collapse is so moving the stadium falls silent. A film studio signs you for a war epic and you never touch a ball again.",
             "success": "Your performance is so dramatic that a theatre director in the crowd casts you in their next play. You never have to touch a ball again.",
             "mild_success": "You're subbed off, but the stretcher bearers drop you twice on the way. You sit out the match on a nice warm bench.",
@@ -60,7 +60,7 @@ EVENT = {
         {
             "label": "Sign the contract quickly",
             "description": "Before anyone realises.",
-            "critical_success": "You sign a five-year deal, a boot deal and an image rights deal, then retire the next morning with a sore toe. The money is spectacular.",
+            "critical_success": "You sign a five-year contract, a boot deal and a photo deal, then retire the next morning with a sore toe. The money is spectacular.",
             "success": "You sign a three-year deal and immediately retire 'due to a sore toe'. The money is excellent. Nobody ever finds out.",
             "mild_success": "You only get a short loan deal. You sit on the bench for one match and get paid for it. Not bad at all.",
             "mild_failure": "The club notices the signature doesn't match. They tear up the contract and charge you for the kit.",

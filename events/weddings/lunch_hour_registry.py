@@ -8,7 +8,7 @@ EVENT = {
     },
     "weight": 4,
     "title": "A Gap at the Registry",
-    "description": "The registry office has had a cancellation: twelve thirty today. {partner} reads the notice in the window, then looks at you sideways.",
+    "description": "The registry office has had a cancellation: twelve thirty today. {partner} reads the notice in the window, then looks at you out of the corner of their eye.",
     "options": [
         {
             "label": "Do it now",
@@ -61,9 +61,9 @@ EVENT = {
             "description": "With the marquee and everything.",
             "critical_success": "{partner} is delighted and starts a scrapbook. You've never seen them happier.",
             "success": "They agree. Someday, properly.",
-            "mild_success": "They agree, a little wistfully.",
+            "mild_success": "They agree, a little sadly.",
             "mild_failure": "They say 'if you say so'.",
-            "failure": "They think you're stalling.",
+            "failure": "They think you're putting it off.",
             "critical_failure": "They think you don't want to at all, and it takes a week to mend.",
             "effects": {
                 "happiness": "+S",
@@ -77,7 +77,7 @@ EVENT = {
         {
             "label": "Buy lunch instead",
             "description": "Sandwiches are also a commitment.",
-            "critical_success": "The meal deal of dreams: all your favourites.",
+            "critical_success": "The lunch deal of dreams: all your favourites.",
             "success": "A good sandwich with good company.",
             "mild_success": "They're out of the nice ones.",
             "mild_failure": "{partner} gives you a long look over the crisps.",

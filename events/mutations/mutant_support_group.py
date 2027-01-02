@@ -9,10 +9,7 @@ EVENT = {
     "id": "mutation_support_group",
     "title": "Mutants Anonymous",
     "description": (
-        "There's a support group for the newly mutated in the church hall on "
-        "Thursdays. There are biscuits, a man with antlers runs it, and the woman "
-        "in charge of the urn can boil it with her eyes.\n\n"
-        "Tonight it's your turn to stand up and share."
+        "There's a support group for people with new mutations in the church hall on Thursdays. There are biscuits, a man with antlers runs it, and the woman in charge of the big tea pot can boil it with her eyes.\n\nTonight it's your turn to stand up and talk."
     ),
     "conditions": {"mutations": {"min": 1}},
     "weight": 2,
@@ -24,7 +21,7 @@ EVENT = {
             "success": "You talk, they listen, and somebody says 'same' at exactly the right moment. It helps more than you thought it would.",
             "mild_success": "It's a bit awkward, but a woman with scales gives you her number and says to ring her any time.",
             "mild_failure": "You get nervous and talk about the bus for ten minutes. Everyone nods politely.",
-            "failure": "You overshare. Even the man with antlers looks uncomfortable, and he's seen everything.",
+            "failure": "You tell them far too much. Even the man with antlers looks uncomfortable, and he's seen everything.",
             "critical_failure": "You cry so hard that the urn lady has to take you outside. She boils the kettle at you, kindly, but it's very hot.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+M"},
@@ -39,7 +36,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["depressed"]},
                     "success": "You say out loud how low you've been. Nobody hurries you, and somebody refills your cup.",
-                    "mild_failure": "It comes out sideways and mostly about biscuits, but the man with antlers checks on you after.",
+                    "mild_failure": "It comes out all wrong and mostly about biscuits, but the man with antlers checks on you after.",
                 },
             ],
         },
@@ -76,19 +73,20 @@ EVENT = {
             "mild_success": "It's nice. A bit long. The biscuits run out at the halfway point.",
             "mild_failure": "The group notices you haven't said anything and they all turn to look at you at once.",
             "failure": "You eat the last custard cream. There's a rule about the last custard cream. Nobody told you the rule.",
-            "critical_failure": "You choke on a biscuit. A woman with four arms does the Heimlich on you from every direction at once.",
+            "critical_failure": "You choke on a biscuit. A woman with four arms squeezes your tummy to get it out, from every direction at once.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+S"},
             "failure_effects": {"social": "-S"},
         },
         {
-            "label": "Start a mutant five-a-side team",
+            "label": "Start a mutant football team",
+            "key": "start_a_mutant_five_a_side_team",
             "description": "With this lot, you'd be unbeatable.",
             "critical_success": "The team is unstoppable. Gills in goal, extra arms in defence. You win the local league and the trophy is on the church hall windowsill for years.",
             "success": "The first training session is chaos, but brilliant chaos. You've got a team, and you've got friends.",
             "mild_success": "Five people sign up. Two of them are the same person with two heads. It counts.",
-            "mild_failure": "Nobody can agree what counts as a handball when someone has three hands.",
+            "mild_failure": "Nobody can agree what counts as touching the ball by hand when someone has three hands.",
             "failure": "The league bans the team before the first match. The appeal letter has three different kinds of handwriting on it.",
             "critical_failure": "The first match ends in a brawl, a glowing goalkeeper and a very long letter from the council.",
             "checks": {"social": 1, "fitness": 1},

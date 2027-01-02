@@ -25,13 +25,13 @@ EVENT = {
     "options": [
         {
             "label": "Duel her for it",
-            "description": "Baguettes at dawn.",
+            "description": "Fight with baguettes.",
             "critical_failure": "She disarms you in one move. You go home with a bruise, no pineapple and a lifetime ban from the bread aisle, which she also enforces.",
             "failure": "Her walking stick is faster than your baguette. She takes the pineapple and your dignity.",
             "mild_failure": "You snap your baguette. She lets you have the leaves.",
             "mild_success": "A long, crumbly fight. You get the pineapple, slightly bruised. She mouths 'next time'.",
-            "success": "You win by a crust. She vows revenge over her tartan trolley.",
-            "critical_success": "A flawless parry. The whole aisle applauds. She hands it over, coldly: 'We'll meet again.'",
+            "success": "You only just win. She promises revenge over her tartan trolley.",
+            "critical_success": "You block her perfectly. The whole aisle claps. She hands it over, coldly: 'We'll meet again.'",
             "effects": {
                 "happiness": "+M",
                 "stress": "+S",
@@ -76,7 +76,7 @@ EVENT = {
             "critical_failure": "It isn't a melon. It's a small decorative gourd. {partner} has questions, and so do you.",
             "failure": "{partner} holds the melon for a long time and says nothing at all.",
             "mild_failure": "{partner} says it's fine in the voice that means it isn't.",
-            "mild_success": "{partner} accepts the melon, with notes.",
+            "mild_success": "{partner} accepts the melon, but has a few complaints.",
             "success": "{partner} prefers melon, it turns out. Nobody had ever asked.",
             "critical_success": "The old lady is so touched she gives you the pineapple on top, free of charge.",
             "effects": {

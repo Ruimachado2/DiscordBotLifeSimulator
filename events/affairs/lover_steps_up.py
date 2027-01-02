@@ -33,8 +33,8 @@ EVENT = {
         },
         {
             "label": "Keep it casual",
-            "description": "No labels. Labels are for jam.",
-            "critical_success": "{lover} laughs and agrees that labels are for jam. Things stay easy and fun.",
+            "description": "No names for what you are. Names are for jars.",
+            "critical_success": "{lover} laughs and agrees that names are for jars. Things stay easy and fun.",
             "success": "{lover} is disappointed but agrees to keep things casual for now.",
             "mild_success": "{lover} agrees to keep it casual, while eating the peas very slowly and sadly.",
             "mild_failure": "{lover} says they want more, and they deserve it. They leave.",

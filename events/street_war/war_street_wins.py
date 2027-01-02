@@ -15,12 +15,7 @@ EVENT = {
     "id": "war_street_wins",
     "title": "The Saucer Leaves",
     "description": (
-        "At dawn, the landing leg lifts, the wheel clamp falls off with a clang and the "
-        "saucer rises, very slowly, over Cherry Close. A small sign in the window says "
-        "'THANK YOU FOR YOUR CUSTOM'. Under it, in smaller print: 'WE'LL BE BACK'.\n\n"
-        "The street comes out in dressing gowns to watch it go. Mr Pemberton salutes. "
-        "Somebody plays the national anthem on a kazoo. Then everybody looks at you, and "
-        "waits for a speech."
+        "At dawn, the landing leg lifts, the wheel clamp falls off with a clang and the saucer rises, very slowly, over Cherry Close. A small sign in the window says 'THANK YOU FOR YOUR BUSINESS'. Under it, in smaller print: 'WE'LL BE BACK'.\n\nThe street comes out in dressing gowns to watch it go. Mr Pemberton salutes. Somebody plays the national anthem on a kazoo. Then everybody looks at you, and waits for a speech."
     ),
     "followup_only": True,
     "options": [
@@ -35,7 +30,7 @@ EVENT = {
                             },
                         },
                     },
-                    "success": "The speech goes well. Even {neighbour} claps, once, with visible effort.",
+                    "success": "The speech goes well. Even {neighbour} claps, once, although it is clearly hard to do.",
                 },
                 {
                     "conditions": {
@@ -43,7 +38,7 @@ EVENT = {
                             "war_culprit",
                         ],
                     },
-                    "success": "It takes nerve, after that survey, but the speech goes well. A man at the back says 'hear, hear'.",
+                    "success": "It takes courage, after that survey, but the speech goes well. A man at the back says 'hear, hear'.",
                 },
             ],
             "description": "It's short, modest and, in the middle, quite long.",
@@ -67,7 +62,7 @@ EVENT = {
             "mild_success": "You get the space, but it's a bit wide. Your wheelie bin looks lost in it.",
             "mild_failure": "The council turns up with a form and says it's 'a protected circle'. You can't use it.",
             "failure": "The crater fills with rain overnight. Your wheelie bin is in a pond. It's a nice pond, though.",
-            "critical_failure": "The crater turns out to be an unexploded gnome, and you settle your deckchair right on its hat. It goes off, very politely, and takes you with it.",
+            "critical_failure": "The crater turns out to be an unexploded gnome, and you put your deckchair right on its hat. It goes off, very politely, and takes you with it.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"money": "-S", "stress": 15},

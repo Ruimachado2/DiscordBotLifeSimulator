@@ -10,7 +10,7 @@ EVENT = {
     "once": True,
     "weight": 12,
     "title": "Cousin Wilf's List",
-    "description": "**Cousin Wilf**, no relation, whose mum once sat beside yours on a coach, has a list of everything that could go wrong today. Number one is you going out.",
+    "description": "**Cousin Wilf**, who isn't really your cousin (your mums once shared a seat on a coach), has a list of everything that could go wrong today. Number one is you going out.",
     "options": [
         {
             "label": "Take Wilf out anyway",

@@ -24,9 +24,9 @@ EVENT = {
     "options": [
         {
             "label": "Run for it",
-            "description": "Across the green, over the stile, into the night.",
-            "critical_success": "You vault the stile like a gazelle and are home in bed before the torches reach the marquee. Nobody ever knows it was you.",
-            "success": "You sprint across the green and lose them in the cow field. You're home free, if muddy.",
+            "description": "Across the green, over the fence, into the night.",
+            "critical_success": "You jump the fence like a deer and are home in bed before the torches reach the marquee. Nobody ever knows it was you.",
+            "success": "You sprint across the green and lose them in the cow field. You get home safe, if muddy.",
             "mild_success": "You get away, minus one shoe. The police have a shoe. They don't have you.",
             "mild_failure": "You get tangled in the bunting and a torch finds you. You're caught.",
             "failure": "You run straight into the duck pond. The ducks hold you until the police arrive. You're caught.",
@@ -95,7 +95,7 @@ EVENT = {
         {
             "label": "Blame Gary",
             "conduct": "shifty",
-            "description": "He's in a hedge in a bobble balaclava. It's a strong case.",
+            "description": "He's in a hedge in a bobble balaclava. It's easy to believe.",
             "critical_success": "You point at the hedge and shout 'HIM!'. Gary is led away still protesting. The committee thanks you with a cream tea.",
             "success": "The police find Gary in the hedge and you look shocked and innocent. You walk free.",
             "mild_success": "The police aren't sure about you, but Gary's balaclava settles it. You walk free.",

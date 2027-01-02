@@ -17,7 +17,7 @@ EVENT = {
     },
     "once": True,
     "title": "About Those Teabags",
-    "description": "A note on damp paper is under your door. It's in the same voice you heard through the tent, somehow. It says it is still after those teabags.",
+    "description": "A note on damp paper is under your door. Somehow it sounds like the voice you heard outside your tent. It says it still wants those teabags.",
     "options": [
         {
             "label": "Leave some on the step",

@@ -11,10 +11,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Treadmill That Won't Stop",
     "description": (
-        "The leisure centre has a new second-hand treadmill. It came from "
-        "a house sale. The previous owner, the receptionist mentions, "
-        "'ran on it until the very end'.\n\n"
-        "You step on. The display reads: HELLO AGAIN. Then it speeds up on its own."
+        "The leisure centre has a new second-hand treadmill. It came from the sale of a dead person's things. The previous owner, the receptionist says, 'ran on it until the very end'.\n\nYou step on. The screen shows: HELLO AGAIN. Then it speeds up on its own."
     ),
     "options": [
         {
@@ -30,7 +27,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"fitness": "+L", "happiness": "+M"},
             "failure_effects": {"health": -30},
-            "deadly": "Out-jogged by a haunted treadmill",
+            "deadly": "Beaten at jogging by a haunted running machine",
         },
         {
             "label": "Jump off and unplug it",

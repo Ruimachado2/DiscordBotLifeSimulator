@@ -11,13 +11,13 @@ EVENT = {
     "forms": ["portrait"],
     "weight": 1,
     "weight_grows": 4,
-    "description": "There's a man who comes in every lunchtime to eat his sandwich on the bench in front of you. Today he doesn't open the sandwich.\n\n'Look at you,' he says. 'No emails. No meetings. Nobody wanting anything. I'd give *anything* to swap.' All along the gallery, the paintings hold their breath.",
+    "description": "There's a man who comes in every lunchtime to eat his sandwich on the bench in front of you. Today he doesn't open the sandwich.\n\n'Look at you,' he says. 'No emails. No meetings. Nobody wanting anything. I'd give *anything* to swap.' All along the gallery, the paintings wait to see what you'll do.",
     "options": [
         {
             "label": "Take him up on it",
             "description": "He did say anything.",
             "critical_success": "He settles into the frame as if it had been made for him. The lady with the lute moves over. You're human, and he waves you off.",
-            "success": "One step forward, one step back. You're human, on a bench, with a sandwich. He's never looked so peaceful.",
+            "success": "He takes one step forward, and you take one step out. You're human, on a bench, with a sandwich. He's never looked so peaceful.",
             "mild_success": "You change places, with a bit of a squeeze at the shoulders. You're human. He looks a bit startled, but he's smiling.",
             "mild_failure": "'If only,' he says, and gets up. He leaves the crusts.",
             "failure": "He gets one arm in, remembers he's left the oven on, and takes his arm back.",

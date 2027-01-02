@@ -20,7 +20,7 @@ EVENT = {
             "label": "Swim the full crossing",
             "description": "Front crawl through dessert.",
             "critical_success": "You glide through the custard like a dolphin made of pudding and ring the bell twice. The village names a trifle after you.",
-            "success": "You fight your way across, ring the bell and are hauled out to a roar. You smell of vanilla for a fortnight. Worth it.",
+            "success": "You fight your way across, ring the bell and are pulled out while everyone cheers. You smell of vanilla for a fortnight. Worth it.",
             "mild_success": "You make it, slowly, doing a stroke best described as 'stirring'. Someone has to pull you up the bank.",
             "mild_failure": "Halfway across the custard thickens and you have to be rescued by the spoon. You keep the swimming cap as a souvenir.",
             "failure": "The custard sets with you in the middle. Firefighters free you with ladles four hours later.",
@@ -41,8 +41,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've been waist-deep in whey, so custard holds no fear. You ring the bell to a roar and smell of vanilla for a fortnight.",
-                    "mild_success": "You get across with the grim calm of someone who's been in a vat before.",
+                    "success": "You've been waist-deep in whey, so custard does not scare you. You ring the bell, everyone cheers and you smell of vanilla for a fortnight.",
+                    "mild_success": "You get across calmly, like someone who's been in a vat before.",
                     "failure": "It's the cheese factory all over again, only sweeter. The custard sets with you in the middle.",
                 },
                 {
@@ -55,18 +55,18 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "'Forty lengths? Try it in pudding,' they said. You do, ring the bell and are hauled out to a roar.",
+                    "success": "'Forty lengths? Try it in pudding,' they said. You do, ring the bell and are pulled out while everyone cheers.",
                     "failure": "The sponsored swim was in water. The custard sets with you in the middle and firefighters free you with ladles.",
                 },
             ],
         },
         {
             "label": "Do the paddle-board race",
-            "description": "Stay on top of the custard. Stay dry. Ish.",
+            "description": "Stay on top of the custard. Stay mostly dry.",
             "critical_success": "You stand on the custard so gracefully the crowd suspects witchcraft. First place and a lifetime supply of crumble.",
             "success": "You paddle across without falling in once. Smug, sticky and victorious.",
             "mild_success": "You fall in twice but finish. Your paddle is now mostly custard.",
-            "mild_failure": "The board gets stuck. You paddle very hard and go nowhere, like a tragic metaphor.",
+            "mild_failure": "The board gets stuck. You paddle very hard and go nowhere, which feels very sad.",
             "failure": "You fall in, lose the board and have to doggy-paddle back to the bank, crying vanilla tears.",
             "critical_failure": "A swan claims your board as its own and pushes you in. The swan wins the race.",
             "checks": {"fitness": 1},
@@ -96,7 +96,7 @@ EVENT = {
             "critical_success": "Your scoring is so precise that the Custard Board offers you a seat for life. Your first ruling: more nutmeg.",
             "success": "You spend the day tasting custard with a clipboard. It is the best job you will ever have.",
             "mild_success": "Lovely, if filling. You have to lie down behind the marquee for an hour.",
-            "mild_failure": "You declare the custard 'a touch lumpy'. The custard maker hasn't spoken to you since.",
+            "mild_failure": "You say the custard is 'a bit lumpy'. The custard maker hasn't spoken to you since.",
             "failure": "You eat so much custard you can't move and are mistaken for one of the swimmers. Somebody throws you in.",
             "critical_failure": "You accidentally declare the lake undrinkable on local radio. A custard riot follows. You hide in a bin.",
             "checks": {"intelligence": 1},

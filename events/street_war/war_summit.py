@@ -12,19 +12,14 @@ EVENT = {
     "id": "war_summit",
     "title": "The Peace Summit (In Your Lounge)",
     "description": (
-        "Your lounge has never been so full. Mr Pemberton and four councillors sit on the "
-        "sofa. Znarf and three aliens sit on the floor, because the sofa is 'a lot'. "
-        "Between them is the coffee table, and on the coffee table is a plate of "
-        "biscuits that everyone is pretending not to look at.\n\n"
-        "Somebody coughs. Somebody coughs back. Somebody says, 'Well?' and everyone "
-        "looks at you."
+        "Your lounge has never been so full. Mr Pemberton and four councillors sit on the sofa. Znarf and three aliens sit on the floor, because the sofa is 'too much'. Between them is the coffee table, and on the coffee table is a plate of biscuits that everyone is pretending not to look at.\n\nSomebody coughs. Somebody coughs back. Somebody says, 'Well?' and everyone looks at you."
     ),
     "followup_only": True,
     "conditions": {"flags": ["war_diplomat"]},
     "options": [
         {
             "label": "Draw up a seating plan",
-            "description": "It's the first rule of diplomacy. And of weddings.",
+            "description": "It's the first rule of making peace. And of weddings.",
             "critical_success": "The seating plan is perfect. Nobody next to anybody they hate, and the biscuits are in reach of the shy ones. Both sides want to hire you.",
             "success": "The seating plan works. People sit where they're told. For two hours, there's talk and no shouting.",
             "mild_success": "The seating plan works, apart from one alien who sits in the fish tank.",
@@ -86,9 +81,9 @@ EVENT = {
             "difficulty": "hard",
             "critical_success": "After five hours, three plates of sandwiches and one song, they agree to everything. They hug. You're freed, a hero.",
             "success": "After a long afternoon, they reach a deal about the swan and the landing leg. They shake hands and leave through the back.",
-            "mild_success": "They reach a half-deal, on the strength of a cheese sandwich. You'll take it.",
+            "mild_success": "They reach a half-deal, thanks to a cheese sandwich. That's good enough.",
             "mild_failure": "They agree on nothing, but they do agree you're being annoying. It's a start.",
-            "failure": "They agree, in unison, that you're a tyrant. The door is opened by the fire brigade.",
+            "failure": "They all agree, together, that you're a tyrant. The door is opened by the fire brigade.",
             "critical_failure": "They agree to cooperate, but only to escape through your bay window. It's a big window, and a bigger bill.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},

@@ -10,7 +10,7 @@ EVENT = {
     "id": "job_soup_taster",
     "stages": ["teen", "young_adult"],
     "title": "Professional Soup Taster",
-    "description": "A factory in town has hired you as a Soup Taster at a pound a spoon. Each day there are forty-two soups and one clipboard. The rule is that you must never say 'it's fine'.\n\nThe foreman has just handed you a soup with a lid.",
+    "description": "A factory in town has hired you as a Soup Taster, at one pound for every spoonful. Each day there are forty-two soups and one clipboard. The rule is that you must never say 'it's fine'.\n\nThe foreman has just handed you a soup with a lid.",
     "options": [
         {
             "label": "Taste it bravely",
@@ -26,14 +26,15 @@ EVENT = {
             "critical_failure_effects": {"health": -30},
         },
         {
-            "label": "Take notes like a sommelier",
+            "label": "Take notes like a wine expert",
+            "key": "take_notes_like_a_sommelier",
             "description": "'Notes of leek, regret and carrot.'",
             "critical_success": "Your notes win a prize in a food magazine. The tin sells out in a day.",
             "success": "Your notes become the label on the tin. The factory is delighted.",
-            "mild_success": "Your notes are fine. A bit florid.",
+            "mild_success": "Your notes are fine. A bit too fancy.",
             "mild_failure": "Your notes make no sense but sound clever.",
-            "failure": "Your notes are read aloud at the Christmas do. You are asked to stop.",
-            "critical_failure": "Your notes are mistaken for a confession. Security sits you down.",
+            "failure": "Your notes are read aloud at the Christmas party. You are asked to stop.",
+            "critical_failure": "Your notes are mistaken for a confession. Security makes you sit down and explain.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "social": "+S"},
             "text_variants": [

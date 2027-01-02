@@ -4,20 +4,17 @@ EVENT = {
     "id": "freak_vending_machine_grudge",
     "title": "The Vending Machine Has Decided",
     "description": (
-        "You've put in your money. The crisps have moved forward, stopped, and are now "
-        "dangling from the spiral by one corner, held there with what can only be described "
-        "as spite. The machine hums smugly. It weighs about half a tonne.\n\n"
-        "A little screen flickers: 'NO.'"
+        "You've put in your money. The crisps have moved forward, stopped, and are now hanging from the metal spring by one corner. The machine is doing this to be mean. It hums in a very pleased way. It weighs about half a tonne.\n\nA little screen flickers: 'NO.'"
     ),
     "options": [
         {
             "label": "Rock the machine",
             "description": "A little shake never hurt anyone. Probably.",
-            "critical_success": "One shove and everything falls out: your crisps, three chocolate bars and a can of something discontinued in 1998.",
+            "critical_success": "One shove and everything falls out: your crisps, three chocolate bars and a can of something the shops stopped selling in 1998.",
             "success": "A good rock and the crisps drop. The machine sulks. You win.",
             "mild_success": "The crisps drop after a lot of rocking. You've pulled something in your back.",
             "mild_failure": "The machine rocks back. It lands on your foot and stays there for a while.",
-            "failure": "The machine tips forward and pins you to the lino until the caretaker comes.",
+            "failure": "The machine tips forward and pins you to the floor until the caretaker comes.",
             "critical_failure": "The machine leans in very slowly, as if it's been waiting for this its whole life.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
@@ -43,7 +40,7 @@ EVENT = {
             "label": "Write it a strongly worded letter",
             "description": "Machines respond to paperwork.",
             "critical_success": "The machine reads your letter and, with a small ashamed click, drops the crisps and a refund.",
-            "success": "You post the letter through the coin slot. Shortly after, your crisps fall out. Bureaucracy works.",
+            "success": "You post the letter through the coin slot. Shortly after, your crisps fall out. Paperwork works.",
             "mild_success": "The machine doesn't respond, but writing it has made you feel much better.",
             "mild_failure": "The machine eats the letter and asks for 50p more.",
             "failure": "The machine prints out a reply. It's ruder than yours.",

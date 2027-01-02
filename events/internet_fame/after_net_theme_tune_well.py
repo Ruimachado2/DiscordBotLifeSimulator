@@ -29,7 +29,7 @@ EVENT = {
             "label": "Give them a plot",
             "description": "The sausage roll goes missing",
             "critical_success": "The finale draws half the town to the bus stop, and the bakery sponsors the next series.",
-            "success": "A gripping three-parter. You're stopped for autographs.",
+            "success": "A gripping story in three parts. You're stopped for autographs.",
             "mild_success": "Episode one is strong. The rest is mainly waiting for the bus.",
             "mild_failure": "You act so hard that people ask if you're unwell.",
             "failure": "The bus comes early and ruins the big scene, three days running.",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Keep it real",
             "description": "Just you and a bus stop",
-            "critical_success": "Viewers find your honest little waits deeply soothing. A gentle, loyal following calls it art.",
+            "critical_success": "Viewers find your honest little waits very calming. A gentle, loyal following calls it art.",
             "success": "Nothing happens, beautifully, and people love it.",
             "mild_success": "A few drift off, but the faithful stay.",
             "mild_failure": "You become so aware of your walk that you forget how.",

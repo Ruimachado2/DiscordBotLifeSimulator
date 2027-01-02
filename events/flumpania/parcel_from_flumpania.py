@@ -55,7 +55,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["speaks_flumpanian"]},
-                    "success": "You write back in all three words, eyebrows drawn in the margin. A postcard comes by return: a turnip, looking deeply impressed.",
+                    "success": "You write back using all three words, with eyebrows drawn at the side. A postcard comes back at once: a turnip, looking very impressed.",
                     "mild_success": "Your grammar is rusty, but 'soup' is 'soup'. They seem pleased.",
                     "failure": "One wrongly drawn eyebrow and you've accidentally declined an invitation to something with a crown.",
                 }

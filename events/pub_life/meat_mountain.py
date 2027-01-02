@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Eat the lot",
-            "description": "It's a matter of honour.",
+            "description": "You can't give up now.",
             "critical_success": "Every last chop. You feel like a champion and, oddly, very healthy.",
             "success": "A heroic effort over one long evening.",
             "mild_success": "You manage most of it and sit very still afterwards.",

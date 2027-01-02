@@ -22,7 +22,7 @@ EVENT = {
         },
         {
             "label": "Ask who's been sitting on it",
-            "description": "Gently. Feelings run high.",
+            "description": "Ask gently. People get very upset about this.",
             "critical_success": "The culprit confesses in tears and you counsel them so well that the flock comes to you for everything.",
             "success": "It was an elder with a bad back. You sort it out quietly.",
             "mild_success": "Somebody owns up, sort of.",

@@ -44,7 +44,7 @@ EVENT = {
         },
         {
             "label": "Make a second one to beat it",
-            "description": "Aim higher. Literally.",
+            "description": "Do even better than the first. Aim higher.",
             "critical_success": "The second pancake flips beautifully and lands flat in the pan. The family cheers and the first one is forgotten.",
             "success": "Your second pancake lands perfectly. You eat it with a satisfied smile.",
             "mild_success": "The second one lands in the pan, though a bit folded. It tastes the same.",
@@ -67,7 +67,8 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+XS"},
         },
         {
-            "label": "Web it down",
+            "label": "Stick it down with your web",
+            "key": "web_it_down",
             "description": "Finally, a use for all this.",
             "conditions": {"flags": ["spider_powers"]},
             "critical_success": "One flick of the wrist and it lands on the plate, then you flip the rest from across the room. Word of your pancake party spreads.",

@@ -39,7 +39,8 @@ EVENT = {
             "conduct": "honest",
         },
         {
-            "label": "Recalibrate it",
+            "label": "Reset it",
+            "key": "recalibrate_it",
             "description": "Out with the tiny screwdriver",
             "critical_success": "Now it spots the perfect moment for anything. A tea merchant pays for the secret.",
             "success": "Fixed. It is calm and green again.",

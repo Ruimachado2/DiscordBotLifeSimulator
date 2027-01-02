@@ -21,11 +21,11 @@ EVENT = {
     ],
     "conditions": {"cast": {"scientist": "met"}},
     "title": "The Potato's Career",
-    "description": "Your plain, honest potato battery worked at the science fair. Doctor Sprocket can't get over it, and has asked to borrow **the potato itself**, which is starting to sprout.",
+    "description": "Your plain, honest potato battery worked at the science fair. Doctor Sprocket is amazed, and has asked to borrow **the potato itself**, which is starting to grow shoots.",
     "options": [
         {
             "label": "Lend the potato",
-            "description": "Against your better judgement.",
+            "description": "You know it's a bad idea.",
             "critical_success": "It comes back glowing gently and powers your bedside lamp for good. Doctor Sprocket pays you a rental fee.",
             "success": "It comes back unharmed with a tiny thank-you card.",
             "mild_success": "It comes back slightly cooked.",

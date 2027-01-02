@@ -17,7 +17,7 @@ EVENT = {
         "lovers": {"min": 1},
         "flags": ["-open_relationship"],
     },
-    "title": "The Ultimatum",
+    "title": "You Have to Choose",
     "description": (
         "{lover} is tired of Thursdays. They want weekends, birthdays, and "
         "to be in the photos.\n\n"
@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "{lover} agrees to wait, but has started a countdown on their fridge.",
             "mild_failure": "{lover} has heard 'soon' before. They end it.",
             "failure": "{lover} laughs, ends it, and keeps the toothbrush.",
-            "critical_failure": "{lover} ends it, and keeps your hoodie, your toothbrush and your favourite mug as a reminder of all those 'soon's.",
+            "critical_failure": "{lover} ends it, and keeps your hoodie, your toothbrush and your favourite mug to remember all those times you said 'soon'.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"stress": "-M"},
@@ -74,19 +74,20 @@ EVENT = {
             "failure_followup": {"event": "affair_caught", "in_days": 2},
         },
         {
-            "label": "Ghost them",
+            "label": "Disappear on them",
+            "key": "ghost_them",
             "description": "Change your number. Move cafés. Never speak of it.",
             "critical_success": "You vanish so completely that {lover} wonders if you were ever real. The affair is over.",
-            "success": "You go quiet, they get the hint. The affair is over.",
+            "success": "You go quiet, and they understand. The affair is over.",
             "mild_success": "You go quiet. It takes a few weeks of unanswered texts, but the affair is over.",
-            "mild_failure": "{lover} doesn't take the hint, and turns up at your work. Now it's personal.",
-            "failure": "{lover} doesn't take the hint and starts following {partner} on everything.",
-            "critical_failure": "{lover} doesn't take the hint and joins {partner}'s book club.",
+            "mild_failure": "{lover} doesn't understand the silence, and turns up at your work. Now it's serious.",
+            "failure": "{lover} doesn't give up and starts following {partner} everywhere online.",
+            "critical_failure": "{lover} doesn't give up and joins {partner}'s book club.",
             "performance_lost": {"mild_failure": "-XS"},
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
-                    "mild_failure": "{lover} doesn't take the hint, and turns up at your door. Now it's personal.",
+                    "mild_failure": "{lover} doesn't give up, and turns up at your door. Now it's serious.",
                 }
             ],
             "effects": {"stress": "-S"},

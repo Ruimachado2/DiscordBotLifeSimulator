@@ -12,11 +12,7 @@ EVENT = {
     "id": "election_leaflet_war",
     "title": "The Leaflet War",
     "description": (
-        "It's leaflet season. Every letterbox in town is a battlefield. The goat's "
-        "leaflets are a single word, 'BRAMBLE', and a picture of the goat looking "
-        "into the distance with quiet authority.\n\n"
-        "People are keeping them. One man has framed his. You need leaflets, and you "
-        "need them now."
+        "It's leaflet season. Every letterbox in town is a battlefield. The goat's leaflets are a single word, 'BRAMBLE', and a picture of the goat looking into the distance, calm and important.\n\nPeople are keeping them. One man has framed his. You need leaflets, and you need them now."
     ),
     "followup_only": True,
     "options": [
@@ -26,7 +22,7 @@ EVENT = {
             "critical_success": "Your leaflets are so glossy people use them as mirrors. Every house in town has one on the fridge.",
             "success": "Ten thousand leaflets, delivered by teatime. Your face is on every doormat in town.",
             "mild_success": "The leaflets go out, though half of them land in the same three letterboxes.",
-            "mild_failure": "The printer gets your face slightly green. People think you're poorly. Some send soup.",
+            "mild_failure": "The printer gets your face slightly green. People think you're ill. Some send soup.",
             "failure": "A gust of wind takes the lot. The council fines you for littering the whole high street.",
             "critical_failure": "The leaflets blow into the goat's field. The goat eats every one, gets ill, and the council sends you the vet's bill and a stern letter.",
             "checks": {"intelligence": 1},
@@ -83,7 +79,7 @@ EVENT = {
             "conditions": {"cast": {"rival": "met"}},
             "critical_success": "Your reply leaflet is so witty that your rival withdraws and moves to the next town for a bit. The goat seems impressed.",
             "success": "You answer every one of your rival's claims, with diagrams. Your rival sulks. The town is on your side.",
-            "mild_success": "Your reply is fine. Your rival's second leaflet is worse. It's a draw, but a smug one.",
+            "mild_success": "Your reply is fine. Your rival's second leaflet is worse. It's a draw, and you both feel very clever.",
             "mild_failure": "Your rival answers your answer. You answer that. The town gets tired of both of you. Your rival starts digging.",
             "failure": "Your rival's next leaflet has a photo of you from years ago that you'd hoped was gone. It's out there now.",
             "critical_failure": "Your rival prints your old diary, in full, in colour, and posts it through every door. The town now knows things.",
@@ -118,13 +114,14 @@ EVENT = {
             ],
         },
         {
-            "label": "Canvass after dark, by invitation",
+            "label": "Visit doors after dark",
+            "key": "canvass_after_dark_by_invitation",
             "description": "You can only come in if they ask.",
             "critical_failure": "Nobody asks you in. You stand on doorsteps until dawn and leave smoking.",
             "failure": "'Not at this hour,' says every door, and one produces garlic.",
             "mild_failure": "You're invited into one house, by a man who only wants to talk about drains.",
             "mild_success": "A few night owls let you in. It counts.",
-            "success": "Shift workers and insomniacs have never had a candidate call. They're yours.",
+            "success": "No candidate has ever visited people who work nights or can't sleep. They're yours.",
             "critical_success": "Every door opens. You're so charming that the whole street asks you in, for ever.",
             "conditions": {
                 "form": "vampire",

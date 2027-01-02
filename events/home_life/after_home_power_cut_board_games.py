@@ -19,16 +19,16 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "One More Story",
-    "description": "Your ghost story in the power cut went round the street. Now a knot of neighbours is on the step with candles, **asking for another one**, with all the lights on.",
+    "description": "Your ghost story in the power cut went round the street. Now a small group of neighbours is on the step with candles, **asking for another one**, with all the lights on.",
     "options": [
         {
             "label": "Tell a brand new one",
             "description": "Better than the last.",
             "critical_success": "It's so good that the neighbours refuse to leave and someone brings a trifle.",
-            "success": "A fine chiller. Gasps in all the right places.",
+            "success": "A good scary story. Gasps in all the right places.",
             "mild_success": "A decent tale with a slightly saggy middle.",
             "mild_failure": "With the lights on, it's mostly about a draughty cupboard.",
-            "failure": "You lose the thread and the ghost changes name three times.",
+            "failure": "You forget where you are and the ghost changes name three times.",
             "critical_failure": "You frighten yourself so badly that you have to sleep on a neighbour's sofa.",
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+S"},
@@ -38,7 +38,7 @@ EVENT = {
         {
             "label": "Charge at the door",
             "description": "Art must eat.",
-            "critical_success": "You pack the house and the hat comes back heavy.",
+            "critical_success": "You pack the house and the hat comes back full of money.",
             "success": "A tidy little audience pays up cheerfully.",
             "mild_success": "A few coins, and one button.",
             "mild_failure": "Most of them listen from outside the window for free.",

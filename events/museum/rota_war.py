@@ -15,8 +15,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "The Great Rota Dispute",
-    "description": "Two days into your volunteering, the rota has been altered in three colours of ink. Maureen and Keith both claim the Saturday morning shift, and both are looking at you.",
+    "title": "The Great Timetable Fight",
+    "description": "Two days after you start helping at the museum, someone has changed the work timetable in three colours of ink. Maureen and Keith both say the Saturday morning is theirs, and both are looking at you.",
     "after": {
         "event": "mus_volunteer_sign_up",
         "option": "sign_up",
@@ -25,9 +25,10 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Broker a peace",
+            "label": "Make peace",
+            "key": "broker_a_peace",
             "description": "Everyone gets alternate Saturdays.",
-            "critical_success": "Your rota is so fair that it gets laminated and hung beside the exhibits.",
+            "critical_success": "Your timetable is so fair that it is covered in plastic and hung beside the exhibits.",
             "success": "Maureen and Keith shake hands. Keith only squeezes a bit.",
             "mild_success": "They agree until Easter.",
             "mild_failure": "Now they're united, against you.",
@@ -56,7 +57,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've written a rota for a student kitchen. Maureen and Keith are easy after that.",
+                    "success": "You once made a work timetable for a student kitchen. Maureen and Keith are easy after that.",
                     "failure": "You draw them the little pictures that worked on your flatmates. You double-book yourself for every Sunday until you die.",
                 }
             ],
@@ -66,10 +67,10 @@ EVENT = {
             "description": "Nobody can fight over what's gone.",
             "critical_success": "Saturday turns out to be cake day. Now you know why they wanted it.",
             "success": "You quietly have a lovely shift while they glare through the window.",
-            "mild_success": "You get Saturday, and the job of unblocking the gents.",
+            "mild_success": "You get Saturday, and the job of unblocking the men's toilet.",
             "mild_failure": "Maureen stops speaking to you. Keith never stops.",
             "failure": "Both arrive anyway and supervise you for six hours.",
-            "critical_failure": "They report you to the Committee. There is a hearing. There are minutes.",
+            "critical_failure": "They report you to the museum's bosses. There is a formal meeting. Someone writes it all down.",
             "checks": {
                 "stress": -1,
             },
@@ -87,7 +88,7 @@ EVENT = {
             "mild_success": "They blame Clive for a while, then get bored.",
             "mild_failure": "Clive was Keith's best mate. Frosty.",
             "failure": "Clive walks in halfway through your speech.",
-            "critical_failure": "Clive is the chairman now. Your lanyard is taken off you in silence.",
+            "critical_failure": "Clive is the chairman now. He takes your museum badge without saying a word.",
             "checks": {
                 "social": 1,
             },

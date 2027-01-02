@@ -15,7 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Use the silver cutlery anyway",
-            "description": "Just hold it gingerly. Like a professional.",
+            "description": "Hold it very carefully. Like a professional.",
             "critical_success": "You eat seven courses with oven gloves on, claim it's a fashion statement and start a trend among the aristocracy.",
             "success": "Your hands sizzle a bit, but you get through the soup with dignity.",
             "mild_success": "You manage the soup and the fish, then quietly swap to a breadstick for the rest.",
@@ -32,7 +32,7 @@ EVENT = {
             "label": "Eat with your hands",
             "description": "Wolves don't use forks.",
             "critical_success": "The duchess is so charmed she eats with her hands too. Soon the whole table is happily licking their fingers.",
-            "success": "You eat with gusto. The host says it's 'refreshingly rustic'.",
+            "success": "You eat with great joy. The host says it's 'refreshingly simple'.",
             "mild_success": "You eat well, but you get soup in your eyebrows. Quite a lot of soup.",
             "mild_failure": "You get gravy everywhere and a butler follows you around with a cloth.",
             "failure": "You finish your plate, then lick it, then lick the duchess's plate. You aren't invited again.",
@@ -40,8 +40,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "manor_fork_lesson"}]},
-                    "success": "You explain that a ghost has taken you through all eleven forks, and you have freely chosen none. The host is deeply impressed.",
-                    "failure": "Somewhere a long way off, a butler feels it. A cold voice in your ear says 'navvy' just as you lick the duchess's plate.",
+                    "success": "You explain that a ghost has taken you through all eleven forks, and you have chosen none of them. The host is deeply impressed.",
+                    "failure": "Somewhere far away, a butler senses this. A cold voice in your ear says 'navvy' just as you lick the duchess's plate.",
                 }
             ],
             "checks": {"social": 1},
@@ -54,7 +54,7 @@ EVENT = {
             "critical_success": "The guests are fascinated by your 'eco-friendly cutlery'. You become the star of the dinner.",
             "success": "Nobody notices the plastic fork. You eat everything and it's delicious.",
             "mild_success": "The fork snaps on the roast potatoes, but you finish with the stump.",
-            "mild_failure": "The butler confiscates your plastic fork as an insult to the house.",
+            "mild_failure": "The butler takes away your plastic fork as an insult to the house.",
             "failure": "The host makes a long speech about plastic in the oceans while looking straight at you.",
             "critical_failure": "The plastic fork melts in the hot soup, and so does your reputation.",
             "checks": {"intelligence": 1},
@@ -64,7 +64,7 @@ EVENT = {
         },
         {
             "label": "Fake a phone call and leave",
-            "description": "'Sorry, emergency, must dash.'",
+            "description": "'Sorry, emergency, must run.'",
             "critical_success": "You slip out, buy chips on the way home and eat them on a bench under the stars. Perfect evening.",
             "success": "You escape before the main course. A takeaway and a quiet night in.",
             "mild_success": "You get away, but you leave your coat. They post it back with a slightly cold note.",

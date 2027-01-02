@@ -16,8 +16,8 @@ EVENT = {
             "label": "Let Nan sit between you",
             "description": "It's easier than arguing.",
             "critical_success": "Nan and your date get on so well that she knits them a jumper by the end of the film. Your date asks you out again just to see her. You start dating.",
-            "success": "Nan approves of your date, loudly, during the film. It's mortifying, and it works. You start dating.",
-            "mild_success": "Nan asks your date about their prospects during the trailers. They answer well. A second date is agreed, Nan included.",
+            "success": "Nan likes your date, and says so loudly, during the film. It's very embarrassing, and it works. You start dating.",
+            "mild_success": "Nan asks your date about their plans for the future during the trailers. They answer well. A second date is agreed, Nan included.",
             "mild_failure": "Nan falls asleep on your date's shoulder and snores through the whole film. Your date is too polite to move, and never calls.",
             "failure": "Nan asks your date if they have 'good teeth' and checks. The date ends very fast.",
             "critical_failure": "Nan and your date get into a heated argument about the plot. Your date now goes to bingo with Nan every week. You are not invited.",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Set Nan up on a date too",
             "description": "There's a lovely old man at the bus stop.",
-            "critical_success": "Nan and the man from the bus stop fall head over heels. They're too busy to chaperone anyone, ever again.",
+            "critical_success": "Nan and the man from the bus stop fall madly in love. They're too busy to chaperone anyone, ever again.",
             "success": "Nan has a great time with the man from the bus stop and leaves you entirely alone. Everyone wins.",
             "mild_success": "Nan's date goes well, but they sit right behind you and keep shushing you.",
             "mild_failure": "Nan's date is the cinema manager, and she has him kick you out for talking.",
@@ -55,11 +55,11 @@ EVENT = {
             "label": "Cancel and stay in with Nan",
             "description": "Cards, biscuits and gossip.",
             "critical_success": "Nan teaches you poker, wins forty pounds off you, then gives it back with dating advice that is honestly excellent.",
-            "success": "You have a cosy evening of cards and biscuits. Nan tells you scandalous stories about the war.",
+            "success": "You have a cosy evening of cards and biscuits. Nan tells you shocking stories about the war.",
             "mild_success": "A nice night in, though Nan cheats at cards and isn't even subtle about it.",
             "mild_failure": "Nan spends the evening telling you everyone she knows is married by your age. Everyone.",
             "failure": "Nan invites your date round instead and shows them your baby photos. All of them. Including the bath ones.",
-            "critical_failure": "Nan invites your date round, then your whole family, then the neighbours. It's a party. You're the theme.",
+            "critical_failure": "Nan invites your date round, then your whole family, then the neighbours. It's a party. It's all about you.",
             "text_variants": [
                 {
                     "conditions": {

@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "It's exactly what you needed, and there's a note folded inside that you'd forgotten. You cry a bit, nicely.",
             "success": "You're kinder to yourself than you remembered. It helps.",
             "mild_success": "It helps, though the doodle is baffling.",
-            "mild_failure": "Your handwriting defeats you.",
+            "mild_failure": "You can't read your own handwriting.",
             "failure": "You disagree with yourself, strongly.",
             "critical_failure": "It was written in a much better week than this one, and it shows.",
             "checks": {
@@ -92,7 +92,7 @@ EVENT = {
             "mild_success": "You only peek at the first line.",
             "mild_failure": "You put it somewhere safe and can't think where.",
             "failure": "You use it as a coaster by mistake.",
-            "critical_failure": "It goes through the wash. You spend the evening picking yourself off the socks.",
+            "critical_failure": "It goes through the wash. You spend the evening picking bits of it off your socks.",
             "checks": {
                 "intelligence": 1,
             },

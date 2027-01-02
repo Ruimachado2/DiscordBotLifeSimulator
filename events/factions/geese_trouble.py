@@ -29,10 +29,10 @@ EVENT = {
         },
         {
             "label": "Send a cartload of good bread",
-            "description": "Reparations.",
+            "description": "To say sorry properly.",
             "critical_success": "The finest loaves they've ever seen. All is forgiven, and you're sent a goose's thank-you card.",
             "success": "They inspect the bread, approve it and call off the glaring.",
-            "mild_success": "They take the bread and remain frosty.",
+            "mild_success": "They take the bread and stay unfriendly.",
             "mild_failure": "One loaf is a day old. It's all they talk about.",
             "failure": "They eat it and deny ever receiving it.",
             "critical_failure": "The cart tips into the pond in front of everyone. They think you did it on purpose.",
@@ -43,8 +43,8 @@ EVENT = {
         {
             "label": "Tear down the notice",
             "description": "You will not be bullied by waterfowl.",
-            "critical_success": "You tear it down with such style that they're too impressed to carry on. A grudging truce.",
-            "success": "It comes down and stays down, and you walk taller.",
+            "critical_success": "You tear it down with such style that they're too impressed to carry on. They agree to stop, though they don't like it.",
+            "success": "It comes down and stays down, and you feel proud.",
             "mild_success": "You get it down. Another goes up by teatime.",
             "mild_failure": "A goose takes your sleeve while you're reaching.",
             "failure": "They put up twelve more and follow you about with them.",

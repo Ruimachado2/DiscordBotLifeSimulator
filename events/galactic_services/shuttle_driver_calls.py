@@ -38,7 +38,7 @@ EVENT = {
     "options": [
         {
             "label": "Ask what you left",
-            "description": "Curiosity got you into enough of this.",
+            "description": "Being nosy has got you into enough trouble.",
             "critical_success": "A parcel arrives: your own lost umbrella, forty others and a small planet in a carrier bag, which you're told is yours now. It has a lovely sunrise.",
             "success": "It's your other glove. It comes with a free coffee voucher that, amazingly, works at the corner shop.",
             "mild_success": "It's half a sandwich. They kept it cold at absolute zero.",

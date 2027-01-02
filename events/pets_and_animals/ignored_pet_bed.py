@@ -5,9 +5,7 @@ EVENT = {
     "conditions": {"pets": {"min": 1}},
     "title": "The Ignored Bed",
     "description": (
-        "You have bought {pet} a luxurious orthopaedic bed with memory foam and a removable cover. "
-        "{pet} has ignored it completely and is sitting very smugly in the cardboard box it came in.\n\n"
-        "The box is now the best thing in the house."
+        "You have bought {pet} a very fancy soft bed with a cover you can wash. {pet} has ignored it completely and is sitting very smugly in the cardboard box it came in.\n\nThe box is now the best thing in the house."
     ),
     "options": [
         {
@@ -18,7 +16,7 @@ EVENT = {
             "mild_success": "{pet} likes the box and uses the bed to sit on the box. It seems fair.",
             "mild_failure": "The box falls apart after two days. {pet} blames you.",
             "failure": "The box gets soggy and {pet} sulks in the corner. You have no bed and no box.",
-            "critical_failure": "You step on the box in the night and flatten {pet}'s home. The grudge is long and quiet.",
+            "critical_failure": "You step on the box in the night and flatten {pet}'s home. There's a long, quiet sulk.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
@@ -30,7 +28,7 @@ EVENT = {
             "mild_success": "{pet} sits on the bed for ten minutes, then goes back to the box. Progress, of a kind.",
             "mild_failure": "{pet} takes the treats and ignores the bed. You eat the leftover treat yourself.",
             "failure": "The bed becomes a bowl of crumbs. {pet} is not tempted.",
-            "critical_failure": "{pet} decides the bed is where the treats get thrown away. It is a long fortnight of crumbs.",
+            "critical_failure": "{pet} decides the bed is where old food goes. You find crumbs in it for two weeks.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+XS", "happiness": "+S"},
         },
@@ -40,7 +38,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "pet_armchair_claim"}]},
                     "success": "{pet} took your chair, so you take their bed. A delicious hour's nap. {pet} watches from the box with open scorn.",
-                    "failure": "Revenge for the armchair backfires. The bed is not designed for humans, and your back lets you know.",
+                    "failure": "Your payback for the armchair goes wrong. The bed is not made for people, and your back lets you know.",
                 }
             ],
             "description": "It looks very comfy.",
@@ -48,7 +46,7 @@ EVENT = {
             "success": "You nap in the bed for an hour. {pet} watches from the box with open scorn.",
             "mild_success": "It is comfy but you are too big for it. You keep half your legs out.",
             "mild_failure": "You get stuck, and {pet} has to watch while you work yourself out.",
-            "failure": "The bed is not designed for humans. Your back lets you know.",
+            "failure": "The bed is not made for people. Your back lets you know.",
             "critical_failure": "The cover rips down the middle. {pet} gets a perfect view of the whole event.",
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-XS"},
@@ -57,10 +55,10 @@ EVENT = {
         {
             "label": "Return the bed",
             "description": "Customer service awaits.",
-            "critical_success": "The shop gives you a full refund and a free pet treat, and the manager apologises for 'the cardboard shortfall'.",
+            "critical_success": "The shop gives you all your money back and a free pet treat, and the manager apologises that there wasn't enough cardboard.",
             "success": "You get your money back with only a short lecture on the return policy.",
             "mild_success": "You get a voucher. It is for a shop you never visit.",
-            "mild_failure": "The shop will only offer store credit, and the receipt has faded.",
+            "mild_failure": "The shop will only give you money to spend there, and the receipt has faded.",
             "failure": "You queue for an hour and get turned away. {pet} is still in the box at home, smug.",
             "critical_failure": "The shop will not take it back because {pet} has left hair on it. You carry it home in the rain.",
             "checks": {"social": 1},

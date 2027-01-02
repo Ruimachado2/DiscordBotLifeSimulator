@@ -7,12 +7,9 @@
 
 EVENT = {
     "id": "chase_idol_boulder_2",
-    "title": "Cornered by the Boulder",
+    "title": "Trapped by the Giant Rock",
     "description": (
-        "CHASE. Two days. No sleep. You've run through three towns. The boulder has "
-        "picked up a lot of leaves and a traffic cone on the way, and it's bigger now. "
-        "You're at the edge of the quarry, and it's rolling straight at you.\n\n"
-        "This is the end of the chase, one way or another."
+        "CHASE. Two days. No sleep. You've run through three towns. The giant rock has picked up a lot of leaves and a traffic cone on the way, and it's bigger now. You're at the edge of the quarry (a very deep hole), and it's rolling straight at you.\n\nThe chase ends here, one way or another."
     ),
     "followup_only": True,
     "no_tokens": True,
@@ -20,7 +17,7 @@ EVENT = {
         {
             "label": "Dive aside at the last second",
             "description": "Like in the films. Timing is everything.",
-            "critical_success": "You leap aside, the boulder sails over the edge of the quarry, and you hear a very satisfying CRUNCH far below. You did it. You actually did it.",
+            "critical_success": "You jump aside, the rock flies over the edge of the quarry, and you hear a very satisfying CRUNCH far below. You did it. You actually did it.",
             "success": "You roll clear just in time. The boulder goes over the edge. You lie on your back laughing at the sky.",
             "mild_success": "You dive, scrape both knees, and the boulder goes over without you. You win, bleeding a bit.",
             "mild_failure": "You dive a bit late. The boulder catches your leg on the way past and goes over. It's over, but you're hurt.",
@@ -33,9 +30,10 @@ EVENT = {
             "deadly": "Flattened by a boulder over a golden idol",
         },
         {
-            "label": "Talk to the boulder",
+            "label": "Talk to the giant rock",
+            "key": "talk_to_the_boulder",
             "description": "Maybe it just wants to be understood.",
-            "critical_success": "You talk to the boulder for an hour. It stops. It listens. It rolls off to start a new life as a garden feature. You keep the idol and the lucky glow that comes with it. You keep your life.",
+            "critical_success": "You talk to the rock for an hour. It stops. It listens. It rolls off to start a new life as a garden decoration. You keep the idol and the lucky glow that comes with it. You keep your life.",
             "success": "You apologise to the boulder. It thinks about it and stops. Somehow, that works.",
             "mild_success": "The boulder stops, mostly out of confusion. It's over.",
             "mild_failure": "The boulder doesn't speak English. It flattens your shoes before rolling away bored.",
@@ -59,7 +57,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "critical_success": "You talk to the boulder for an hour. It stops. It listens. It rolls off to start a new life as a garden feature. Stuck in the leaves where it stood is the golden idol, which it had been carrying all along. You keep the idol, and your life.",
+                    "critical_success": "You talk to the rock for an hour. It stops. It listens. It rolls off to start a new life as a garden decoration. In the leaves where it stood is the golden idol, which it had been carrying all along. You keep the idol, and your life.",
                 }
             ],
             "money_lost": {"mild_failure": "-XS"},

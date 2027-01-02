@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Confess immediately",
             "conduct": "honest",
-            "description": "Own the cake. Own the salt.",
+            "description": "Admit it's your cake. Admit it's salty.",
             "critical_success": "Everyone laughs so hard that someone starts a 'worst bake' league, and you are crowned its first champion with a tea towel.",
             "success": "You admit it. The room laughs and everyone eats biscuits instead. You are a hero of honesty.",
             "mild_success": "People are kind about it, though three of them drink all of the water.",
@@ -37,7 +37,8 @@ EVENT = {
             "effects": {"social": "+S", "stress": "-S"},
         },
         {
-            "label": "Say it's a savoury cake",
+            "label": "Say it's meant to be salty",
+            "key": "say_it_s_a_savoury_cake",
             "description": "Nobody can prove otherwise.",
             "critical_success": "Someone says it's 'rather daring' and asks for the recipe. By Friday a trendy bakery has copied it.",
             "success": "You say it's a salted-caramel experiment. They nod and give it a second chance, with cheese.",

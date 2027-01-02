@@ -8,10 +8,7 @@ EVENT = {
     "title": "The Sock Shepherds",
     "place": "lintwold",
     "description": (
-        "Across the grey hills, a great flock is grazing: thousands of odd "
-        "socks, each missing its pair, hopping gently through the lint. "
-        "An old shepherd in a bobble hat leans on a crook made from a coat "
-        "hanger. 'Lost ones,' he says. 'They all end up here.'"
+        "Across the grey hills, a great flock is grazing: thousands of odd socks, each missing its pair, hopping gently through the lint. An old shepherd in a bobble hat leans on a shepherd's stick made from a coat hanger. 'Lost ones,' he says. 'They all end up here.'"
     ),
     "options": [
         {
@@ -21,9 +18,9 @@ EVENT = {
             "critical_success": "You herd the whole flock home before the lint storm. The shepherd gives you his bobble hat, which never lets your ears get cold.",
             "success": "You spend a peaceful day herding socks. They follow you like ducklings by the end of it.",
             "mild_success": "The socks mostly go where you want. One stripy one keeps escaping. You grow fond of it.",
-            "mild_failure": "The socks stampede. You're trampled by a hundred soft feet, which is less bad than it sounds, but still bad.",
+            "mild_failure": "The socks all run at once. A hundred soft feet run over you, which is less bad than it sounds, but still bad.",
             "failure": "You lose half the flock in a lint drift. The shepherd doesn't say anything. He doesn't have to.",
-            "critical_failure": "A herd of wild football socks charges you. You go under, studs and all, and the smell finishes the job. The shepherd takes off his hat, then thinks better of holding it near his nose.",
+            "critical_failure": "A group of wild football socks runs at you. You go under, studs and all, and then the smell is too much. The shepherd takes off his hat to hold over his nose, then changes his mind.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -49,7 +46,7 @@ EVENT = {
             "mild_success": "You find one of yours. It's the ugly Christmas one. Still, it's nice to see a familiar face.",
             "mild_failure": "You search all day and only find socks belonging to other people. One belongs to your neighbour. Interesting.",
             "failure": "You trip over a sock, then a hill of socks, then fall into a sock valley. You don't find yours.",
-            "critical_failure": "Your lost socks have formed a gang. They hold a grudge for all those years in the dryer. They chase you off.",
+            "critical_failure": "Your lost socks have formed a gang. They are still angry about all those years in the dryer. They chase you off.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+M"},

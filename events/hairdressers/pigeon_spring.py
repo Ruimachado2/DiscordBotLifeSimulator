@@ -11,14 +11,14 @@ EVENT = {
     "id": "hair_pigeon_spring",
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
-    "title": "The Pigeon Gives Notice",
+    "title": "The Pigeon Is Moving Out",
     "after": {
         "event": "hair_pigeon_upstairs",
         "option": "let_it_stay_until_spring",
         "outcome": "win",
         "in_days": [10, 20],
     },
-    "description": "The pigeon who lived in your hair has decided it's spring, whatever the calendar says. It is packing its twigs and looking at you expectantly, as if about a deposit.",
+    "description": "The pigeon who lived in your hair has decided it's spring, whatever the calendar says. It is packing its twigs and looking at you, as if it wants its deposit back.",
     "options": [
         {
             "label": "Give it a proper send-off",
@@ -33,7 +33,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The two tufts turn out to see it off. A dignified farewell.",
+                    "success": "The two tufts come out to say goodbye. It's a very proper farewell.",
                     "mild_failure": "You cry, and even the tufts look embarrassed for you.",
                 }
             ],

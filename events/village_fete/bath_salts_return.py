@@ -15,7 +15,7 @@ EVENT = {
         "in_days": 3,
     },
     "title": "The Bath Salts Want Out",
-    "description": "The bath salts you won at the fête have been sitting there, looking at you. Today the lid has worked itself loose and the whole place smells like a great-aunt.",
+    "description": "The bath salts you won at the fête have been sitting there, looking at you. Today the lid has worked itself loose and the whole place smells like an old aunt's bathroom.",
     "options": [
         {
             "label": "Have a long soak",
@@ -31,9 +31,9 @@ EVENT = {
         },
         {
             "label": "Wrap it for someone's birthday",
-            "description": "The circle of life.",
+            "description": "Pass it on.",
             "critical_success": "They cry with joy. They had been looking for that exact tub.",
-            "success": "It goes down a treat. Nobody suspects a thing.",
+            "success": "They love it. Nobody suspects a thing.",
             "mild_success": "They say 'oh, lovely' in the voice people use for bath salts.",
             "mild_failure": "The old tombola ticket is still stuck to the bottom. They're polite about it.",
             "failure": "It was their tub. They donated it. There is a long silence.",

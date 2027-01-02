@@ -29,15 +29,25 @@ def test_a_booked_event_names_the_choice_that_booked_it(character: Character) ->
     )
     option = first["options"][0]
     now = database.get_character()
-    report = engine.play_day(first, 0, roll=20, omen=None)
+    engine.play_day(first, 0, roll=20, omen=None)
     later = story_event(option["followup"]["event"])
     database.set_character(day=now["day"] + option["followup"]["in_days"])
     cause = engine.event_cause(later, database.get_character())
 
-    assert engine.memory_hint(report) is not None
     assert cause is not None
     assert (cause["day"], cause["option_label"]) == (now["day"], option["label"])
     assert option["label"] in (engine.because_text(cause) or "")
+
+
+def test_something_on_their_mind_links_back_to_the_day(character: Character) -> None:
+    card = story_event("mind_what_if")
+    report = engine.play_day(engine.EVENTS[0], 0, roll=10, omen=None)
+    report["scheduled"].append((card["id"], character["day"] + 1))
+    engine.record_aftermath_causes(report)
+    database.schedule_event(card["id"], character["day"] + 1)
+    database.set_character(day=character["day"] + 1)
+
+    assert engine.event_cause(card, database.get_character()) is not None
 
 
 def test_a_lost_flag_forgets_its_cause(character: Character) -> None:
@@ -94,18 +104,15 @@ def test_choices_with_consequences_are_the_turning_points(character: Character) 
     assert "Propose" in engine.turning_points_text()
 
 
-def test_the_poll_says_what_a_choice_can_lead_to(character):
-    options = [o for event in engine.EVENTS for o in event["options"]]
-    sticks = next(o for o in options if o.get("conduct") and not o.get("conditions"))
-    books = next(
+def test_the_poll_never_says_what_a_choice_may_lead_to(character: Character) -> None:
+    option = next(
         o
-        for o in options
-        if o.get("followup")
-        and not (o.get("conduct") or o.get("choice_sets") or o.get("conditions"))
+        for event in engine.EVENTS
+        for o in event["options"]
+        if o.get("followup") and o.get("choice_sets") and not o.get("conditions")
     )
 
-    assert [engine.STICKS_HINT in line for line in engine.option_stakes(sticks)] == [True]
-    assert [engine.MAY_MATTER_HINT in line for line in engine.option_stakes(books)] == [True]
+    assert engine.option_stakes(option) == []
 
 
 def test_the_poll_says_which_choice_opened_an_option(character):

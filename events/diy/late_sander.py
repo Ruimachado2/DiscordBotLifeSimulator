@@ -17,11 +17,11 @@ EVENT = {
         "outcome": "win",
         "in_days": [3, 9],
     },
-    "description": "Your good work on the desk has not gone unnoticed. The woman at the tool library slides a card across to you: an overdue sander, three weeks, a Mr Grout of Sawdust Lane. 'You've got a kind face,' she says. 'Use it.'",
+    "description": "People have noticed your good work on the desk. The woman at the tool library slides a card across to you: a sander, three weeks late, a Mr Grout of Sawdust Lane. 'You've got a kind face,' she says. 'Use it.'",
     "options": [
         {
             "label": "Ask nicely",
-            "description": "The kind face.",
+            "description": "Use your kind face.",
             "critical_success": "He breaks down, admits he only wanted a visitor, hands back the sander and pays the fine with a tip.",
             "success": "He fetches the sander and apologises to it.",
             "mild_success": "You get the sander, without the plug.",
@@ -36,8 +36,8 @@ EVENT = {
         {
             "label": "Sneak round the back",
             "description": "Just take it.",
-            "critical_success": "You're in and out like a cat, and the library makes you an honorary enforcer.",
-            "success": "One sander, liberated.",
+            "critical_success": "You're in and out like a cat, and the library gives you a special title for getting things back.",
+            "success": "You've got the sander back.",
             "mild_success": "You get the sander and leave a trouser leg on the fence.",
             "mild_failure": "You come away with his neighbour's strimmer.",
             "failure": "He catches you halfway through the window.",
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "She gives you a long look.",
             "mild_failure": "Mr Grout walks in while you're saying it.",
             "failure": "You're taken off the desk for a week.",
-            "critical_failure": "You're entered in the big book under 'fibber'.",
+            "critical_failure": "You're entered in the big book as a liar.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
         },

@@ -29,7 +29,7 @@ EVENT = {
             "critical_success": "Your first class graduates without a single squeak, and the takings are split very much your way.",
             "success": "A happy class and a tidy share of the takings.",
             "mild_success": "They all get down, in various positions.",
-            "mild_failure": "One pupil wants a refund on the grounds of friction.",
+            "mild_failure": "One pupil wants their money back because the mat rubbed.",
             "failure": "Your demonstration goes sideways in front of the whole class.",
             "critical_failure": "A pupil shoots off the end into the hoopla stall and you're paying for the goldfish bowls.",
             "effects": {"social": "+M", "money": "+S", "stress": "+S"},

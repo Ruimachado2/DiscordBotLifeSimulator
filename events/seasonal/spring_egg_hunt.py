@@ -6,18 +6,14 @@ EVENT = {
     "weight": 2,
     "title": "The Great Egg Hunt",
     "description": (
-        "The park's spring Easter egg hunt has a new prize this year: a "
-        "golden egg, hidden somewhere among the blossom trees, worth a "
-        "small fortune in chocolate and a mysterious envelope.\n\n"
-        "The starting whistle blows. Within seconds, a pensioner has "
-        "rugby-tackled a teenager into a daffodil bed. It's gone feral."
+        "The park's spring Easter egg hunt has a new prize this year: a golden egg, hidden somewhere among the blossom trees, worth a small fortune in chocolate and a mysterious envelope.\n\nThe starting whistle blows. Within seconds, a pensioner has knocked a teenager flat into a daffodil bed. Everyone has gone wild."
     ),
     "options": [
         {
             "label": "Hunt for the golden egg",
             "description": "Elbows out. It's spring and you are hungry.",
             "difficulty": "hard",
-            "critical_success": "You spot the golden egg in a bird box, climb the tree in one bound and raise it high as the crowd gasps. The envelope holds a huge cheque from the council. You are the Easter legend of the decade.",
+            "critical_success": "You spot the golden egg in a bird box, climb the tree in one jump and raise it high as the crowd gasps. The envelope holds a huge cheque from the council. You are the Easter legend of the decade.",
             "success": "After an epic sprint, a hedge dive and a tense stand-off with a small child, the golden egg is yours. The chocolate alone weighs a kilo.",
             "mild_success": "You find a silver egg, not the golden one, but it still comes with a decent pile of chocolate and some respect.",
             "mild_failure": "You find an egg! It's a real egg. A duck would like it back, urgently.",
@@ -43,7 +39,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["elected_councillor"]},
                     "success": "You chaired worse than this on the council. You calm the crowd, hand out fair prizes and a peacekeeper is re-born.",
-                    "failure": "Both teams remember how you voted on the car park. You retreat behind the bandstand under foil fire.",
+                    "failure": "Both teams remember how you voted on the car park. You hide behind the bandstand while they throw foil wrappers at you.",
                 },
             ],
             "checks": {"social": 1, "stress": -1},
@@ -53,7 +49,7 @@ EVENT = {
         {
             "label": "Hide the eggs somewhere evil",
             "description": "If it's going to be chaos, make it legendary chaos.",
-            "critical_success": "Your fiendish hiding spots are the talk of the town: an egg in a police officer's hat, one inside a hollow gnome, one on the bandstand roof. The park asks you to be Chief Egg Hider forever.",
+            "critical_success": "Your very clever hiding spots are the talk of the town: an egg in a police officer's hat, one inside a hollow gnome, one on the bandstand roof. The park asks you to be Chief Egg Hider forever.",
             "success": "Your eggs are hidden so cleverly that the hunt lasts all afternoon, and everyone agrees it's the best one ever.",
             "mild_success": "Your hiding spots are brilliant, if slightly too brilliant. Three eggs are still out there. Some squirrels are very happy.",
             "mild_failure": "You hide an egg in a bin, which is emptied before anyone finds it. Complaints are made.",
@@ -66,11 +62,11 @@ EVENT = {
         {
             "label": "Sit on a bench and watch",
             "description": "Best show in town, and it's free.",
-            "critical_success": "From your bench you watch a perfect spring afternoon of glorious chaos, a stranger shares their hot cross buns and a stray egg rolls right into your lap. Peak spring.",
+            "critical_success": "From your bench you watch a perfect spring afternoon of glorious chaos, a stranger shares their hot cross buns and a stray egg rolls right into your lap. The best of spring.",
             "success": "Sunshine, blossom and grown adults fighting over chocolate. You laugh until your sides ache.",
             "mild_success": "It's a lovely show, but the hay fever kicks in halfway and you sneeze through the finale.",
             "mild_failure": "A runaway pram full of eggs knocks over your coffee. Nobody apologises; they're too busy hunting.",
-            "failure": "The hunt spills over onto your bench. You're trampled, egged and accused of hoarding.",
+            "failure": "The hunt spills over onto your bench. You're trampled, hit with eggs and accused of keeping them all.",
             "critical_failure": "A goose decides your bench is its bench. The goose is right. You lose the bench, your sandwich and your hat.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},

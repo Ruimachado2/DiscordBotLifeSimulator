@@ -22,7 +22,8 @@ EVENT = {
             "effects": {"happiness": "+S", "money": "-S"},
         },
         {
-            "label": "Text a tracking threat",
+            "label": "Send a scary text",
+            "key": "text_a_tracking_threat",
             "description": "You know where they live.",
             "critical_success": "Your text is so scary and so funny that your friend sprints up the street within three minutes, out of breath and lovely.",
             "success": "You send a reply with seven skulls. Your friend arrives in ten minutes, honestly this time.",
@@ -47,7 +48,7 @@ EVENT = {
                 }
             ],
             "description": "They will come.",
-            "critical_success": "You make the waiter your friend, you win a free pudding and your friend arrives to find you both laughing like old pals.",
+            "critical_success": "You make friends with the waiter, win a free pudding and your friend arrives to find you both laughing like old friends.",
             "success": "You read a book in the corner and have a perfectly peaceful time. When they arrive, you barely notice.",
             "mild_success": "You wait calmly. The bread comes back. Life is almost fine.",
             "mild_failure": "You have been waiting so long the table next to you has had three courses and left.",
@@ -58,7 +59,8 @@ EVENT = {
         },
         {
             "label": "Go to meet them halfway",
-            "description": "Take matters into your own feet.",
+            "key": "go_to_meet_them_halfway",
+            "description": "Set off on foot yourself.",
             "critical_success": "You meet in the middle in a park and decide a chippy dinner is better. It is the best meal of the month, and you share the vinegar.",
             "success": "You find your friend next to a bus stop, a bit lost. You both get a kebab, and it all works out.",
             "mild_success": "You find your friend at a corner shop. They are buying you a gift. It is a sandwich.",
@@ -76,7 +78,7 @@ EVENT = {
             "success": "Ten real minutes later you're both at the table. A miracle.",
             "mild_success": "You get them there, in slippers.",
             "mild_failure": "They're not at home. They're at the restaurant. You are not.",
-            "failure": "You pass each other on the ring road, twice.",
+            "failure": "You pass each other on the big road round town, twice.",
             "critical_failure": "You get a parking ticket outside their house while they finish their hair.",
             "checks": {"stress": -1},
             "effects": {"social": "+M", "happiness": "+S"},

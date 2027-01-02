@@ -15,14 +15,13 @@ EVENT = {
         "in_days": [2, 5],
     },
     "description": (
-        "A wet envelope arrives, sealed with seaweed. Your oath to the crab in the bottle cap is being "
-        "called upon: a rival limpet has risen, and your presence is required."
+        "A wet envelope arrives, sealed with seaweed. You promised to help the crab in the bottle cap, and now it needs you: a rival limpet wants to take over."
     ),
     "options": [
         {
             "label": "March on the limpet",
             "description": "With a teaspoon.",
-            "critical_success": "You prise the pretender loose in one move. The grateful crab presents you with a sunken coin hoard.",
+            "critical_success": "You pull the rival limpet off in one move. The grateful crab presents you with a sunken pile of coins.",
             "success": "The limpet yields. Order returns to the pool.",
             "mild_success": "You shift it a little. It counts, apparently.",
             "mild_failure": "Limpets are very good at staying where they are.",
@@ -47,12 +46,12 @@ EVENT = {
         },
         {
             "label": "Send your regrets",
-            "description": "You have a prior engagement on dry land.",
+            "description": "You're already busy, on dry land.",
             "critical_success": "Your letter is so moving that the limpet resigns on reading it.",
             "success": "The crab understands. A shell arrives, no hard feelings.",
             "mild_success": "The crab understands, but has made a note.",
             "mild_failure": "No reply. Your socks have felt damp ever since.",
-            "failure": "A delegation of shrimps arrives to express disappointment.",
+            "failure": "A group of shrimps arrives to say they are disappointed.",
             "critical_failure": "You wake with sand in the bed and seaweed on the door.",
             "effects": {"stress": "-S"},
             "failure_sets": {"flags": ["mood_soggy"]},

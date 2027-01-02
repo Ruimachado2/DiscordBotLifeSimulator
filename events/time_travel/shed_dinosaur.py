@@ -56,7 +56,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["mus_volunteer"]},
-                    "success": "The museum is you and a rota. They give you a reward for finding it and a free annual pass you already had.",
+                    "success": "The museum is just you and a list of shifts. They give you a reward for finding it and a free annual pass you already had.",
                     "failure": "The museum says volunteers of all people should know the laws of physics, and sends a fine.",
                 }
             ],

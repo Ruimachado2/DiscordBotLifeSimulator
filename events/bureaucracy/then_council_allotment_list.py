@@ -22,8 +22,8 @@ EVENT = {
         "adult",
         "senior",
     ],
-    "title": "His Plot Has Come Up",
-    "description": "You **made things right with cake** for the man at number one. He's back with his folding chair and astonishing news: his plot has come up at last, and he wants you to dig the first hole.",
+    "title": "He's Got His Plot",
+    "description": "You **made things right with cake** for the man at number one. He's back with his folding chair and amazing news: after all that waiting he has got an allotment, and he wants you to dig the first hole.",
     "options": [
         {
             "label": "Dig it for him",
@@ -42,12 +42,12 @@ EVENT = {
         },
         {
             "label": "Teach him to plant",
-            "description": "He's only ever practised waiting.",
+            "description": "He has only ever practised waiting.",
             "critical_success": "He takes to it at once. All summer you find vegetables on your step.",
             "success": "He gets the idea and shakes your hand warmly.",
-            "mild_success": "He plants things upside down but with feeling.",
+            "mild_success": "He plants things upside down, but with love.",
             "mild_failure": "He waits for you to do everything.",
-            "failure": "He tells you he preferred the queue.",
+            "failure": "He tells you he liked waiting on the list better.",
             "critical_failure": "He pulls up the seeds hourly to check and blames your method.",
             "effects": {"social": "+S", "health": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Bring more cake",
             "description": "It worked last time.",
-            "critical_success": "A christening cake for a new plot. He's overcome, and so is everyone on the allotments.",
+            "critical_success": "A big party cake for the new plot. He's almost in tears, and so is everyone on the allotments.",
             "success": "Cake on an upturned bucket. A perfect afternoon.",
             "mild_success": "Good cake, muddy plates.",
             "mild_failure": "The wasps find it first.",

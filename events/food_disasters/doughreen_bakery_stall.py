@@ -25,7 +25,7 @@ EVENT = {
             "success": "A good morning's trade. Your apron is ruined and your pockets jingle.",
             "mild_success": "A few loaves go. Doughreen does most of the glaring.",
             "mild_failure": "You give the wrong change and Doughreen sighs like a deflating bun.",
-            "failure": "The float goes missing under her somewhere. Neither of you wants to look.",
+            "failure": "The box of change goes missing somewhere under her. Neither of you wants to look.",
             "critical_failure": "You short-change the vicar. Doughreen makes you stand behind the van.",
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+XS"},

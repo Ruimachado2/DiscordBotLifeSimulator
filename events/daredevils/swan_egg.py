@@ -9,10 +9,7 @@ EVENT = {
     "id": "dare_swan_egg",
     "title": "Touch the Swan's Nest",
     "description": (
-        "The dare is simple: wade out to the little island on the river and touch the swan's "
-        "nest. Everyone knows the swan. Its name is Gerald. Gerald once broke a canoe in half. "
-        "Gerald is watching {name} from the island right now, very still.\n\n"
-        "Somebody whispers: 'He's bigger than last year.'"
+        "The dare is simple: wade out to the little island on the river and touch the swan's nest. Everyone knows the swan. Its name is Gerald. Gerald once broke a canoe in half. Gerald is watching you, {name}, from the island right now, very still.\n\nSomebody whispers: 'He's bigger than last year.'"
     ),
     "stages": ["teen", "young_adult"],
     "options": [
@@ -35,7 +32,7 @@ EVENT = {
         },
         {
             "label": "Distract Gerald with bread",
-            "description": "Bread is a universal language.",
+            "description": "Everybody understands bread.",
             "critical_success": "Gerald eats the bread, then lets you pat him. Now he's your friend and follows you everywhere.",
             "success": "Gerald goes for the bread and you dash to the nest and back. Clever.",
             "mild_success": "Gerald takes the bread and gives you a long, cold stare. You touch the nest anyway.",
@@ -54,8 +51,8 @@ EVENT = {
             "critical_success": "You pass the dare to the biggest show-off there, who runs off screaming from Gerald. Best day ever.",
             "success": "Someone else takes it. You watch from a safe distance, eating crisps.",
             "mild_success": "Nobody takes it, but nobody makes you either.",
-            "mild_failure": "Everyone calls you chicken. Gerald seems to agree.",
-            "failure": "They throw you in the river as a forfeit.",
+            "mild_failure": "Everyone calls you a coward. Gerald seems to agree.",
+            "failure": "They throw you in the river as a punishment.",
             "critical_failure": "They throw you in right next to the island.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},

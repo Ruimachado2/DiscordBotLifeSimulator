@@ -26,7 +26,8 @@ EVENT = {
     "description": "Your middle-of-the-night chat with the Puddle FM presenter wasn't forgotten. They've rung to ask if you'd **co-host the Midnight Quiz**, just this once.",
     "options": [
         {
-            "label": "Host with gusto",
+            "label": "Host with great energy",
+            "key": "host_with_gusto",
             "description": "Good evening, night owls",
             "critical_success": "Eleven people ring in, a station record. The carpet shop downstairs pays to sponsor you.",
             "success": "A warm, funny show. You love every minute.",
@@ -41,7 +42,8 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
         },
         {
-            "label": "Write fiendish questions",
+            "label": "Write very hard questions",
+            "key": "write_fiendish_questions",
             "description": "Stay off the microphone",
             "critical_success": "Your question about spoons has the whole town awake. It's the talk of the launderette.",
             "success": "Good questions, plenty of calls.",
@@ -60,7 +62,7 @@ EVENT = {
         {
             "label": "Say you need your sleep",
             "description": "Some nights are for beds",
-            "critical_success": "They completely understand, play you a lullaby on air, and you sleep like a stone.",
+            "critical_success": "They completely understand, play you a lullaby on air, and you sleep very deeply.",
             "success": "A kind no, a good night.",
             "mild_success": "You say no, then listen until three to see how they cope.",
             "mild_failure": "They ring back twice to check.",

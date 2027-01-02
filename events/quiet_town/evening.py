@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Ask where they've been",
             "description": "They must know.",
-            "critical_success": "They stop, and for a second there's something in their face like a very long way off. 'Nowhere,' they say, and squeeze your arm.",
+            "critical_success": "They stop, and for a second they look as if they're very, very far away. 'Nowhere,' they say, and squeeze your arm.",
             "success": "'Been?' they say. 'I've only been in the garden.' There's sand on their shoes.",
             "mild_success": "'Here,' they say. 'Where've you been?'",
             "mild_failure": "They laugh, and then they don't, and then they talk about the weather.",
@@ -46,7 +46,7 @@ EVENT = {
             "success": "They hug you back. They smell of somewhere cold and very clean.",
             "mild_success": "It's the postman. He pats you with a parcel.",
             "mild_failure": "They're holding tea. Now you're both wearing it.",
-            "failure": "They're not a hugger. You are now a street that knows that.",
+            "failure": "They don't like hugs. Now the whole street knows that.",
             "critical_failure": "You've hugged a coat stand. It hugs you back.",
             "effects": {"happiness": "+M", "social": "+S"},
             "standing": {"critical_success": {"neighbours": "+1"}},

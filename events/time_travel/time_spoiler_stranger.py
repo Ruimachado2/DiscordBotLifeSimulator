@@ -29,7 +29,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["time_traveller"]},
                     "success": "You compare notes, one traveller to another. He spoils the ending and tells you where to find a lost tenner.",
-                    "failure": "He recognises you: 'Microwave, wasn't it?' Then he spoils the ending of the wrong show out of sheer chumminess.",
+                    "failure": "He recognises you: 'Microwave, wasn't it?' Then, just to be friendly, he spoils the ending of the wrong show.",
                 }
             ],
             "label": "Hear him out",
@@ -60,7 +60,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["ran_a_10k"]},
-                    "success": "You've run ten kilometres for a medal. He has a shiny jumpsuit and no stamina. You stay perfectly unspoilt.",
+                    "success": "You've run ten kilometres for a medal. He has a shiny jumpsuit and gets tired fast. You never hear the ending.",
                     "failure": "Ten kilometres of training and he still has you: in the future, everybody's done twenty.",
                 }
             ],

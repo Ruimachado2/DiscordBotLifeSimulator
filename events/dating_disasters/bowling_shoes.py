@@ -35,11 +35,11 @@ EVENT = {
             "label": "Bowl in your socks",
             "description": "Rules are for people with matching feet.",
             "critical_success": "Your socks have tiny llamas on them and your date adores it. They get a pair of their own from the vending machine and you bowl as a set. You start dating.",
-            "success": "The staff let it slide and your date admires your confidence. You get chatting over chips and agree to meet again. You start dating.",
+            "success": "The staff don't mind and your date admires your confidence. You get chatting over chips and agree to meet again. You start dating.",
             "mild_success": "A teenager in a polo shirt tells you off, but your date finds your rebellion sweet. You start dating.",
             "mild_failure": "Your socks have a hole in the toe. Your date politely looks at the ceiling for forty minutes.",
             "failure": "You are asked to leave the lane for safety reasons. You wait by the vending machine and eat a sad packet of crisps.",
-            "critical_failure": "You are banned for life from the alley after a lengthy conversation about floors. Your date is mortified and takes a taxi home.",
+            "critical_failure": "You are banned for life from the alley after a long talk about floors. Your date is very embarrassed and takes a taxi home.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "date_crazy_golf_fury"}]},
@@ -66,7 +66,7 @@ EVENT = {
         },
         {
             "label": "Suggest the arcade instead",
-            "description": "Nobody has ever been shoe-checked at an arcade.",
+            "description": "Nobody has ever had their shoes checked at an arcade.",
             "critical_success": "You win a giant plush banana on the claw machine and give it to your date. They carry it home like a trophy and text you good night with a banana emoji. You start dating.",
             "success": "You beat your date at air hockey twice. They demand a rematch next week, which counts as a date. You start dating.",
             "mild_success": "The arcade is loud and sticky and nobody can hear a thing. You both pretend that was the plan, and end up holding hands by the exit. You start dating.",

@@ -25,7 +25,7 @@ EVENT = {
             "description": "He can't even see where he's going.",
             "critical_success": "You win by a nose. He hasn't got one, so it's yours. He shakes your hand and gives you his spare trainers.",
             "success": "You beat him. He takes it well, for someone without a face to show it.",
-            "mild_success": "You lose by a whisker, but your time is the best of your life.",
+            "mild_success": "You only just lose, but your time is the best of your life.",
             "mild_failure": "He wins easily. You pull something in your leg trying to keep up.",
             "failure": "You run so hard you go straight past the finish and down the quarry slope.",
             "critical_failure": "You beat him to the edge of the quarry. He stops. You don't.",
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "The club is fine, but the post-run chat is mostly about missing heads.",
             "mild_failure": "They run through walls. You do not. Your nose has a bruise.",
             "failure": "Their warm-down is a jog through the cemetery at midnight. You don't sleep for days.",
-            "critical_failure": "You join, and are voted club treasurer. Nobody has paid their subs since 1897.",
+            "critical_failure": "You join, and are voted club treasurer. Nobody has paid their membership fee since 1897.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+M", "social": "+M"},
             "text_variants": [

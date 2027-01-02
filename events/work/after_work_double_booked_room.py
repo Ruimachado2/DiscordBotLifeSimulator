@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "The Fleeces Extend an Invitation",
-    "description": "Since **the matching fleeces got the better of you** over Meeting Room Three, they seem to feel bad. A parcel arrives: a fleece in your size, and an invitation to their away day in a field.",
+    "description": "Since **the matching fleeces beat you** to Meeting Room Three, they seem to feel bad. A parcel arrives: a fleece in your size, and an invitation to their team day out in a field.",
     "options": [
         {
             "label": "Put on the fleece",
@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Challenge them to a rematch",
             "description": "A tug of war, for honour.",
-            "critical_success": "You win so gloriously that they sing a song about you and hand over the kitty.",
+            "critical_success": "You win so gloriously that they sing a song about you and give you their shared money.",
             "success": "You pull them clean off their feet.",
             "mild_success": "It's a draw. Honour mostly restored.",
             "mild_failure": "The rope burns.",
@@ -57,12 +57,12 @@ EVENT = {
         {
             "label": "Send it back with a note",
             "description": "Dignified to the end.",
-            "critical_success": "Your note is so gracious that they send a hamper by way of surrender.",
+            "critical_success": "Your note is so kind that they send a hamper to say you've won.",
             "success": "They reply warmly. No hard feelings.",
             "mild_success": "They return your note with a sticker on it.",
             "mild_failure": "They send a larger fleece.",
             "failure": "They arrive to talk it through, in a group.",
-            "critical_failure": "They hold the away day on your front lawn so you needn't miss out.",
+            "critical_failure": "They hold the team day out on your front lawn so you don't miss it.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},

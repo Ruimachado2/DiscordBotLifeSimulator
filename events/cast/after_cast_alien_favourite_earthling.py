@@ -22,12 +22,12 @@ EVENT = {
     "options": [
         {
             "label": "Give top marks",
-            "description": "A kind fib on a small form.",
+            "description": "A kind little lie on a small form.",
             "critical_success": "Znarf is so grateful that they quietly run the tune-up again, the right way round. You feel marvellous.",
             "success": "Znarf keeps the sash and leaves you a casserole.",
             "mild_success": "Znarf is pleased, but asks for a comment as well.",
             "mild_failure": "Top marks enrols you for another tune-up on the spot.",
-            "failure": "Your fib sets off the honesty buzzer on the clipboard.",
+            "failure": "Your lie makes the honesty alarm on the clipboard go off.",
             "critical_failure": "You're now the face of the advert, side effects and all.",
             "effects": {"health": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "Znarf takes it bravely, but keeps sniffing.",
             "mild_failure": "Znarf cries on the form and you have to fill in another.",
             "failure": "The complaint goes to a department that sends you more forms.",
-            "critical_failure": "Your honesty voids the warranty on your knees.",
+            "critical_failure": "Being honest means your knees are no longer guaranteed.",
             "effects": {"stress": "-S", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "conduct": "honest",

@@ -27,7 +27,7 @@ EVENT = {
             "description": "There must be one.",
             "critical_success": "You have the best evening in ages. {partner} says they never could have married someone dull, and they didn't mean to say 'married', and there's a very nice silence.",
             "success": "{partner} makes you do it again, and then calls their mother.",
-            "mild_success": "{partner} smiles in spite of themselves.",
+            "mild_success": "{partner} can't help smiling.",
             "mild_failure": "'Very clever,' says {partner}. It goes no further.",
             "failure": "{partner} isn't ready to find any of this funny.",
             "critical_failure": "You show off, and the light fitting comes down.",

@@ -50,7 +50,7 @@ EVENT = {
             "success": "They understand. The silence goes on without you.",
             "mild_success": "They move you to next spring.",
             "mild_failure": "Your card arrives after the meeting.",
-            "failure": "You forgot the stamp. They paid on the doorstep and haven't got over it.",
+            "failure": "You forgot the stamp. They had to pay for your card at the door and haven't got over it.",
             "critical_failure": "You sent it upside down. There's an inquiry.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},

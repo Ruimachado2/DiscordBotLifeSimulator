@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "hench_wants_a_raise",
-    "title": "{hench} Would Like a Word",
+    "title": "{hench} Wants to Talk to You",
     "description": (
         "{hench} knocks on your door holding a laminated sheet titled 'MY CONTRIBUTIONS'. "
         "It lists every time they've taken the blame for you, with dates, diagrams and "
@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Give them the raise",
             "conduct": "kind",
-            "description": "They've earned it. Literally, in bruises.",
+            "description": "They've earned it. They have the bruises to show it.",
             "critical_success": "{hench} is so grateful they frame the payslip. They'd do anything for you now.",
             "success": "{hench} shakes your hand firmly and gets back to work, whistling. More loyal.",
             "mild_success": "{hench} takes the raise and nods. That'll do. More loyal.",
@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "{hench} suspects it's a trick but likes the title too much to argue. A bit more loyal.",
             "mild_failure": "{hench} sees straight through it. 'A title doesn't pay the rent.' Less loyal.",
             "failure": "{hench} laughs at you for a full minute. Much less impressed. Less loyal.",
-            "critical_failure": "{hench} tells the other henchpeople at the henchperson pub. You're a joke. Less loyal.",
+            "critical_failure": "{hench} tells the other henchpeople at the henchperson pub. Now they all laugh at you. Less loyal.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
@@ -50,7 +50,7 @@ EVENT = {
                         ],
                     },
                     "success": "You make them Deputy to the Councillor. {hench} has cards printed that afternoon.",
-                    "mild_success": "'Councillor's Aide' is accepted, pending a lanyard.",
+                    "mild_success": "'Councillor's Aide' is accepted, as long as it comes with a lanyard.",
                     "failure": "{hench} points out that you beat a goat and could surely afford actual money.",
                 },
             ],

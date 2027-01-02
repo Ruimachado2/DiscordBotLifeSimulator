@@ -31,7 +31,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["paradox_twins"]},
-                    "success": "You've been two of you before and know the tone to take. 'It takes five minutes,' you say, and the other one actually listens.",
+                    "success": "You've been two of you before and know how to talk to yourself. 'It takes five minutes,' you say, and the other one actually listens.",
                     "failure": "'Not you again,' says the voice through the wall. It hasn't forgiven you about the cereal.",
                 }
             ],
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Listen for the next bit",
             "description": "Gossip about yourself.",
-            "critical_success": "You overhear what you will say to a difficult person tomorrow and use it perfectly. You are so smooth it is slightly alarming.",
+            "critical_success": "You overhear what you will say to a difficult person tomorrow and use it perfectly. You say it so well it is slightly alarming.",
             "success": "You learn tomorrow's dinner plan and a mild embarrassment to avoid. It is surprisingly useful.",
             "mild_success": "You catch a few words, mostly 'dishes' and 'honestly'. It is not much, but it is something.",
             "mild_failure": "You hear nothing useful, only a long, boring story about a sandwich.",

@@ -7,10 +7,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Costume",
     "description": (
-        "Your nan has found out about your powers. She's not shocked. She "
-        "says your granddad could climb walls too, 'after a few sherries'.\n\n"
-        "She's got her knitting needles out and a very determined look. "
-        "'Every hero needs a costume, pet. What colour?'"
+        "Your nan has found out about your spider powers. She is not shocked. She says your granddad could climb walls too, 'after a few glasses of sherry'.\n\nShe has her knitting needles out and looks very determined. 'Every hero needs a costume, love. What colour?'"
     ),
     "options": [
         {
@@ -35,8 +32,8 @@ EVENT = {
             "success": "Sleek, shiny and very heroic. You look the part at last.",
             "mild_success": "It's fine, but it squeaks when you move. Sneaking is now a challenge.",
             "mild_failure": "It arrives in a child's size. You wear it anyway. It's very tight.",
-            "failure": "The costume is for a cartoon chicken. There are no returns.",
-            "critical_failure": "The costume never arrives, but nan's catalogue account gets billed for forty of them. She is not best pleased.",
+            "failure": "The costume is for a cartoon chicken. You cannot send it back.",
+            "critical_failure": "The costume never arrives, but the shop charges your nan for forty of them. She is not happy at all.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-M", "happiness": "+M"},
             "failure_effects": {"happiness": "-M"},

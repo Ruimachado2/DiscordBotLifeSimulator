@@ -24,7 +24,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Pen is Mightier",
-    "description": "Ever since your **strong letter quietened the compost heap**, people have been bringing you their troublesome things. An allotment holder wants one written to a marrow that will not stop growing.",
+    "description": "Ever since your **strong letter calmed down the compost heap**, people have been bringing you their difficult things. A man from the allotments wants you to write one to a giant vegetable, a marrow, that will not stop growing.",
     "options": [
         {
             "label": "Write to the marrow",
@@ -41,8 +41,8 @@ EVENT = {
         },
         {
             "label": "Set up as a letter writer",
-            "description": "A crate, a sign and a biro",
-            "critical_success": "The queue stretches past the water butts. You leave with full pockets and a sack of onions.",
+            "description": "A box to sit on, a sign and a pen",
+            "critical_success": "The queue goes on and on. You leave with full pockets and a sack of onions.",
             "success": "Three clients, three results and a few coins.",
             "mild_success": "One client, who pays in radishes and a little change.",
             "mild_failure": "Your only client wants to write to the rain.",

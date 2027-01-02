@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
     "title": "Yellow Sticker Hour",
-    "description": "It's seven o'clock and the woman with the reducing gun is coming down the aisle. A small, silent crowd of students and pensioners is following her. You need a week of dinners.",
+    "description": "It's seven o'clock and the woman with the price sticker gun is coming down the aisle, making old food cheaper. A small, silent crowd of students and old people is following her. You need a week of dinners.",
     "options": [
         {
             "label": "Get in there",
@@ -22,10 +22,11 @@ EVENT = {
             "failure_effects": {"health": "-S"},
         },
         {
-            "label": "Befriend the woman with the gun",
+            "label": "Befriend the woman with stickers",
+            "key": "befriend_the_woman_with_the_gun",
             "description": "Play the long game.",
             "critical_success": "She takes such a shine to you that she stickers your shopping personally until you graduate.",
-            "success": "She lets you know what time she's on.",
+            "success": "She tells you what time she works.",
             "mild_success": "She nods at you.",
             "mild_failure": "She thinks you're after her job.",
             "failure": "She sticks a full price label on your sleeve.",
@@ -41,8 +42,8 @@ EVENT = {
             "success": "You make five good dinners from nothing.",
             "mild_success": "Four of them are lentils.",
             "mild_failure": "The dates were yesterday's.",
-            "failure": "Something was very much off.",
-            "critical_failure": "You poison the flat politely and everyone takes turns in the loo.",
+            "failure": "Something had gone very bad.",
+            "critical_failure": "You give the flat a polite dose of food poisoning and everyone takes turns in the toilet.",
             "checks": {"intelligence": 1},
             "critical_success_effects": {"money": 250},
             "effects": {"intelligence": "+M", "health": "+S"},

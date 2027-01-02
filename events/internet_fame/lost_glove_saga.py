@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Hold a glove auction",
             "description": "Charity. Obviously. Mostly charity.",
-            "critical_success": "The glove goes for a wild sum. You give most to charity, keep a tidy slice for 'admin' and a documentary crew calls.",
+            "critical_success": "The glove sells for a huge amount. You give most to charity, keep a tidy slice for 'admin' and a film crew calls.",
             "success": "The glove sells to a collector in Norway. You do a lot of good and keep a bit for yourself.",
             "mild_success": "The glove sells for twelve pounds. It is mostly for postage, but somebody wanted it.",
             "mild_failure": "The glove is declared a fake by the comments. You have to refund the buyer's postage.",
@@ -32,7 +32,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "alien_lost_property_glove"}]},
-                    "success": "Having been through one glove business already, you list it with a very careful description. A collector in Norway snaps it up.",
+                    "success": "You've sold a glove before, so you describe it very carefully. A collector in Norway quickly buys it.",
                     "failure": "The bidding is frozen by someone claiming to be from a lost property office a very long way up. You do not argue.",
                     "mild_success": "It sells. You check the sky once, just in case anybody wants it back.",
                 },
@@ -55,12 +55,12 @@ EVENT = {
         {
             "label": "Make up a better backstory",
             "description": "The sailor, the spy and the duchess, together.",
-            "critical_success": "Your story is so gripping that a publisher asks for a novel, and the podcaster begs to interview you.",
+            "critical_success": "Your story is so exciting that a publisher asks for a book, and the podcaster begs to interview you.",
             "success": "Your backstory goes viral, and people write fan fiction. Fan fiction of a glove.",
             "mild_success": "A few hundred people believe you, which is quite a lot for a glove.",
             "mild_failure": "You get the sailor and the spy mixed up and someone corrects you at length.",
             "failure": "Your story contradicts itself, and the comments are brutal about the duchess.",
-            "critical_failure": "You are accused of 'inventing a duchess', which is true, and your credibility dies a loud death.",
+            "critical_failure": "You are accused of 'inventing a duchess', which is true, and nobody believes you any more.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

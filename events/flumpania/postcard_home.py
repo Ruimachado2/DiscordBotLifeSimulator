@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Write {partner} a long postcard",
             "description": "Explain everything. The swan. The soup. The goat.",
-            "critical_success": "{partner} writes back by return post: they're coming to visit! The letter smells of home. You read it eleven times.",
+            "critical_success": "{partner} writes back at once: they're coming to visit! The letter smells of home. You read it eleven times.",
             "success": "{partner} gets your postcard and sends a parcel of proper biscuits back. It's the nicest thing that's ever happened in Flumpania.",
             "mild_success": "The postcard arrives, smudged with soup. {partner} gets the gist: you're fine, and there's a goat.",
             "mild_failure": "The postcard is delivered to the wrong country. A stranger in Belgium now knows all about your goat.",

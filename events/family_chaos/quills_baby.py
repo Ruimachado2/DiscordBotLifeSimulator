@@ -24,7 +24,7 @@ EVENT = {
             "failure": "Your own quills go up while you explain.",
             "mild_failure": "They lie flat until anyone says 'bath'.",
             "mild_success": "A bit of progress, and few holes.",
-            "success": "By teatime you're both sleek and very proud.",
+            "success": "By teatime you're both smooth and very proud.",
             "critical_success": "They master it better than you ever have, and show you how.",
             "checks": {
                 "stress": -1,

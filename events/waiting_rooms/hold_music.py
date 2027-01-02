@@ -30,13 +30,14 @@ EVENT = {
             "critical_failure_effects": {"stress": "=100"},
         },
         {
-            "label": "Compose a descant",
+            "label": "Sing your own harmony",
+            "key": "compose_a_descant",
             "description": "Make it your own.",
             "critical_success": "The operator hears you, weeps and signs you up to record the new hold music for a fee.",
             "success": "Your harmony is lovely and the time flies.",
             "mild_success": "It's catchy, mostly for you.",
             "mild_failure": "You can't get the tune out of your head.",
-            "failure": "They answer while you're bellowing.",
+            "failure": "They answer while you're singing very loudly.",
             "critical_failure": "You're still singing it in your sleep a week later, loudly.",
             "effects": {
                 "happiness": "+L",
@@ -78,7 +79,7 @@ EVENT = {
         },
         {
             "label": "Hang up and write a letter",
-            "description": "Old school.",
+            "description": "The old-fashioned way.",
             "critical_success": "A director replies by hand with a full refund and a hamper voucher.",
             "success": "A polite reply arrives within the week.",
             "mild_success": "You get a printed card.",

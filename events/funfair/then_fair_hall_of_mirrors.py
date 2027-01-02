@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Make friends with it",
             "description": "Give it something to do.",
-            "critical_success": "It turns out to have a superb eye for hats, and you have never looked so well turned out.",
+            "critical_success": "It turns out to be brilliant at choosing hats, and you have never looked so smart.",
             "success": "You chat over your toothbrush. It's surprisingly good company.",
             "mild_success": "You agree on five minutes each morning. It wants ten.",
             "mild_failure": "It only wants to discuss your posture.",
@@ -51,7 +51,7 @@ EVENT = {
         },
         {
             "label": "Hang a towel over it",
-            "description": "No post for mirrors.",
+            "description": "No more messages from mirrors.",
             "critical_success": "It takes the hint kindly and writes GOODNIGHT on the glass. Not a peep since.",
             "success": "Silence. You brush your teeth in peace.",
             "mild_success": "Quiet, apart from a squeak or two.",

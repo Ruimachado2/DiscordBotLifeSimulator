@@ -34,10 +34,10 @@ EVENT = {
         {
             "label": "Join the reception as a pair",
             "description": "Nobody will check.",
-            "critical_success": "You're the toast of the party and leave holding hands and a slice each.",
+            "critical_success": "Everyone at the party loves you, and you leave holding hands, with a slice of cake each.",
             "success": "Nobody suspects, and you keep pretending to be a couple until you are one.",
-            "mild_success": "You're rumbled at pudding but run off together giggling. That's how it starts.",
-            "mild_failure": "You're rumbled at the door.",
+            "mild_success": "You're found out at pudding but run off together giggling. That's how it starts.",
+            "mild_failure": "You're found out at the door.",
             "failure": "The bride's aunt asks questions you can't answer.",
             "critical_failure": "You're made to give a speech and name the wrong couple. You leave separately.",
             "sets": {
@@ -82,13 +82,13 @@ EVENT = {
         },
         {
             "label": "Keep walking, sparkling",
-            "description": "Own it.",
+            "description": "Enjoy it.",
             "critical_success": "People stop to admire you all day.",
             "success": "You feel festive.",
             "mild_success": "You itch a bit.",
             "mild_failure": "It's down your collar.",
             "failure": "It's in your sandwich.",
-            "critical_failure": "A gull takes you for a picnic.",
+            "critical_failure": "A gull thinks you're its picnic.",
             "effects": {
                 "happiness": "+M",
                 "stress": "-XS",

@@ -31,7 +31,7 @@ EVENT = {
             "mild_success": "A small party. It would have liked balloons.",
             "mild_failure": "The wrong cheese is served and there is a chill.",
             "failure": "Your guests talk to the kettle all night. It notices.",
-            "critical_failure": "It overheats with emotion and welds a fork to itself.",
+            "critical_failure": "It overheats with feeling and melts a fork onto itself.",
             "effects": {"happiness": "+M", "social": "+M", "stress": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
         },
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Renegotiate the truce",
-            "description": "A week is a good time to talk terms.",
+            "description": "A week is a good time to talk about the rules.",
             "critical_success": "You win weekends off and a discount on pickle, and it still adores you.",
             "success": "Sensible new terms, sealed with a sandwich.",
             "mild_success": "One demand is dropped and a smaller one takes its place.",

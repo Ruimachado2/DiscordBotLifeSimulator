@@ -9,7 +9,7 @@ EVENT = {
     "id": "thrift_fifty_p_records",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Fifty Pence Box",
-    "description": "There's a box of records by the door, fifty pence each. Most are pan pipes. One has no label and is warm.",
+    "description": "There's a box of records by the door, fifty pence each. Most are pan pipe music. One has no label and is warm.",
     "options": [
         {
             "label": "Buy the warm one",
@@ -39,7 +39,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "mild_success": "The warm one is still in there, humming. You learn a great deal about brass bands, well away from it.",
+                    "mild_success": "You learn a great deal about brass bands, and stay well away from the warm record, which is still humming.",
                     "failure": "Your fingers meet something warm and you jump so hard the box scatters across the pavement.",
                 },
             ],
@@ -57,12 +57,12 @@ EVENT = {
         },
         {
             "label": "Put one on in the shop",
-            "description": "Dance like nobody's pricing.",
-            "critical_success": "The whole shop joins in, a conga forms and everyone buys something on the way past. The manageress slips you a note from the till.",
+            "description": "Dance as if nobody is watching.",
+            "critical_success": "The whole shop joins in, everyone dances in a line and buys something on the way past. The woman in charge slips you some money from the till.",
             "success": "You and two pensioners have the best ten minutes of the week.",
             "mild_success": "You dance alone, but with commitment.",
-            "mild_failure": "The needle sticks on a single parp.",
-            "failure": "You swing a hip into the glassware.",
+            "mild_failure": "The record gets stuck on one loud note.",
+            "failure": "You swing your hip into the glass things.",
             "critical_failure": "Your moves are filmed and set to the pan pipes.",
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -73,7 +73,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["signed_rockstar"]},
                     "success": "You tell two pensioners what's wrong with the bass line, then dance to it anyway. The best ten minutes of the week.",
-                    "failure": "A real recording artist, they say, ought to know where his hips are. The glassware agrees.",
+                    "failure": "A real recording artist, they say, should know where his hips are. The glass things agree.",
                 }
             ],
         },

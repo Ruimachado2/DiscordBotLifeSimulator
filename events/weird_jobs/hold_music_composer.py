@@ -10,9 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Hold Music Composer",
     "description": (
-        "A national gas company has hired you to write its hold music. The brief is: 'soothing, but not so soothing that people stop calling, "
-        "and not so annoying that they hang up'.\n\n"
-        "You have a keyboard, three days and a cold cup of tea."
+        "A national gas company has hired you to write its hold music. The instructions are: 'soothing, but not so soothing that people stop calling, and not so annoying that they hang up'.\n\nYou have a keyboard, three days and a cold cup of tea."
     ),
     "options": [
         {
@@ -28,12 +26,13 @@ EVENT = {
             "effects": {"money": "+M", "stress": "-S"},
         },
         {
-            "label": "Write a jingle with a catchy hook",
+            "label": "Write a catchy jingle",
+            "key": "write_a_jingle_with_a_catchy_hook",
             "description": "Make it stick.",
-            "critical_success": "The hook gets into everyone's heads. People hum it on trains and the company has to buy a second licence.",
+            "critical_success": "The tune gets stuck in everyone's heads. People hum it on trains and the company has to buy a second licence.",
             "success": "The jingle is a hit. Callers whistle it and you get a bonus.",
             "mild_success": "The tune is catchy enough, though one caller says it is 'a bit much'.",
-            "mild_failure": "The hook is a bit annoying. Three callers complain about being 'jingled at'.",
+            "mild_failure": "The tune is a bit annoying. Three callers complain about being 'jingled at'.",
             "failure": "The jingle gets stuck in the heads of the whole call centre, who beg you to stop.",
             "critical_failure": "The tune gets stuck in a manager's head for a week. He calls you at home, humming.",
             "checks": {"intelligence": 1, "social": 1},
@@ -47,8 +46,8 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You adapt your best number from the lift. A singalong breaks out on the gas company's phone line.",
-                    "mild_success": "Your lift-honed jingle keeps people on the line. Several ask for the third floor.",
+                    "success": "You change your best tune from your lift job. People start singing along on the gas company's phone line.",
+                    "mild_success": "The jingle you practised in the lift keeps people on the line. Several ask for the third floor.",
                     "failure": "It turns out your music only works between floors. Callers hang up, feeling they've missed their stop.",
                 },
             ],
@@ -70,7 +69,7 @@ EVENT = {
             "label": "Hide a secret message in the melody",
             "description": "For your own amusement.",
             "critical_success": "Nobody notices, except one caller who decodes it and sends you a thank-you card. You feel like a spy.",
-            "success": "The message 'WASH YOUR HANDS' goes unnoticed and you feel mischievous.",
+            "success": "The secret message 'WASH YOUR HANDS' goes unnoticed and you feel very naughty.",
             "mild_success": "A few people spot it and think it is a clever joke.",
             "mild_failure": "Somebody posts the secret message online and the company is amused.",
             "failure": "The company decodes it and finds your note: 'THIS JOB IS A BIT ODD'. You get a warning.",

@@ -7,7 +7,7 @@ EVENT = {
     "weight": 6,
     "conditions": {"flags": ["-stamp_green"]},
     "faction": "council",
-    "description": "The Green Counter is brown. Behind it sits a woman with a green stamp on a green cushion, and a sign that says WE CANNOT DISCUSS THE COLOUR.\n\n'Reason for stamp?' she says. She has the air of someone who's heard all of them.",
+    "description": "The Green Counter is brown. Behind it sits a woman with a green stamp on a green cushion, and a sign that says WE CANNOT DISCUSS THE COLOUR.\n\n'Reason for stamp?' she says. She looks like someone who's heard all of them.",
     "options": [
         {
             "label": "Say 'to get another stamp'",

@@ -8,13 +8,9 @@
 
 EVENT = {
     "id": "travel_replacement_horse",
-    "title": "The Rail Replacement Horse",
+    "title": "The Replacement Horse",
     "description": (
-        "Your train has been cancelled. The announcement says 'a rail "
-        "replacement service is now waiting outside'. Outside there's a "
-        "single horse, saddled, with a laminated sign round its neck that "
-        "says 'ALL STATIONS'.\n\n"
-        "Forty commuters look at the horse. The horse looks at its watch."
+        "Your train has been cancelled. The announcement says 'a rail replacement service is now waiting outside'. Outside there's a single horse, with a saddle and a sign round its neck that says 'ALL STATIONS'.\n\nForty commuters look at the horse. The horse looks at its watch."
     ),
     "stages": ["young_adult", "adult"],
     "options": [
@@ -26,7 +22,7 @@ EVENT = {
             "mild_success": "You get there, but the horse stops at every station and won't hurry.",
             "mild_failure": "The horse takes you to its favourite field and refuses to move until lunch.",
             "failure": "The horse throws you into a hedge outside the station. The commuters film it.",
-            "critical_failure": "The horse bolts for the motorway with you clinging to its neck.",
+            "critical_failure": "The horse runs off towards the motorway with you clinging to its neck.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
@@ -57,7 +53,7 @@ EVENT = {
             "description": "This is not a bus. You know your rights.",
             "critical_success": "The station apologise, refund your ticket and give you a year's free travel. Also, a pony, on a keyring.",
             "success": "You get a refund and a voucher for a coffee. Fair enough.",
-            "mild_success": "They give you a form to fill in. It's in triplicate, but it works.",
+            "mild_success": "They give you a form to fill in. You have to write it all out three times, but it works.",
             "mild_failure": "The man at the desk says the horse is 'a valid bus under section nine'.",
             "failure": "The horse files a counter-complaint about you. It wins.",
             "critical_failure": "You're banned from the railway for 'upsetting the replacement service'. The horse gets a medal.",

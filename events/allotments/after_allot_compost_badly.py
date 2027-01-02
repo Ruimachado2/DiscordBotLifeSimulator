@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Warmest Spot on the Allotments",
-    "description": "Your strong letter did nothing to calm that compost heap. A cold snap has arrived, and the allotment holders are **gathering round it** with folding chairs.",
+    "description": "Your strong letter did nothing to calm that compost heap. The weather has turned very cold, and people from the allotments are **gathering round it** with folding chairs.",
     "options": [
         {
             "label": "Join the circle",
@@ -43,7 +43,7 @@ EVENT = {
             "critical_success": "The heap sighs with relief and settles. Underneath is the best compost in the county.",
             "success": "Turned. It seems much happier.",
             "mild_success": "You turn half. The other half watches.",
-            "mild_failure": "You turn it over your own wellingtons.",
+            "mild_failure": "You turn it over your own rubber boots.",
             "failure": "The fork goes in and doesn't come back.",
             "critical_failure": "The heap erupts, politely but thoroughly, and you're wearing most of it.",
             "effects": {"fitness": "+M", "happiness": "+S"},

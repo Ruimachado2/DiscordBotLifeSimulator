@@ -4,7 +4,7 @@ EVENT = {
     "id": "school_cross_country",
     "stages": ["teen"],
     "title": "Cross-Country",
-    "description": "It's raining sideways and the PE teacher has announced three laps of the common, which includes a ford, a hill and a field of extremely interested cows.",
+    "description": "It's raining sideways and the PE teacher has announced three laps of the common, which includes a stream to wade through, a hill and a field of extremely interested cows.",
     "options": [
         {
             "label": "Run it for real",
@@ -12,7 +12,7 @@ EVENT = {
             "critical_success": "You finish first, mud to the eyebrows, and are picked to run for the county.",
             "success": "You overtake half the year and feel magnificent.",
             "mild_success": "You finish, which is the main thing.",
-            "mild_failure": "You lose a shoe in the ford.",
+            "mild_failure": "You lose a shoe in the stream.",
             "failure": "You take a tumble on the hill and slide back down it.",
             "critical_failure": "You lead the whole field the wrong way into the cows, at full sprint. The others stop. You and the cows don't. The school renames the trophy after you and reroutes the race.",
             "checks": {"fitness": 1, "stress": -1},
@@ -26,7 +26,7 @@ EVENT = {
             "critical_success": "You emerge at exactly the right moment, looking winded, and are praised for your determination.",
             "success": "Nobody spots you and you stay nearly dry.",
             "mild_success": "You save one lap.",
-            "mild_failure": "The short cut is deeper than the ford.",
+            "mild_failure": "The short cut is deeper than the stream.",
             "failure": "You pop out ahead of the fastest runner.",
             "critical_failure": "You walk out of the hedge right beside the teacher, eating a sausage roll.",
             "checks": {"intelligence": 1},

@@ -10,15 +10,12 @@ EVENT = {
     "id": "freak_runaway_wheelie_bin",
     "title": "The Bin Has Broken Free",
     "description": (
-        "It's bin day. Somewhere at the top of Cranberry Hill, a wheelie bin has slipped its "
-        "kerb and is coming down the pavement at roughly the speed of a small car. It's full. "
-        "It's rattling. It appears to be aiming.\n\n"
-        "{name} is standing directly in its path, holding a pint of milk."
+        "It's bin day. Somewhere at the top of Cranberry Hill, a wheelie bin has rolled off the kerb and is coming down the pavement about as fast as a small car. It's full. It's rattling. It seems to be aiming.\n\n{name} is standing right in its way, holding a pint of milk."
     ),
     "options": [
         {
             "label": "Stand firm and stop it",
-            "description": "Brace yourself. You are stronger than refuse.",
+            "description": "Get ready. You are stronger than rubbish.",
             "critical_success": "You catch the bin one-handed and park it neatly. The whole street applauds. The council sends a certificate.",
             "success": "You stop the bin with a grunt and a skid. Your arms ache, but you are the hero of Cranberry Hill.",
             "mild_success": "You stop it, mostly by being flattened against a lamp post. Still, it stopped.",
@@ -37,7 +34,7 @@ EVENT = {
             "critical_success": "You dive gracefully into the hedge and find a lost tenner in there. The bin thunders past harmlessly.",
             "success": "You roll into the hedge and the bin roars past. Leaves in your hair, life intact.",
             "mild_success": "You make the hedge, mostly. The bin clips your shoe off and keeps it.",
-            "mild_failure": "The hedge is a holly bush. You are very, very prickly for a week.",
+            "mild_failure": "The hedge is a holly bush. You are pulling out prickles for a week.",
             "failure": "You miss the hedge and land on the pavement. The bin brushes past and spins you like a top.",
             "critical_failure": "The hedge spits you out. Straight back into the bin's path. It's a glancing blow, thankfully.",
             "checks": {"fitness": 1},
@@ -64,7 +61,7 @@ EVENT = {
         {
             "label": "Step calmly aside",
             "description": "It's a bin. It can't steer.",
-            "critical_success": "You step aside like a matador. The bin goes by, you bow, and a passing pensioner throws you a rose.",
+            "critical_success": "You step aside like a bullfighter. The bin goes by, you bow, and a passing pensioner throws you a rose.",
             "success": "You step aside and it trundles past. Easy. You feel very grown up.",
             "mild_success": "You step aside. It wobbles toward you, then thinks better of it.",
             "mild_failure": "You step aside. So does the bin, somehow. You both end up in a heap.",

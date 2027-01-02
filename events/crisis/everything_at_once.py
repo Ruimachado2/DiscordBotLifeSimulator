@@ -129,7 +129,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "money_dragon_tax_return"}]},
                     "success": "Your lookalike has been briefed about the Tax Dragon: agree, offer tea. A small refund. You make the wedding and the removals.",
-                    "mild_failure": "Your lookalike learns the auditor is a friend of the Tax Dragon and loses their nerve.",
+                    "mild_failure": "Your lookalike learns the auditor is a friend of the Tax Dragon and gets too scared.",
                     "failure": "Your cousin hears the word 'dragon', confesses everything in four seconds and keeps going.",
                 }
             ],
@@ -143,8 +143,7 @@ EVENT = {
                 "and the wedding sorted themselves out. Total zen."
             ),
             "success": (
-                "You hide until the chaos passes. It somehow does. You "
-                "emerge refreshed, wrapped in bubble wrap like a fancy pear."
+                "You hide until the chaos passes. It somehow does. You come out feeling fresh, wrapped in bubble wrap like a fancy pear."
             ),
             "mild_success": (
                 "A pleasant hour in the box, until the crew stacks a lamp "
@@ -176,13 +175,13 @@ EVENT = {
         },
         {
             "label": "Send {hench} to the audit",
-            "description": "They're paid to take the hit.",
+            "description": "They're paid to suffer instead of you.",
             "critical_failure_effects": {"stress": 35},
             "critical_failure": "{hench} confesses to everything, including several things that happened before they were born.",
             "failure": "{hench} takes the wrong box of receipts, mostly yours from the chip shop.",
             "mild_failure": "{hench} gets through it, but agrees to a second audit on your behalf.",
-            "mild_success": "{hench} holds the line by saying 'I only work here'. It's true.",
-            "success": "{hench} takes the audit on the chin and you get to the wedding with minutes to spare.",
+            "mild_success": "{hench} gets through it by just saying 'I only work here'. It's true.",
+            "success": "{hench} bravely takes the audit and you get to the wedding with minutes to spare.",
             "critical_success": "{hench} charms the auditor, wins you a refund and catches the bouquet on the way past.",
             "conditions": {"flags": ["has_henchperson"]},
             "checks": {"social": 1},

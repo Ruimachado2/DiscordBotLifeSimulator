@@ -30,12 +30,12 @@ EVENT = {
         {
             "label": "Sign it and shake hands",
             "description": "Firmly. Over the biscuits.",
-            "critical_success": "He shakes your hand and doesn't let go for some time. 'Good war,' he says, gruffly.",
+            "critical_success": "He shakes your hand and doesn't let go for some time. 'Good war,' he says, in a rough voice.",
             "success": "He gives you a proper handshake. You're neighbours again.",
             "mild_success": "Signed. It's peace, more or less.",
             "mild_failure": "You sign in the wrong place. It'll probably hold.",
             "failure": "Your pen leaks over article three. He writes it out again while you wait.",
-            "critical_failure": "You put your elbow in the urn mid-shake. The treaty's signed in scalded ink.",
+            "critical_failure": "You put your elbow in the urn while shaking hands. The treaty's signed in scalded ink.",
             "checks": {
                 "social": 1,
             },
@@ -71,7 +71,7 @@ EVENT = {
         {
             "label": "Argue about article three",
             "description": "Two inches matter.",
-            "critical_success": "You find a flaw so fine that he has to lie down. He signs whatever you like.",
+            "critical_success": "You find such a tiny mistake that he has to lie down. He signs whatever you like.",
             "success": "You argue him round, and he's delighted. Nobody's read it that closely before. Signed.",
             "mild_success": "You get one inch back and sign.",
             "mild_failure": "You win the word 'approximately' and nothing else. Signed.",

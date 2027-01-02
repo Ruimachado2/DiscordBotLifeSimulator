@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "They offer a small bag of coins and a slightly hurt look.",
             "mild_failure": "They offer bread. Old bread.",
             "failure": "They take the sash back while they think about it.",
-            "critical_failure": "They're dreadfully wounded and march off in silence.",
+            "critical_failure": "They're very hurt and march off in silence.",
             "conduct": "selfish",
             "effects": {"money": "+L"},
             "failure_effects": {"stress": "+M"},

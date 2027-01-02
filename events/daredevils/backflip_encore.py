@@ -9,10 +9,7 @@ EVENT = {
     "id": "dare_backflip_encore",
     "title": "Do It Off Something Higher",
     "description": (
-        "Word of {name}'s backflip has spread. Now people stop you in the street. 'Do one off "
-        "the bandstand,' they say. 'Off the war memorial. Off the multi-storey car park.' Your "
-        "mates have arranged a crowd at the bandstand on Saturday. There's a banner.\n\n"
-        "The banner has your face on it. Doing a backflip. It is not a modest banner."
+        "{name}, word of your backflip has spread. Now people stop you in the street. 'Do one off the bandstand,' they say. 'Off the war memorial. Off the multi-storey car park.' Your mates have arranged a crowd at the bandstand on Saturday. There's a banner.\n\nThe banner has your face on it. Doing a backflip. It is a very big, show-off banner."
     ),
     "followup_only": True,
     "options": [
@@ -48,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Announce your retirement",
-            "description": "Go out on top. One flip, one legend.",
+            "description": "Stop while you're winning. One flip, one legend.",
             "critical_success": "Your retirement speech brings the crowd to tears. You're carried home on shoulders.",
             "success": "The crowd respects it. One flip, a perfect career.",
             "mild_success": "Some grumbles, but people get it.",

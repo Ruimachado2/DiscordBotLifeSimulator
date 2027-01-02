@@ -23,7 +23,7 @@ EVENT = {
             "critical_success": "You catch it with a flying rugby tackle that somehow leaves it perfect. The wedding guests applaud your arrival. The cake looks grudgingly impressed.",
             "success": "You corner it in a bakery, where it was trying to blend in. Back in the taxi, no harm done.",
             "mild_success": "You catch it, minus a tier. The couple call it 'minimalist'.",
-            "mild_failure": "The cake outruns you to the bus stop and gets on the number 12. You stand there panting.",
+            "mild_failure": "The cake outruns you to the bus stop and gets on the number 12. You stand there out of breath.",
             "failure": "You trip over a bollard chasing it. The cake doesn't even look back.",
             "critical_failure": "You chase it into the duck pond. The cake floats. You don't. The couple are very sorry, and serve it anyway.",
             "checks": {"fitness": 1, "health": 1},

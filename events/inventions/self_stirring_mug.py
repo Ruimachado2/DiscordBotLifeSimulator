@@ -5,10 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Self-Stirring Mug",
     "description": (
-        "You've put a tiny motor and a whisk in a mug, and it stirs your tea by itself. It's "
-        "a triumph, except that it also stirs the room: the whirr gets louder every minute.\n\n"
-        "It is now going round at some speed. The tea has formed a small whirlpool. A teaspoon "
-        "is going round in it, rather nervously."
+        "You've put a tiny motor and a whisk in a mug, and it stirs your tea by itself. It's a triumph, except that it also stirs the room: the buzzing noise gets louder every minute.\n\nIt is now going round at some speed. The tea has formed a small whirlpool. A teaspoon is going round in it, rather nervously."
     ),
     "options": [
         {
@@ -44,8 +41,8 @@ EVENT = {
             "critical_success": "A cafe chain orders a hundred. The manager cries a bit and says 'it's the future', with oat milk.",
             "success": "A local cafe orders twelve for a trial. They love them. Customers sit watching their tea whirl.",
             "mild_success": "The cafe buys two, mostly for the entertainment. It's a start.",
-            "mild_failure": "The manager tries one and it sprays his shirt. He is polite about it, in the way of a man who is not.",
-            "failure": "The cafe's regulars complain that the whirr is 'upsetting the dog'. You are asked to take it away.",
+            "mild_failure": "The manager tries one and it sprays his shirt. He says it's fine, but you can tell it isn't.",
+            "failure": "The cafe's regulars complain that the noise is 'upsetting the dog'. You are asked to take it away.",
             "critical_failure": "The mug flings a scalding teaspoon at a health inspector. You are fined and banned from three cafes.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+S"},
@@ -56,7 +53,7 @@ EVENT = {
         {
             "label": "Make it slower",
             "description": "A gentle stir is all anyone needs.",
-            "critical_success": "The slow stir is oddly hypnotic. You sit and watch your tea for an hour, and feel entirely at peace.",
+            "critical_success": "The slow stir is strangely relaxing. You sit and watch your tea for an hour, and feel entirely at peace.",
             "success": "A soft, sleepy swirl. Everyone who sees it asks for one. It's nearly good enough to sell.",
             "mild_success": "Slower, yes, but now it stirs at the speed of a sloth. You do get used to it.",
             "mild_failure": "You turn the dial too far and the whisk stops. Your tea is not stirred, and you are not pleased.",
@@ -74,7 +71,7 @@ EVENT = {
             "mild_success": "It's quite good, though you get a bit of teaspoon in your teeth.",
             "mild_failure": "You get half of it in your mouth and half down your front. Your shirt is now beige.",
             "failure": "The tea whirls up your nose. You sneeze with the force of a small cannon.",
-            "critical_failure": "You swallow the teaspoon. It is still stirring. The doctors say they have never seen anything like it, and then, shortly afterwards, neither do you.",
+            "critical_failure": "You swallow the teaspoon. It is still stirring. The doctors say they have never seen anything like it, and soon after that, you never see anything again.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "health": "+XS"},
             "failure_effects": {"health": "-XS"},

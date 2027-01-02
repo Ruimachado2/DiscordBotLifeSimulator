@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Tea Trolley Comes Round",
     "place": "sub_basement",
     "weight": 1.5,
-    "description": "There's a squeak, a long way off. It gets closer for about forty minutes. Then a tea trolley comes round the corner, pushed by a woman with a bun who's plainly the only person down here who knows where she's going.\n\n'You look like you need a sit-down,' she says. 'Urn's hot. Biscuits are historic.'",
+    "description": "There's a squeak, a long way off. It gets closer for about forty minutes. Then a tea trolley comes round the corner, pushed by a woman with a bun who's clearly the only person down here who knows where she's going.\n\n'You look like you need a sit-down,' she says. 'Urn's hot. Biscuits are historic.'",
     "options": [
         {
             "label": "Have a biscuit",
@@ -14,7 +14,7 @@ EVENT = {
             "success": "It's a good solid biscuit. It rings when you tap it.",
             "mild_success": "You suck it. By evening it's a shape.",
             "mild_failure": "It has been stamped. They'd like it back.",
-            "failure": "It's load-bearing. The trolley leans.",
+            "failure": "It's so hard it could hold up a building. The trolley leans.",
             "critical_failure": "You lose a filling, and the biscuit's fine.",
             "checks": {"health": 1},
             "difficulty": "easy",
@@ -25,7 +25,7 @@ EVENT = {
             "label": "Push the trolley for her",
             "description": "It must weigh as much as a car.",
             "critical_success": "You do the whole floor. Every clerk looks up, every one says good morning and she tells you what each of them was like when they were young.",
-            "success": "You find the trick of the back wheel, and she walks beside you with her hands in her pockets for once.",
+            "success": "You learn the trick of the back wheel, and she walks beside you with her hands in her pockets for once.",
             "mild_success": "You push it to the next corner. There's another corner.",
             "mild_failure": "It only turns left.",
             "failure": "It gets away from you on the slope. There's a slope.",

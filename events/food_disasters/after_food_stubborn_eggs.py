@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "Flawless. People ask for the recipe and someone offers to pay you to make a tray for a party.",
             "success": "Smooth, creamy and crunch-free. All is forgiven.",
             "mild_success": "Good, apart from one suspicious crunch.",
-            "mild_failure": "The eggs cling on again.",
+            "mild_failure": "The shells stick to the eggs again.",
             "failure": "You overboil them into green rubber.",
             "critical_failure": "The pan boils dry and you need a new one.",
             "effects": {"happiness": "+M", "social": "+S"},

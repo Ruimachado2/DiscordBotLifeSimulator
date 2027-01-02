@@ -21,7 +21,8 @@ EVENT = {
     "description": "That fetching contest did not go to plan, and your little brother says it proved nothing. He has turned up in a homemade cape, carrying a tray, to **audition again**.",
     "options": [
         {
-            "label": "Give him a fair trial",
+            "label": "Give him a fair test",
+            "key": "give_him_a_fair_trial",
             "description": "Three fetches, scored out of ten",
             "critical_success": "He fetches tea, slippers and a missing coin purse. You've rarely been so well looked after.",
             "success": "Three decent fetches. He's thrilled with his score.",

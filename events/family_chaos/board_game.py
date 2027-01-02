@@ -4,11 +4,7 @@ EVENT = {
     "id": "family_board_game",
     "title": "The Annual Board Game",
     "description": (
-        "Every year the family plays Uncle Desmond's board game. He "
-        "invented it in 1987. It has 400 rules, a spinner that bites and "
-        "no known ending. The last game lasted three days.\n\n"
-        "Grandad has been in jail on square 19 since the previous Easter. "
-        "Desmond hands you the dice like a sacred relic."
+        "Every year the family plays Uncle Desmond's board game. He invented it in 1987. It has 400 rules, a spinner that bites and no known ending. The last game lasted three days.\n\nGrandad has been in jail on square 19 since the previous Easter. Desmond hands you the dice as if they are holy."
     ),
     "options": [
         {
@@ -55,7 +51,7 @@ EVENT = {
             "mild_success": "Your rules are accepted, but only on the condition that Desmond can veto them. He does, every time but once.",
             "mild_failure": "Desmond catches you and bans you from the spinner for life.",
             "failure": "The family takes sides and the game splits into two games. Both last until New Year.",
-            "critical_failure": "Desmond declares you a heretic. Your picture is taken off the family fridge.",
+            "critical_failure": "Desmond calls you a traitor to the game. Your picture is taken off the family fridge.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"social": "-M"},
@@ -65,7 +61,7 @@ EVENT = {
             "description": "He's been there for months. He's started a garden.",
             "critical_success": "You break Grandad out of square 19 with a daring roll. He hugs you, then leaves to finally use the toilet.",
             "success": "Grandad is free! He celebrates with a sherry and a very long speech about the injustice.",
-            "mild_success": "Grandad is let out on parole. He has to report to the spinner every three turns.",
+            "mild_success": "Grandad is let out early, with rules. He has to report to the spinner every three turns.",
             "mild_failure": "You land in jail too. Grandad is pleased to have company and shows you his tomatoes.",
             "failure": "The spinner bites your hand on the jailbreak. Desmond adds three more years to Grandad's sentence.",
             "critical_failure": "You knock the board over in the escape. Desmond says it means everyone has to start again. Grandad sobs.",
@@ -73,7 +69,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "family_grandad_jetpack"}]},
                     "success": "Grandad is free! He celebrates with a sherry and a plan to never be caged again, involving two fire extinguishers.",
-                    "mild_success": "Grandad is out on parole, and muttering about the jetpack.",
+                    "mild_success": "Grandad is let out early, with rules, and muttering about the jetpack.",
                     "failure": "The spinner bites on the jailbreak. Grandad says next time he's going out through the roof.",
                 }
             ],

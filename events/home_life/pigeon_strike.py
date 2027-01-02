@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "March with the pigeons",
             "description": "You signed the card.",
-            "critical_failure": "The march turns into a flock and the flock turns on you. You walk home wearing all of it.",
+            "critical_failure": "The march turns into a flock and the flock turns on you. You walk home covered in bird mess.",
             "critical_failure_effects": {"happiness": -25},
             "failure": "You are the only one who can't fly over the police tape. You're moved along, loudly.",
             "mild_failure": "You march alone for the first half. The pigeons had stopped for chips.",
@@ -43,11 +43,11 @@ EVENT = {
         },
         {
             "label": "Negotiate with the baker yourself",
-            "description": "One big pink thing to another.",
+            "description": "One big pink human to another.",
             "critical_failure": "The baker bans you, your pigeons and anyone who looks like they might know a pigeon.",
             "failure": "The baker laughs so much that Derek takes it out on your windowsill.",
             "mild_failure": "The baker offers a single crust. Derek takes it as an insult, mostly to you.",
-            "mild_success": "You get the lids off one bin. Derek calls it 'a start' in a tone.",
+            "mild_success": "You get the lids off one bin. Derek calls it 'a start' in an unhappy voice.",
             "success": "You strike a deal over a cup of tea. The baker throws in a loaf for you.",
             "critical_success": "The baker is so moved that he hires you to write his window signs, and feeds the whole union.",
             "checks": {
@@ -65,7 +65,7 @@ EVENT = {
         {
             "label": "Say your union card has lapsed",
             "description": "Cowardly, but dry.",
-            "critical_failure": "Derek holds a vote. You are unanimously declared a scab, and the whole flock commits to the bit on your washing.",
+            "critical_failure": "Derek holds a vote. Everyone agrees you are a traitor to the workers, and the whole flock takes revenge on your washing.",
             "failure": "Derek checks his clipboard. It has not lapsed. There are consequences, mainly on your windows.",
             "mild_failure": "Derek looks at you for a very long time, with one eye, then the other.",
             "mild_success": "He accepts it, sadly, and stamps something. You keep your Saturday.",

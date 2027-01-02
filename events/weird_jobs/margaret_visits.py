@@ -75,7 +75,7 @@ EVENT = {
         {
             "label": "Close the curtains",
             "description": "You no longer work for her.",
-            "critical_success": "She respects a firm boundary and leads them away in perfect silence.",
+            "critical_success": "She respects that you said no, and leads them away in perfect silence.",
             "success": "They honk for a bit and leave.",
             "mild_success": "They leave, apart from one who watches the window all day.",
             "mild_failure": "They honk until the neighbours come out to complain at you.",

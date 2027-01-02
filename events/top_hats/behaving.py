@@ -21,7 +21,7 @@ EVENT = {
             "critical_success": "You find the harmony. Every hat in the street turns to listen, and you feel wonderful all day.",
             "success": "It's a good tune. You sleep very well.",
             "mild_success": "You hum until you've had enough, which is before the hats have.",
-            "mild_failure": "You're a semitone out. The hats stop and wait.",
+            "mild_failure": "You're a little bit out of tune. The hats stop and wait.",
             "failure": "You can't stop humming. It's still going at three in the morning.",
             "critical_failure": "You hum so loudly that the neighbours bang on the wall, hats and all.",
             "checks": {"happiness": 1},

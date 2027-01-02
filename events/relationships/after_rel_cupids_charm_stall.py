@@ -24,7 +24,7 @@ EVENT = {
             "description": "It's only polite.",
             "critical_success": "The jam maker is so moved that you're given free jam for a year and the twelfth secret ingredient.",
             "success": "She's delighted and sends you home with a fresh jar.",
-            "mild_success": "She takes it, inspects it and allows that it's mostly clean.",
+            "mild_success": "She takes it, looks it over carefully and agrees that it's mostly clean.",
             "mild_failure": "She finds a crumb. There is a short talk about crumbs.",
             "failure": "You drop the jar on her step. She now has ten.",
             "critical_failure": "You knock over the whole shelf. She has two, and your name.",

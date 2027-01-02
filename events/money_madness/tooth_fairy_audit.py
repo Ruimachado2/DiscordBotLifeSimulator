@@ -8,13 +8,9 @@
 EVENT = {
     "id": "money_tooth_fairy_audit",
     "stages": ["young_adult", "adult"],
-    "title": "The Tooth Fairy Audit",
+    "title": "The Tooth Fairy Checks Your Accounts",
     "description": (
-        "A small official-looking letter arrives with a glitter seal. It says the Tooth Fairy "
-        "Revenue Office has detected 'irregularities' in your childhood. Apparently you were "
-        "paid for eleven teeth and only had ten.\n\n"
-        "They would like the money back, with interest. The letter is tiny and is signed in "
-        "pencil."
+        "A small official-looking letter arrives with a glitter stamp. It says the Tooth Fairy Tax Office has found something wrong from your childhood. It seems you were paid for eleven teeth and only had ten.\n\nThey would like the money back, plus a bit extra for waiting. The letter is tiny and is signed in pencil."
     ),
     "options": [
         {
@@ -34,20 +30,20 @@ EVENT = {
         {
             "label": "Dispute the count",
             "description": "You remember ten teeth. Probably.",
-            "critical_success": "You produce your school dental record and the Revenue Office apologises. A fairy delivers a tiny cheque for the trouble.",
-            "success": "Your argument is sound and the debt is wiped. Somebody scribbles 'sorry' on the back.",
+            "critical_success": "You find your school dentist's records and the Tooth Fairy Office says sorry. A fairy brings a tiny cheque for your trouble.",
+            "success": "You argue well and you no longer owe anything. Somebody writes 'sorry' on the back.",
             "mild_success": "The case is dropped, though they say they will 'keep an eye on you'.",
-            "mild_failure": "The dispute goes to a tribunal of mice. They are inconclusive.",
+            "mild_failure": "A court of mice looks at your complaint. They cannot decide.",
             "failure": "The fairy auditor has photographic evidence of a tooth under your pillow when you were six. It was a pea.",
-            "critical_failure": "The tribunal finds you guilty of 'suspected pea fraud'. You are asked to submit a longer statement.",
+            "critical_failure": "The court finds you guilty of 'possible pea cheating'. You are asked to write a longer explanation.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "happiness": "+XS"},
             "money_gained": {"critical_success": "+XS"},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "money_dragon_tax_return"}]},
-                    "success": "Anyone who has argued expenses with a dragon can handle a fairy. The debt is wiped and somebody scribbles 'sorry'.",
-                    "failure": "The fairy auditor trained under your Tax Dragon. She has photographic evidence, and a small carbon copy.",
+                    "success": "If you can argue costs with a dragon, you can handle a fairy. You no longer owe anything and somebody writes 'sorry'.",
+                    "failure": "The fairy who checks your case was trained by your Tax Dragon. She has photos, and a small copy of everything.",
                 }
             ],
         },
@@ -66,12 +62,13 @@ EVENT = {
         },
         {
             "label": "Offer them a tooth",
+            "key": "offer_them_a_tooth",
             "description": "A fresh one. Possibly the eleventh.",
             "critical_success": "They accept it with delight, calling it the best-quality molar they have ever seen. The debt is wiped and a gift arrives the next day.",
             "success": "They take it, weigh it and say 'close enough'. The matter is closed.",
             "mild_success": "They accept the tooth but take a small deposit for the gum.",
-            "mild_failure": "The tooth is not accepted, because it is clearly a mint.",
-            "failure": "You are told that attempting to bribe the Revenue Office with a dental product is 'not unusual, but unwise'.",
+            "mild_failure": "The tooth is not accepted, because it is clearly a mint sweet.",
+            "failure": "You are told that trying to bribe the Office with something from a dentist is 'quite common, but not wise'.",
             "critical_failure": "It turns out to be your actual tooth, and you now owe the fairies for the dentist as well.",
             "checks": {"social": 1, "health": 1},
             "effects": {"money": "+XS", "stress": "-S"},

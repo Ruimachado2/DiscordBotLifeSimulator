@@ -15,7 +15,7 @@ EVENT = {
             }
         ],
     },
-    "description": "The cushion on the other chair has a dent in it, and in the dent sits {wobbles}, your imaginary friend from when you were small. He has reading glasses now. Nobody else can see him.\n\n'Don't get up,' he says. 'I was in the area. The area is your head.'",
+    "description": "The cushion on the other chair has a dent in it, and in the dent sits {wobbles}, your imaginary friend from when you were small. He has reading glasses now. Nobody else can see him.\n\n'Don't get up,' he says. 'I was nearby. By nearby, I mean inside your head.'",
     "options": [
         {
             "label": "Put the kettle on",
@@ -35,19 +35,19 @@ EVENT = {
         },
         {
             "label": "Ask what he's been up to",
-            "description": "It's been a while, one way or another.",
+            "description": "It's been a long time.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "friend_imaginary_returns"}]},
-                    "success": "He skips politely past the business on the doorstep and tells you about his allotment. It grows imaginary leeks, very large ones.",
+                    "success": "He politely doesn't mention what happened on the doorstep and tells you about his allotment. It grows imaginary leeks, very large ones.",
                     "mild_success": "He tells you about his allotment, and only mentions the business on the doorstep twice.",
                 }
             ],
             "critical_success": "He has sailed every sea you ever drew. He gives you the map, and somehow you sleep better for having it.",
             "success": "He's been doing freelance work for a shy boy in Leeds, who has now grown up too. You listen properly, and he notices.",
             "mild_success": "He talks about his knees for a long while. They're imaginary, but they give him real trouble.",
-            "mild_failure": "He asks what YOU'VE been up to, and the answer sounds thin even to you.",
-            "failure": "He says he waited a long time at the bottom of the garden. There isn't a good reply to that.",
+            "mild_failure": "He asks what YOU'VE been doing, and even you think your answer sounds dull.",
+            "failure": "He says he waited a long time at the bottom of the garden. You don't know what to say to that.",
             "critical_failure": "He shows you his slides. There are nine hundred of them, all of you not looking.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
@@ -60,10 +60,10 @@ EVENT = {
             "description": "The floor is the sea. You know the rules.",
             "critical_success": "You cross the whole room on two cushions and a tea tray without a wet foot. He salutes you as Admiral, and you have never been prouder.",
             "success": "The floor is lava, then sea, then lava. You laugh until you have to sit down.",
-            "mild_success": "You make it to the rug before your back reminds you of the date.",
+            "mild_success": "You get to the rug before your back reminds you how old you are.",
             "mild_failure": "You fall in. He insists you wait to be rescued, which takes until lunch.",
             "failure": "The cushion shoots out from under you. You lie in the 'sea' reconsidering things.",
-            "critical_failure": "You leap for the chair and take the shelf with you. He says pirates never pay for breakages. You do.",
+            "critical_failure": "You jump for the chair and pull the shelf down. He says pirates never pay for things they break. You do.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "fitness": "+XS"},
             "failure_effects": {"health": "-S"},
@@ -79,7 +79,7 @@ EVENT = {
             "success": "He takes it well enough and reads the paper. It's restful having someone there.",
             "mild_success": "He says nobody's too old, and leaves a drawing on the fridge that only you can see.",
             "mild_failure": "He goes very small for a moment. You feel rotten about it.",
-            "failure": "He says you said that last time, when you were seven. He has a very long face about it.",
+            "failure": "He says you said that last time, when you were seven. He looks very sad about it.",
             "critical_failure": "He is deeply offended and hums the old theme tune in your ear all night.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},

@@ -11,10 +11,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Wrong Lunchbox",
     "description": (
-        "At lunch you open your lunchbox and find a tub of something "
-        "that is definitely not yours. It is neatly layered, labelled "
-        "'Thursday', and smells of ambition.\n\n"
-        "Somewhere across the building, a stranger is opening your cheese sandwich."
+        "At lunch you open your lunchbox and find a tub of something that is definitely not yours. It is neatly layered, labelled 'Thursday', and someone has clearly tried very hard.\n\nSomewhere across the building, a stranger is opening your cheese sandwich."
     ),
     "options": [
         {
@@ -32,13 +29,13 @@ EVENT = {
         },
         {
             "label": "Hunt down the owner",
-            "description": "Swap back, with dignity.",
+            "description": "Swap back, politely.",
             "critical_success": "The owner turns out to be delightful. You swap lunches and end up with a standing lunch date.",
             "success": "You find them, swap boxes and laugh about it. Both of you will remember this fondly.",
             "mild_success": "You find them, but they have already eaten your sandwich. You get a biscuit as an apology.",
             "mild_failure": "You wander three floors and meet eight people who look guilty about something unrelated.",
             "failure": "You accuse the wrong person of theft. It is a very long afternoon.",
-            "critical_failure": "You announce the mix-up over the office speaker. It turns out to be the director's lunch.",
+            "critical_failure": "You announce the mix-up over the office speaker. It turns out to be the boss of bosses' lunch.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
             "failure_effects": {"social": "-S", "stress": "+S"},

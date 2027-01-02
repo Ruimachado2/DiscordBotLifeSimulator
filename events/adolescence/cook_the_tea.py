@@ -3,8 +3,8 @@
 EVENT = {
     "id": "adolescence_cook_the_tea",
     "stages": ["teen"],
-    "title": "Tea's on You",
-    "description": "Mum's on a late shift and Dad's stuck in traffic. Your little brother is looking at you with the eyes of someone who has not eaten in minutes. The fridge holds half a cabbage, eggs and a jar of something.",
+    "title": "Dinner Is Your Job",
+    "description": "Mum's working late and Dad's stuck in traffic. Your little brother is looking at you like he hasn't eaten for days. The fridge holds half a cabbage, eggs and a jar of something.",
     "options": [
         {
             "label": "Cook properly",
@@ -23,13 +23,13 @@ EVENT = {
         },
         {
             "label": "Toast. Lots of toast",
-            "description": "Play to your strengths.",
-            "critical_success": "Your toast selection is so fine that your brother calls it a restaurant and tells everyone at school.",
+            "description": "Make what you're good at.",
+            "critical_success": "Your toast is so good that your brother calls your kitchen a restaurant and tells everyone at school.",
             "success": "Nobody can argue with good toast.",
             "mild_success": "The bread's a bit hard.",
-            "mild_failure": "The last slices are the ends.",
+            "mild_failure": "Only the end slices of the loaf are left.",
             "failure": "The toaster takes two and will not give them back.",
-            "critical_failure": "You use the whole loaf and there's nothing for anyone's packed lunch.",
+            "critical_failure": "You use all the bread and there's none left for anyone's packed lunch.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
         },

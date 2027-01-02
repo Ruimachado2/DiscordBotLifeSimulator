@@ -13,7 +13,7 @@ EVENT = {
             "critical_success": "She goes quite pink, for stone, and sends you home with a bun.",
             "success": "She's so unused to it that she forgets about the lawn altogether.",
             "mild_success": "She sniffs. It'll do, for now.",
-            "mild_failure": "'It lacked feeling,' she says. So do you, now, from the hat down. You're a gnome.",
+            "mild_failure": "'You didn't mean it,' she says. Now you can't feel anything below your hat. You're a gnome.",
             "failure": "You sneeze during the sorry part. You wake up on a lawn, in concrete, holding a tiny spade.",
             "critical_failure": "'Stay down there,' she says. 'It suits you.' You're a garden gnome.",
             "checks": {"social": 1},
@@ -39,7 +39,7 @@ EVENT = {
         },
         {
             "label": "Walk off, whistling",
-            "description": "She can't do everybody.",
+            "description": "She can't punish everybody.",
             "critical_success": "She admires your nerve. It's petty, she says, and there's no higher praise.",
             "success": "You whistle something she likes. She lets you go, humming.",
             "mild_success": "You get away with it. Your shoelaces don't.",

@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Detectorists' Annual Dinner",
-    "description": "The man with the much bigger detector, whom you befriended on the sand, has sent you a ticket to **the Detectorists' Annual Dinner**. Everyone brings their best find.\n\nYour best find is, at present, a matter of opinion.",
+    "description": "The man with the much bigger detector, whom you befriended on the sand, has sent you a ticket to **the Detectorists' Annual Dinner**. Everyone brings their best find.\n\nNot everyone would call your best find a 'find'.",
     "options": [
         {
             "label": "Bring your honest best",
@@ -37,7 +37,7 @@ EVENT = {
             "description": "An old coin off your mantelpiece.",
             "critical_success": "It turns out to be worth a small fortune. A collector buys it at the table and you go home rich and admired.",
             "success": "They're very impressed. You change the subject quickly.",
-            "mild_success": "It passes, though one old hand raises an eyebrow.",
+            "mild_success": "It passes, though one very experienced member raises an eyebrow.",
             "mild_failure": "They want to know exactly where you dug it up. You point vaguely at the sea.",
             "failure": "It's a chocolate coin. It's warm in the room.",
             "critical_failure": "It's recognised as the chairman's own, lost last spring. The evening goes downhill.",

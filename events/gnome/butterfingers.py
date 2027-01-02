@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "You split down the middle, and out you climb, dusty and human. 'I'll call you back, Janet,' they say.",
             "mild_failure": "You crack, but only down the back. They glue you.",
             "failure": "You land in the soft flowerbed. You've never been so annoyed to be safe.",
-            "critical_failure": "You miss the hosepipe and meet the path. There are gnome pieces as far as the water butt, and nobody can find the nose.",
+            "critical_failure": "You miss the hosepipe and hit the path. There are bits of gnome as far as the water barrel, and nobody can find the nose.",
             "deadly": "Smashed to bits on the garden path",
             "checks": {"health": 1},
             "effects": {"happiness": "+XL"},

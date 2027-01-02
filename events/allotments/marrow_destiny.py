@@ -10,13 +10,12 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "A Marrow Called Destiny",
     "description": (
-        "You have been left in charge of one allotment marrow, and it is growing far faster than is decent. "
-        "The annual show is days away and people have started lingering by the fence."
+        "You have been left in charge of one giant vegetable, a marrow, and it is growing far too fast. The yearly vegetable show is days away and people have started waiting by the fence."
     ),
     "options": [
         {
             "label": "Feed it something special",
-            "description": "A secret recipe. Mostly stout and seaweed.",
+            "description": "A secret recipe. Mostly dark beer and seaweed.",
             "key": "feed",
             "critical_success": "It doubles overnight and hums contentedly. Grown men weep at the fence.",
             "success": "The marrow swells magnificently. It is definitely going to the show.",
@@ -27,7 +26,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M"},
-            "deadly": "Exploded a marrow called Destiny",
+            "deadly": "Blew up a giant marrow called Destiny",
         },
         {
             "label": "Sing to it at night",
@@ -49,7 +48,7 @@ EVENT = {
             "success": "A hearty dinner. You feel free of the pressure of fame.",
             "mild_success": "It is edible. Marrow generally is, only just.",
             "mild_failure": "It won't fit in the oven, so you cook it in instalments until midnight.",
-            "failure": "It tastes of warm water and regret.",
+            "failure": "It tastes of warm water and disappointment.",
             "critical_failure": "The knife sticks, the marrow rolls, and the kitchen table does not survive.",
             "difficulty": "easy",
             "effects": {"health": "+S", "stress": "-S"},

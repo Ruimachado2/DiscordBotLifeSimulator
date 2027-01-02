@@ -42,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Fix the machine yourself",
-            "description": "Redemption by spanner.",
+            "description": "Make up for it with a spanner.",
             "critical_success": "It now dispenses superb soup, and the whole foyer chants your name.",
             "success": "A turn of a knob, and proper tomato. You're forgiven.",
             "mild_success": "It works, but only for minestrone.",

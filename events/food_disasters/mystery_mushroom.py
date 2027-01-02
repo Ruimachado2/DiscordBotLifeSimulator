@@ -84,7 +84,7 @@ EVENT = {
         },
         {
             "label": "Sell it to a fancy restaurant",
-            "description": "Rare foraged ingredient. Market price.",
+            "description": "A rare wild food. Very expensive.",
             "critical_success": (
                 "The head chef gasps, calls it 'the truffle of the gods' and "
                 "pays you an outrageous fortune on the spot. Food critics "
@@ -97,7 +97,9 @@ EVENT = {
                 "The chef pays a fair price but insists on calling you "
                 "'Mushroom Person'. Half the fame, half the cash."
             ),
-            "mild_failure": ("The chef haggles you down to a free starter. You eat it. It's fine."),
+            "mild_failure": (
+                "The chef argues the price down to a free starter. You eat it. It's fine."
+            ),
             "failure": (
                 "The chef laughs you out of the kitchen. You carry the "
                 "humming mushroom home on the bus, which is awkward."

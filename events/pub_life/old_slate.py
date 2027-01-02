@@ -9,7 +9,7 @@ EVENT = {
     "id": "pub_old_slate",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Slate from 1994",
-    "description": "Wiping down the slate board, the landlord finds your name under a long column of port and lemons dated 1994. She looks at you, and waits.",
+    "description": "Wiping the board where she writes what people owe, the landlord finds your name above a long list of port and lemon drinks from 1994. She looks at you, and waits.",
     "options": [
         {
             "label": "Deny everything",
@@ -45,11 +45,11 @@ EVENT = {
             "label": "Work it off",
             "description": "A bucket and a cloth.",
             "critical_success": "You scrub so well that she finds she owed you, and counts it out.",
-            "success": "An honest evening's graft clears it.",
+            "success": "An evening of honest hard work pays it off.",
             "mild_success": "You clear most of it and break only one glass.",
             "mild_failure": "You're still mopping at midnight.",
-            "failure": "You break a shelf of glasses and the slate doubles.",
-            "critical_failure": "You wash the slate board itself, and every debt in town. There is uproar.",
+            "failure": "You break a shelf of glasses and what you owe doubles.",
+            "critical_failure": "You wash the whole board, and every debt in town is gone. There is uproar.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "social": "+S"},
             "failure_effects": {"health": "-S"},

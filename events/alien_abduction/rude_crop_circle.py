@@ -6,7 +6,7 @@ EVENT = {
     "stages": ["adult", "senior"],
     "weight": 0.4,
     "title": "The Rude Crop Circle",
-    "description": "You wake up to find a crop circle on your front lawn. It's beautifully done: perfect curves, crisp edges, and, seen from the upstairs window, a very rude word in an alien alphabet.\n\nA letter from the council is already on the mat. Unauthorised lawn art. Fine payable in 14 days.",
+    "description": "You wake up to find a crop circle on your front lawn. It's beautifully done: perfect curves, sharp edges, and, seen from the upstairs window, a very rude word in an alien alphabet.\n\nA letter from the council is already on the mat. It is not allowed to make art on your lawn. You must pay a fine in 14 days.",
     "options": [
         {
             "label": "Pay the fine",
@@ -15,7 +15,7 @@ EVENT = {
             "success": "Paid. Done. The council sends a polite thank-you letter and nothing else.",
             "mild_success": "You pay, but they send a second fine for the 'tone' of the crop circle.",
             "mild_failure": "You pay, and they lose the payment. You get a reminder, in red.",
-            "failure": "You pay the fine, then a late fee, then an admin fee for the late fee.",
+            "failure": "You pay the fine, then a late fee, then a fee for handling the late fee.",
             "critical_failure": "You pay, and the aliens come back that night and do the back lawn as well. Fine number two arrives at breakfast.",
             "checks": {"money": 1},
             "difficulty": "easy",
@@ -25,7 +25,7 @@ EVENT = {
         {
             "label": "Appeal to the council",
             "description": "You didn't do it. Aliens did.",
-            "critical_success": "The appeals officer turns out to be an alien in a cardigan. He cancels the fine and apologises on behalf of his cousins.",
+            "critical_success": "The person checking your complaint turns out to be an alien in a cardigan. He cancels the fine and says sorry for his cousins.",
             "success": "Your appeal is so detailed the council gives up and cancels the fine.",
             "mild_success": 'They halve the fine because "aliens" is, technically, not a category on the form.',
             "mild_failure": "The council asks for the aliens' address. You don't have it. The appeal is paused.",
@@ -36,8 +36,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["elected_councillor"]},
-                    "success": "You appeal to yourself and, after careful thought, you agree. The fine is cancelled.",
-                    "failure": "You have to declare an interest, leave the room and watch them reject it.",
+                    "success": "You are now the one who decides, and after careful thought, you agree with yourself. The fine is cancelled.",
+                    "failure": "You have to say it's your own case, leave the room and watch them say no.",
                 },
             ],
         },
@@ -48,7 +48,7 @@ EVENT = {
             "success": "A steady stream of visitors pay to stand on your lawn and gasp. Easy money.",
             "mild_success": "A few people come, mostly the neighbours, who pay in biscuits.",
             "mild_failure": "One man comes, stays for six hours, and leaves without paying. He takes a biscuit.",
-            "failure": "The council fines you again, this time for running an unlicensed attraction.",
+            "failure": "The council fines you again, this time for charging people without permission.",
             "critical_failure": "A thousand people trample your lawn into mud. The aliens fly over and add a sad face.",
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},

@@ -21,7 +21,7 @@ EVENT = {
             "label": "Share your chips",
             "conduct": "kind",
             "description": "One chip each. Fair's fair.",
-            "critical_success": "The seagulls accept your offering and declare you Friend of the Gulls. They escort you along the pier like royalty.",
+            "critical_success": "The seagulls accept your gift and name you Friend of the Gulls. They walk along the pier with you as if you were a king.",
             "success": "You share out the chips. The gulls nod, eat and leave you in peace. You still have a few left.",
             "mild_success": "The gulls take most of the chips, but leave you the little crunchy bits.",
             "mild_failure": "The gulls take every chip and the little wooden fork too.",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Stand your ground",
             "description": "These are YOUR chips.",
-            "critical_success": "You stare down the scarred gull until it blinks first. The flock leaves. Strangers buy you more chips in tribute.",
+            "critical_success": "You stare at the scarred gull until it blinks first. The flock leaves. Strangers are so impressed that they buy you more chips.",
             "success": "You hold the line and flap your arms like a maniac. The gulls give up and look for an easier target.",
             "mild_success": "You keep the chips, though you get pecked on the ear.",
             "mild_failure": "The gulls dive-bomb you until you drop the chips in the sea.",
@@ -49,7 +49,7 @@ EVENT = {
         {
             "label": "Throw the chips and run",
             "description": "Distraction. Then sprint.",
-            "critical_success": "Your throw causes a full gull riot. You escape, buy another portion and eat it peacefully in a bus shelter.",
+            "critical_success": "Your throw starts a big gull fight. You escape, buy another portion and eat it peacefully in a bus shelter.",
             "success": "The gulls dive for the chips and you get away clean. Hungry, but alive.",
             "mild_success": "You escape, but the scarred gull follows you for two streets.",
             "mild_failure": "You throw the chips straight into the wind. They come back. So do the gulls.",
@@ -62,13 +62,13 @@ EVENT = {
         {
             "label": "Hire the gulls",
             "description": "Muscle like that could be useful.",
-            "critical_success": "The gulls become your personal security. Nobody has stolen anything from you since. Including the taxman.",
+            "critical_success": "The gulls become your personal guards. Nobody has stolen anything from you since. Not even the taxman.",
             "success": "For a portion of chips a day, the gulls agree to guard your house. Burglaries in your street drop to zero.",
             "mild_success": "They agree to work for you, but only at the weekend and only near the sea.",
             "mild_failure": "They take the chips as a deposit and never turn up for work.",
-            "failure": "The gulls unionise and send you an invoice for the chips you didn't give them.",
+            "failure": "The gulls form a union and send you a bill for the chips you didn't give them.",
             "critical_failure_effects": {"happiness": -20},
-            "critical_failure": "The gulls take over your house as a base of operations. You have to knock to get in.",
+            "critical_failure": "The gulls take over your house as their headquarters. You have to knock to get in.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S", "money": "-S"},
         },
@@ -79,8 +79,8 @@ EVENT = {
             "success": "The big gull has heard about the peace loaf. It tips its head and leads the others away.",
             "mild_success": "They back off, but keep one eye on the chips.",
             "mild_failure": "The gull asks which goose, and you can't describe it beyond 'a goose'.",
-            "failure": "Gulls and geese are not speaking this year. You pay for it in chips.",
-            "critical_failure": "You've started a diplomatic incident. Both sides want the chips.",
+            "failure": "Gulls and geese are not speaking this year. Knowing a goose costs you some chips.",
+            "critical_failure": "You've started a big row between two nations. Both sides want the chips.",
             "conditions": {
                 "happened": [
                     {

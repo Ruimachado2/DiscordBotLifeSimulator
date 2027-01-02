@@ -3,7 +3,7 @@
 EVENT = {
     "id": "zombie_till_death",
     "title": "Till Death",
-    "description": "{partner} has the wedding certificate out and a highlighter. 'It says till death,' they say. 'I'm only asking where we stand.'",
+    "description": "{partner} has the wedding certificate out and a highlighter. 'It says till death,' they say. 'I'm only asking if we're still married.'",
     "forms": ["zombie"],
     "weight": 3,
     "conditions": {
@@ -31,14 +31,15 @@ EVENT = {
             },
         },
         {
-            "label": "Call it a technicality",
+            "label": "Say it doesn't count",
+            "key": "call_it_a_technicality",
             "description": "You're still here.",
             "critical_failure": "{partner} agrees, says the marriage was one too, and has moved out by teatime.",
             "failure": "A frosty week follows.",
             "mild_failure": "They want it in writing.",
             "mild_success": "Fair enough, they say.",
             "success": "They laugh so much that the question's forgotten.",
-            "critical_success": "They never much cared for the small print. Or for noses.",
+            "critical_success": "They never much cared for the small details. Or for noses.",
             "checks": {
                 "intelligence": 1,
             },

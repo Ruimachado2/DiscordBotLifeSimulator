@@ -21,8 +21,8 @@ EVENT = {
         {
             "label": "Share the audio guide",
             "description": "Hold one earpiece each. Very close. Very romantic.",
-            "critical_success": "You stand with your heads together, giggling at the guide's sniffy remarks. By the gift shop your date has asked you out for a second museum.",
-            "success": "You share the earpiece and the guide's sneering. Your date laughs so much a guard comes to check on you both.",
+            "critical_success": "You stand with your heads together, giggling at the guide's rude comments. By the gift shop your date has asked you out for a second museum.",
+            "success": "You share the earpiece and the guide's rude comments. Your date laughs so much a guard comes to check on you both.",
             "mild_success": "Sharing is sweet, but the wire is short. You spend an hour bent at an angle, and it is still nice.",
             "mild_failure": "The wire tangles in a display case. A guard asks you to step away from the Bronze Age.",
             "failure": "The guide notices you are sharing and starts commenting on your date's shoes. Your date quietly puts them behind a pillar.",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Make up your own tour",
             "description": "Ignore the guide. Be an expert on everything.",
-            "critical_success": "Your invented history of the vase is so convincing that three strangers take notes. Your date is in awe of your 'knowledge' and your nerve.",
+            "critical_success": "Your invented history of the vase is so convincing that three strangers take notes. Your date is very impressed by your 'knowledge' and your nerve.",
             "success": "You tell a gloriously silly story about a Roman who lost his keys. Your date is charmed and a little suspicious.",
             "mild_success": "Your tour is half right, half nonsense, and entirely confident. Your date lets you have the nonsense.",
             "mild_failure": "A real historian overhears you and corrects the dates in a kind voice. Your date is trying very hard not to laugh.",
@@ -58,7 +58,7 @@ EVENT = {
             "description": "It started it.",
             "critical_success": "The guide, to everyone's surprise, apologises. Your date, who has been listening in, says it is the most romantic thing they have seen a person do to a machine.",
             "success": "You win the argument on points. Your date records the highlights and promises to play them back at your wedding.",
-            "mild_success": "You and the guide reach an uneasy truce over a Victorian teapot. Your date asks if you are alright.",
+            "mild_success": "You and the guide agree to stop arguing, for now, over a Victorian teapot. Your date asks if you are alright.",
             "mild_failure": "The guide sulks and plays only silence for the next twenty minutes. Your date feels very sorry for you.",
             "failure": "The guide tells you, in a gentle voice, that you have the posture of a coat rack. Your date writes this down.",
             "critical_failure": "You lose your temper and shout at a pair of headphones in front of the dinosaur room. A child films it.",

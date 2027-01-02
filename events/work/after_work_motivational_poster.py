@@ -22,7 +22,7 @@ EVENT = {
     ],
     "conditions": {"flags": ["has_job"]},
     "title": "The Artist Would Like a Word",
-    "description": "**Your moustache on the lighthouse poster** has found its way to the person who painted it. She's small, wears a smock and has walked from the coast with the poster under her arm.",
+    "description": "**Your moustache on the lighthouse poster** has found its way to the person who painted it. She's small, wears a painting apron and has walked from the coast with the poster under her arm.",
     "options": [
         {
             "label": "Apologise sincerely",
@@ -31,7 +31,7 @@ EVENT = {
             "success": "She forgives you over a pot of tea.",
             "mild_success": "She accepts, and draws one on you.",
             "mild_failure": "She cries about her brushwork.",
-            "failure": "She'd like compensation, itemised.",
+            "failure": "She'd like money for it, with every cost listed.",
             "critical_failure": "You gesture with your tea and finish off the lighthouse for good.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Defend it as art",
-            "description": "It's a bold reinterpretation.",
+            "description": "It's a bold new version.",
             "critical_success": "Critics agree. A gallery buys it and you get half.",
             "success": "She goes quiet, then nods. You're colleagues now.",
             "mild_success": "She allows that the left side works.",
@@ -56,10 +56,10 @@ EVENT = {
         },
         {
             "label": "Sit for a portrait",
-            "description": "Let her get even.",
+            "description": "Let her do the same to you.",
             "critical_success": "It's so magnificent that it sells and she shares the takings.",
             "success": "She paints you with a fine moustache. It suits you.",
-            "mild_success": "You sit for hours and get a crick.",
+            "mild_success": "You sit for hours and get a sore neck.",
             "mild_failure": "You're painted as the lighthouse. On fire.",
             "failure": "The paint won't wash off.",
             "critical_failure": "She paints the portrait directly on your front door and charges for the paint.",

@@ -16,19 +16,18 @@ EVENT = {
         "in_days": 3,
     },
     "description": (
-        "All that digging on Plot 14 has had a startling effect. The courgettes have arrived, all at once, "
-        "and there are far more of them than any one person could face."
+        "All that digging on Plot 14 has had a surprising result. The courgettes have arrived, all at once, and there are far more of them than any one person could eat."
     ),
     "options": [
         {
             "label": "Leave them on doorsteps",
-            "description": "Strike at dawn. Do not be seen.",
+            "description": "Go at sunrise. Do not be seen.",
             "critical_success": "The street wakes to courgettes and decides it is a charming tradition with you at the heart of it.",
             "success": "Every doorstep gets two. Several people are genuinely pleased.",
             "mild_success": "You unload most of them. A few come back overnight with a polite note.",
             "mild_failure": "You are spotted at number 8 and have to make conversation while holding six courgettes.",
             "failure": "The neighbours organise. By evening every courgette is back on your doorstep, plus some.",
-            "critical_failure": "A doorbell camera makes you the Phantom of the Vegetables. There is a meeting.",
+            "critical_failure": "A doorbell camera catches you, and you become known as the secret vegetable visitor. There is a meeting.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"rep": {"neighbours": "+1"}},
@@ -36,13 +35,13 @@ EVENT = {
         },
         {
             "label": "Run an honesty stall",
-            "description": "A table, a jam jar and faith in humanity.",
+            "description": "A table, a money jar and trust in people.",
             "critical_success": "The jar overflows. Somebody leaves a note saying your courgettes changed their week.",
             "success": "You sell the lot and the jar rattles very satisfyingly.",
             "mild_success": "You sell a few. The jar also contains a button and half a mint.",
             "mild_failure": "Nothing sells, though somebody has kindly added three courgettes to the table.",
             "failure": "The jar is gone, and so is the table. The courgettes remain.",
-            "critical_failure": "The council declares you an unlicensed market and fines you beside your own vegetables.",
+            "critical_failure": "The council says you are running a market without permission and fines you beside your own vegetables.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},

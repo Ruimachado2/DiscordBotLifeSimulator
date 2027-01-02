@@ -16,7 +16,7 @@ EVENT = {
             "label": "Lay on a little tea party",
             "description": "Manners cost nothing.",
             "critical_success": "They're thrilled. By morning the whole house is spotless and every lost thing you ever had is lined up on the table.",
-            "success": "A civil tea. They leave your keys on your pillow as a thank you.",
+            "success": "A polite tea party. They leave your keys on your pillow as a thank you.",
             "mild_success": "They seem content, apart from the little one, who wanted squash.",
             "mild_failure": "You pour the little one first. This is wrong.",
             "failure": "Every teapot in the house is now warm and smiling.",
@@ -27,7 +27,7 @@ EVENT = {
         },
         {
             "label": "Donate the pair to the jumble sale",
-            "description": "Someone's treasure.",
+            "description": "Someone will love them.",
             "critical_success": "A collector pays handsomely for 'a matched set' and lives very far away.",
             "success": "They sell for a pound each. The cupboard is just a cupboard again.",
             "mild_success": "They sell, but the buyer is your neighbour.",

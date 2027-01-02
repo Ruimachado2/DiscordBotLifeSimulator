@@ -47,7 +47,7 @@ EVENT = {
             "success": "It's bigger inside than you'd thought. The paper was by the lamp.",
             "mild_success": "You get it, but you come out of a different sofa.",
             "mild_failure": "You see it, just there, past the biscuit. You can't get past the biscuit.",
-            "failure": "You come out empty-handed with a crick in your neck.",
+            "failure": "You come out empty-handed with a sore neck.",
             "critical_failure": "You go in past the shoulders, then the knees, then the feet. Something in there is very pleased to have company, and it isn't letting you go. The sofa burps.",
             "difficulty": "hard",
             "checks": {"health": 1},

@@ -9,7 +9,7 @@
 EVENT = {
     "id": "llama_humming_practice",
     "title": "The Hum Through the Wall",
-    "description": "A low, steady hum is coming from somewhere nearby. It has been going for two hours. You follow it to the community garden, where a ring of beige robes is practising. One of them shuffles up to make a gap.",
+    "description": "A low, steady hum is coming from somewhere nearby. It has been going for two hours. You follow it to the community garden, where a ring of beige robes is practising. One of them moves over to make a space for you.",
     "faction": "cult",
     "options": [
         {
@@ -47,7 +47,7 @@ EVENT = {
             "critical_success": "Your lid solo is magnificent. The neighbourhood cheers and the robes retire for the night.",
             "success": "They give up and pack away their cushions.",
             "mild_success": "A noisy draw.",
-            "mild_failure": "They incorporate your clanging into the piece.",
+            "mild_failure": "They add your banging to their song.",
             "failure": "Somebody else complains, about you.",
             "critical_failure": "You dent both lids and they offer a short prayer for your manners.",
             "checks": {"fitness": 1},

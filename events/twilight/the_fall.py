@@ -47,7 +47,7 @@ EVENT = {
             "description": "You've got up from worse. Probably.",
             "critical_success": "You get up in one smooth movement like an action hero. You don't even spill the second cup.",
             "success": "Slowly, carefully, using the radiator, you make it up. Proud and only slightly bruised.",
-            "mild_success": "You get up eventually. It takes twenty minutes and a lot of language.",
+            "mild_success": "You get up eventually. It takes twenty minutes and a lot of swearing.",
             "mild_failure": "Halfway up, you go back down. Harder.",
             "failure": "Something in your hip really doesn't like this. You end up in hospital for a week.",
             "critical_failure": "You try to stand, and the hallway spins away for good.",
@@ -82,7 +82,7 @@ EVENT = {
         {
             "label": "Have a little lie-down",
             "description": "The carpet is surprisingly comfy.",
-            "critical_success": "You have the best nap of your life. When you wake up, your hip has sorted itself out.",
+            "critical_success": "You have the best nap of your life. When you wake up, your hip has fixed itself.",
             "success": "You rest, gather yourself and get up gently an hour later. Fine.",
             "mild_success": "You nap, wake up stiff, and get up with a groan. No harm done.",
             "mild_failure": "You wake up in the dark, stiff all over.",

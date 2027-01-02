@@ -13,8 +13,8 @@ EVENT = {
         {
             "label": "Form an alliance",
             "description": "Back to back, chips in the middle.",
-            "critical_success": "You see the gull off so magnificently that a pensioner applauds. You leave the bench as a couple.",
-            "success": "Not one chip is lost. You agree to meet for more chips, and soon you're an item.",
+            "critical_success": "You chase the gull away so magnificently that a pensioner applauds. You leave the bench as a couple.",
+            "success": "Not one chip is lost. You agree to meet for more chips, and soon you're a couple.",
             "mild_success": "You lose a few chips but gain a date, and then quite a lot of dates.",
             "mild_failure": "The gull gets both portions. They blame your side.",
             "failure": "You flap your coat and send their chips into the sea.",
@@ -35,11 +35,11 @@ EVENT = {
         {
             "label": "Offer your chips as a sacrifice",
             "description": "Save theirs.",
-            "critical_success": "They share theirs with you, one at a time, until sunset. That's you two sorted.",
+            "critical_success": "They share theirs with you, one at a time, until sunset. You two are a couple now.",
             "success": "They're touched and buy you a fresh portion, and you end up going out together.",
             "mild_success": "The gull takes the lot, but they let you have the scraps and their company from then on.",
-            "mild_failure": "The gull takes your chips, then theirs for afters.",
-            "failure": "The gull ignores your offering on principle.",
+            "mild_failure": "The gull takes your chips, then theirs for pudding.",
+            "failure": "The gull doesn't want your offering at all.",
             "critical_failure": "You fling the chips at the gull and hit your bench companion instead.",
             "sets": {
                 "partner": "dating",

@@ -45,7 +45,7 @@ EVENT = {
             "critical_success": "{boss} admires the nerve so much that you get a very handsome rise.",
             "success": "{boss} thinks, clicks the pen and agrees to a little more.",
             "mild_success": "{boss} finds you a small rise, mostly to end the silence.",
-            "mild_failure": "'Let's circle back,' says {boss}. You never will.",
+            "mild_failure": "'Let's talk about it later,' says {boss}. You never will.",
             "failure": "{boss} writes 'cheeky' in the notebook, where you can see it.",
             "critical_failure": "{boss} takes it very badly and gives your best duties to someone else.",
             "checks": {"social": 1, "job_performance": 1},

@@ -9,7 +9,7 @@ EVENT = {
     ],
     "weight": 1.5,
     "title": "Where Does It Start?",
-    "description": "The present is due in ten minutes. The sellotape has no end. You've been turning the roll for eight of them.",
+    "description": "The present is due in ten minutes. You can't find the end of the sellotape. You've been turning the roll for eight of them.",
     "options": [
         {
             "label": "Feel for it patiently",
@@ -17,8 +17,8 @@ EVENT = {
             "critical_failure": "You go round so long you miss the whole party.",
             "failure": "You find it, and it splits into a thin useless ribbon.",
             "mild_failure": "Found, with one minute left. The wrapping is crumpled.",
-            "mild_success": "Found. A passable parcel.",
-            "success": "Found at once. Crisp corners.",
+            "mild_success": "Found. The parcel looks good enough.",
+            "success": "Found at once. Sharp corners.",
             "critical_success": "Found, and your wrapping is so fine they won't open it.",
             "effects": {
                 "stress": "-S",

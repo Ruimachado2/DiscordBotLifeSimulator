@@ -32,12 +32,12 @@ EVENT = {
         },
         {
             "label": "Turn the sofa upside down",
-            "description": "Gravity is free.",
+            "description": "Let things fall out by themselves.",
             "critical_success": "The sofa coughs out a waterfall of coins onto the carpet. You sit in the pile laughing like a pirate.",
             "success": "A satisfying shower of coins hits the carpet. The sofa seems relieved, honestly.",
             "mild_success": "A modest trickle of coins and a remote control you replaced last year.",
             "mild_failure": "Nothing falls out. When you turn the sofa back, it's in a mood and very lumpy.",
-            "failure": "The sofa falls on you. You spend an hour underneath it, listening to coins jingle mockingly.",
+            "failure": "The sofa falls on you. You spend an hour underneath it, while the coins jingle as if laughing at you.",
             "critical_failure": "The sofa won't turn back. It's upside down forever now, and you have to sit on the floor.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"money": "+M", "fitness": "+S"},
@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Leave it alone",
             "description": "Some sofas are best left unexplored.",
-            "critical_success": "Respecting the sofa's mysteries pays off. You find a tenner in your coat pocket the next morning. The sofa's thanks.",
+            "critical_success": "Leaving the sofa's secrets alone pays off. You find a tenner in your coat pocket the next morning. The sofa is saying thank you.",
             "success": "You sit on the sofa and watch telly instead. It's very comfortable. It seems grateful.",
             "mild_success": "You leave it. You still wonder, late at night, how much was down there.",
             "mild_failure": "Your curiosity keeps you awake for three nights in a row.",
@@ -68,7 +68,7 @@ EVENT = {
         {
             "label": "Go in after the deepest coin",
             "description": "Head first. Into the cushions.",
-            "critical_success": "You return from the depths with a chest of coins from every century and a sofa-dwelling hermit's blessing.",
+            "critical_success": "You come back from deep inside with a chest of coins from every century, and good wishes from an old man who lives in the sofa.",
             "success": "You climb out of the sofa an hour later covered in fluff and clutching a bag of treasure.",
             "mild_success": "You find a fair bit, though you come out a different colour and smelling of biscuits.",
             "mild_failure": "You get stuck at the shoulders. Your family pull you out by the ankles, coinless.",

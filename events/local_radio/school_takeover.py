@@ -18,7 +18,7 @@ EVENT = {
             "success": "Clear, calm and no giggling. The station is amazed.",
             "mild_success": "Fine until you reach the word 'allotment'.",
             "mild_failure": "You read yesterday's news.",
-            "failure": "Total giggles from the first headline.",
+            "failure": "You can't stop laughing from the first headline.",
             "critical_failure": "You announce a duck shortage that doesn't exist. There's panic at the pond.",
             "checks": {
                 "intelligence": 1,
@@ -62,9 +62,9 @@ EVENT = {
         },
         {
             "label": "Run the sound desk",
-            "description": "Faders are fun.",
+            "description": "Playing with the sliders is fun.",
             "critical_success": "You mix it so well that the engineer asks you to teach him.",
-            "success": "Smooth as butter. Not one crackle.",
+            "success": "Very smooth. Not one crackle.",
             "mild_success": "Good, apart from a squeal at the start.",
             "mild_failure": "You mute the newsreader for most of the news.",
             "failure": "You leave the mics on during a very frank chat about teachers, nurses and the adults behind the glass.",

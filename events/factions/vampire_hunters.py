@@ -15,7 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Garlic everything",
-            "description": "The classics are classics for a reason.",
+            "description": "Old methods are popular for a reason.",
             "critical_success": "You turn your home into a garlic fortress. The shadow gives up, and you have never eaten better.",
             "success": "Garlic on every window. The shadow stays outside. You stay inside. You smell incredible, in a bad way.",
             "mild_success": "The garlic works, mostly. Your neighbours complain, the vampires sulk.",
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Go to the castle and apologise",
-            "description": "Face the music. Dark, organ music.",
+            "description": "Face them. There may be dark organ music.",
             "critical_success": "Your apology is so heartfelt that the Count cries actual tears of blood. He forgives you. You're friends again.",
             "success": "The vampires accept your apology, coldly. The shadow stops following you.",
             "mild_success": "They listen, they sigh, and they say they'll think about it. For a century, probably.",

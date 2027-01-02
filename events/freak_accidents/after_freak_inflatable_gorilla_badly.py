@@ -38,7 +38,7 @@ EVENT = {
             "label": "Patch the gorilla",
             "description": "Turn up with a puncture kit and goodwill.",
             "critical_success": "You do such a fine job that they pay you to look after all their inflatables.",
-            "success": "The gorilla stands tall again and they call it quits.",
+            "success": "The gorilla stands tall again and they say you're even.",
             "mild_success": "A lumpy patch, but everyone's satisfied.",
             "mild_failure": "The glue doesn't take.",
             "failure": "You stick yourself to its knee.",

@@ -43,7 +43,7 @@ EVENT = {
             "label": "Ask the goose",
             "description": "It seems to know something.",
             "critical_success": "It walks you to the bench, sits down beside you and looks at the empty town, for once, almost kindly.",
-            "success": "It gives you a look that means 'you too, then', and shuffles up.",
+            "success": "It gives you a look that means 'you too, then', and moves over to make room.",
             "mild_success": "It doesn't say. But it doesn't walk off either.",
             "mild_failure": "It looks past you, at something just behind your shoulder. You don't turn round.",
             "failure": "It puts a wing to its beak.",

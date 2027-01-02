@@ -21,12 +21,12 @@ EVENT = {
         {
             "label": "Run for it",
             "description": "It's only forty feet.",
-            "critical_success": "You don't even break step. Behind you, four lanes of drivers clap with their horns.",
+            "critical_success": "You don't even slow down. Behind you, four lanes of drivers clap with their horns.",
             "success": "You go between a caravan and a hearse, and both of them wave.",
             "mild_success": "You make it, hands on knees, on the right side of the kerb.",
-            "mild_failure": "You get over by lanes, one at a time, shouting 'sorry' in each. If you'd a bag, it bursts in lane three.",
-            "failure": "You make it across on the bonnet of a milk float. Any bag you had goes on with the milk.",
-            "critical_failure": "You run for it. The number 9 is on time, for once.",
+            "mild_failure": "You get over one lane at a time, shouting 'sorry' in each. If you had a bag, it bursts in lane three.",
+            "failure": "You make it across on the front of a milk van. Any bag you had drives away with the milk.",
+            "critical_failure": "You run for it. The number 9 bus is on time, for once, and hits you.",
             "checks": {
                 "fitness": 1,
                 "health": 1,
@@ -54,7 +54,7 @@ EVENT = {
             "success": "All four lanes stop dead. It's very quiet. You try to look as if it was always going to work.",
             "mild_success": "Enough of them stop. You nod at each one, as if this were arranged.",
             "mild_failure": "They stop. Then they want to know why. You hand out whatever food you've got until they go.",
-            "failure": "A cyclist high-fives the hand at speed. You go across backwards, and any lunch goes across in several directions.",
+            "failure": "A cyclist high-fives your hand at speed. You go across backwards, and any lunch flies off in all directions.",
             "critical_failure": "You hold up your hand, and four hundred people miss a meeting because of you. One of them gets out and confiscates any sandwiches.",
             "checks": {
                 "social": 1,
@@ -81,7 +81,7 @@ EVENT = {
                     "trip_with_stranger",
                 ],
             },
-            "critical_success": "Pat raises the pole. Lorries bow on their brakes. An old man winds his window down and says 'Miss?'",
+            "critical_success": "Pat raises the pole. Lorries stop and bow to her. An old man winds his window down and says 'Miss?'",
             "success": "Pat raises the pole and the ring road falls silent. 'Come along,' she says.",
             "mild_success": "Pat steps out. That's all. She just steps out.",
             "mild_failure": "Pat gets you over, but holds your hand, and somebody you know goes past.",
@@ -110,7 +110,7 @@ EVENT = {
             "critical_success": "Bernadette holds up one hand to the traffic and you in the other. Drivers get out to clap.",
             "success": "Bernadette jogs across with you like a shopping bag. 'You're no weight, pet,' she says.",
             "mild_success": "You go across at shoulder height, with your eyes shut.",
-            "mild_failure": "Bernadette stops half-way to help a man with a tyre. You're held over the central reservation for some time.",
+            "mild_failure": "Bernadette stops half-way to help a man with a tyre. You're held over the middle of the road for some time.",
             "failure": "Bernadette carries you across and forgets to put you down. You're a good way into the hedge before you like to mention it.",
             "critical_failure": "Bernadette puts you under one arm and a stalled hatchback under the other. She puts the wrong one down on the roundabout. She has to come back for you.",
             "checks": {
@@ -125,7 +125,8 @@ EVENT = {
             },
         },
         {
-            "label": "Let Mr Pemberton call it",
+            "label": "Let Mr Pemberton say when",
+            "key": "let_mr_pemberton_call_it",
             "description": "He's timed every gap since March.",
             "conditions": {
                 "flags": [
@@ -136,7 +137,7 @@ EVENT = {
             "success": "'Now,' he says, without looking up, and you stroll across an empty road.",
             "mild_success": "'Go on eight,' says Mr Pemberton. You go on eight. It works, more or less.",
             "mild_failure": "You're so long checking the notes that rush hour ends by itself. You walk across, feeling silly.",
-            "failure": "His notes are from a Tuesday. It's Wednesday. You get over in four instalments.",
+            "failure": "His notes are from a Tuesday. It's Wednesday. You get over in four goes.",
             "critical_failure": "'Now,' says Mr Pemberton, about something else entirely. You're across, but your hat isn't.",
             "checks": {
                 "intelligence": 1,
@@ -156,9 +157,9 @@ EVENT = {
             "critical_success": "There's a ladder at the far end, and it's clean, as if it's used. You come out dry.",
             "success": "The drain comes up behind the arrow sign. Somebody's scratched '1983' inside the lid.",
             "mild_success": "It's dark and it's tight, but it goes where drains should.",
-            "mild_failure": "You get there, by way of every other option. Anything you were reading has gone soft.",
+            "mild_failure": "You get there, after trying every other way first. Anything you were reading has gone soft.",
             "failure": "It's a very wet drain. Anything on paper is now a sort of porridge.",
-            "critical_failure": "You come up in the wrong place, which is the garden centre. You go back down. Your paperwork is soup.",
+            "critical_failure": "You come up in the wrong place, which is the garden centre. You go back down. Your papers turn to mush.",
             "checks": {
                 "intelligence": 1,
                 "stress": -1,

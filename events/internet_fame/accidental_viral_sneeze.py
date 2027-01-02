@@ -14,10 +14,10 @@ EVENT = {
     "options": [
         {
             "label": "Become the Sneeze Person",
-            "description": "Lean in. Sneeze professionally.",
+            "description": "Go all in. Sneeze for a living.",
             "critical_success": "You sneeze the national anthem at a sold-out arena and a choir joins in. Your 'Bless You' range sells out in four minutes and a museum asks for a hoodie.",
             "success": "You launch a range of 'Bless You' hoodies. They sell out. You sneeze on command at a sold-out arena and get a standing ovation.",
-            "mild_success": "The hoodies sell, but only in one size: extra small. You sneeze on command every weekend to shift the rest of the stock.",
+            "mild_success": "The hoodies sell, but only in one size: extra small. You sneeze on command every weekend to sell the rest.",
             "mild_failure": "You sneeze on cue, but it's a small, polite sneeze. Your followers call it 'a betrayal' and half of them unfollow.",
             "failure": "You try to sneeze on a live stream for 90 minutes and can't. The comments simply say 'fraud'. A rival sneezer takes your crown.",
             "critical_failure": "You sneeze so hard on live TV that you fall off the stage into the orchestra pit. The tuba never recovers, and neither does your career.",
@@ -65,13 +65,13 @@ EVENT = {
         {
             "label": "Claim the fan did it",
             "conduct": "shifty",
-            "description": "Blame the ceiling fan. It had it coming.",
+            "description": "Blame the ceiling fan. It deserved it.",
             "critical_success": "The fan becomes a global star with a perfume, a book deal and a Christmas special. You take 15%, and it sends you a gentle thank-you breeze.",
             "success": "The fan gets its own account and 2 million followers. You are its beloved manager and take 15%.",
             "mild_success": "The fan gets 200,000 followers. You're its manager, but it insists on approving every post and spins dramatically when it disagrees.",
             "mild_failure": "People half believe you. The fan gets a few followers, you get a lot of comments saying 'suspicious', and nobody gets paid.",
             "failure": "Nobody believes you. The fan, however, is now more famous than you, and it won't return your calls.",
-            "critical_failure": "The fan sues you for defamation and wins. It gets your toaster in the settlement and now posts daily videos of itself being happy.",
+            "critical_failure": "The fan takes you to court for telling lies about it, and wins. It gets your toaster and now posts daily videos of itself being happy.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "happiness": "+M", "social": "+S"},
         },

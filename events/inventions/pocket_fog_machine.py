@@ -10,18 +10,14 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Pocket Fog Machine",
     "description": (
-        "You have built a fog machine the size of a satsuma. Press the button and it "
-        "produces a cloud of thick white fog that lasts exactly four minutes and smells "
-        "faintly of lavender and toast.\n\n"
-        "The idea was to disappear from awkward moments. Nobody has told you that you "
-        "can still be heard."
+        "You have built a fog machine the size of an orange. Press the button and it produces a cloud of thick white fog that lasts exactly four minutes and smells faintly of lavender and toast.\n\nThe idea was to disappear from awkward moments. Nobody has told you that you can still be heard."
     ),
     "options": [
         {
             "label": "Escape an awkward chat",
             "description": "Press the button and slip away.",
             "critical_success": "The fog is dramatic and perfectly timed. You vanish and your reputation as a mysterious person grows.",
-            "success": "You press the button mid-sentence and sidestep a very long story about gutters. Wonderful.",
+            "success": "You press the button in the middle of a sentence and get away from a very long story about gutters. Wonderful.",
             "mild_success": "The fog works, but the person follows the sound of your coughing and finishes the story anyway.",
             "mild_failure": "The fog goes the wrong way and you are the only one fogged in. The gutter man continues.",
             "failure": "You fog yourself in, then walk into a wall. The gutter man helps you out and tells you the rest.",
@@ -45,7 +41,7 @@ EVENT = {
             "critical_success": "Your neighbours believe in a friendly ghost, and now leave you cake for it. You feel guilty, but not too guilty.",
             "success": "The garden fog and a bit of wailing gets a lovely scream from next door. Everyone laughs after.",
             "mild_success": "One neighbour jumps, another says 'nice fog' and goes back inside.",
-            "mild_failure": "The fog drifts into the neighbour's barbecue and ruins the sausages. You give them a bag of ice by way of apology.",
+            "mild_failure": "The fog drifts into the neighbour's barbecue and ruins the sausages. You give them a bag of ice to say sorry.",
             "failure": "The neighbour calls the fire brigade. You explain a fog machine to a very tired firefighter.",
             "critical_failure": "Your fog drifts through the open window of the vicar's tea party, and everyone assumes the worst.",
             "checks": {"social": 1, "happiness": 1},
@@ -76,7 +72,7 @@ EVENT = {
             ],
             "description": "You can't see the drill in fog.",
             "critical_success": "The fog calms you so thoroughly that you doze off, and the dentist praises you for being 'the calmest patient ever'.",
-            "success": "You hide in lavender fog and barely notice the appointment. The dentist is nonplussed but fine.",
+            "success": "You hide in lavender fog and barely notice the appointment. The dentist is a bit confused but fine.",
             "mild_success": "It helps a bit, though the dentist asks you to stop. The lavender is nice though.",
             "mild_failure": "The dentist opens a window and the fog drifts into the waiting room. People ask questions.",
             "failure": "The fog sets off the dentist's alarm. The appointment is rearranged and you are fined for a 'fog incident'.",
@@ -88,7 +84,7 @@ EVENT = {
         {
             "label": "Sell it at the market",
             "description": "Every shy person needs one.",
-            "critical_success": "Shy people queue around the block. A theatre company orders fifty and you are a hero to introverts.",
+            "critical_success": "Shy people make a very long queue. A theatre company orders fifty and you are a hero to shy people everywhere.",
             "success": "You sell a handful at a good price. Buyers walk away looking relieved.",
             "mild_success": "You sell two, one to a magician who wants to know how it works. You cannot say.",
             "mild_failure": "The demo fogs up the entire stall and nobody can see the price list. They leave.",

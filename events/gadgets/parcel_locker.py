@@ -10,8 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Locker Fourteen Says No",
     "description": (
-        "Your parcel is behind a little metal door. The parcel locker, who talks like a "
-        "nightclub bouncer, says not tonight."
+        "Your parcel is behind a little metal door. The parcel locker, who talks like a nightclub doorman, says not tonight."
     ),
     "options": [
         {
@@ -35,13 +34,14 @@ EVENT = {
             ],
         },
         {
-            "label": "Sweet-talk the locker",
+            "label": "Say nice things to the locker",
+            "key": "sweet_talk_the_locker",
             "description": "Tell it its doors look lovely.",
             "critical_success": "Nobody's ever been nice to it. It opens up, in both senses, and you're on the list for life.",
             "success": "It softens. Go on then, it says, just this once.",
             "mild_success": "It lets you in with a warning about your trainers.",
             "mild_failure": "It's heard that one before.",
-            "failure": "It tells the queue you tried it on.",
+            "failure": "It tells the queue you tried to trick it.",
             "critical_failure": "It bars you. From a locker.",
             "checks": {"social": 1},
             "difficulty": "hard",
@@ -49,7 +49,8 @@ EVENT = {
             "sets": {"rep": {"appliances": "+1"}},
         },
         {
-            "label": "Prise it open",
+            "label": "Force it open",
+            "key": "prise_it_open",
             "description": "It's only a little door.",
             "conditions": {"fitness": {"min": 60}},
             "critical_success": "The door pops, the locker is deeply impressed and offers you work on the other doors, which you nobly refuse.",
@@ -82,7 +83,7 @@ EVENT = {
             "critical_success": "It clicks open so sweetly that the locker asks you to do it again, for the pleasure.",
             "success": "Click, click, parcel. The locker pretends it opened the door itself.",
             "mild_success": "It opens, eventually, with a lot of tutting.",
-            "mild_failure": "It hums loudly so you can't hear the tumblers.",
+            "mild_failure": "It hums loudly so you can't hear the lock click.",
             "failure": "Wrong locker. You have a stranger's slippers to put back.",
             "critical_failure": "Security Phil recognises the technique and you're billed for a new lock.",
             "money_lost": {"critical_failure": "-S"},

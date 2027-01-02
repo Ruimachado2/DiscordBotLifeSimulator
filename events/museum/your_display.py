@@ -13,7 +13,7 @@ EVENT = {
         "senior",
     ],
     "title": "Your Name in a Glass Case",
-    "description": "Your spoon is on display. A school trip is due, and the curator wants you to stand beside it and say a few words.",
+    "description": "Your spoon is on show in the museum. A school visit is coming, and the museum manager wants you to stand beside it and say a few words.",
     "after": {
         "event": "mus_donate_junk",
         "option": "donate_the_spoon",
@@ -22,7 +22,8 @@ EVENT = {
     },
     "options": [
         {
-            "label": "Give a stirring talk",
+            "label": "Give an exciting talk",
+            "key": "give_a_stirring_talk",
             "description": "The spoon deserves it.",
             "critical_success": "The children sit spellbound. One cries. The teacher asks if you do weddings.",
             "success": "A solid ten minutes on the spoon, with only one child wandering off.",
@@ -74,7 +75,7 @@ EVENT = {
             "mild_success": "You're found near the end and only have to wave.",
             "mild_failure": "A child finds you and announces it.",
             "failure": "You knock over the pencil tower.",
-            "critical_failure": "You take refuge behind the postcard stand. It takes refuge on top of you.",
+            "critical_failure": "You hide behind the postcard stand. It then falls on top of you.",
             "checks": {
                 "stress": -1,
             },

@@ -4,7 +4,7 @@ EVENT = {
     "id": "friend_same_dream",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "You Were in It",
-    "description": "{friend} rings at an unreasonable hour to report a dream in which you owed money to a haddock. {friend} is still slightly upset with you.",
+    "description": "{friend} rings at a silly hour to tell you about a dream in which you owed money to a fish. {friend} is still slightly upset with you.",
     "conditions": {"flags": ["best_friend"]},
     "options": [
         {
@@ -23,11 +23,11 @@ EVENT = {
         {
             "label": "Interpret it",
             "description": "You've read half a book.",
-            "critical_success": "Your reading is so accurate that {friend} sorts out a worry of years.",
+            "critical_success": "Your explanation is so exact that {friend} solves a worry they have had for years.",
             "success": "It sounds convincing.",
             "mild_success": "It sounds nearly convincing.",
-            "mild_failure": "You say the haddock is their mother, and get an odd silence.",
-            "failure": "You predict doom.",
+            "mild_failure": "You say the fish is their mother, and get a strange silence.",
+            "failure": "You say something terrible is going to happen.",
             "critical_failure": "{friend} believes you and gives all their fish fingers away.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},

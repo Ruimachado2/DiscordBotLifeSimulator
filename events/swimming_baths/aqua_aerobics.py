@@ -9,17 +9,17 @@ EVENT = {
     "id": "swim_aqua_aerobics",
     "stages": ["adult", "senior"],
     "title": "Aqua Aerobics with Brenda",
-    "description": "You've wandered into Brenda's aqua aerobics class. Brenda is seventy, carries a foam noodle like a sceptre and allows no leavers.",
+    "description": "You've wandered into Brenda's aqua aerobics class. Brenda is seventy, carries a foam noodle like a royal sceptre and lets nobody leave.",
     "options": [
         {
             "label": "Keep up with Brenda",
             "description": "Kick for your life.",
-            "critical_success": "You out-noodle Brenda. She weeps, hands you the sceptre and retires for the afternoon.",
+            "critical_success": "You beat Brenda at her own noodle moves. She cries, hands you the sceptre and retires for the afternoon.",
             "success": "You keep pace and are invited to the coffee afterwards, which is the real honour.",
             "mild_success": "You keep up for two songs, then float.",
-            "mild_failure": "Your knees file a formal complaint.",
-            "failure": "You're splashed, lapped and corrected by everyone's nan at once.",
-            "critical_failure": "You keep up with Brenda through the Jolly Frog, the Angry Frog and the forbidden Frog. Something goes pop. You float off, smiling, and Brenda counts you out.",
+            "mild_failure": "Your knees complain loudly.",
+            "failure": "You're splashed, overtaken and corrected by everyone's gran at once.",
+            "critical_failure": "You keep up with Brenda through the Jolly Frog, the Angry Frog and the forbidden Frog. Something goes pop. You float off, smiling, and Brenda crosses you off her list.",
             "checks": {
                 "fitness": 1,
             },
@@ -46,7 +46,7 @@ EVENT = {
                         ]
                     },
                     "success": "Brenda heard about your floating and works you twice as hard. You keep pace and earn the coffee.",
-                    "failure": "'This isn't a lie down,' says Brenda, who heard. You're splashed, lapped and corrected by everyone's nan.",
+                    "failure": "'This isn't a lie down,' says Brenda, who heard. You're splashed, overtaken and corrected by everyone's gran.",
                 },
                 {
                     "conditions": {
@@ -59,7 +59,7 @@ EVENT = {
                         ]
                     },
                     "success": "'You're the one who swam to the buoy with the Bobbles,' says Brenda, and you are invited to the coffee, which is the real honour.",
-                    "failure": "The sea was easier. You're splashed, lapped and corrected by everyone's nan at once.",
+                    "failure": "The sea was easier. You're splashed, overtaken and corrected by everyone's gran at once.",
                 },
             ],
             "deadly": "Did the Jolly Frog a little too hard",
@@ -91,10 +91,10 @@ EVENT = {
         },
         {
             "label": "Do your own moves",
-            "description": "Interpretive noodle.",
+            "description": "Make up a noodle dance.",
             "critical_success": "The class abandons Brenda and copies you. It's the most beautiful thing the pool has seen.",
             "success": "Your moves catch on. Brenda pretends they were hers.",
-            "mild_success": "Two people copy you. Brenda notices and narrows her eyes.",
+            "mild_success": "Two people copy you. Brenda notices and gives you a hard look.",
             "mild_failure": "You whack a stranger with your noodle and have to apologise for a while.",
             "failure": "You're demoted to a smaller noodle.",
             "critical_failure": "You're escorted from the water by Brenda personally.",

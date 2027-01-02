@@ -12,9 +12,7 @@ EVENT = {
     "conditions": {"flags": ["on_borrowed_time"]},
     "title": "It Hasn't Gone Away",
     "description": (
-        "The kettle clicked off by itself this morning. A slate came down where you'd been "
-        "standing. The number 9 bus slowed, had a look at you and drove on.\n\n"
-        "Something nearly had you, not long ago, and it hasn't let the matter drop."
+        "The kettle switched itself off this morning. A tile fell from a roof where you'd been standing. The number 9 bus slowed, had a look at you and drove on.\n\nSomething nearly killed you, not long ago, and it hasn't given up."
     ),
     "options": [
         {
@@ -33,7 +31,7 @@ EVENT = {
         },
         {
             "label": "Ask it what it wants",
-            "description": "It might only be lonely.",
+            "description": "Maybe it is only lonely.",
             "critical_success": "You put two chairs out and ask. The wind drops. A long time later you feel that you've been forgiven for something, and the other chair's warm.",
             "success": "You ask it nicely. A single leaf comes down, very slowly, and lands in your hand. That seems to be that.",
             "mild_success": "You ask. The bin falls over. You take it as an apology, and it seems to have been one.",
@@ -50,7 +48,7 @@ EVENT = {
             "description": "It can't get at you through a crowd.",
             "critical_success": "Half the street turns out, with torches and a flask. You're walked home in the middle of them like a visiting queen, and nothing in the dark so much as rustles again.",
             "success": "Four neighbours and somebody's cousin see you to your door. It can't find a way in, and it goes.",
-            "mild_success": "One person comes, and they talk about guttering the whole way. Nothing could bear to stay and listen.",
+            "mild_success": "One person comes, and they talk about roof gutters the whole way. Nothing could bear to stay and listen.",
             "mild_failure": "They walk you home, but to the wrong home. It's waiting at the right one.",
             "failure": "Everybody's busy. You walk home by yourself, and there are two sets of footsteps.",
             "critical_failure": "You're halfway home when they all remember somewhere they have to be. All of them, at once. You run.",
@@ -64,7 +62,7 @@ EVENT = {
             "label": "Enjoy yourself while you can",
             "description": "Cake for breakfast. It'll still be there tomorrow.",
             "critical_success": "You have the best day you've had in years. Something sits at the next table and lets you finish.",
-            "success": "Cake, a paddle, and the good biscuits. You don't look behind you once.",
+            "success": "Cake, a walk in the water, and the good biscuits. You don't look behind you once.",
             "mild_success": "It's hard to enjoy cake with your back to the wall, but you manage two slices.",
             "mild_failure": "The cake's dry. You wonder whether that's how it'll end.",
             "failure": "You eat until you feel ill, and you're still frightened.",

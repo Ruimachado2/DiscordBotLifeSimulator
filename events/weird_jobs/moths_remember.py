@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "title": "The Moths Remember",
-    "description": "Your porch light has been visited. Every night since the fog, a few more moths. Tonight there's a delegation of three hundred and a very old one at the front with what looks like a scroll made of jumper.",
+    "description": "Moths have been visiting your porch light. Every night since the fog, there have been a few more. Tonight there's a group of three hundred, with a very old one at the front holding what looks like a scroll made of jumper.",
     "after": [
         {
             "event": "job_moth_lighthouse",
@@ -43,7 +43,7 @@ EVENT = {
             "label": "Offer them an old jumper",
             "description": "A thank-you for the thank-you.",
             "critical_success": "They eat it in the shape of your initials. It is the finest thing anyone has made of your laundry.",
-            "success": "A feast. They leave one sleeve for you, out of manners.",
+            "success": "A feast. They leave one sleeve for you, to be polite.",
             "mild_success": "They're polite about it, but it's mostly polyester.",
             "mild_failure": "They choose a different jumper, the good one.",
             "failure": "Word gets round. There are now three thousand moths.",
@@ -60,7 +60,7 @@ EVENT = {
             "mild_success": "They wait in the dark a bit, then go.",
             "mild_failure": "They find the kitchen light.",
             "failure": "The old moth taps the window all night.",
-            "critical_failure": "They take it that the lighthouse has gone out and get lost in your house.",
+            "critical_failure": "They think the lighthouse has gone out and get lost in your house.",
             "effects": {"stress": "-M"},
             "checks": {"stress": -1},
             "failure_effects": {"stress": "+S"},

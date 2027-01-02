@@ -65,8 +65,8 @@ EVENT = {
         },
         {
             "label": "Teach them about prices",
-            "description": "Supply and demand.",
-            "critical_success": "{child} cuts the price, adds biscuits and becomes a tycoon by teatime.",
+            "description": "How to pick a price.",
+            "critical_success": "{child} cuts the price, adds biscuits and is running a big business by teatime.",
             "success": "A useful lesson.",
             "mild_success": "They lower it to four pounds.",
             "mild_failure": "They put it up to six.",
@@ -84,7 +84,8 @@ EVENT = {
             },
         },
         {
-            "label": "Drum up trade",
+            "label": "Find some customers",
+            "key": "drum_up_trade",
             "description": "Shout in the street.",
             "critical_success": "The whole street turns out and calls it the event of the summer.",
             "success": "Customers arrive.",

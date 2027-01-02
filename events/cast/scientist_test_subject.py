@@ -13,7 +13,7 @@ EVENT = {
             "description": "For science. Something about you may never be the same.",
             "critical_success": "You feel magnificent, and then you notice something new about your body. {scientist} weeps with joy.",
             "success": "A warm fizz, a loud burp and a brand new mutation. {scientist} takes forty photographs.",
-            "mild_success": "You sprout something unexpected. {scientist} says it's 'within tolerances'.",
+            "mild_success": "You grow something you didn't expect. {scientist} says that's 'close enough to normal'.",
             "mild_failure": "You sprout something unexpected and feel queasy all day.",
             "failure": "You turn green, ache all over and grow something you didn't order.",
             "critical_failure": "You are violently ill, something new grows anyway and {scientist} has lost the antidote.",
@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Charge them for your time",
             "conduct": "selfish",
-            "description": "Guinea pigs have overheads.",
+            "description": "Even test animals have bills to pay.",
             "critical_success": "{scientist} pays you from a biscuit tin without counting. There is a lot in the tin.",
             "success": "They pay up, then test the tonic on a cabbage instead.",
             "mild_success": "They pay you in coins and one washer.",

@@ -21,12 +21,12 @@ EVENT = {
         "young_adult",
     ],
     "conditions": {"living": "parents"},
-    "title": "Wildlife on One",
+    "title": "Wildlife on TV",
     "description": "People actually paid to see your bedroom, and now a man in a khaki waistcoat wants to **film a nature documentary** in it. He is already whispering about the carpet.",
     "options": [
         {
             "label": "Let the cameras in",
-            "description": "Your room, the nation's living room",
+            "description": "Your room, on everyone's TV",
             "critical_success": "The episode wins an award and your share of it is very handsome.",
             "success": "A lovely programme. You're paid and only slightly embarrassed.",
             "mild_success": "It airs at five in the morning, but it airs.",

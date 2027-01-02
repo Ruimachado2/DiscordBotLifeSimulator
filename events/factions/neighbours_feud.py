@@ -15,10 +15,10 @@ EVENT = {
     "options": [
         {
             "label": "Bake for the whole street",
-            "description": "Nobody can stay angry at a lemon drizzle.",
+            "description": "Nobody can stay angry at a lemon cake.",
             "critical_success": "Your cakes win them back, one door at a time. By Sunday, the petition is in the bin and you're invited to the street party.",
             "success": "Most of the street forgives you. The man at number 12 never will, but he's like that.",
-            "mild_success": "They take the cakes and stay cold. But they take the cakes.",
+            "mild_success": "They take the cakes and stay unfriendly. But they take the cakes.",
             "mild_failure": "You bake one cake with salt instead of sugar. That's the one they all talk about.",
             "failure": "They think the cakes are poisoned. Someone sends one off to be tested.",
             "critical_failure": "Your oven catches fire and takes half the kitchen. The fire brigade has to come. The petition grows.",

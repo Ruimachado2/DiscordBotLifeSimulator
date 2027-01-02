@@ -51,7 +51,7 @@ EVENT = {
         {
             "label": "Leave the chat",
             "description": "Happy birthday to nobody",
-            "critical_success": "You mute the lot, sleep like a log and hear later that the party was dull without you.",
+            "critical_success": "You mute the lot, sleep very deeply and hear later that the party was dull without you.",
             "success": "Blessed silence.",
             "mild_success": "You leave, and only peek twice.",
             "mild_failure": "You're added straight back.",

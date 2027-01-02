@@ -6,18 +6,14 @@ EVENT = {
     "conditions": {"partner": "single"},
     "title": "Farmer Gill's Thrill Ride",
     "description": (
-        "Your date has booked something 'adventurous': the Widowmaker 3000, "
-        "a rollercoaster a farmer built in a field out of scaffolding, "
-        "garden hoses and grudges.\n\n"
-        "The safety bar is a rope. The man selling tickets is also the "
-        "man selling plasters."
+        "Your date has booked something 'adventurous': the Widowmaker 3000, a rollercoaster a farmer built in a field out of scaffolding, garden hoses and bad moods.\n\nThe safety bar is a rope. The man selling tickets is also the man selling plasters."
     ),
     "options": [
         {
             "label": "Ride the front car",
             "description": "Arms up. Eyes open. No regrets.",
             "critical_success": "You scream with joy the whole way round, then propose a second go. Your date falls for you on the loop-the-loop. You start dating.",
-            "success": "You survive the loop-the-loop and stagger off laughing. Your date is smitten. You start dating.",
+            "success": "You survive the loop-the-loop and stagger off laughing. Your date is in love. You start dating.",
             "mild_success": "You survive, slightly green. Your date holds your hair while you're sick and says it's the best date they've ever had.",
             "mild_failure": "The car stops at the top for forty minutes. Your date runs out of things to say at minute six.",
             "failure": "The rope snaps on the second hill. You land in a haystack, then on a cow.",
@@ -38,7 +34,7 @@ EVENT = {
             "mild_success": "You hold hands, but squeeze so hard you both need ice. You agree to a second date, somewhere flat.",
             "mild_failure": "You grab their hand at the drop and accidentally pull their glove off. It's never found. They never call.",
             "failure": "The back car comes off the track and rolls gently into the duck pond. You sit there in silence.",
-            "critical_failure": "The back car uncouples and rolls three miles to the next village. Your date gets out in Lower Snoddington and stays there.",
+            "critical_failure": "The back car comes loose and rolls three miles to the next village. Your date gets out in Lower Snoddington and stays there.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": -15, "stress": "+S"},
@@ -48,9 +44,9 @@ EVENT = {
             "label": "Suggest the tractor ride instead",
             "description": "It goes three miles an hour. Perfect.",
             "critical_success": "The tractor ride is weirdly magical: sunset, cows, a farmer singing folk songs. Your date says it's the nicest thing anyone has planned for them.",
-            "success": "You trundle round the fields chatting. It's slow, sunny and lovely.",
+            "success": "You roll slowly round the fields chatting. It's slow, sunny and lovely.",
             "mild_success": "The tractor ride is pleasant, apart from the smell. Nobody mentions the smell.",
-            "mild_failure": "The tractor breaks down in the middle of the slurry field. You walk back. It's a long walk.",
+            "mild_failure": "The tractor breaks down in the middle of a field full of cow muck. You walk back. It's a long walk.",
             "failure": "Your date thinks you're boring and goes on the Widowmaker with the farmer instead. They seem very happy together.",
             "critical_failure": "The tractor gets stuck and you have to push it out of the mud while your date watches from the coaster, screaming happily.",
             "checks": {"social": 1},
@@ -61,7 +57,7 @@ EVENT = {
             "label": "Inspect the ride first",
             "description": "Ask to see the safety certificate.",
             "critical_success": "You find every loose bolt and fix them with the farmer. He names the ride after you, and your date thinks you're a hero.",
-            "success": "You spot the dodgy bits and suggest the café instead. Your date is grateful and buys you a scone.",
+            "success": "You spot the broken bits and suggest the café instead. Your date is grateful and buys you a scone.",
             "mild_success": "The farmer shows you a certificate drawn in crayon. You both laugh and go for chips instead.",
             "mild_failure": "The farmer is so offended by the question that he bans you from the field. Your date goes on without you.",
             "failure": "You lean on the scaffolding to look closer and the whole ride sways. Everyone in the queue blames you.",
@@ -73,11 +69,11 @@ EVENT = {
             "label": "Do the sums on the loop-the-loop",
             "description": "You have a degree. It may as well come to the field.",
             "critical_success": "Your sums show the loop is impossible. The ride hears you and gives up. The farmer hires you, and your date is deeply impressed.",
-            "success": "You prove on a napkin that it needs eleven more bolts. The farmer adds them, and you both ride home heroes to the car.",
+            "success": "You prove on a napkin that it needs eleven more bolts. The farmer adds them, and you both walk back to the car as heroes.",
             "mild_success": "Your sums are right, but the farmer does not believe in them. You have a scone instead.",
-            "mild_failure": "You carry the one wrong and declare it safe. Luckily the man in front goes first.",
+            "mild_failure": "You make a small maths mistake and say it's safe. Luckily the man in front goes first.",
             "failure": "You explain forces at length. Your date goes to get chips and does not hurry back.",
-            "critical_failure": "You lean on the scaffolding to make your point, and the whole thing folds up like a clothes horse.",
+            "critical_failure": "You lean on the scaffolding to make your point, and the whole thing folds up like a clothes drying rack.",
             "conditions": {"experiences": ["degree"]},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+S"},

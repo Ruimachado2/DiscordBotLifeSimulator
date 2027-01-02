@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Let her stay the week",
             "description": "Just the week.",
-            "critical_success": "She cooks, mends and on leaving presses a fat envelope on you. 'For the christening,' she says.",
+            "critical_success": "She cooks, mends things and, as she leaves, makes you take a fat envelope. 'For the christening,' she says.",
             "success": "The week is chaos and you've never laughed so much.",
             "mild_success": "She stays ten days.",
             "mild_failure": "The ferret moves into your shoe.",

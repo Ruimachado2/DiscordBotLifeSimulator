@@ -89,7 +89,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You've talked a whole hall through one melon. Twelve chicken wings are nothing. By wing nine grown adults are in tears, and the diner books you for next year.",
+                    "success": "You once kept a whole hall listening about one melon. Twelve chicken wings are easy. By wing nine grown adults are in tears, and the diner books you for next year.",
                     "failure": "You commentate it like the melon, very slowly. The champion has finished before you've described the first wing.",
                 }
             ],

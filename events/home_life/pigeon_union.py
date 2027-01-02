@@ -9,11 +9,7 @@ EVENT = {
     "id": "home_pigeon_union",
     "title": "The Loft Pigeons' Union",
     "description": (
-        "The pigeons in your loft have unionised. There's a little picket "
-        "line by the hatch. One of them is holding a tiny placard that says "
-        "'FAIR CRUMBS FOR ALL'.\n\n"
-        "Their shop steward, a large grey bird called Derek, has asked for "
-        "a meeting. He has brought a clipboard."
+        "The pigeons in your loft have started a union. There's a little protest by the hatch. One of them is holding a tiny sign that says 'FAIR CRUMBS FOR ALL'.\n\nTheir leader, a large grey bird called Derek, has asked for a meeting. He has brought a clipboard."
     ),
     "options": [
         {
@@ -31,7 +27,7 @@ EVENT = {
                     },
                     "mild_success": "Another Derek. You've handled a Derek before, though that one was a lizard. You get half a deal.",
                     "success": "Another Derek. You know how Dereks work: you offer a little hat. The strike is off.",
-                    "critical_success": "The pigeon Derek has heard good things from the lizard Derek. Terms are agreed on the nod.",
+                    "critical_success": "The pigeon Derek has heard good things from the lizard Derek. You agree at once.",
                     "failure": "You try what worked on Derek the lizard. This Derek finds the comparison offensive and calls a general strike.",
                 },
                 {
@@ -46,7 +42,7 @@ EVENT = {
                     },
                     "success": "You try the cat collar on Derek. Fair terms, clearly put, crumbs on Fridays. Why has nobody done this before?",
                     "failure": "You try the cat collar on Derek. It translates everything into Cat. He calls a general strike.",
-                    "critical_failure": "The collar translates your offer as 'I am going to eat you'. Derek escalates.",
+                    "critical_failure": "The collar translates your offer as 'I am going to eat you'. Derek gets much angrier.",
                 },
                 {
                     "conditions": {
@@ -61,8 +57,8 @@ EVENT = {
                     "failure": "These are your old courier pigeons, and they haven't forgiven the workload. General strike.",
                 },
             ],
-            "description": "Sit down with Derek. Hear him out.",
-            "critical_success": "You and Derek strike a historic deal. The pigeons guard the house from burglars and leave your washing alone forever.",
+            "description": "Sit down with Derek. Listen to him.",
+            "critical_success": "You and Derek make a famous deal. The pigeons guard the house from burglars and leave your washing alone forever.",
             "success": "You agree on crumbs on Fridays. The pigeons are happy and promise to stop cooing at 4 a.m.",
             "mild_success": "Derek accepts your offer, but wants it in writing. In crumbs.",
             "mild_failure": "Derek walks out of the talks. The pigeons stage a sit-in on your bed.",
@@ -73,8 +69,9 @@ EVENT = {
             "failure_effects": {"stress": 20, "money": "-XS"},
         },
         {
-            "label": "Hire scab seagulls",
-            "description": "Bring in some outside muscle.",
+            "label": "Hire seagulls to replace them",
+            "key": "hire_scab_seagulls",
+            "description": "Bring in some tough birds from outside.",
             "critical_success": "The seagulls are so terrifying that the pigeons drop their demands. Then the seagulls leave. You win.",
             "success": "The seagulls scare the pigeons into accepting a small deal. Peace, with some screeching.",
             "mild_success": "The seagulls do their job, then steal your chips and leave.",
@@ -94,7 +91,7 @@ EVENT = {
             "mild_success": "You're allowed to join, but only as a junior member. You do the tea.",
             "mild_failure": "The union makes you go on strike too. You can't go to work. Your boss is confused.",
             "failure": "You're expelled from the union for 'being a big pink thing'. Derek is sorry, but rules are rules.",
-            "critical_failure": "You're elected union leader, then blamed for everything. The pigeons hold a vote of no confidence on your head.",
+            "critical_failure": "You're elected union leader, then blamed for everything. The pigeons vote against you while sitting on your head.",
             "performance_lost": {"mild_failure": "-XS"},
             "text_variants": [
                 {
@@ -126,9 +123,9 @@ EVENT = {
             "critical_failure": "They check the card, find it's a bus pass, and tar you with what they have.",
             "failure": "The comrades vote that this is a private matter and go for chips.",
             "mild_failure": "They send one pigeon, who sits there.",
-            "mild_success": "A show of wings. The shop steward settles for Fridays.",
-            "success": "A brother is a brother. The dispute is settled at once, in your favour.",
-            "critical_success": "You're elected shop steward by a landslide, with a crumb salary and a tiny armband.",
+            "mild_success": "The pigeons vote by raising their wings. Their leader agrees to Fridays.",
+            "success": "You're one of them. The argument is ended at once, and you win.",
+            "critical_success": "You're elected leader by a huge number of votes, with a wage paid in crumbs and a tiny armband.",
             "checks": {
                 "social": 1,
             },

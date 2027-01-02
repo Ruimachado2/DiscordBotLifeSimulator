@@ -6,7 +6,7 @@ from ._manners import tries
 EVENT = {
     "id": "society_third_meeting",
     "title": "The Last Knock",
-    "description": "The door is already going a bit bricky at the edges. You can hear them all behind it, holding their breath and, you think, a cake.\n\nThis is the last time it will be a door. Count the tuts, then choose your manners.",
+    "description": "The door is already starting to turn into brick at the edges. You can hear them all behind it, holding their breath. You think they are also holding a cake.\n\nThis is the last time it will be a door. Count the tuts, then choose your manners.",
     "followup_only": True,
     "once": True,
     "conditions": {"flags": ["society_invited"]},

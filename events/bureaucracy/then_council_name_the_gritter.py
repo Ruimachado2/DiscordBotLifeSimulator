@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "First Frost",
-    "description": "Your **farewell to the Gritty McGritface campaign** didn't go down well with everyone. The first hard frost has arrived, and some old supporters are at the kerb holding posters, waiting for you to say it.",
+    "description": "When you **said goodbye to the Gritty McGritface campaign**, not everyone was happy. The first hard frost has come, and some old supporters are standing by the road with posters, waiting for you to say the name.",
     "options": [
         {
             "label": "Say the name",
@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "The driver hears, honks twice and grins. From then on the whole town says it. You won after all.",
             "success": "Your supporters cheer. All is forgiven on the kerb.",
             "mild_success": "You say it a moment after it's gone by. It still counts.",
-            "mild_failure": "Your voice cracks on the 'Mc'.",
+            "mild_failure": "Your voice breaks on the 'Mc'.",
             "failure": "The gritter passes and fills your shoes.",
             "critical_failure": "You slip as you shout and slide all the way to the depot gates.",
             "effects": {"happiness": "+M", "social": "+S"},

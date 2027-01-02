@@ -84,7 +84,7 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
 
     if because:
         embed.add_field(
-            name=f"{EMOJI.BECAUSE} Because of an earlier choice", value=because, inline=False
+            name=f"{EMOJI.BECAUSE} This links to your past", value=because, inline=False
         )
 
     risk = engine.meltdown_risk_text(character)
@@ -307,11 +307,6 @@ def results_embed(report, votes):
         ),
         color=(discord.Color.green() if level >= engine.HIGH_SUCCESS else discord.Color.orange()),
     )
-
-    hint = engine.memory_hint(report)
-
-    if hint:
-        embed.add_field(name=f"{EMOJI.REMEMBERED} To be continued", value=hint, inline=False)
 
     # Explain where the modifier came from.
     if result["modifiers"]:

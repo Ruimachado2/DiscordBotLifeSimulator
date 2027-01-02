@@ -28,7 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Let them treat you to lunch",
-            "description": "Never refuse a grateful person and a pie.",
+            "description": "Never say no to a grateful person and a pie.",
             "critical_success": "Lunch lasts all afternoon, and they slip an envelope into your coat for luck.",
             "success": "A very good pie and excellent company.",
             "mild_success": "A good pie, shared with the pigeon.",
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Ask them about their lucky numbers",
             "description": "Purely out of scientific interest.",
-            "critical_success": "Their method is nonsense, but you try it once on a scratchcard and come up trumps.",
+            "critical_success": "Their method is nonsense, but you try it once on a scratchcard and you win.",
             "success": "You learn a great deal about sevens.",
             "mild_success": "You learn that the pigeon does the choosing.",
             "mild_failure": "You copy the numbers down and lose the paper.",
@@ -57,8 +57,8 @@ EVENT = {
         {
             "label": "Say it was nothing",
             "description": "Smile, be modest and keep walking.",
-            "critical_success": "Your modesty finishes them off. The whole queue hears what a gem you are, and you glow for days.",
-            "success": "They beam, you beam, everyone gets on with it.",
+            "critical_success": "Your modesty is too much for them. They tell the whole queue how lovely you are, and you feel happy for days.",
+            "success": "They smile, you smile, and everyone carries on with their day.",
             "mild_success": "They insist it was something, three times.",
             "mild_failure": "They follow you to tell you it was something.",
             "failure": "They think you're brushing them off and look crushed.",

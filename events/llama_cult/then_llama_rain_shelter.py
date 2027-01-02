@@ -57,7 +57,7 @@ EVENT = {
             "description": "Somebody else can have it",
             "critical_success": "They admire how little you think of yourself, and give you a jar of jam for it.",
             "success": "A neighbour takes it, gladly.",
-            "mild_success": "They understand, with slightly droopy hoods.",
+            "mild_success": "They understand, but look a bit sad under their hoods.",
             "mild_failure": "You carry it up and down the road and find no takers.",
             "failure": "You hand it to the wrong neighbour.",
             "critical_failure": "Your stand-in loses it, and they all look at you.",

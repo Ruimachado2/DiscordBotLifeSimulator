@@ -10,11 +10,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Class Stick Insect",
     "description": (
-        "Every Friday, one pupil takes the class stick insect home for the weekend. "
-        "This week, the name drawn from the hat is yours.\n\n"
-        "The stick insect is called Kevin. It is in a jar. It has a care sheet "
-        "with eleven rules, and you can't help noticing that Kevin looks "
-        "exactly like a twig. Possibly a twig with a mortgage."
+        "Every Friday, one pupil takes the class stick insect home for the weekend. This week, the name drawn from the hat is yours.\n\nThe stick insect is called Kevin. It is in a jar. It has a care sheet with eleven rules, and you can't help noticing that Kevin looks exactly like a twig. Possibly a twig with bills to pay."
     ),
     "options": [
         {

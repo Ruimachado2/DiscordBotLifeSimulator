@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Offer the whole cake",
             "description": "Your best one.",
-            "critical_failure": "It's lemon. She has a long-standing grudge against lemon.",
+            "critical_failure": "It's lemon. She has hated lemon for a very long time.",
             "failure": "It sinks in the middle as you set it down.",
             "mild_failure": "She picks at it.",
             "mild_success": "The plate comes back empty.",
@@ -47,7 +47,7 @@ EVENT = {
             "mild_failure": "A crumb goes down the wrong way.",
             "mild_success": "Delicious, and you feel watched.",
             "success": "You enjoy every bite and get away with it.",
-            "critical_success": "It's so good that even your gloating is forgiven.",
+            "critical_success": "It's so good that even your showing off is forgiven.",
             "checks": {
                 "happiness": 1,
             },

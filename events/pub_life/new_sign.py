@@ -72,10 +72,10 @@ EVENT = {
         },
         {
             "label": "Nail the old one back",
-            "description": "If it ain't broke.",
+            "description": "If it's not broken, don't fix it.",
             "critical_success": "Behind the old sign you find an envelope of notes, long forgotten. The landlord says keep it.",
             "success": "Good as old. Nobody notices a thing.",
-            "mild_success": "It's back, slightly skew.",
+            "mild_success": "It's back, a little crooked.",
             "mild_failure": "It's back, upside down.",
             "failure": "It falls off again onto your foot.",
             "critical_failure": "It falls off onto the vicar's bicycle.",

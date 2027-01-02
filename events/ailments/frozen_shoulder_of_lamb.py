@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "ail_crick_in_the_neck",
-    "title": "The Crick",
+    "title": "The Stiff Neck",
     "description": "You woke with your head tilted to the left and it has chosen to stay there. The whole world is now slightly downhill.",
     "options": [
         {
@@ -10,10 +10,10 @@ EVENT = {
             "description": "One good crunch.",
             "critical_success": "CRUNCH. You're an inch taller and have never felt better.",
             "success": "A click, a wince and you're straight again.",
-            "mild_success": "It's now only slightly left.",
+            "mild_success": "It's now only a little bit to the left.",
             "mild_failure": "Now it's tilted to the right.",
             "failure": "It locks looking over your shoulder.",
-            "critical_failure": "Something pings and you have to be carried to bed like a rolled carpet.",
+            "critical_failure": "Something snaps and you have to be carried to bed, unable to move.",
             "effects": {
                 "happiness": "+M",
             },
@@ -49,7 +49,7 @@ EVENT = {
         {
             "label": "Tilt everything else to match",
             "description": "Pictures, table, the lot.",
-            "critical_success": "Visitors call it a bold design choice and your neck quietly rejoins them.",
+            "critical_success": "Visitors say it looks clever and modern, and your neck slowly gets straight again.",
             "success": "It's very comfortable once the shelves are done.",
             "mild_success": "The pictures look fine but the soup doesn't.",
             "mild_failure": "Things roll off other things all day.",

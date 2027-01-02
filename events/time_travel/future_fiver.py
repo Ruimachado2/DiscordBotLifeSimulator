@@ -8,7 +8,7 @@
 EVENT = {
     "id": "time_future_fiver",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "A Fiver, Slightly Ahead of Schedule",
+    "title": "A Fiver From the Future",
     "description": (
         "You find a five-pound note in your old coat pocket. It's the right size and "
         "the right colour, but the Queen... the portrait... is of somebody you've "
@@ -26,13 +26,13 @@ EVENT = {
                 }
             ],
             "label": "Spend it at the corner shop",
-            "description": "Cash is cash.",
+            "description": "Money is money.",
             "critical_success": "The shopkeeper takes it without blinking, says 'ah, one of these', and gives you full change. It's the best bag of crisps you've ever eaten.",
             "success": "The till accepts it with a cheerful beep. You walk out with crisps, a drink and four pounds in change.",
             "mild_success": "The shopkeeper squints but takes it. You get a bag of sweets and a strange look.",
             "mild_failure": "The shopkeeper holds it up to the light, then says 'next year, love'. You leave with nothing and a faint feeling of failure.",
             "failure": "The till makes a sad noise. The shopkeeper says it's 'play money, and not even good play money'.",
-            "critical_failure": "The till eats the note. It prints a receipt for 'one future, unredeemed' and you leave without your crisps or your dignity.",
+            "critical_failure": "The till eats the note. It prints a receipt for 'one future, not collected' and you leave without your crisps or your dignity.",
             "checks": {"social": 1},
             "effects": {"money": "+S", "stress": "+XS"},
         },
@@ -45,7 +45,7 @@ EVENT = {
                 }
             ],
             "label": "Frame it and hang it on the wall",
-            "description": "A conversation piece. A very worrying one.",
+            "description": "Something to talk about. Something very worrying.",
             "critical_success": "Visitors adore it. One says it's the most interesting thing they've ever seen in a hallway, and a gallery asks about it. You say no, but you feel flattered.",
             "success": "It looks great above the radiator and guests ask about it. You make up a story each time, and each one is better.",
             "mild_success": "It hangs rather crookedly, but it makes a good talking point.",

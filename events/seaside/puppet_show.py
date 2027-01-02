@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Get inside the booth",
             "description": "Find out who's in there.",
-            "critical_success": "The booth is empty. The puppets hand you the finale and you bring the house down.",
+            "critical_success": "The booth is empty. The puppets let you perform the ending and the audience loves it.",
             "success": "A very small, very cross man accepts your apology and your help.",
             "mild_success": "You see a flask and a foot before the curtain drops.",
             "mild_failure": "You bring the booth down on yourself.",

@@ -8,7 +8,7 @@ EVENT = {
         "cast": {"alien": "unmet"},
         "not_happened": [{"event": "war_arrival"}],
     },
-    "description": "A small saucer is double parked outside. A very polite alien stands on the step with three hands and one clipboard.\n\n'Good day. I am {alien}. I am studying doorsteps. Do you have a moment, or perhaps several?'",
+    "description": "A small flying saucer is parked badly outside. A very polite alien stands on the step with three hands and one clipboard.\n\n'Good day. I am {alien}. I am studying doorsteps. Do you have a moment, or perhaps several?'",
     "options": [
         {
             "label": "Answer the questions",

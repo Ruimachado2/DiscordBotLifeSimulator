@@ -54,7 +54,7 @@ EVENT = {
     "options": [
         {
             "label": "Do it with good grace",
-            "description": "Head up. Marigolds on.",
+            "description": "Head up. Rubber gloves on.",
             "critical_success": "He's so impressed by your bins that he invites you to tea, and pours it himself.",
             "success": "You do it so cheerfully that the Committee comes out to help.",
             "mild_success": "You scrub, he nods, and that's the end of the war.",

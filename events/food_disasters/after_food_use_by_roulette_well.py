@@ -23,7 +23,7 @@ EVENT = {
         "senior",
     ],
     "title": "Bring Out Your Dates",
-    "description": "Your old yoghurt turned out rather well, and word has spread that you can cook anything. A neighbour is on the step holding a carrier bag of **things that expired in another decade**.",
+    "description": "Your old yoghurt turned out rather well, and word has spread that you can cook anything. A neighbour is on the doorstep holding a carrier bag of **food that went out of date more than ten years ago**.",
     "options": [
         {
             "label": "Cook them a feast",
@@ -69,7 +69,7 @@ EVENT = {
             "mild_success": "They leave, eventually.",
             "mild_failure": "They spot your feet.",
             "failure": "They post a sardine through the letterbox.",
-            "critical_failure": "They wait all day and you crawl to the loo like a commando.",
+            "critical_failure": "They wait all day and you crawl to the toilet like a soldier in hiding.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "conduct": "shifty",

@@ -19,16 +19,16 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "They Know About the Shed",
-    "description": "You **hid in the allotment shed from the cabbage inspectors**, and the geese were not fooled for a moment. A summons has arrived, written in mud, about 'absence without cabbage'.",
+    "description": "You **hid in the allotment shed from the cabbage inspectors**, and the geese were not fooled for a moment. A letter ordering you to appear has arrived, written in mud, about 'being away without cabbage'.",
     "options": [
         {
             "label": "Attend with your finest veg",
             "description": "Face the panel, hat in hand",
             "critical_success": "The panel is so moved by your leek that all is forgiven, and you're given a feather of good standing.",
-            "success": "They inspect your offering, honk once and tear up the summons.",
+            "success": "They inspect your offering, honk once and tear up the letter.",
             "mild_success": "They accept it, and keep the basket.",
             "mild_failure": "The vegetables are judged 'adequate at best'.",
-            "failure": "They eat the evidence and adjourn until you bring more.",
+            "failure": "They eat your vegetables and say you must come back with more.",
             "critical_failure": "Your carrot is found to be shop bought. The honking lasts an hour.",
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
@@ -49,7 +49,7 @@ EVENT = {
         {
             "label": "Send a written apology",
             "description": "With a drawing of a cabbage",
-            "critical_success": "Your drawing is so lifelike that the chamber honks its approval and hangs it up.",
+            "critical_success": "Your drawing is so lifelike that the geese honk happily and hang it up.",
             "success": "The apology is accepted, with only a mild warning.",
             "mild_success": "It's accepted, though they correct your spelling of 'honk'.",
             "mild_failure": "It comes back pecked.",

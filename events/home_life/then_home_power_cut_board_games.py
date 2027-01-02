@@ -21,10 +21,10 @@ EVENT = {
     "options": [
         {
             "label": "Go and investigate",
-            "description": "Torch, coat, nerve",
+            "description": "Torch, coat, courage",
             "critical_success": "You find a sheet, a mop and a very grateful audience, and you walk home a local hero.",
             "success": "It's a carrier bag on a post. Everyone is relieved, and you enjoyed the walk.",
-            "mild_success": "You find nothing, but it's a bracing night out.",
+            "mild_success": "You find nothing, but it's a cold, fresh night out.",
             "mild_failure": "The torch dies and you walk into the shelter.",
             "failure": "Something hoots and you run all the way home.",
             "critical_failure": "You shriek at your own reflection in front of half the street.",
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Add a sequel",
             "description": "Give the public what it wants",
-            "critical_success": "Your second instalment is so good that a hat goes round, unprompted, and comes back jingling.",
+            "critical_success": "Your second part is so good that people pass a hat round without being asked, and it comes back full of coins.",
             "success": "A fine new chapter. They beg for a third.",
             "mild_success": "It's decent, though the ghost now has a cousin.",
             "mild_failure": "You give away the ending in the first line.",
@@ -47,7 +47,7 @@ EVENT = {
         },
         {
             "label": "Confess it's made up",
-            "description": "Lay the ghost to rest",
+            "description": "End the ghost story for good",
             "critical_success": "They laugh with relief and crown you the best liar in the road, with cake.",
             "success": "Everyone calms down and goes home for cocoa.",
             "mild_success": "Most of them believe you.",

@@ -23,10 +23,11 @@ EVENT = {
         "senior",
     ],
     "title": "Have You Seen This Snorkel?",
-    "description": "There's a new notice at the leisure centre. A treasured snorkel is missing from the lost property basket, and staff would like a word with anyone who's **been rummaging in it**.\n\nYou have rummaged more deeply than most.",
+    "description": "There's a new notice at the leisure centre. A treasured snorkel is missing from the lost property basket, and staff would like a word with anyone who's **been digging around in it**.\n\nYou have dug deeper in it than most.",
     "options": [
         {
-            "label": "Own up to rummaging",
+            "label": "Admit you searched it",
+            "key": "own_up_to_rummaging",
             "description": "Tell them what you know.",
             "critical_success": "Your careful account leads them straight to it. The owner is overjoyed and presses a reward on you.",
             "success": "You help them find it behind the radiator.",
@@ -41,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Go back in for it",
-            "description": "You know the terrain.",
+            "description": "You know your way round in there.",
             "critical_success": "You surface with the snorkel held high, to applause from the whole changing room.",
             "success": "Found it, with only minor dampness.",
             "mild_success": "You find a snorkel. Possibly not that one.",
@@ -52,7 +53,7 @@ EVENT = {
             "failure_effects": {"health": "-S", "stress": "+S"},
             "checks": {"health": 1},
             "conduct": "kind",
-            "deadly": "Swallowed by the lost property basket",
+            "deadly": "Swallowed by the basket of lost things",
         },
         {
             "label": "Say nothing at all",

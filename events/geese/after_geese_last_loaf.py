@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "loss",
         "in_days": [2, 8],
     },
-    "title": "Matters Arising from a Loaf",
+    "title": "More Trouble Over a Loaf",
     "description": "Your attempt to **halve the last loaf with a goose** ended badly. The shop assistant has emerged from the back at last and posted you a note: the goose is in again on Friday, and would you like to sort this out?",
     "options": [
         {
@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Buy two loaves",
             "description": "Arrive early.",
-            "critical_success": "You get there at dawn and present both. The goose takes one and pays you for it, over the odds.",
+            "critical_success": "You get there at dawn and give the goose both. It takes one and pays you for it, more than it cost.",
             "success": "One each, and no silence at all.",
             "mild_success": "One each, though yours is the squashed one.",
             "mild_failure": "They're sold out.",
@@ -69,10 +69,10 @@ EVENT = {
             "label": "Argue your case",
             "description": "You were there first, or near enough.",
             "critical_success": "You argue so well that the goose concedes the point and, astonishingly, respects you for it.",
-            "success": "You reach a form of words you can both live with.",
-            "mild_success": "You agree to differ.",
+            "success": "You find an agreement you can both accept.",
+            "mild_success": "You both accept that you don't agree.",
             "mild_failure": "The goose has brought witnesses.",
-            "failure": "You're out-hissed in the bread aisle.",
+            "failure": "The goose hisses much louder than you in the bread aisle.",
             "critical_failure": "Forty geese answer one honk, and you shop elsewhere now.",
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-XS"},

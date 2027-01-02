@@ -9,7 +9,7 @@ EVENT = {
     "id": "pub_last_crisps",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Last Bag of Pickled Onion",
-    "description": "One packet remains. You and a man in a hi-vis jacket have asked for it at exactly the same moment.",
+    "description": "One packet remains. You and a man in a bright yellow work jacket have asked for it at exactly the same moment.",
     "options": [
         {
             "label": "Arm wrestle for it",

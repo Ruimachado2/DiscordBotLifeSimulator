@@ -5,20 +5,16 @@ EVENT = {
     "stages": ["teen"],
     "title": "The Recorder Concert",
     "description": (
-        "The music teacher has found a box of recorders in the cupboard and "
-        "declared a school concert for Friday. There are sixty of them, "
-        "and each is slightly damp.\n\n"
-        "The set list is one song: 'Frère Jacques', in a round, with sixty "
-        "recorders and no rehearsal."
+        "The music teacher has found a box of recorders in the cupboard and declared a school concert for Friday. There are sixty of them, and each is slightly damp.\n\nThere is only one song: 'Frère Jacques', in a round, with sixty recorders and no practice."
     ),
     "options": [
         {
             "label": "Play it with feeling",
-            "description": "Soul over skill.",
-            "critical_success": "Something magical happens. The round locks together and parents wipe their eyes. The head teacher asks for an encore.",
+            "description": "Feeling matters more than skill.",
+            "critical_success": "Something magical happens. Everyone plays perfectly together and parents wipe their eyes. The head teacher asks to hear it again.",
             "success": "It's almost in tune, and it's heartfelt. The hall claps with some relief.",
             "mild_success": "It is recognisably a tune, which is more than anyone expected.",
-            "mild_failure": "You are four bars ahead of everyone. Nobody tells you until the end.",
+            "mild_failure": "You are far ahead of everyone. Nobody tells you until the end.",
             "failure": "You squeak on the high note and a dog outside responds. You keep going bravely.",
             "critical_failure": "Your recorder fires a wet cork into the front row. It lands in the deputy head's coffee.",
             "checks": {"social": 1, "intelligence": 1},
@@ -33,7 +29,7 @@ EVENT = {
                     },
                     "success": "After Grievous Toast, one damp recorder is restful. It's almost in tune, and it's heartfelt.",
                     "mild_success": "You play it like a rock solo. The music teacher isn't sure what to do with her face.",
-                    "failure": "You give it the full village hall treatment, squeak on the high note and set off a dog. You keep going bravely.",
+                    "failure": "You play it as loudly as at the village hall, squeak on the high note and set off a dog. You keep going bravely.",
                 }
             ],
         },
@@ -51,13 +47,13 @@ EVENT = {
         },
         {
             "label": "Improvise a jazz solo",
-            "description": "Frère Jacques needs a bridge.",
+            "description": "Frère Jacques needs an exciting middle part.",
             "critical_success": "The solo is wild and strangely good. Dad is crying in the back row and the music teacher asks for a copy of the notes.",
             "success": "The audience laughs and then claps. The jazz works, more or less.",
             "mild_success": "Your solo is brief and loud. People respect it, from a distance.",
             "mild_failure": "The solo goes on a little long. The round has to wait for you.",
             "failure": "The teacher stops the entire concert to ask what you are doing. You say 'jazz'.",
-            "critical_failure": "The recorder snaps in half mid-riff. Sixty children take this as a signal and chaos follows.",
+            "critical_failure": "The recorder snaps in half in the middle of your solo. Sixty children take this as a signal and chaos follows.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

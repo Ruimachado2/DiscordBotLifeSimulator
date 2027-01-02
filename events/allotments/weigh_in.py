@@ -17,8 +17,8 @@ EVENT = {
     "options": [
         {
             "label": "Heave it on to the scales",
-            "description": "Lift with the knees.",
-            "critical_success": "The scales give up entirely. You win by default, by weight and by public demand.",
+            "description": "Bend your knees.",
+            "critical_success": "The scales break. You win anyway, because of the weight and because everyone wants you to.",
             "success": "First prize. A rosette, an envelope and a photograph in the local paper.",
             "mild_success": "Second place. The rosette is blue and you tell everyone blue is classier.",
             "mild_failure": "Your back goes halfway up. The marrow is highly commended and you are on the floor.",
@@ -36,7 +36,7 @@ EVENT = {
             "description": "Compliment the hats.",
             "critical_success": "The judges are so taken with you that they invent a new cup and hand it over.",
             "success": "A warm word about the chief judge's hat does wonders. You take the cup.",
-            "mild_success": "They like you, but not enough for gold. A decent second.",
+            "mild_success": "They like you, but not enough for gold. A good second place.",
             "mild_failure": "You praise a hat that turns out to be hair.",
             "failure": "The judges suspect bribery, even though you only offered a biscuit.",
             "critical_failure": "You are banned from the tent, the field and the concept of marrows.",
@@ -54,14 +54,14 @@ EVENT = {
                         ]
                     },
                     "success": "The chief judge went to the Festival of the Holy Marrow and curtseys to the Marrow Monarch. You take the cup.",
-                    "failure": "You mention that you are a Marrow Monarch. The judges suspect you of pulling rank.",
+                    "failure": "You mention that you are a Marrow Monarch. The judges think you are using your title to win.",
                 }
             ],
         },
         {
             "label": "Inspect the velvet cushion",
             "description": "That other marrow looks suspiciously shiny.",
-            "critical_success": "It is painted papier-mache. You are carried round the tent shoulder high.",
+            "critical_success": "It is just painted paper. You are carried round the tent on people's shoulders.",
             "success": "You find a zip. The rival is disqualified and you inherit first place.",
             "mild_success": "It is real but padded underneath. Honours are shared.",
             "mild_failure": "It is entirely genuine and you have been poking it for some minutes.",

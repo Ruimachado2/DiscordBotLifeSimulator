@@ -15,15 +15,15 @@ EVENT = {
         "in_days": 3,
     },
     "title": "The Rules Review",
-    "description": "Buttercup Meadows has posted you an invitation. The warden is reviewing rule forty-one, as promised, in the toilet-block foyer, and you're to speak.",
+    "description": "Buttercup Meadows has sent you an invitation. As promised, the warden is looking at rule forty-one again, at a meeting outside the toilets, and you're going to speak.",
     "options": [
         {
             "label": "Argue for laughter",
             "description": "Bring charts.",
-            "critical_success": "Rule forty-one is struck out to thunderous, permitted laughter. They name a pitch after you.",
+            "critical_success": "Rule forty-one is removed, to huge and fully allowed laughter. They name a pitch after you.",
             "success": "Laughter is now legal until half past ten. You did that.",
-            "mild_success": "Chuckling is allowed after nine. Guffawing remains under review.",
-            "mild_failure": "The rule stays, but the font is made friendlier.",
+            "mild_success": "Quiet laughing is allowed after nine. Loud laughing is still being discussed.",
+            "mild_failure": "The rule stays, but it is printed in friendlier letters.",
             "failure": "They add rule forty-two: no reviewing rule forty-one.",
             "critical_failure": "Your chart is very funny. Everyone laughs, and everyone is banned, chiefly you.",
             "checks": {
@@ -42,12 +42,12 @@ EVENT = {
         },
         {
             "label": "Become assistant warden",
-            "description": "Change the system from inside a tabard.",
-            "critical_success": "You're given a tabard, a torch and a small allowance. Power suits you.",
+            "description": "You join the staff to change the rules from inside.",
+            "critical_success": "You're given a warden's vest, a torch and a little pay. You love being in charge.",
             "success": "He appoints you on the spot and slips you a little something for your trouble.",
-            "mild_success": "You get the torch but not the tabard. It's a start.",
+            "mild_success": "You get the torch but not the vest. It's a start.",
             "mild_failure": "You're put in charge of counting pegs.",
-            "failure": "You fail the lanyard interview.",
+            "failure": "You fail the warden job interview.",
             "critical_failure": "You confiscate the warden's own biscuits on day one. He makes you replace the whole tin.",
             "difficulty": "hard",
             "checks": {
@@ -71,8 +71,8 @@ EVENT = {
             "critical_success": "You eat so graciously that the warden mistakes you for someone from head office and refunds your pitch.",
             "success": "Excellent biscuits. The meeting goes on around you like a nice radio.",
             "mild_success": "The good biscuits have gone, but the plain ones are fine.",
-            "mild_failure": "You crunch during the minute's silence for the old rule book.",
-            "failure": "You're asked to take the minutes. It lasts five hours.",
+            "mild_failure": "You crunch loudly during the minute's silence for the old rule book.",
+            "failure": "You're asked to write down everything that is said. It lasts five hours.",
             "critical_failure": "A custard cream goes down the wrong way and you cough until the meeting is abandoned.",
             "difficulty": "easy",
             "effects": {

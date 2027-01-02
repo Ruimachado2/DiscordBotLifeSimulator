@@ -14,15 +14,15 @@ EVENT = {
         "senior",
     ],
     "title": "A Night with the Otter",
-    "description": "Something at the museum keeps setting off the alarm at 3am. The curator asks who'd like to sit up with the stuffed otter and a flask.",
+    "description": "Something at the museum keeps setting off the alarm at 3am. The museum manager asks who would like to stay up all night with the stuffed otter and a hot drink.",
     "options": [
         {
             "label": "Sit up all night",
             "description": "You and the otter. Eyes open.",
-            "critical_success": "Around three you and the otter reach an understanding. The alarm never goes off again.",
+            "critical_success": "Around three you and the otter come to an agreement. The alarm never goes off again.",
             "success": "You stay awake, note everything and log one squeak of unknown origin.",
             "mild_success": "You nod off once. The otter is facing the other way when you wake, but you write up the rest.",
-            "mild_failure": "You sleep straight through and wake with a crick and a biscuit on your chest.",
+            "mild_failure": "You sleep straight through and wake with a stiff neck and a biscuit on your chest.",
             "failure": "A car alarm sends you diving into the Bronze Age display.",
             "critical_failure": "You scream at your own reflection and set off every alarm in the building.",
             "checks": {
@@ -61,7 +61,7 @@ EVENT = {
             "critical_success": "The flour shows a single neat set of paw prints going to the biscuit tin and back. The curator frames a photo.",
             "success": "You catch the culprit: a very old pigeon with a season ticket.",
             "mild_success": "You learn it's something small. It's also something that likes flour.",
-            "mild_failure": "The only prints are yours. Hundreds of them.",
+            "mild_failure": "The only footprints are yours. Hundreds of them.",
             "failure": "The curator arrives early and walks into the whole trap.",
             "critical_failure": "The flour gets into the ventilation. The museum looks like Christmas and smells like a bakery.",
             "checks": {
@@ -89,7 +89,8 @@ EVENT = {
             "difficulty": "easy",
         },
         {
-            "label": "Deputise the old pigeon",
+            "label": "Let the old pigeon do it",
+            "key": "deputise_the_old_pigeon",
             "description": "It has a season ticket. It may as well help.",
             "critical_success": "The pigeon does the rounds so well that the alarm never dares again, and you sleep through to a standing ovation.",
             "success": "The pigeon keeps watch and you keep the armchair. A perfect arrangement.",

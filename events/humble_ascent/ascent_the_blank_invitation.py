@@ -38,7 +38,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "critical_success": "Your nod is so small that Sister Fennel nearly misses it, and is moved beyond words. You're expected at the hall.",
             "success": "You nod. Sister Fennel nods back, slightly less. You're expected at the hall.",
-            "mild_success": "You say 'ooh, lovely', which is a touch keen. You're still expected at the hall.",
+            "mild_success": "You say 'ooh, lovely', which is a bit too excited. You're still expected at the hall.",
             "mild_failure": "You accept twice by mistake. Sister Fennel lets one of them go. You're expected at the hall.",
             "failure": "You shake hands far too firmly. Sister Fennel winces, but the invitation stands.",
             "critical_failure": "You punch the air. Sister Fennel pretends not to have seen, all the way to the gate. You're still expected.",
@@ -69,7 +69,7 @@ EVENT = {
             "mild_success": "Sister Fennel had forgotten, and is pleased to be reminded. You're expected at the hall.",
             "mild_failure": "It comes out a bit proud. Sister Fennel coughs. You're still expected at the hall.",
             "failure": "'A Keeper wouldn't bring it up,' says Sister Fennel sadly, but leaves the invitation on the mat all the same.",
-            "critical_failure": "You say it loudly enough for the whole road. Sister Fennel leaves the card and hurries off. You're to come, in penance.",
+            "critical_failure": "You say it loudly enough for the whole road. Sister Fennel leaves the card and hurries off. You're to come, to say sorry.",
         },
         {
             "label": "Hand it back and say no thank you",

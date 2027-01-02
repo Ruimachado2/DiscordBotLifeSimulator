@@ -17,7 +17,7 @@ EVENT = {
             "critical_success": "You're a natural. Dad pretends he has something in his eye when you pass your test.",
             "success": "A few Sundays later you pass your test, and Dad tells everyone.",
             "mild_success": "You pass in the end. Dad says 'mirror' in his sleep now.",
-            "mild_failure": "You stall until teatime. He peels off the gloves.",
+            "mild_failure": "You stall until teatime. He takes off the gloves.",
             "failure": "You clip a bollard and lessons are postponed.",
             "critical_failure": "You drive over Dad's sandwiches and then into a skip.",
             "sets": {
@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "You pass, though Mum and Dad are now arguing about their own parking.",
             "mild_failure": "They argue so much you never leave the drive.",
             "failure": "Mum takes over and drives home herself.",
-            "critical_failure": "Your parents have the row of the decade with you in the middle.",
+            "critical_failure": "Your parents have the biggest argument in ten years with you in the middle.",
             "sets": {
                 "experiences": ["driving"],
             },

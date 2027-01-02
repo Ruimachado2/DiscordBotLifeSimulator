@@ -12,7 +12,7 @@ EVENT = {
     "options": [
         {
             "label": "Learn in three weeks",
-            "description": "A crash course, not literally.",
+            "description": "A very quick course. Try not to crash.",
             "critical_success": "You pass with days to spare and deliver the couple so smoothly that the flowers don't wobble.",
             "success": "You pass, and drive the happy couple to the church with ribbons flying.",
             "mild_success": "You pass at the last moment and drive there at twelve miles an hour. They're only a bit late.",
@@ -32,7 +32,8 @@ EVENT = {
             },
         },
         {
-            "label": "Ask an old hand to coach you",
+            "label": "Ask an expert to coach you",
+            "key": "ask_an_old_hand_to_coach_you",
             "description": "Free, for cake.",
             "critical_success": "Your coach is an ex-rally driver. You pass, and take the corners beautifully.",
             "success": "You pass after many evenings in the supermarket car park.",
@@ -57,8 +58,9 @@ EVENT = {
             },
         },
         {
-            "label": "Tow them by tandem",
-            "description": "Think sideways.",
+            "label": "Pull them with a two-seat bike",
+            "key": "tow_them_by_tandem",
+            "description": "Try a different idea.",
             "critical_success": "The photographs go round the world. The couple have never been happier.",
             "success": "You pedal them there on a trailer in great style.",
             "mild_success": "You get there, sweating through your best clothes.",
@@ -81,11 +83,11 @@ EVENT = {
         {
             "label": "Say you can't",
             "description": "Honesty is cheaper.",
-            "critical_success": "They find a milk float and say it was the best bit of the day.",
+            "critical_success": "They find a little milk van and say it was the best bit of the day.",
             "success": "They understand and sort a lift.",
             "mild_success": "They understand, eventually.",
-            "mild_failure": "You're demoted from reader to coat minder.",
-            "failure": "Your invitation is downgraded to evening only.",
+            "mild_failure": "You were going to do a reading. Now you look after the coats.",
+            "failure": "Your invitation is changed to the evening party only.",
             "critical_failure": "You're seated with the caterers.",
             "effects": {
                 "stress": "-S",

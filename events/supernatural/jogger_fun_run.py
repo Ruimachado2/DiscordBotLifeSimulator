@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "win",
         "in_days": [5, 15],
     },
-    "description": "The jogger you went head-hunting for is at your gate at seven, wearing a head, more or less on straight, and two race numbers. 'Town fun run,' he says, out loud, for once. 'Five kilometres. First time I'll be able to see where I'm going. Run it with me?'",
+    "description": "The jogger whose head you went looking for is at your gate at seven. He's wearing a head, almost straight, and two race numbers. 'Town fun run,' he says, actually speaking for once. 'Five kilometres. First time I'll be able to see where I'm going. Run it with me?'",
     "options": [
         {
             "label": "Run it with him",
@@ -34,9 +34,9 @@ EVENT = {
         {
             "label": "Race him properly",
             "description": "He's got a head start now.",
-            "critical_success": "You beat him by a nose, a thing he's delighted to have again.",
-            "success": "You pip him on the line. He demands a rematch every spring.",
-            "mild_success": "A dead heat. He finds that funny.",
+            "critical_success": "You beat him by the length of a nose, and he's delighted to have a nose again.",
+            "success": "You just beat him at the finish line. He asks for another race every spring.",
+            "mild_success": "You finish at exactly the same time. He finds that funny.",
             "mild_failure": "He wins, and looks back to wave.",
             "failure": "He wins by a mile, now that he can see.",
             "critical_failure": "You cut the corner to beat him and are disqualified over the loudspeaker.",

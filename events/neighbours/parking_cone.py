@@ -11,9 +11,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Cone",
     "description": (
-        "A traffic cone has appeared in the road outside your neighbour's house. It sits in the space, upright and orange. "
-        "There is no sign on it. There is no permit. It has just been there, quietly claiming ownership of the tarmac.\n\n"
-        "Everyone who visits you has parked in that space for four years. The cone has been there for two days."
+        "A traffic cone has appeared in the road outside your neighbour's house. It sits in the parking space, upright and orange. There is no sign on it. There is no permit. It just stands there, quietly saying the space is taken.\n\nEveryone who visits you has parked in that space for four years. The cone has been there for two days."
     ),
     "options": [
         {
@@ -32,8 +30,8 @@ EVENT = {
                 },
             ],
             "description": "Public road. Public cone.",
-            "critical_success": "You move the cone, and your neighbour, who watches from the window, gives you a slow, solemn nod and takes it away for good.",
-            "success": "The cone sits on the pavement like a shrunken traffic warden. Nothing more is said about it.",
+            "critical_success": "You move the cone. Your neighbour, who watches from the window, gives you a slow, serious nod and takes it away for good.",
+            "success": "The cone sits on the pavement like a tiny traffic warden. Nothing more is said about it.",
             "mild_success": "You move it, and later find that the cone has been put on your doorstep with a small note saying 'noted'.",
             "mild_failure": "The cone comes back, and then another one. The road starts to look like roadworks.",
             "failure": "Your neighbour comes out in slippers to explain, at length, the history of the parking space. It is a very long history.",
@@ -63,7 +61,7 @@ EVENT = {
                 }
             ],
             "description": "Fight cone with cone.",
-            "critical_success": "You put a cone in front of the other cone. Your neighbour is so moved by the symmetry that he comes over to shake your hand.",
+            "critical_success": "You put a cone in front of the other cone. Your neighbour is so moved by how neat it looks that he comes over to shake your hand.",
             "success": "A second cone appears and the street holds its breath. By morning both cones have vanished and so has the feud.",
             "mild_success": "You buy a cone for a tenner. It looks good in the hall and you do not need to use it.",
             "mild_failure": "Your cone is a bit smaller than his. He gives it a sympathetic look as he passes.",
@@ -75,10 +73,10 @@ EVENT = {
         {
             "label": "Leave them the space",
             "key": "park_round_the_corner",
-            "description": "Walk the long way round it. Be the bigger person.",
+            "description": "Walk the long way round it. Be the better person.",
             "critical_success": "The walk round the cone becomes a delight. You discover a lovely street, a very pretty cat and a secret bakery.",
-            "success": "A pleasant stroll in the fresh air does you good. The cone is forgotten and so is the grievance.",
-            "mild_success": "You walk round the cone and say nothing. A small cloud of principle hangs over you.",
+            "success": "A nice walk in the fresh air does you good. You forget the cone and stop being annoyed.",
+            "mild_success": "You walk round the cone and say nothing. You still feel you were right.",
             "mild_failure": "The detour is longer than you thought and it starts to rain. The cone, you feel, is laughing.",
             "failure": "You carry the shopping the whole way home and the bag splits at the gate. Every apple takes a different road.",
             "critical_failure": "By the time you reach home your neighbour has put out three more cones, one of them on your doorstep. It is a very big cone.",
@@ -90,9 +88,9 @@ EVENT = {
             "description": "You are, after all, a councillor.",
             "critical_success": "You get the whole street proper permits. People actually clap, which has never happened at a council matter.",
             "success": "You explain the rules kindly. The cone goes, and you both keep your dignity.",
-            "mild_success": "The matter is referred to a sub-committee, which is you, later.",
+            "mild_success": "It is passed to a smaller council group, which is just you, later.",
             "mild_failure": "He asks if this is what he voted for. You're not sure he did vote.",
-            "failure": "The local paper runs 'COUNCILLOR WAGES WAR ON CONE'.",
+            "failure": "The local paper's headline is 'COUNCILLOR FIGHTS WAR AGAINST CONE'.",
             "critical_failure": "It emerges that you approved the cone yourself, in a meeting you slept through.",
             "conditions": {"flags": ["elected_councillor"]},
             "checks": {"intelligence": 1},
@@ -104,8 +102,8 @@ EVENT = {
             "label": "Rule on the cone",
             "description": "The cone answers to you now.",
             "critical_success": "They move the cone, paint your name on the space and apologise to your visitors.",
-            "success": "The cone's lifted without a murmur, and your visitors are back.",
-            "mild_success": "The cone moves a yard. That's justice.",
+            "success": "Nobody complains, the cone is taken away and your visitors are back.",
+            "mild_success": "The cone moves a metre. That's justice.",
             "mild_failure": "You rule that it may stay on weekdays. No one's sure which are which.",
             "failure": "Your ruling's read, and a second cone appears beside the first.",
             "critical_failure": "You rule that nobody may park there, and you've been parked there all along.",

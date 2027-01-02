@@ -32,7 +32,7 @@ EVENT = {
             "description": "Sit him down",
             "critical_success": "Over the third slice he forgives everything and teaches you the ancient art of waiting. It's deeply restful.",
             "success": "He softens, eats two slices and leaves content.",
-            "mild_success": "He takes the cake, and keeps a little grievance for later.",
+            "mild_success": "He takes the cake, and stays a little bit cross for later.",
             "mild_failure": "It's the wrong cake. He has waited long enough to be fussy.",
             "failure": "He waits for the cake to cool for five hours, on your sofa.",
             "critical_failure": "He chokes on a cherry and blames the whole system, and you.",

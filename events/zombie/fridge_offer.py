@@ -3,7 +3,7 @@
 EVENT = {
     "id": "zombie_fridge_offer",
     "title": "The Fridge Has a Suggestion",
-    "description": "Your arm came off again. The fridge hums, coldly. 'I have a shelf,' it says. 'Things keep. You, evidently, do not.'",
+    "description": "Your arm came off again. The fridge hums, coldly. 'I have a shelf,' it says. 'Things stay fresh on it. You, clearly, do not.'",
     "forms": ["zombie"],
     "faction": "appliances",
     "weight": 3,
@@ -34,9 +34,9 @@ EVENT = {
             "description": "You're not a leftover.",
             "critical_failure": "The fridge tells the other appliances. The toaster laughs.",
             "failure": "It defrosts itself at you, all over the floor.",
-            "mild_failure": "It gives you the silent hum.",
+            "mild_failure": "It ignores you and just hums.",
             "mild_success": "It accepts this, frostily.",
-            "success": "It respects a person who knows their own shelf life.",
+            "success": "It respects a person who knows how long they'll stay fresh.",
             "critical_success": "It's quietly impressed and saves you the best ice.",
             "checks": {
                 "happiness": 1,

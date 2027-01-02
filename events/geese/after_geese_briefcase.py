@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "You find a different briefcase. It's something.",
             "mild_failure": "You find nothing but mud.",
             "failure": "You tread on a clue.",
-            "critical_failure": "You fall in the pond holding the evidence bag, and your shoes are done for.",
+            "critical_failure": "You fall in the pond holding the evidence bag, and your shoes are ruined.",
             "effects": {"social": "+S", "fitness": "+S"},
             "failure_effects": {"health": -15, "stress": "+S"},
             "checks": {"fitness": 1},

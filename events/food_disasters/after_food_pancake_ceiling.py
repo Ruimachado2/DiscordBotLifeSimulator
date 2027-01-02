@@ -57,7 +57,7 @@ EVENT = {
         },
         {
             "label": "Take it down at last",
-            "description": "A dignified farewell.",
+            "description": "A proper goodbye.",
             "critical_success": "You lower it gently to applause. The pilgrims say it was the finest ending they ever saw.",
             "success": "It comes down in one piece. The coach leaves, satisfied enough.",
             "mild_success": "It comes down in bits. People take a bit each.",

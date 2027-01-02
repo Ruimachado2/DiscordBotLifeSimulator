@@ -24,13 +24,13 @@ EVENT = {
         "senior",
     ],
     "title": "The Kettle Wants a Contract",
-    "description": "You put a deal to your haggling alarm clock in writing. The kettle has clearly heard about it, and has slid **a list of demands** across the worktop.",
+    "description": "You put a deal to your bargaining alarm clock in writing. The kettle has clearly heard about it, and has slid **a list of demands** across the worktop.",
     "options": [
         {
             "label": "Negotiate with the kettle",
             "description": "You've done it before.",
             "critical_success": "You strike a splendid deal and every cup from now on is perfect.",
-            "success": "A fair settlement: descaling for prompt boiling.",
+            "success": "A fair deal: you clean it, and it boils quickly.",
             "mild_success": "Agreed, apart from a clause on weekends.",
             "mild_failure": "The talks go cold, and so does the tea.",
             "failure": "You concede a daily compliment.",
@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Get the clock to represent you",
             "description": "It owes you.",
-            "critical_success": "The clock is magnificent. The kettle signs at once and you get a lie-in as well.",
+            "critical_success": "The clock is magnificent. The kettle signs at once and you get to sleep late as well.",
             "success": "A neat result, settled while you slept.",
             "mild_success": "They agree terms, mostly in their own favour.",
             "mild_failure": "They talk all night and keep you awake.",
@@ -66,7 +66,7 @@ EVENT = {
             "mild_success": "It boils, very slowly.",
             "mild_failure": "It gives you lukewarm water for a day.",
             "failure": "It whistles whenever you sit down.",
-            "critical_failure": "Every appliance in the kitchen downs tools.",
+            "critical_failure": "Every machine in the kitchen stops working.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "standing": {"failure": {"appliances": "-1"}, "critical_failure": {"appliances": "-2"}},

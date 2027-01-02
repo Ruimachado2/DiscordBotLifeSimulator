@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Work at a supermarket",
             "description": "A stable and predictable job.",
-            "critical_success": "You're Employee of the Month three months running. You save loads and know every barcode in the shop by heart.",
+            "critical_success": "You're Employee of the Month three months running. You save a lot and know every barcode in the shop by heart.",
             "success": "You become a reliable employee and save some money.",
             "mild_success": "You save a little, but spend most of it on the reduced doughnuts at the end of every shift.",
             "mild_failure": "You spend the summer stacking tins of beans. It's quiet, the pay is low and you dream about beans every night.",
@@ -58,7 +58,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "school_tuck_shop_bank"}]},
-                    "success": "Everything you learned at the Playground Bank applies. Your little business booms, without a single pastille.",
+                    "success": "Everything you learned at the Playground Bank works here. Your little business does very well, without a single sweet.",
                     "mild_success": "It does well, though your first customer tries to pay in sherbet.",
                 },
                 {
@@ -92,7 +92,7 @@ EVENT = {
             "label": "Busk as Grievous Toast",
             "description": "The band needs money. So do you.",
             "critical_success": "A passing festival organiser books you on the spot. The hat fills twice.",
-            "success": "A good summer on the high street. People pay, some to listen and some to stop.",
+            "success": "A good summer on the high street. People pay, some to listen and some to make you stop.",
             "mild_success": "You make enough for new strings and a bag of chips.",
             "mild_failure": "Somebody drops a button in the hat and takes change.",
             "failure": "The bassist takes the hat home and is never clear about what was in it.",

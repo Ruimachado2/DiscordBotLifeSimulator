@@ -22,13 +22,13 @@ EVENT = {
         "senior",
     ],
     "title": "Making Amends",
-    "description": "Lending something to your neighbour went badly. This morning they are on the step looking sheepish, with **an offer to make it up to you**.",
+    "description": "Lending something to your neighbour went badly. This morning they are on the step looking a bit ashamed, with **an offer to make it up to you**.",
     "options": [
         {
             "label": "Let them fix your gutter",
             "description": "They do have the ladder",
             "critical_success": "They fix the gutter, the gate and a squeak you'd stopped noticing, and won't take a penny.",
-            "success": "A clear gutter and a clean slate.",
+            "success": "A clear gutter and a fresh start.",
             "mild_success": "The gutter is mostly clear. The lecture comes free.",
             "mild_failure": "They move the leaves from one end to the other.",
             "failure": "The gutter comes off in their hand.",
@@ -43,11 +43,11 @@ EVENT = {
         },
         {
             "label": "Ask for a home-made tea",
-            "description": "Let their oven apologise",
+            "description": "Let them say sorry with food",
             "critical_success": "It's a feast, with seconds wrapped up for later, and you part as real friends.",
             "success": "A very good pie, and all is forgiven.",
             "mild_success": "The pie is fine and the conversation is long.",
-            "mild_failure": "The pastry could stop a door.",
+            "mild_failure": "The pastry is hard enough to hold a door open.",
             "failure": "You chip a tooth on something and pay to have it seen to.",
             "critical_failure": "The whole evening is slides of their ladder.",
             "effects": {"happiness": "+S", "health": "+XS", "social": "+S"},
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Tell them to forget it",
-            "description": "Magnanimity costs nothing",
+            "description": "Being kind costs nothing",
             "critical_success": "They're so touched that they tell the whole street what a marvel you are.",
             "success": "They shake your hand, hugely relieved.",
             "mild_success": "They forget it, though they mention forgetting it.",

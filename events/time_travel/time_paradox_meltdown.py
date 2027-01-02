@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "The official signs off the paradox, but takes the whole packet of custard creams as 'evidence'.",
             "mild_failure": "The official accepts the biscuits but not the sob story. The paradox stays 'under review'. Your nan is still nine.",
             "failure": "The official doesn't eat biscuits. Biscuits haven't been invented in her time zone yet. She fines you for introducing illegal snacks to the timeline and confiscates your kettle.",
-            "critical_failure": "The official arrests you for smuggling biscuits across time zones. You spend the night in temporal custody with the knight, who snores in Latin.",
+            "critical_failure": "The official arrests you for smuggling biscuits across time zones. You spend the night in time jail with the knight, who snores in Latin.",
             "checks": {"social": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "stress": "-M"},
@@ -81,7 +81,7 @@ EVENT = {
                 ]
             },
             "critical_success": "Sir Reginald lectures the knight, the dinosaur and young nan on manners until all three go home out of sheer embarrassment. The official gives him a job.",
-            "success": "He fills in the forms in copperplate. The Department of Temporal Tidiness is so impressed it closes the case.",
+            "success": "He fills in the forms in beautiful old handwriting. The Department of Temporal Tidiness is so impressed it closes the case.",
             "mild_success": "He sorts out the knight and then stops for kippers.",
             "mild_failure": "He challenges the official to a duel. She has a time gun.",
             "failure": "He declares that the dinosaur is now part of the Empire.",

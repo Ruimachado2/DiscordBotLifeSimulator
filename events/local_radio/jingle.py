@@ -12,14 +12,15 @@ EVENT = {
     "description": "The station's jingle has worn out. They want a new one by Friday, and they've heard you hum in the queue at the post office.",
     "options": [
         {
-            "label": "Write a banger",
+            "label": "Write a hit tune",
+            "key": "write_a_banger",
             "description": "Three notes, unforgettable.",
             "critical_success": "It's so catchy that the whole county hums it, and a pie firm buys it off you.",
             "success": "They love it. You hear yourself every half hour and feel enormous.",
             "mild_success": "Decent. They use the first half.",
             "mild_failure": "It sounds very like a famous advert for drain cleaner.",
             "failure": "It gets stuck in your own head for a week.",
-            "critical_failure": "It's so catchy that a man crashes his mobility scooter. Fingers are pointed.",
+            "critical_failure": "It's so catchy that a man crashes his mobility scooter. People blame you.",
             "checks": {
                 "intelligence": 1,
                 "happiness": 1,
@@ -44,9 +45,9 @@ EVENT = {
             "critical_success": "Your voice stops the town. Old men take off their hats.",
             "success": "A lovely take, first time.",
             "mild_success": "They add a great deal of echo and it's fine.",
-            "mild_failure": "You're flat on 'Puddle' every single time.",
+            "mild_failure": "You sing 'Puddle' too low every single time.",
             "failure": "Your voice cracks and they keep that version.",
-            "critical_failure": "The microphone takes against you and whines until it dies.",
+            "critical_failure": "The microphone seems to dislike you and squeals until it breaks.",
             "checks": {
                 "social": 1,
             },

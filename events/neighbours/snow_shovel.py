@@ -5,10 +5,11 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "season": "winter",
     "title": "First Frost",
-    "description": "The pavement's gone glassy overnight and the whole street is edging along it like crabs. There's one bag of grit, outside your door, and no note.",
+    "description": "The pavement has turned icy overnight and the whole street is creeping along it like crabs. There's one bag of grit for the ice, outside your door, and no note.",
     "options": [
         {
             "label": "Grit the whole street",
+            "key": "grit_the_whole_street",
             "description": "Public hero.",
             "critical_success": "Not one person slips all winter, and somebody knits you a hat.",
             "success": "The street is safe.",
@@ -23,7 +24,7 @@ EVENT = {
         },
         {
             "label": "Grit your own step",
-            "description": "Charity begins at home.",
+            "description": "Look after yourself first.",
             "critical_success": "You find the rest of the bag is all yours and your path is the envy of all.",
             "success": "A safe step.",
             "mild_success": "A mostly safe step.",

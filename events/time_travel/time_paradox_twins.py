@@ -35,7 +35,7 @@ EVENT = {
             "success": "After much persuasion, future-you explains that the yoghurt is three months out of date. You bin it. A dark future of tummy aches is averted.",
             "mild_success": "Future-you warns you about the yoghurt but forgets to mention the milk. You bin one, drink the other, and spend a queasy afternoon.",
             "mild_failure": "Future-you won't say, so you just sniff the yoghurt. The smell alone gives you a headache that lasts until teatime.",
-            "failure": "Future-you is so cagey about it that you eat the yoghurt out of curiosity. This was the event future-you was trying to prevent. You both get a stomach ache, and you feel it twice.",
+            "failure": "Future-you is so secretive about it that you eat the yoghurt to find out why. This was the very thing future-you was trying to stop. You both get a stomach ache, and you feel it twice.",
             "critical_failure": "You eat the yoghurt. Future-you eats one too, to be supportive. You spend three days in bed, both of you, feeling it four times.",
             "checks": {"intelligence": 1},
             "effects": {"health": "+L", "intelligence": "+S"},

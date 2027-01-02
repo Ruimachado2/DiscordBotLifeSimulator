@@ -17,7 +17,7 @@ EVENT = {
         "in_days": [2, 8],
     },
     "title": "The Card on the Mat",
-    "description": "**Humming past the clockwork clairvoyant did not get you off cleanly.** This morning there's one of her little printed cards on your mat. It says: 'You were flat.'",
+    "description": "**Humming past the clockwork fortune teller was not the end of it.** This morning there's one of her little printed cards on your mat. It says: 'You were flat.'",
     "options": [
         {
             "label": "Go and hum it properly",

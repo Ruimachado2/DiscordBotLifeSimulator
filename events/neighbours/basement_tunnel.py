@@ -20,12 +20,12 @@ EVENT = {
             "mild_success": "It's a long way down, but you find the brass band. They're builders on their lunch break. Nice tune.",
             "mild_failure": "You get lost for six hours and come out in the next town's leisure centre.",
             "failure": "The tunnel caves in behind you. You dig your way out with a teaspoon. It takes days.",
-            "critical_failure": "You go too deep, the tunnel collapses and the brass band plays you out.",
+            "critical_failure": "You go too deep and the tunnel falls on you. The brass band plays as you die.",
             "checks": {"fitness": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+M"},
             "failure_effects": {"health": -30},
-            "deadly": "Went down the neighbour's tunnel and the brass band played them out",
+            "deadly": "Went down the neighbour's tunnel and the band played as they went",
         },
         {
             "label": "Demand they fill it in",
@@ -33,7 +33,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "home_creeping_extension"}]},
                     "success": "You've had enough of things growing into your house. They fill it in and apologise with a bottle of wine.",
-                    "failure": "They fill in their side. The extensions round here have form for this, and one starts growing down into the hole.",
+                    "failure": "They fill in their side. But building work round here has a habit of growing, and a new extension starts growing down into your hole.",
                 }
             ],
             "description": "It's your kitchen.",
@@ -50,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Turn it into a wine cellar",
-            "description": "Every cloud.",
+            "description": "Make something good out of it.",
             "critical_success": "The tunnel keeps wine at the perfect temperature. A wine expert visits and offers to buy your house.",
             "success": "You fit some shelves and it's the best cellar on the street. Everyone wants an invite.",
             "mild_success": "It works as a cellar, but the moles keep borrowing bottles.",
@@ -65,7 +65,7 @@ EVENT = {
             "description": "Put a rug over it.",
             "critical_success": "The rug works perfectly. Nobody ever notices, and the brass band is quite soothing at night.",
             "success": "The rug hides it nicely. The odd draught is the only clue.",
-            "mild_success": "It's fine, until someone steps on the rug. You've lost two visitors so far, temporarily.",
+            "mild_success": "It's fine, until someone steps on the rug. You've lost two visitors so far, but they came back.",
             "mild_failure": "The rug keeps getting sucked into the tunnel. You've bought four.",
             "failure": "A neighbour comes in to ask about the draught, stands on the rug and disappears. She comes back up an hour later, very cross.",
             "critical_failure": "Next door's cat goes into the tunnel and returns a week later in charge of the moles. It no longer respects you.",

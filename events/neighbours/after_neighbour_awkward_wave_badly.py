@@ -23,13 +23,13 @@ EVENT = {
         "senior",
     ],
     "title": "Same Time Tomorrow",
-    "description": "**Crossing the road to chat** left you both wincing. This morning you step out to see the very same neighbour closing their door at the very same moment.",
+    "description": "**Crossing the road to chat** left you both feeling very awkward. This morning you step outside to see the very same neighbour closing their door at the very same moment.",
     "options": [
         {
             "label": "Try the chat again",
             "description": "You've rehearsed",
             "critical_success": "You're relaxed, funny and word perfect. By the bus stop you've made a real friend.",
-            "success": "An easy chat about nothing much. The curse of the wave is lifted.",
+            "success": "An easy chat about nothing much. Waving at each other feels normal now.",
             "mild_success": "It goes fine until you both say goodbye and then keep walking together.",
             "mild_failure": "You open with the weather and never leave it.",
             "failure": "Your rehearsed line comes out backwards.",
@@ -39,8 +39,8 @@ EVENT = {
         },
         {
             "label": "Pretend to take a call",
-            "description": "The oldest shield",
-            "critical_success": "You perform it so well that they give you a kind nod and all awkwardness melts.",
+            "description": "The oldest way to hide",
+            "critical_success": "You act it so well that they give you a kind nod and all the awkwardness goes away.",
             "success": "They wave, you point at the phone, everyone's relieved.",
             "mild_success": "It works, though you say 'bye' to nobody too loudly.",
             "mild_failure": "Your phone rings while you're talking into it.",

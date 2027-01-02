@@ -8,7 +8,7 @@
 EVENT = {
     "id": "fair_coconut_at_home",
     "title": "The Coconut at Home",
-    "description": "The coconut you knocked down at the fair has been on the kitchen table ever since. It's very heavy, and something inside it is not sloshing.",
+    "description": "The coconut you knocked down at the fair has been on the kitchen table ever since. It's very heavy, and you can't hear any milk moving inside.",
     "after": {
         "event": "fair_coconut_shy",
         "option": "throw_as_hard_as_you_can",
@@ -51,7 +51,7 @@ EVENT = {
             "label": "Return it to the stall",
             "conduct": "honest",
             "description": "It may be needed.",
-            "critical_success": "The stallholder is overcome. Nobody has ever brought one back. He gives you the run of the prize shelf and a few coins.",
+            "critical_success": "The stallholder is so touched he can hardly speak. Nobody has ever brought one back. He lets you choose anything from the prize shelf and gives you a few coins.",
             "success": "He glues it straight back on its post and shakes your hand warmly.",
             "mild_success": "He takes it, with deep suspicion.",
             "mild_failure": "He says it isn't one of his, though it has his moss on it.",

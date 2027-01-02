@@ -22,7 +22,7 @@ EVENT = {
         },
         {
             "label": "Chat by the wall",
-            "description": "Dancing for the mouth.",
+            "description": "Talking instead of dancing.",
             "critical_success": "You meet someone who knows everyone and you're invited everywhere.",
             "success": "A lovely chat.",
             "mild_success": "Small talk about the floor.",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_success": "By the last song you have it perfectly and stun them all.",
             "success": "It clicks.",
             "mild_success": "Your feet are nearly convinced.",
-            "mild_failure": "You go over on your ankle, gently.",
+            "mild_failure": "You twist your ankle a little.",
             "failure": "Somebody films it.",
             "critical_failure": "The whole class is watching from the window, kindly, and it's worse.",
             "checks": {"stress": 1},

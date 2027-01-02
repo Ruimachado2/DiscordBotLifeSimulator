@@ -11,11 +11,7 @@ EVENT = {
     "weight": 0.5,
     "title": "Famous Overnight",
     "description": (
-        "You wake up with three million new followers. Nobody knows why. "
-        "Not you, not the internet, not the journalists now camped outside "
-        "your door.\n\n"
-        "Your phone is so hot from notifications you could fry an egg on it. "
-        "Somebody has already made a fan account for your left eyebrow."
+        "You wake up with three million new followers. Nobody knows why. Not you, not the internet, not the journalists now camped outside your door.\n\nYour phone is very hot from all the messages. Somebody has already made a fan account for your left eyebrow."
     ),
     "options": [
         {

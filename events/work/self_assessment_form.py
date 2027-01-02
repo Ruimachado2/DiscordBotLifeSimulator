@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Give yourself all fives",
             "description": "Confidence is the whole job.",
-            "critical_success": "The boss is so struck by your confidence that she gives you a bonus and a pat on the shoulder.",
+            "critical_success": "The boss is so impressed by your confidence that she gives you a bonus and a pat on the shoulder.",
             "success": "Nobody argues with fives, and your review is glowing, if a bit puzzled.",
             "mild_success": "You get a small nod, and a raised eyebrow that says 'we shall see'.",
             "mild_failure": "The boss gives you threes and a list of examples where you were not a five.",
@@ -63,7 +63,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You assess yourself as strictly as you once assessed four hundred gnomes. HR has never seen a form with workings, and the review is kind and useful.",
+                    "success": "You assess yourself as strictly as you once assessed four hundred gnomes. HR has never seen a form with all the sums shown, and the review is kind and useful.",
                     "failure": "You count your own achievements twice, the way you counted for Mr Smouldersby. The total goes down the second time, and it's all in your file.",
                 }
             ],
@@ -75,14 +75,14 @@ EVENT = {
             "success": "It reads well, and the boss says it was the best part of her week.",
             "mild_success": "Nobody reads it past the first page, but you feel good.",
             "mild_failure": "It is too long and the form crashes twice, losing your work.",
-            "failure": "The essay is quite rambly, and ends with a long paragraph about a stapler.",
+            "failure": "The essay wanders all over the place, and ends with a long paragraph about a stapler.",
             "critical_failure": "You accidentally paste in your shopping list and a complaint about the car park.",
             "checks": {"intelligence": 1, "stress": 1},
             "effects": {"stress": "+S", "social": "+S"},
         },
         {
             "label": "Ask a colleague to fill it in for you",
-            "description": "A fresh pair of eyes, and a less shy pair of hands.",
+            "description": "Someone less shy can write it.",
             "critical_success": "Your friend writes a stunning review and you share a long, relaxed lunch to celebrate.",
             "success": "A fair, kind review that you could never have written about yourself.",
             "mild_success": "The review is good, though it calls you 'a very good listener, mostly'.",

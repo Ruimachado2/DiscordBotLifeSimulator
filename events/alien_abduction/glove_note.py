@@ -8,7 +8,7 @@
 EVENT = {
     "id": "alien_glove_note_writer",
     "title": "Who Saw You?",
-    "description": "It's about the glove. You took it home, and then there was that petty little note: 'THEY SAW YOU.' Today the note's author is waiting on the wall opposite, a small figure in a large scarf with one cold-looking hand. The left one.",
+    "description": "It's about the glove. You took it home, and then there was that nasty little note: 'THEY SAW YOU.' Today the person who wrote it is waiting on the wall across the road, a small figure in a large scarf with one cold-looking hand. The left one.",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "once": True,
     "after": {
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Claim it was like that when you found it",
             "description": "Technically a bench is not a home.",
-            "critical_success": "It believes you completely, apologises for the note and pays you a fat finder's fee in glowing coppers. The bank takes them without a word.",
+            "critical_success": "It believes you completely, says sorry for the note and pays you a big reward for finding it, in glowing coins. The bank takes them without a word.",
             "success": "It grumbles about benches, takes the glove and goes.",
             "mild_success": "It squints at you for a full minute and takes the glove without a word.",
             "mild_failure": "It produces a photograph. It's you, waving the glove.",

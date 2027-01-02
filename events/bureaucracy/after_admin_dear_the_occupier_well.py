@@ -22,7 +22,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Letter Writer",
-    "description": "Your sarcastic reply saw off the 'Occupier' business. A neighbour has arrived with a carrier bag of **unanswered letters** and begs you to write theirs.",
+    "description": "Your sarcastic reply ended the 'Occupier' problem. A neighbour has arrived with a carrier bag of **unanswered letters** and begs you to write theirs.",
     "options": [
         {
             "label": "Write them all",
@@ -64,7 +64,7 @@ EVENT = {
             "description": "Give them the pencil",
             "critical_success": "Your neighbour turns out to be savagely funny. You've unleashed something wonderful.",
             "success": "They write a decent one on the second go.",
-            "mild_success": "They manage a mild sneer, which is a start.",
+            "mild_success": "They manage one slightly rude line, which is a start.",
             "mild_failure": "They keep apologising in every draft.",
             "failure": "They post the rude practice copy.",
             "critical_failure": "They write one about you and send it to the council for fun.",

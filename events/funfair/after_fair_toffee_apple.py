@@ -26,7 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Accept the challenge",
-            "description": "Limber up the jaw.",
+            "description": "Warm up your jaw.",
             "critical_success": "You crack it in one bite. The crowd roars and you take home the whole prize pot, which has been growing all season.",
             "success": "A mighty crunch and another victory.",
             "mild_success": "You chip it, and the judges count that.",
@@ -61,7 +61,7 @@ EVENT = {
             "critical_success": "She's so moved by your speech that she gives you a sash and a free pass to the fair.",
             "success": "You bow out with your teeth intact.",
             "mild_success": "She accepts, with a sniff.",
-            "mild_failure": "They call you chicken, in toffee.",
+            "mild_failure": "They call you chicken, written in toffee.",
             "failure": "The rival claims victory and tells everyone.",
             "critical_failure": "A toffee apple is left on your doorstep every morning until you give in and pay for the lot.",
             "effects": {"stress": "-S"},

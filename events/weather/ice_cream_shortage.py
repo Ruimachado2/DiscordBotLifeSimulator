@@ -3,8 +3,8 @@
 EVENT = {
     "id": "wx_ice_cream_shortage",
     "stages": ["teen", "young_adult", "adult", "senior"],
-    "title": "The Last Ninety-Nine",
-    "description": "In a heatwave nobody forecast, the ice cream van has one flake left. The queue is long, sticky and not in a forgiving mood.",
+    "title": "The Last Ice Cream",
+    "description": "In a heatwave nobody saw coming, the ice cream van has only one ice cream with a flake left. The queue is long, sticky and not in a forgiving mood.",
     "options": [
         {
             "label": "Buy it and eat it slowly",
@@ -32,12 +32,12 @@ EVENT = {
         },
         {
             "label": "Give it to the hottest person",
-            "description": "Nobility in a heatwave.",
+            "description": "A very kind thing to do in a heatwave.",
             "critical_success": "The hottest person turns out to own the van. Free ice cream for you until the weather breaks and a bag of takings for helping out.",
             "success": "The queue applauds. Someone presses a cold can into your hand.",
             "mild_success": "They take it and look as if they expected it.",
             "mild_failure": "They'd wanted a lolly.",
-            "failure": "You pick the wrong person and the right one is livid.",
+            "failure": "You pick the wrong person and the right one is very angry.",
             "critical_failure": "You pass out from your own generosity and come round under a golf umbrella.",
             "checks": {
                 "social": 1,
@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Hop in the van and help",
             "description": "There must be more in there.",
-            "critical_success": "You find a secret tub, serve the whole queue and split a heap of takings.",
+            "critical_success": "You find a secret tub, serve the whole queue and share a big pile of money.",
             "success": "You're a natural with the scoop, and get a share.",
             "mild_success": "You serve a few and melt a bit.",
             "mild_failure": "You play the chimes by mistake, continuously.",
@@ -82,7 +82,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "job_chime_tester", "outcome": "win"}]},
                     "success": "You tested the chimes for the driver's cousin, so you're family. A natural with the scoop, and you get a share.",
-                    "mild_failure": "You show off your chime expertise, continuously.",
+                    "mild_failure": "You show off your skill with the chimes, without stopping.",
                 },
             ],
         },

@@ -34,12 +34,12 @@ EVENT = {
         {
             "label": "Write back and ask more",
             "description": "How's the river?",
-            "critical_success": "He's so happy that your kitchen smells of pudding and contentment for a week.",
+            "critical_success": "He's so happy that your kitchen smells of pudding and happiness for a week.",
             "success": "A warm correspondence begins and ends, both at the right moment.",
             "mild_success": "His reply is mostly about lumps.",
             "mild_failure": "You don't know where to post it.",
-            "failure": "He thinks your question about lumps was a dig.",
-            "critical_failure": "He comes round. In person. Through the letterbox, bent.",
+            "failure": "He thinks your question about lumps was an insult.",
+            "critical_failure": "He comes round. In person. Through the letterbox, folded over.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+XS"},
         },
@@ -56,8 +56,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The drawer has had a small gentleman caller before and knows what to do. It makes the letter very welcome.",
-                    "mild_success": "You feel a bit mean. The drawer, used to visitors by now, budges up anyway.",
+                    "success": "The drawer has had a small visitor before and knows what to do. It makes the letter very welcome.",
+                    "mild_success": "You feel a bit mean. The drawer, used to visitors by now, makes room anyway.",
                 },
             ],
             "description": "With its own kind.",

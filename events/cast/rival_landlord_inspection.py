@@ -15,8 +15,8 @@ EVENT = {
         {
             "label": "Clean like never before",
             "description": "Give them nothing to write down.",
-            "critical_success": "The place shines so brightly that {rival} can't find a thing, breaks down and asks you to do theirs. Inspections are over, and so is the lease, on your terms.",
-            "success": "Not a speck anywhere. {rival} leaves with an empty clipboard and a face like thunder.",
+            "critical_success": "The place shines so brightly that {rival} can't find a thing, starts crying and asks you to clean theirs. Inspections are over, and so is the rental contract, on your terms.",
+            "success": "Not a speck anywhere. {rival} leaves with an empty clipboard and a very angry face.",
             "mild_success": "One crumb. They write it down, but that's all they've got.",
             "mild_failure": "You polish the floor so well that {rival} slips and puts in a claim.",
             "failure": "{rival} finds the cupboard you shoved everything into. All of it falls on them.",
@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Report them to the council",
             "description": "There's a form for this.",
-            "critical_success": "The council reads your file, takes the house off {rival} and hands you a fair new tenancy. You're free of them.",
+            "critical_success": "The council reads your file, takes the house away from {rival} and gives you a fair new rental contract. You're free of them.",
             "success": "A woman with a bigger clipboard inspects {rival}. They are banned from your kitchen for good.",
             "mild_success": "The council finds you somewhere else to live. It's a bit damp, but it isn't {rival}'s.",
             "mild_failure": "Your complaint is in a queue. {rival} inspects the queue.",

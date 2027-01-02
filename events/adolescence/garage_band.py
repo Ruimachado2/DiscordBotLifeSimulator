@@ -11,11 +11,7 @@ EVENT = {
     "once": True,
     "title": "The Loudest Band in the Garage",
     "description": (
-        "Your band, Grievous Toast, has been practising in your mate's garage. "
-        "Last night the British Geological Survey rang to ask if you could "
-        "keep it down. You registered as a small earthquake.\n\n"
-        "Tonight is your first gig, at the village hall. The amplifier is "
-        "homemade and hums ominously."
+        "Your band, Grievous Toast, has been practising in your friend's garage. Last night the people who measure earthquakes rang to ask if you could keep it down. Their machines thought you were a small earthquake.\n\nTonight is your first gig, at the village hall. The amplifier is homemade and makes a worrying hum."
     ),
     "options": [
         {
@@ -23,7 +19,7 @@ EVENT = {
             "description": "Past the top. Make a new top.",
             "critical_success": "The gig is legendary. Windows rattle in three villages. A record label rep finds you shaking in the car park and signs you on the spot.",
             "success": "The loudest thing the village hall has ever heard. The pensioners love it.",
-            "mild_success": "It's loud and messy, and half the audience leaves. The other half form a mosh pit.",
+            "mild_success": "It's loud and messy, and half the audience leaves. The other half jump around and push each other happily.",
             "mild_failure": "The amp blows every fuse in the village. You finish the set in candlelight.",
             "failure": "The amp throws you off the stage and into the raffle table.",
             "critical_failure": "The amp reaches a volume science has no word for. You are blown clean through the back wall.",
@@ -35,13 +31,14 @@ EVENT = {
             "critical_success_sets": {"flags": ["signed_rockstar"], "income": "+8"},
         },
         {
-            "label": "Play an acoustic set",
-            "description": "Unplugged. Moody. Safe.",
-            "critical_success": "Your soft ballad about toast makes the whole hall cry. Someone films it and it's played on local radio.",
+            "label": "Play it without amplifiers",
+            "key": "play_an_acoustic_set",
+            "description": "Quiet. Moody. Safe.",
+            "critical_success": "Your soft love song about toast makes the whole hall cry. Someone films it and it's played on local radio.",
             "success": "A sweet, quiet gig. The vicar says it was 'lovely' and means it.",
             "mild_success": "It's pleasant enough. Someone does fall asleep, but you choose to take it as a compliment.",
-            "mild_failure": "Nobody can hear you over the tea urn.",
-            "failure": "The drummer refuses to go acoustic and plays the bin lids anyway.",
+            "mild_failure": "Nobody can hear you over the noise of the big tea machine.",
+            "failure": "The drummer refuses to play quietly and bangs the bin lids anyway.",
             "critical_failure": "The bassist quits mid-song to start a rival band called Grievous Crumpet. The audience follows him.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -75,11 +72,12 @@ EVENT = {
         },
         {
             "label": "Cancel the gig",
-            "description": "Artistic differences. Also nerves.",
+            "key": "cancel_the_gig",
+            "description": "Problems inside the band. Also nerves.",
             "critical_success": "Cancelling makes you mysterious. Rumours spread. By next week Grievous Toast is the most talked-about band that's never played.",
-            "success": "You stay home. Grievous Toast is on 'hiatus'. It feels very rock and roll.",
+            "success": "You stay home. Grievous Toast is 'taking a break'. It feels very rock and roll.",
             "mild_success": "A quiet night in. You write a song about it. It's not bad.",
-            "mild_failure": "The village hall is annoyed. You have to help with the jumble sale to make up for it.",
+            "mild_failure": "The village hall is annoyed. You have to help with the second-hand sale to make up for it.",
             "failure": "The band breaks up in a group chat with a lot of capital letters.",
             "critical_failure": "The drummer plays the gig alone and becomes a local legend. You will never hear the end of it.",
             "checks": {"stress": -1},

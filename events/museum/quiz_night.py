@@ -7,7 +7,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Museum Fundraising Quiz",
-    "description": "The roof leaks onto the Iron Age, so the museum is holding a quiz night in the foyer, with warm wine and a tombola.",
+    "description": "The roof is leaking onto the very old exhibits from the Iron Age, so the museum is holding a quiz night in the entrance hall, with warm wine and a prize draw.",
     "options": [
         {
             "label": "Join a team",
@@ -55,14 +55,15 @@ EVENT = {
             ],
         },
         {
-            "label": "Run the tombola",
+            "label": "Run the prize draw",
+            "key": "run_the_tombola",
             "description": "Every ticket a winner, nearly.",
             "critical_success": "The tombola raises enough for the whole roof. There's talk of a plaque.",
             "success": "Brisk trade. The bath salts find a home.",
             "mild_success": "You sell some tickets, mostly to yourself.",
             "mild_failure": "One man wins four times and nobody believes it's honest.",
             "failure": "The drum flies open and tickets fill the Bronze Age.",
-            "critical_failure": "You're short at the count and make it up from your own pocket.",
+            "critical_failure": "The money in your box is less than it should be, and you make up the difference yourself.",
             "checks": {
                 "social": 1,
             },
@@ -83,7 +84,7 @@ EVENT = {
         {
             "label": "Make a generous donation",
             "description": "Skip the quiz, keep the roof.",
-            "critical_success": "Your donation is matched by a mystery benefactor, and both your names go above the door.",
+            "critical_success": "Somebody unknown gives the same amount as you, and both your names go above the door.",
             "success": "The curator clasps your hands. The Iron Age is dry at last.",
             "mild_success": "It buys some of a bucket.",
             "mild_failure": "They thank the wrong person in the speeches.",
@@ -101,7 +102,7 @@ EVENT = {
         },
         {
             "label": "Get the Quizzly Bears back together",
-            "description": "Undefeated since freshers' week. Almost.",
+            "description": "Never beaten since your first week at university. Almost.",
             "conditions": {
                 "happened": [
                     {"event": "college_quiz_final", "option": "play_it_straight", "outcome": "win"}

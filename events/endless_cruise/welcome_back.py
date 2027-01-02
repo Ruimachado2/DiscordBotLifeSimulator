@@ -25,7 +25,7 @@ EVENT = {
             "label": "Take a turn on deck",
             "description": "Sea air.",
             "critical_success": "Dolphins, a sunset and a free cocktail.",
-            "success": "A bracing walk.",
+            "success": "A fresh, windy walk.",
             "mild_success": "A bit windy.",
             "mild_failure": "Your hat goes overboard.",
             "failure": "You slip by the pool.",

@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Modernise the window",
             "description": "He could use a fresh eye.",
-            "critical_success": "Your zip waterfall stops traffic and the shop has its best week since decimalisation.",
+            "critical_success": "Your zip waterfall stops traffic and the shop has its best week in fifty years.",
             "success": "People come in to say how nice it looks.",
             "mild_success": "It's tidier.",
             "mild_failure": "He puts it all back while you're at lunch.",

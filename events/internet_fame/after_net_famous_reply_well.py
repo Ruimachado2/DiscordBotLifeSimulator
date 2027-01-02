@@ -39,9 +39,9 @@ EVENT = {
         },
         {
             "label": "Say you love the song",
-            "description": "A small, useful fib",
+            "description": "A small, useful lie",
             "critical_success": "She believes you and sends a signed kettle, which you sell for a handsome sum.",
-            "success": "She's pleased, the fans calm down and you're off the hook.",
+            "success": "She's pleased, the fans calm down and you're not in trouble any more.",
             "mild_success": "She says 'sure', which could mean anything.",
             "mild_failure": "A fan digs up your first comment and posts them side by side.",
             "failure": "She asks your favourite line. You do not know a line.",

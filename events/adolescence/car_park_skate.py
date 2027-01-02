@@ -5,11 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Multi-Storey Challenge",
     "description": (
-        "The local skaters have a legend: a kid called Spud once skated from "
-        "the top floor of the multi-storey car park to the bottom without "
-        "stopping. Nobody has seen Spud since. Some say he's still going.\n\n"
-        "Tonight the car park is empty. The ramps are long. Your board is "
-        "very slightly held together with tape."
+        "The local skaters tell a story: a kid called Spud once skated from the top floor of the multi-storey car park to the bottom without stopping. Nobody has seen Spud since. Some say he's still going.\n\nTonight the car park is empty. The ramps are long. Your skateboard is only just held together with tape."
     ),
     "options": [
         {
@@ -17,8 +13,8 @@ EVENT = {
             "description": "All seven floors. For Spud.",
             "critical_success": "You fly down all seven floors, through the barrier and into legend. Spud himself emerges from the shadows to shake your hand.",
             "success": "Seven floors without stopping. The skaters will be talking about you for years.",
-            "mild_success": "You make it to floor two before bailing into a recycling bin. Still a record for a beginner.",
-            "mild_failure": "You stop on floor five to pay for parking out of sheer habit.",
+            "mild_success": "You make it down to floor two before you fall into a recycling bin. Still a record for a beginner.",
+            "mild_failure": "You stop on floor five to pay for parking, just out of habit.",
             "failure": "You hit the speed bump on floor four and go one way while your board goes another.",
             "critical_failure": "You miss the turn on the top floor completely. The view, briefly, is incredible.",
             "checks": {"fitness": 1, "health": 1},
@@ -63,7 +59,7 @@ EVENT = {
             "mild_success": "Half of them listen. The other half do it anyway, slowly, and they're fine.",
             "mild_failure": "They call you 'Nan' for the rest of the night.",
             "failure": "They do it anyway and you have to explain to three sets of parents what happened.",
-            "critical_failure": "You're so sensible that the skaters vote you out of the group and give your board to a pigeon.",
+            "critical_failure": "You're so sensible that the skaters throw you out of the group and give your skateboard to a pigeon.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "intelligence": "+XS"},
             "failure_effects": {"social": "-S"},

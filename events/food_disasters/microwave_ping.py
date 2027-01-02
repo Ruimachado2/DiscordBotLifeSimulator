@@ -11,10 +11,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Microwave Ping",
     "description": (
-        "You put leftovers in the microwave and set it for two minutes. "
-        "It pings. You open the door. It is cold in the middle and "
-        "volcanic around the edge, as is the way of microwaves.\n\n"
-        "You have a fork in your hand and a decision to make."
+        "You put leftovers in the microwave and set it for two minutes. It pings. You open the door. It is cold in the middle and boiling hot around the edge, as is the way of microwaves.\n\nYou have a fork in your hand and a decision to make."
     ),
     "options": [
         {
@@ -57,7 +54,7 @@ EVENT = {
             "success": "Toast, as expected, is good.",
             "mild_success": "Toast. Slightly overdone. Still toast.",
             "mild_failure": "The toaster eats the bread and you have to rescue it with a wooden spoon.",
-            "failure": "Burnt toast. The smoke alarm has opinions.",
+            "failure": "Burnt toast. The smoke alarm is not happy.",
             "critical_failure": "The toaster sparks, trips the fuse and takes the kitchen lights with it.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},

@@ -59,7 +59,7 @@ EVENT = {
             "description": "End of broadcast.",
             "critical_success": "Silence. Beautiful, total silence, and the best sleep of your life.",
             "success": "It gets as far as 'You can't silence the...' and is silenced.",
-            "mild_success": "It runs on spite for another minute, then stops.",
+            "mild_success": "It keeps going out of pure anger for another minute, then stops.",
             "mild_failure": "It has a battery. You didn't know it had a battery.",
             "failure": "The kettle takes over the programme.",
             "critical_failure": "You pull the wrong plug and lose everything in the freezer, which costs a bit to restock.",

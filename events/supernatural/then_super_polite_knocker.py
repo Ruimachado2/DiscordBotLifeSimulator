@@ -55,10 +55,10 @@ EVENT = {
         {
             "label": "Write 'none, thanks'",
             "description": "Honest and brief",
-            "critical_success": "Back comes 'How refreshingly clear', with a pressed flower. You feel light as anything.",
+            "critical_success": "Back comes 'How refreshingly clear', with a pressed flower. You feel very light and happy.",
             "success": "'Of course.' And that's that.",
             "mild_success": "'Of course', written very small.",
-            "mild_failure": "You feel a brute for a day or two.",
+            "mild_failure": "You feel very unkind for a day or two.",
             "failure": "A single damp teardrop mark appears on the mat.",
             "critical_failure": "They knock to apologise for asking, then to apologise for knocking.",
             "effects": {"stress": "-S"},
